@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0b2a4a">
+<title>Deep Spot</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="phone.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud" class="hidden">
+    <img id="hud-diver" alt="">
+    <span id="hud-name"></span>
+    <span id="hud-depth"></span>
+  </header>
+
+  <section id="s-code" class="screen hidden">
+    <h1 class="logo">DEEP<br>SPOT</h1>
+    <label>ROOM CODE</label>
+    <input id="code-input" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    <button id="code-go" class="btn">NEXT</button>
+    <p id="code-err" class="err"></p>
+  </section>
+
+  <section id="s-join" class="screen hidden">
+    <h1 class="logo small">DEEP SPOT</h1>
+    <label>YOUR NAME</label>
+    <input id="name-input" maxlength="10" autocomplete="off" spellcheck="false">
+    <label>WETSUIT</label>
+    <div id="colors" class="grid"></div>
+    <label>HELMET</label>
+    <div id="helmets" class="grid helmets"></div>
+    <div class="preview"><img id="preview" alt=""></div>
+    <button id="join-go" class="btn big">DIVE IN</button>
+    <p id="join-err" class="err"></p>
+  </section>
+
+  <section id="s-wait" class="screen hidden">
+    <img id="wait-diver" class="bob" alt="">
+    <h2 id="wait-title">YOU'RE IN!</h2>
+    <p id="wait-msg">Look at the TV.<br>Waiting for the host to start.</p>
+  </section>
+
+  <section id="s-answer" class="screen hidden">
+    <div id="round-label"></div>
+    <div id="prompt-text"></div>
+    <div id="prompt-note"></div>
+    <div class="timer"><div id="timer-bar"></div></div>
+    <div id="getready" class="hidden">GET READY...</div>
+    <form id="answer-form" autocomplete="off">
+      <input id="answer-input" maxlength="40" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send">
+      <button class="btn big" id="answer-go">SUBMIT</button>
+    </form>
+    <p id="first-note">Your FIRST valid answer counts. Go deep!</p>
+    <div id="feedback"></div>
+    <div id="locked" class="hidden">
+      <div class="lock-title">LOCKED IN!</div>
+      <div id="locked-name"></div>
+      <div class="lock-sub">Accepted as shown. Watch the TV!</div>
+    </div>
+    <div id="paused" class="hidden">PAUSED</div>
+  </section>
+
+  <section id="s-result" class="screen hidden">
+    <div id="res-watch">WATCH THE TV!</div>
+    <div id="res-body" class="hidden">
+      <div id="res-points"></div>
+      <div id="res-tier"></div>
+      <div id="res-answer"></div>
+      <div id="res-depth"></div>
+      <div id="res-rank"></div>
+    </div>
+    <div id="appeal-box" class="hidden">
+      <p>Think <b id="appeal-text"></b> should count?</p>
+      <button id="appeal-go" class="btn">APPEAL TO THE HOST</button>
+    </div>
+    <div id="appeal-status"></div>
+  </section>
+
+  <section id="s-final" class="screen hidden">
+    <h2>GAME OVER</h2>
+    <img id="final-diver" class="bob" alt="">
+    <div id="final-rank"></div>
+    <div id="final-depth"></div>
+    <p>Look at the TV!</p>
+  </section>
+
+  <section id="s-msg" class="screen hidden">
+    <h2 id="msg-title"></h2>
+    <p id="msg-body"></p>
+  </section>
+</div>
+<script type="module" src="phone.js"></script>
+</body>
+</html>

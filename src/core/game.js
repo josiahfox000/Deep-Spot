@@ -271,7 +271,7 @@ export function publicView(s, now) {
   const prompt = s.prompts[s.round];
   const showPrompt = ['prompt', 'reveal', 'appeals'].includes(s.phase) && prompt;
   return {
-    code: s.code, phase: s.phase, now, category: s.category,
+    code: s.code, phase: s.phase, category: s.category,
     round: s.round, rounds: ROUNDS, repeats: s.repeats,
     prompt: showPrompt ? { text: prompt.prompt, note: prompt.note || '' } : null,
     startsAt: s.startsAt, endsAt: s.endsAt, paused: s.paused,

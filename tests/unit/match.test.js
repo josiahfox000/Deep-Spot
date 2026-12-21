@@ -20,8 +20,8 @@ const match = buildMatcher(prompt);
 test('normalize strips case, accents, punctuation, articles, plurals', () => {
   assert.equal(normalize('  The Shire! '), 'shire');
   assert.equal(normalize('Éowyn'), 'eowyn');
-  assert.equal(normalize('Sackville-Baggins'), 'sackville baggin');
-  assert.equal(normalize('Hobbits'), 'hobbit');
+  assert.equal(normalize('Sackville-Baggins'), 'sackville baggins');
+  assert.equal(normalize('Hobbits'), 'hobbits');
 });
 
 test('exact and alias matches', () => {
@@ -42,6 +42,17 @@ test('look-alike answers never cross-match', () => {
   assert.equal(match('frogo').ok, false);
   assert.equal(match('drogo').answer.id, 'drogo');
   assert.equal(match('frodo').answer.id, 'frodo');
+});
+
+test('plural fallback never merges distinct names', () => {
+  const m = buildMatcher({ answers: [
+    { id: 'anna', name: 'Anna', tier: 'rare', aliases: ['anna'] },
+    { id: 'annas', name: 'Annas', tier: 'superRare', aliases: ['annas'] },
+    { id: 'peach', name: 'Peach', tier: 'common', aliases: ['peach'] },
+  ] });
+  assert.equal(m('Annas').answer.id, 'annas');
+  assert.equal(m('anna').answer.id, 'anna');
+  assert.equal(m('peaches').answer.id, 'peach');
 });
 
 test('reject list blocks near-misses', () => {

@@ -1,0 +1,9 @@
+@font-face { font-family: 'Pixel'; src: url('pixel.woff2') format('woff2'); font-display: block; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: 'Pixel', monospace; color: #fff; background: #0b2a4a; image-rendering: pixelated; -webkit-font-smoothing: none; }
+button { font-family: inherit; cursor: pointer; }
+.btn { background: #ffd23f; color: #1a1a2e; border: 0; padding: 14px 18px; font-size: 14px; box-shadow: 0 4px 0 #b8901f, inset -4px -4px 0 rgba(0,0,0,.15); }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #b8901f; }
+.btn:disabled { background: #666; box-shadow: 0 4px 0 #333; color: #aaa; }
+.hidden { display: none !important; }

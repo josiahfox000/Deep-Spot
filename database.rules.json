@@ -1,0 +1,36 @@
+{
+  "rules": {
+    "rooms": {
+      "$code": {
+        "host": {
+          ".read": "auth != null",
+          ".write": "auth != null && (!data.exists() || data.val() === auth.uid) && newData.val() === auth.uid"
+        },
+        "created": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('rooms').child($code).child('host').val() === auth.uid"
+        },
+        "public": {
+          ".read": "auth != null",
+          ".write": "root.child('rooms').child($code).child('host').val() === auth.uid"
+        },
+        "private": {
+          "$pid": {
+            ".read": "auth != null && (auth.uid === $pid || root.child('rooms').child($code).child('host').val() === auth.uid)",
+            ".write": "root.child('rooms').child($code).child('host').val() === auth.uid"
+          }
+        },
+        "intents": {
+          ".read": "root.child('rooms').child($code).child('host').val() === auth.uid",
+          "$id": {
+            ".write": "auth != null && ((!data.exists() && newData.child('pid').val() === auth.uid && newData.child('json').isString() && newData.child('json').val().length < 500) || (!newData.exists() && root.child('rooms').child($code).child('host').val() === auth.uid))"
+          }
+        },
+        "presence": {
+          ".read": "root.child('rooms').child($code).child('host').val() === auth.uid",
+          "$pid": { ".write": "auth != null && auth.uid === $pid" }
+        }
+      }
+    }
+  }
+}

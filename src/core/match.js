@@ -8,8 +8,13 @@ export function normalize(s) {
     .replace(/[^a-z0-9 ]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  t = t.replace(/^(the|a|an) /, '');
-  if (t.length > 3 && t.endsWith('s') && !t.endsWith('ss')) t = t.slice(0, -1);
+  return t.replace(/^(the|a|an) /, '');
+}
+
+// Loose form used only as a fallback: drops a plural s/es.
+export function stem(t) {
+  if (t.length > 4 && t.endsWith('es')) return t.slice(0, -2);
+  if (t.length > 3 && t.endsWith('s') && !t.endsWith('ss')) return t.slice(0, -1);
   return t;
 }
 
@@ -37,12 +42,16 @@ export function allowance(len) {
 
 export function buildMatcher(prompt) {
   const exact = new Map();
+  const stems = new Map(); // stem -> info, or null when two answers share it
   const fuzzy = [];
   for (const a of prompt.answers) {
     const info = { id: a.id, name: a.name, tier: a.tier };
     const keys = new Set([a.name, ...(a.aliases || [])].map(normalize).filter(Boolean));
     for (const k of keys) {
       if (!exact.has(k)) exact.set(k, info);
+      const st = stem(k);
+      if (stems.has(st) && stems.get(st)?.id !== info.id) stems.set(st, null);
+      else stems.set(st, info);
       if (!a.noFuzzy) fuzzy.push([k, info]);
     }
   }
@@ -53,6 +62,8 @@ export function buildMatcher(prompt) {
     if (!t) return { ok: false };
     const hit = exact.get(t);
     if (hit) return { ok: true, answer: hit };
+    const sh = stems.get(stem(t));
+    if (sh) return { ok: true, answer: sh };
     if (rejects.some((r) => levenshtein(t, r, 1) <= 1)) return { ok: false };
     const max = allowance(t.length);
     if (max === 0) return { ok: false };

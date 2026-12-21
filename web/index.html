@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Spot</title>
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="tv.css">
+</head>
+<body>
+<div id="tv">
+  <div id="topbar">
+    <div id="logo">DEEP<span>SPOT</span></div>
+    <div id="prompt-area">
+      <div id="round"></div>
+      <div id="prompt"></div>
+      <div id="note"></div>
+    </div>
+    <div id="clock"><div id="clock-num"></div><div id="clock-bar"><div></div></div></div>
+  </div>
+  <div id="stage">
+    <div id="shaker"><canvas id="ocean"></canvas></div>
+    <aside id="board"></aside>
+    <aside id="lobby">
+      <div class="lobby-title">SCAN TO DIVE IN</div>
+      <img id="qr" alt="QR code to join">
+      <div id="join-url"></div>
+      <div class="code-label">ROOM CODE</div>
+      <div id="room-code"></div>
+      <div id="count"></div>
+      <div class="code-label">PICK A CATEGORY</div>
+      <div id="cats"></div>
+      <button id="start" class="btn" disabled>START DIVE</button>
+      <div id="lobby-msg"></div>
+    </aside>
+  </div>
+  <div id="banner" class="hidden"></div>
+  <div id="appeals" class="hidden">
+    <div class="ap-title">APPEALS <span id="ap-timer"></span></div>
+    <div id="ap-list"></div>
+    <div class="ap-help">Click YES / NO &middot; or press Y / N</div>
+  </div>
+  <div id="toast" class="hidden"></div>
+  <div id="finale-ui" class="hidden">
+    <div id="winner-text"></div>
+    <button id="again" class="btn">PLAY AGAIN</button>
+  </div>
+  <div id="pausedOverlay" class="hidden">PAUSED</div>
+  <div id="hostbar">
+    <button id="h-pause" title="Pause (P)">PAUSE</button>
+    <button id="h-next" title="Skip ahead (Space)">NEXT &gt;</button>
+    <button id="h-skip" class="hold" title="Hold to replace this prompt (S)">SKIP PROMPT</button>
+    <button id="h-kick" title="Remove a player (K)">KICK</button>
+    <button id="h-music" title="Music on/off (M)">MUSIC</button>
+    <button id="h-new" class="hold" title="Hold to close this room and open a new one">NEW ROOM</button>
+  </div>
+  <div id="kick-picker" class="hidden"><div class="kp-title">HOLD A NAME TO KICK</div><div id="kp-list"></div><button id="kp-close" class="btn">CANCEL</button></div>
+  <div id="hatch">
+    <div class="hatch-logo">DEEP<br>SPOT</div>
+    <div id="hatch-sub">A diving game for the whole family</div>
+    <button id="hatch-go" class="btn big">CLICK TO OPEN THE HATCH</button>
+    <button id="hatch-resume" class="btn hidden"></button>
+    <div id="hatch-msg"></div>
+  </div>
+</div>
+<script type="module" src="tv.js"></script>
+</body>
+</html>
