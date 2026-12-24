@@ -49,7 +49,9 @@ test('plural fallback never merges distinct names', () => {
     { id: 'anna', name: 'Anna', tier: 'rare', aliases: ['anna'] },
     { id: 'annas', name: 'Annas', tier: 'superRare', aliases: ['annas'] },
     { id: 'peach', name: 'Peach', tier: 'common', aliases: ['peach'] },
+    { id: 'cherry', name: 'Cherry', tier: 'common', aliases: ['cherry'] },
   ] });
+  assert.equal(m('cherries').answer.id, 'cherry');
   assert.equal(m('Annas').answer.id, 'annas');
   assert.equal(m('anna').answer.id, 'anna');
   assert.equal(m('peaches').answer.id, 'peach');
@@ -59,4 +61,12 @@ test('reject list blocks near-misses', () => {
   assert.equal(match('merlo').ok, false);
   assert.equal(match('nonsense words').ok, false);
   assert.equal(match('').ok, false);
+});
+
+test('a reject never blocks a one-letter typo of a real answer', () => {
+  const m = buildMatcher({ id: 't', prompt: 'x', answers: [
+    { id: 'rivendell', name: 'Rivendell', tier: 'common', aliases: [] },
+  ], reject: ['rivendale'] });
+  assert.equal(m('rivendall').answer.id, 'rivendell');
+  assert.equal(m('rivendale').ok, false);
 });

@@ -13,6 +13,7 @@ export function normalize(s) {
 
 // Loose form used only as a fallback: drops a plural s/es.
 export function stem(t) {
+  if (t.length > 4 && t.endsWith('ies')) return t.slice(0, -3) + 'y';
   if (t.length > 4 && t.endsWith('es')) return t.slice(0, -2);
   if (t.length > 3 && t.endsWith('s') && !t.endsWith('ss')) return t.slice(0, -1);
   return t;
@@ -64,7 +65,10 @@ export function buildMatcher(prompt) {
     if (hit) return { ok: true, answer: hit };
     const sh = stems.get(stem(t));
     if (sh) return { ok: true, answer: sh };
-    if (rejects.some((r) => levenshtein(t, r, 1) <= 1)) return { ok: false };
+    // An exact reject always blocks. A near-reject only blocks when it's closer
+    // than every real answer, so a typo of a correct answer is never blocked.
+    if (rejects.includes(t)) return { ok: false };
+    const nearReject = rejects.some((r) => levenshtein(t, r, 1) <= 1);
     const max = allowance(t.length);
     if (max === 0) return { ok: false };
     let best = max + 1;
@@ -75,6 +79,7 @@ export function buildMatcher(prompt) {
       if (d < best) { best = d; found = new Map([[info.id, info]]); }
       else if (d === best && d <= max) found.set(info.id, info);
     }
+    if (nearReject && best > 1) return { ok: false };
     if (best <= max && found.size === 1) return { ok: true, answer: [...found.values()][0] };
     return { ok: false };
   };
