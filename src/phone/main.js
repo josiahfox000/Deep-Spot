@@ -253,7 +253,7 @@ function renderResult() {
   $('appeal-text').textContent = `"${priv.rejectedGuess}"`;
   const ap = priv.appeal;
   $('appeal-status').textContent = !ap ? '' : ap.status === 'pending' ? 'Appeal sent! The host will rule on the TV...'
-    : ap.status === 'yes' ? 'APPEAL APPROVED! +60' : 'Appeal denied. Better luck next dive!';
+    : ap.status === 'yes' ? `APPEAL APPROVED! +${ap.points}` : 'Appeal denied. Better luck next dive!';
 }
 
 function renderFinal() {

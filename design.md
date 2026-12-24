@@ -86,5 +86,5 @@ Needs realtime sync between ~20 phones and the laptop. Hosting/tech TBD.
 Core loop + scoring + a basic reveal + a names-only lobby + depth bars + 1-2 categories. Cut order: giant creature, finale pan, helmets, zone art, categories 3-4, appeals UI, music.
 
 ## Decided after review
-- Appeals: an approved appeal is always worth 60. Only players who ended the prompt with no valid answer can appeal (their last rejected guess). (Josiah set the 60; the eligibility rule is the builder's call.)
+- Appeals: when approving, the host picks the points (10, 30, 60 or 100). (Josiah changed this from a flat 60.) Only players who ended the prompt with no valid answer can appeal (their last rejected guess). (Josiah set the 60; the eligibility rule is the builder's call.)
 - Prompt pool runs out (~4 games of one category in a night): reshuffle the used prompts and show the host a small "repeats from here" note. (Builder's call.)

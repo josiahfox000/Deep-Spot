@@ -57,13 +57,14 @@ html, body { overflow: hidden; background: #020308; }
 @keyframes bannerIn { 0% { transform: translate(-50%, -50%) scale(0) rotate(-10deg); } }
 #appeals { position: fixed; right: 2vw; bottom: 3vh; width: 36vw; background: #2a1650; border: 6px solid #fff; padding: 1.5vh 1vw; z-index: 5; box-shadow: 0 0 0 6px #000; }
 .ap-title { font-size: 1.2vw; color: #ffd23f; margin-bottom: 1vh; }
-.ap-item { display: flex; align-items: center; gap: .6vw; font-size: .95vw; padding: .8vh 0; border-top: 2px solid #4b2e83; }
-.ap-item .who { flex: 1; line-height: 1.5; }
+.ap-item { display: flex; flex-wrap: wrap; align-items: center; gap: .6vw; font-size: .95vw; padding: .8vh 0; border-top: 2px solid #4b2e83; }
+.ap-item .who { flex: 1 1 80%; line-height: 1.5; }
 .ap-item b { color: #fff79a; }
 .ap-item button { font-family: inherit; font-size: .9vw; padding: .8vh .8vw; border: 4px solid #000; }
+.ap-btns { flex-basis: 100%; display: flex; gap: .4vw; justify-content: flex-end; }
 .ap-yes { background: #46d369; } .ap-no { background: #ff4d4d; color: #fff; }
 .ap-item.done { opacity: .6; }
-.ap-help { font-size: .65vw; color: #bbb; margin-top: .8vh; }
+.ap-help { font-size: .65vw; color: #bbb; margin-top: .8vh;  line-height: 1.7; }
 #toast { position: fixed; left: 50%; bottom: 4vh; transform: translateX(-50%); background: #000; border: 4px solid #fff; padding: 1.2vh 1.5vw; font-size: .9vw; z-index: 7; }
 #finale-ui { position: fixed; left: 0; right: 0; top: 16vh; text-align: center; z-index: 5; pointer-events: none; }
 #winner-text { font-size: 3.2vw; color: #ffd23f; text-shadow: 5px 5px 0 #b8501f; animation: bannerIn2 .6s steps(6); line-height: 1.4; }

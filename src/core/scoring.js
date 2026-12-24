@@ -1,6 +1,7 @@
 export const TIER_POINTS = { common: 10, okay: 30, rare: 60, superRare: 100 };
 export const TIER_LABEL = { common: 'COMMON', okay: 'OKAY', rare: 'RARE', superRare: 'SUPER RARE' };
-export const APPEAL_POINTS = 60;
+// The host picks what an approved appeal is worth (one of the tier values).
+export const APPEAL_CHOICES = [10, 30, 60, 100];
 export const DUP_PENALTY = 10;
 
 // locked: { pid: {id, tier} } -> { pid: {base, dup, total} }

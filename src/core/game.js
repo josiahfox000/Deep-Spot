@@ -1,7 +1,7 @@
 // Deep Spot game engine. The TV page owns the state and runs every action
 // through apply(state, action, now). The reducer mutates state and returns it.
 import { buildMatcher, normalize } from './match.js';
-import { scoreRound, TIER_POINTS, APPEAL_POINTS, DUP_PENALTY } from './scoring.js';
+import { scoreRound, TIER_POINTS, APPEAL_CHOICES, DUP_PENALTY } from './scoring.js';
 import { pickPrompts } from './prompts.js';
 import { COLORS } from './colors.js';
 
@@ -114,7 +114,7 @@ function recomputeAppeals(s) {
       r.appeal = 'yes';
       r.text = a.text;
       r.tier = 'appeal';
-      r.base = APPEAL_POINTS;
+      r.base = a.points;
       r.dup = counts[normalize(a.text)] > 1 ? DUP_PENALTY : 0;
       r.total = Math.max(0, r.base - r.dup);
     } else {
@@ -244,7 +244,9 @@ export function apply(s, a, now) {
     case 'verdict': {
       const ap = s.appeals[a.pid];
       if (s.phase !== 'appeals' || !ap) break;
+      if (a.yes && !APPEAL_CHOICES.includes(a.points)) break;
       ap.status = a.yes ? 'yes' : 'no';
+      ap.points = a.yes ? a.points : 0;
       recomputeAppeals(s);
       break;
     }
@@ -283,7 +285,7 @@ export function publicView(s, now) {
     })),
     takenColors: Object.values(s.players).map((p) => p.color),
     results: s.results,
-    appeals: Object.entries(s.appeals).map(([pid, x]) => ({ pid, text: x.text, status: x.status, at: x.at })),
+    appeals: Object.entries(s.appeals).map(([pid, x]) => ({ pid, text: x.text, status: x.status, points: x.points || 0, at: x.at })),
   };
 }
 
@@ -303,7 +305,7 @@ export function privateView(s, pid) {
     },
     result: s.results?.[pid] || null,
     canAppeal: canAppeal(s, pid),
-    appeal: s.appeals[pid] ? { text: s.appeals[pid].text, status: s.appeals[pid].status } : null,
+    appeal: s.appeals[pid] ? { text: s.appeals[pid].text, status: s.appeals[pid].status, points: s.appeals[pid].points || 0 } : null,
     rejectedGuess: e?.lastRejected || '',
   };
 }

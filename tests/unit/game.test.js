@@ -113,7 +113,7 @@ test('skip replaces the prompt, still 7 rounds', () => {
   assert.equal(privateView(s, 'p0').entry.locked, false);
 });
 
-test('appeals: only zero-scorers with a rejected guess; approved = 60; dup among appeals', () => {
+test('appeals: only zero-scorers with a rejected guess; host picks points; dup among appeals', () => {
   let s = setup();
   s = act(s, { type: 'answer', pid: 'p0', text: 'golf' });
   s = act(s, { type: 'answer', pid: 'p1', text: 'golf' });
@@ -127,12 +127,15 @@ test('appeals: only zero-scorers with a rejected guess; approved = 60; dup among
   s = act(s, { type: 'appeal', pid: 'p1' });
   s = act(s, { type: 'appeal', pid: 'p2' });
   assert.equal(publicView(s, T).appeals.length, 2);
-  s = act(s, { type: 'verdict', pid: 'p0', yes: true });
-  assert.equal(publicView(s, T).results.p0.total, 60);
-  s = act(s, { type: 'verdict', pid: 'p1', yes: true });
+  s = act(s, { type: 'verdict', pid: 'p0', yes: true, points: 7 });
+  assert.equal(s.appeals.p0.status, 'pending', 'points must be a tier value');
+  s = act(s, { type: 'verdict', pid: 'p0', yes: true, points: 30 });
+  assert.equal(publicView(s, T).results.p0.total, 30);
+  assert.equal(privateView(s, 'p0').appeal.points, 30);
+  s = act(s, { type: 'verdict', pid: 'p1', yes: true, points: 100 });
   const r = publicView(s, T).results;
-  assert.equal(r.p0.total, 50); assert.equal(r.p1.total, 50);
-  assert.equal(publicView(s, T).players.find((p) => p.pid === 'p0').depth, 50);
+  assert.equal(r.p0.total, 20); assert.equal(r.p1.total, 90);
+  assert.equal(publicView(s, T).players.find((p) => p.pid === 'p0').depth, 20);
 });
 
 test('appeals phase advances after window when nothing pending', () => {

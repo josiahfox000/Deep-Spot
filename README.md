@@ -8,7 +8,7 @@ A family diving party game. The laptop shows the game on the TV, and everyone pl
 3. Everyone scans the QR code (or types the 4-letter code) and picks a name, wetsuit and helmet.
 4. Pick a category, then click **START DIVE**.
 
-Host keys: **Space** skips ahead, **P** pauses, **Y/N** rules on appeals, **U** undoes a ruling, **M** turns music on or off, **K** kicks a player. Move the mouse to show the buttons; Skip, Kick and New Room are hold-to-confirm.
+Host keys: **Space** skips ahead, **P** pauses, **1–4** approves an appeal for 10 / 30 / 60 / 100 (**N** denies), **U** undoes a ruling, **M** turns music on or off, **K** kicks a player. Move the mouse to show the buttons; Skip, Kick and New Room are hold-to-confirm.
 
 ## One-time setup: Firebase (free, about 5 minutes)
 Firebase is what keeps everyone's phones in sync.

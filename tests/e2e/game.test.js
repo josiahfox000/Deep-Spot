@@ -108,10 +108,10 @@ test(`full game: TV + ${N} phones`, { timeout: 300_000 }, async () => {
       await ph.click('#appeal-go');
       await tv.waitForSelector('.ap-yes');
       await tv.screenshot({ path: 'tests/e2e/shots/appeal.png' });
-      await tv.keyboard.press('y');
+      await tv.keyboard.press('2');
       const res = await tv.evaluate((pid) => window.__deepspot.state.results[pid], await ph.evaluate(() => sessionStorage.getItem('deepspot-local-pid')));
-      assert.equal(res.total, 60, 'approved appeal scores 60');
-      await ph.waitForFunction(() => document.getElementById('appeal-status').textContent.includes('APPROVED'));
+      assert.equal(res.total, 30, 'approved appeal scores what the host picked');
+      await ph.waitForFunction(() => document.getElementById('appeal-status').textContent.includes('APPROVED! +30'));
       await tv.waitForFunction(() => window.__deepspot.state.phase !== 'appeals', null, { timeout: 10_000 });
       continue;
     }

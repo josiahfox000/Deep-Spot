@@ -1,7 +1,7 @@
 import QRCode from 'qrcode';
 import { openHost } from '../net/index.js';
 import { createGame, apply, publicView, privateView, serialize, deserialize } from '../core/game.js';
-import { TIER_LABEL } from '../core/scoring.js';
+import { TIER_LABEL, APPEAL_CHOICES } from '../core/scoring.js';
 import { colorById } from '../core/colors.js';
 import { diverIcon } from '../shared/sprites.js';
 import { Ocean } from './ocean.js';
@@ -460,13 +460,21 @@ function renderAppeals() {
       row.className = 'ap-item' + (a.status !== 'pending' ? ' done' : '');
       row.innerHTML = `<img src="${diverIcon(p.color, p.helmet, 2)}" alt=""><div class="who">${esc(p.name)} says <b>"${esc(a.text)}"</b> should count</div>`;
       if (a.status === 'pending') {
-        const y = document.createElement('button'); y.className = 'ap-yes'; y.textContent = 'YES';
+        const btns = document.createElement('div'); btns.className = 'ap-btns';
+        for (const [i, pts] of APPEAL_CHOICES.entries()) {
+          const y = document.createElement('button'); y.className = 'ap-yes'; y.textContent = '+' + pts;
+          y.title = `Approve for ${pts} (key ${i + 1})`;
+          y.onclick = () => verdict(a.pid, pts);
+          btns.append(y);
+        }
         const n = document.createElement('button'); n.className = 'ap-no'; n.textContent = 'NO';
-        y.onclick = () => verdict(a.pid, true); n.onclick = () => verdict(a.pid, false);
-        row.append(y, n);
+        n.title = 'Deny (key N)';
+        n.onclick = () => verdict(a.pid, 0);
+        btns.append(n);
+        row.append(btns);
       } else {
         const s = document.createElement('div');
-        s.textContent = a.status === 'yes' ? 'APPROVED +60' : 'DENIED';
+        s.textContent = a.status === 'yes' ? `APPROVED +${a.points}` : 'DENIED';
         s.style.color = a.status === 'yes' ? '#46d369' : '#ff6b6b';
         row.append(s);
       }
@@ -485,13 +493,14 @@ function renderAppeals() {
 }
 setInterval(() => { if (pub?.phase === 'appeals') renderAppeals(); }, 500);
 
-function verdict(pid, yes) {
+function verdict(pid, points) {
+  const yes = points > 0;
   const p = pub.players.find((x) => x.pid === pid);
-  dispatch({ type: 'verdict', pid, yes });
+  dispatch({ type: 'verdict', pid, yes, points });
   if (yes) {
     sfx.approve();
     const r = pub.results?.[pid];
-    ocean.pop(pid, `+${r?.total ?? 60} APPEAL`, '#46d369');
+    ocean.pop(pid, `+${r?.total ?? points} APPEAL`, '#46d369');
     ocean.plunge(pid, pub.players.find((x) => x.pid === pid)?.depth ?? 0, 1.4);
     const el = rowEls.get(pid);
     if (el) { el.querySelector('.ans').textContent = r?.text || ''; el.querySelector('.ans').style.color = ''; el.querySelector('.pts').innerHTML = pointsHtml(r); }
@@ -505,7 +514,7 @@ function verdict(pid, yes) {
   }
   clearTimeout(undo?.timer);
   undo = { pid, timer: setTimeout(() => { undo = null; $('toast').classList.add('hidden'); }, 3000) };
-  toast(`${yes ? 'Approved' : 'Denied'} ${p?.name || ''} · press U to undo`, 3000);
+  toast(`${yes ? 'Approved +' + points : 'Denied'} ${p?.name || ''} · press U to undo`, 3000);
 }
 
 function undoVerdict() {
@@ -627,10 +636,10 @@ addEventListener('keydown', (e) => {
   else if (k === 'm') $('h-music').click();
   else if (k === 'k') openKick();
   else if (k === 'u') undoVerdict();
-  else if ((k === 'y' || k === 'n') && pub.phase === 'appeals') {
+  else if (('1234'.includes(k) || k === 'n') && k && pub.phase === 'appeals') {
     const a = pub.appeals.find((x) => x.status === 'pending');
-    if (a) verdict(a.pid, k === 'y');
-  } else if (k === 's') toast('Hold the SKIP PROMPT button for 1 second to skip');
+    if (a) verdict(a.pid, k === 'n' ? 0 : APPEAL_CHOICES['1234'.indexOf(k)]);
+  } else if (k === 'y' && pub.phase === 'appeals') toast('Press 1-4 to approve for 10 / 30 / 60 / 100, or N to deny'); else if (k === 's') toast('Hold the SKIP PROMPT button for 1 second to skip');
 });
 
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
