@@ -9,7 +9,8 @@ import { unlockAudio, sfx, playSong, stopSong, toggleMusic } from './audio.js';
 
 const $ = (id) => document.getElementById(id);
 const CATEGORIES = [
-  ['bible', 'BIBLE'], ['general', 'GENERAL KNOWLEDGE'], ['sports', 'SPORTS'], ['lotr', 'LORD OF THE RINGS'],
+  ['bible', 'BIBLE'], ['general', 'GENERAL KNOWLEDGE'], ['sports', 'SPORTS'], ['lotr', 'LORD OF THE RINGS'], ['disney', 'DISNEY PARKS'], ['ferndale', 'FERNDALE, WA'],
+  ['disneymovies', 'DISNEY MOVIES'], ['christmas', 'CHRISTMAS MOVIES'], ['marvel', 'MARVEL MOVIES'],
 ];
 const SAVE_KEY = 'deepspot-host';
 const params = new URLSearchParams(location.search);

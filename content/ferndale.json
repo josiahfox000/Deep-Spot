@@ -1,0 +1,5132 @@
+[
+ {
+  "id": "ferndale-towns",
+  "prompt": "Name a city, town, or community in Whatcom County",
+  "note": "Cities, CDPs, and unincorporated communities (historic towns count)",
+  "answers": [
+   {
+    "id": "bellingham",
+    "name": "Bellingham",
+    "tier": "common",
+    "aliases": [
+     "b ham",
+     "bellingham",
+     "bham"
+    ]
+   },
+   {
+    "id": "ferndale",
+    "name": "Ferndale",
+    "tier": "common",
+    "aliases": [
+     "ferndale"
+    ]
+   },
+   {
+    "id": "lynden",
+    "name": "Lynden",
+    "tier": "common",
+    "aliases": [
+     "linden",
+     "lynden"
+    ]
+   },
+   {
+    "id": "blaine",
+    "name": "Blaine",
+    "tier": "common",
+    "aliases": [
+     "blaine",
+     "blane"
+    ]
+   },
+   {
+    "id": "everson",
+    "name": "Everson",
+    "tier": "okay",
+    "aliases": [
+     "everson"
+    ]
+   },
+   {
+    "id": "sumas",
+    "name": "Sumas",
+    "tier": "okay",
+    "aliases": [
+     "sumas"
+    ]
+   },
+   {
+    "id": "birch-bay",
+    "name": "Birch Bay",
+    "tier": "okay",
+    "aliases": [
+     "birch bay"
+    ]
+   },
+   {
+    "id": "nooksack",
+    "name": "Nooksack",
+    "tier": "okay",
+    "aliases": [
+     "nooksack"
+    ]
+   },
+   {
+    "id": "point-roberts",
+    "name": "Point Roberts",
+    "tier": "okay",
+    "aliases": [
+     "point roberts",
+     "pt roberts"
+    ]
+   },
+   {
+    "id": "custer",
+    "name": "Custer",
+    "tier": "okay",
+    "aliases": [
+     "custer"
+    ]
+   },
+   {
+    "id": "deming",
+    "name": "Deming",
+    "tier": "rare",
+    "aliases": [
+     "deming"
+    ]
+   },
+   {
+    "id": "glacier",
+    "name": "Glacier",
+    "tier": "rare",
+    "aliases": [
+     "glacier"
+    ]
+   },
+   {
+    "id": "maple-falls",
+    "name": "Maple Falls",
+    "tier": "rare",
+    "aliases": [
+     "maple falls"
+    ]
+   },
+   {
+    "id": "sudden-valley",
+    "name": "Sudden Valley",
+    "tier": "rare",
+    "aliases": [
+     "sudden valley"
+    ]
+   },
+   {
+    "id": "acme",
+    "name": "Acme",
+    "tier": "rare",
+    "aliases": [
+     "acme"
+    ]
+   },
+   {
+    "id": "kendall",
+    "name": "Kendall",
+    "tier": "rare",
+    "aliases": [
+     "kendall"
+    ]
+   },
+   {
+    "id": "lummi-island",
+    "name": "Lummi Island",
+    "tier": "rare",
+    "aliases": [
+     "lummi island"
+    ]
+   },
+   {
+    "id": "peaceful-valley",
+    "name": "Peaceful Valley",
+    "tier": "superRare",
+    "aliases": [
+     "peaceful valley"
+    ]
+   },
+   {
+    "id": "geneva",
+    "name": "Geneva",
+    "tier": "superRare",
+    "aliases": [
+     "geneva"
+    ]
+   },
+   {
+    "id": "marietta",
+    "name": "Marietta",
+    "tier": "superRare",
+    "aliases": [
+     "marietta",
+     "marietta alderwood"
+    ]
+   },
+   {
+    "id": "alderwood",
+    "name": "Alderwood",
+    "tier": "superRare",
+    "aliases": [
+     "alderwood"
+    ]
+   },
+   {
+    "id": "van-zandt",
+    "name": "Van Zandt",
+    "tier": "superRare",
+    "aliases": [
+     "van zandt",
+     "vanzandt"
+    ]
+   },
+   {
+    "id": "welcome",
+    "name": "Welcome",
+    "tier": "superRare",
+    "aliases": [
+     "welcome"
+    ]
+   },
+   {
+    "id": "laurel",
+    "name": "Laurel",
+    "tier": "superRare",
+    "aliases": [
+     "laurel"
+    ]
+   },
+   {
+    "id": "wickersham",
+    "name": "Wickersham",
+    "tier": "superRare",
+    "aliases": [
+     "wickersham"
+    ]
+   },
+   {
+    "id": "saxon",
+    "name": "Saxon",
+    "tier": "superRare",
+    "aliases": [
+     "saxon"
+    ]
+   },
+   {
+    "id": "strandell",
+    "name": "Strandell",
+    "tier": "superRare",
+    "aliases": [
+     "strandell"
+    ]
+   },
+   {
+    "id": "gooseberry-point",
+    "name": "Gooseberry Point",
+    "tier": "superRare",
+    "aliases": [
+     "gooseberry point",
+     "gooseberry pt"
+    ]
+   },
+   {
+    "id": "sandy-point",
+    "name": "Sandy Point",
+    "tier": "superRare",
+    "aliases": [
+     "sandy point",
+     "sandy pt"
+    ]
+   },
+   {
+    "id": "newhalem",
+    "name": "Newhalem",
+    "tier": "superRare",
+    "aliases": [
+     "newhalem"
+    ]
+   },
+   {
+    "id": "diablo",
+    "name": "Diablo",
+    "tier": "superRare",
+    "aliases": [
+     "diablo"
+    ]
+   },
+   {
+    "id": "goshen",
+    "name": "Goshen",
+    "tier": "superRare",
+    "aliases": [
+     "goshen"
+    ]
+   },
+   {
+    "id": "fairhaven",
+    "name": "Fairhaven",
+    "tier": "superRare",
+    "aliases": [
+     "fairhaven",
+     "fairhaven village"
+    ]
+   },
+   {
+    "id": "semiahmoo",
+    "name": "Semiahmoo",
+    "tier": "superRare",
+    "aliases": [
+     "semiahmoo"
+    ]
+   }
+  ],
+  "reject": [
+   "mount vernon",
+   "burlington",
+   "anacortes",
+   "sedro woolley"
+  ]
+ },
+ {
+  "id": "ferndale-lakes",
+  "prompt": "Name a lake in Whatcom County",
+  "note": "Includes the mountain lakes in the county",
+  "answers": [
+   {
+    "id": "lake-whatcom",
+    "name": "Lake Whatcom",
+    "tier": "common",
+    "aliases": [
+     "lake whatcom",
+     "whatcom"
+    ]
+   },
+   {
+    "id": "lake-padden",
+    "name": "Lake Padden",
+    "tier": "common",
+    "aliases": [
+     "lake padden",
+     "padden"
+    ]
+   },
+   {
+    "id": "lake-samish",
+    "name": "Lake Samish",
+    "tier": "okay",
+    "aliases": [
+     "lake samish",
+     "samish"
+    ]
+   },
+   {
+    "id": "silver-lake",
+    "name": "Silver Lake",
+    "tier": "okay",
+    "aliases": [
+     "silver",
+     "silver lake"
+    ]
+   },
+   {
+    "id": "lake-terrell",
+    "name": "Lake Terrell",
+    "tier": "okay",
+    "aliases": [
+     "lake terrell",
+     "terrell",
+     "terrell lake"
+    ]
+   },
+   {
+    "id": "tennant-lake",
+    "name": "Tennant Lake",
+    "tier": "okay",
+    "aliases": [
+     "tennant",
+     "tennant lake"
+    ]
+   },
+   {
+    "id": "wiser-lake",
+    "name": "Wiser Lake",
+    "tier": "okay",
+    "aliases": [
+     "wiser",
+     "wiser lake"
+    ]
+   },
+   {
+    "id": "ross-lake",
+    "name": "Ross Lake",
+    "tier": "okay",
+    "aliases": [
+     "ross",
+     "ross lake"
+    ]
+   },
+   {
+    "id": "diablo-lake",
+    "name": "Diablo Lake",
+    "tier": "rare",
+    "aliases": [
+     "diablo",
+     "diablo lake"
+    ]
+   },
+   {
+    "id": "picture-lake",
+    "name": "Picture Lake",
+    "tier": "rare",
+    "aliases": [
+     "picture",
+     "picture lake"
+    ]
+   },
+   {
+    "id": "cain-lake",
+    "name": "Cain Lake",
+    "tier": "rare",
+    "aliases": [
+     "cain",
+     "cain lake"
+    ]
+   },
+   {
+    "id": "toad-lake",
+    "name": "Toad Lake",
+    "tier": "rare",
+    "aliases": [
+     "emerald lake",
+     "toad",
+     "toad lake"
+    ]
+   },
+   {
+    "id": "lake-ann",
+    "name": "Lake Ann",
+    "tier": "rare",
+    "aliases": [
+     "ann",
+     "lake ann"
+    ]
+   },
+   {
+    "id": "fragrance-lake",
+    "name": "Fragrance Lake",
+    "tier": "rare",
+    "aliases": [
+     "fragrance",
+     "fragrance lake"
+    ]
+   },
+   {
+    "id": "bagley-lakes",
+    "name": "Bagley Lakes",
+    "tier": "rare",
+    "aliases": [
+     "bagley",
+     "bagley lake",
+     "bagley lakes"
+    ]
+   },
+   {
+    "id": "chain-lakes",
+    "name": "Chain Lakes",
+    "tier": "rare",
+    "aliases": [
+     "chain lakes",
+     "galena chain lakes"
+    ]
+   },
+   {
+    "id": "lake-fazon",
+    "name": "Lake Fazon",
+    "tier": "superRare",
+    "aliases": [
+     "fazon",
+     "lake fazon"
+    ]
+   },
+   {
+    "id": "squalicum-lake",
+    "name": "Squalicum Lake",
+    "tier": "superRare",
+    "aliases": [
+     "squalicum",
+     "squalicum lake"
+    ]
+   },
+   {
+    "id": "highwood-lake",
+    "name": "Highwood Lake",
+    "tier": "superRare",
+    "aliases": [
+     "highwood",
+     "highwood lake"
+    ]
+   },
+   {
+    "id": "iceberg-lake",
+    "name": "Iceberg Lake",
+    "tier": "superRare",
+    "aliases": [
+     "iceberg",
+     "iceberg lake"
+    ]
+   },
+   {
+    "id": "hayes-lake",
+    "name": "Hayes Lake",
+    "tier": "superRare",
+    "aliases": [
+     "hayes",
+     "hayes lake"
+    ]
+   },
+   {
+    "id": "mazama-lake",
+    "name": "Mazama Lake",
+    "tier": "superRare",
+    "aliases": [
+     "mazama",
+     "mazama lake",
+     "mazama lakes"
+    ]
+   },
+   {
+    "id": "twin-lakes",
+    "name": "Twin Lakes",
+    "tier": "superRare",
+    "aliases": [
+     "twin lakes"
+    ]
+   },
+   {
+    "id": "pine-lake",
+    "name": "Pine Lake",
+    "tier": "superRare",
+    "aliases": [
+     "pine",
+     "pine lake"
+    ]
+   },
+   {
+    "id": "cedar-lake",
+    "name": "Cedar Lake",
+    "tier": "superRare",
+    "aliases": [
+     "cedar",
+     "cedar lake"
+    ]
+   },
+   {
+    "id": "lost-lake",
+    "name": "Lost Lake",
+    "tier": "superRare",
+    "aliases": [
+     "lost",
+     "lost lake"
+    ]
+   },
+   {
+    "id": "gorge-lake",
+    "name": "Gorge Lake",
+    "tier": "superRare",
+    "aliases": [
+     "gorge",
+     "gorge lake"
+    ]
+   },
+   {
+    "id": "hozomeen-lake",
+    "name": "Hozomeen Lake",
+    "tier": "superRare",
+    "aliases": [
+     "hozomeen",
+     "hozomeen lake"
+    ]
+   },
+   {
+    "id": "lake-wiseman",
+    "name": "Lake Wiseman",
+    "tier": "superRare",
+    "aliases": [
+     "lake wiseman",
+     "wiseman"
+    ]
+   },
+   {
+    "id": "mirror-lake",
+    "name": "Mirror Lake",
+    "tier": "superRare",
+    "aliases": [
+     "mirror",
+     "mirror lake"
+    ]
+   }
+  ],
+  "reject": [
+   "lake washington",
+   "baker lake"
+  ]
+ },
+ {
+  "id": "ferndale-rivers",
+  "prompt": "Name a river or creek in Whatcom County",
+  "answers": [
+   {
+    "id": "nooksack-river",
+    "name": "Nooksack River",
+    "tier": "common",
+    "aliases": [
+     "nooksack",
+     "nooksack river",
+     "nooksack river main stem"
+    ]
+   },
+   {
+    "id": "whatcom-creek",
+    "name": "Whatcom Creek",
+    "tier": "common",
+    "aliases": [
+     "whatcom",
+     "whatcom creek"
+    ]
+   },
+   {
+    "id": "north-fork-nooksack-river",
+    "name": "North Fork Nooksack River",
+    "tier": "okay",
+    "aliases": [
+     "nf nooksack",
+     "north fork",
+     "north fork nooksack",
+     "north fork nooksack river"
+    ]
+   },
+   {
+    "id": "squalicum-creek",
+    "name": "Squalicum Creek",
+    "tier": "okay",
+    "aliases": [
+     "squalicum",
+     "squalicum creek"
+    ]
+   },
+   {
+    "id": "padden-creek",
+    "name": "Padden Creek",
+    "tier": "okay",
+    "aliases": [
+     "padden",
+     "padden creek"
+    ]
+   },
+   {
+    "id": "chuckanut-creek",
+    "name": "Chuckanut Creek",
+    "tier": "okay",
+    "aliases": [
+     "chuckanut",
+     "chuckanut creek"
+    ]
+   },
+   {
+    "id": "skagit-river",
+    "name": "Skagit River",
+    "tier": "rare",
+    "aliases": [
+     "skagit",
+     "skagit river"
+    ]
+   },
+   {
+    "id": "middle-fork-nooksack-river",
+    "name": "Middle Fork Nooksack River",
+    "tier": "rare",
+    "aliases": [
+     "middle fork",
+     "middle fork nooksack",
+     "middle fork nooksack river"
+    ]
+   },
+   {
+    "id": "south-fork-nooksack-river",
+    "name": "South Fork Nooksack River",
+    "tier": "rare",
+    "aliases": [
+     "south fork",
+     "south fork nooksack",
+     "south fork nooksack river"
+    ]
+   },
+   {
+    "id": "sumas-river",
+    "name": "Sumas River",
+    "tier": "rare",
+    "aliases": [
+     "sumas",
+     "sumas river"
+    ]
+   },
+   {
+    "id": "fishtrap-creek",
+    "name": "Fishtrap Creek",
+    "tier": "rare",
+    "aliases": [
+     "fishtrap",
+     "fishtrap creek"
+    ]
+   },
+   {
+    "id": "silver-creek",
+    "name": "Silver Creek",
+    "tier": "rare",
+    "aliases": [
+     "silver",
+     "silver creek"
+    ]
+   },
+   {
+    "id": "terrell-creek",
+    "name": "Terrell Creek",
+    "tier": "rare",
+    "aliases": [
+     "terrell",
+     "terrell creek"
+    ]
+   },
+   {
+    "id": "chilliwack-river",
+    "name": "Chilliwack River",
+    "tier": "superRare",
+    "aliases": [
+     "chilliwack",
+     "chilliwack river"
+    ]
+   },
+   {
+    "id": "lummi-river",
+    "name": "Lummi River",
+    "tier": "superRare",
+    "aliases": [
+     "lummi",
+     "lummi river"
+    ]
+   },
+   {
+    "id": "tenmile-creek",
+    "name": "Tenmile Creek",
+    "tier": "superRare",
+    "aliases": [
+     "ten mile",
+     "ten mile creek",
+     "tenmile",
+     "tenmile creek"
+    ]
+   },
+   {
+    "id": "bertrand-creek",
+    "name": "Bertrand Creek",
+    "tier": "superRare",
+    "aliases": [
+     "bertrand",
+     "bertrand creek"
+    ]
+   },
+   {
+    "id": "dakota-creek",
+    "name": "Dakota Creek",
+    "tier": "superRare",
+    "aliases": [
+     "dakota",
+     "dakota creek"
+    ]
+   },
+   {
+    "id": "california-creek",
+    "name": "California Creek",
+    "tier": "superRare",
+    "aliases": [
+     "california",
+     "california creek"
+    ]
+   },
+   {
+    "id": "kendall-creek",
+    "name": "Kendall Creek",
+    "tier": "superRare",
+    "aliases": [
+     "kendall",
+     "kendall creek"
+    ]
+   },
+   {
+    "id": "canyon-creek",
+    "name": "Canyon Creek",
+    "tier": "superRare",
+    "aliases": [
+     "canyon",
+     "canyon creek"
+    ]
+   },
+   {
+    "id": "glacier-creek",
+    "name": "Glacier Creek",
+    "tier": "superRare",
+    "aliases": [
+     "glacier",
+     "glacier creek"
+    ]
+   },
+   {
+    "id": "wells-creek",
+    "name": "Wells Creek",
+    "tier": "superRare",
+    "aliases": [
+     "wells",
+     "wells creek"
+    ]
+   },
+   {
+    "id": "swamp-creek",
+    "name": "Swamp Creek",
+    "tier": "superRare",
+    "aliases": [
+     "swamp",
+     "swamp creek"
+    ]
+   },
+   {
+    "id": "racehorse-creek",
+    "name": "Racehorse Creek",
+    "tier": "superRare",
+    "aliases": [
+     "racehorse",
+     "racehorse creek"
+    ]
+   },
+   {
+    "id": "ruth-creek",
+    "name": "Ruth Creek",
+    "tier": "superRare",
+    "aliases": [
+     "ruth",
+     "ruth creek"
+    ]
+   },
+   {
+    "id": "johnson-creek",
+    "name": "Johnson Creek",
+    "tier": "superRare",
+    "aliases": [
+     "johnson",
+     "johnson creek"
+    ]
+   },
+   {
+    "id": "smith-creek",
+    "name": "Smith Creek",
+    "tier": "superRare",
+    "aliases": [
+     "smith",
+     "smith creek"
+    ]
+   },
+   {
+    "id": "austin-creek",
+    "name": "Austin Creek",
+    "tier": "superRare",
+    "aliases": [
+     "austin",
+     "austin creek"
+    ]
+   },
+   {
+    "id": "anderson-creek",
+    "name": "Anderson Creek",
+    "tier": "superRare",
+    "aliases": [
+     "anderson",
+     "anderson creek"
+    ]
+   }
+  ],
+  "reject": [
+   "samish river",
+   "fraser river",
+   "skykomish river"
+  ]
+ },
+ {
+  "id": "ferndale-streets",
+  "prompt": "Name a street or road in Ferndale",
+  "note": "Ferndale and its 98248 surroundings",
+  "answers": [
+   {
+    "id": "main-street",
+    "name": "Main Street",
+    "tier": "common",
+    "aliases": [
+     "main",
+     "main st",
+     "main street"
+    ]
+   },
+   {
+    "id": "portal-way",
+    "name": "Portal Way",
+    "tier": "common",
+    "aliases": [
+     "portal",
+     "portal way"
+    ]
+   },
+   {
+    "id": "vista-drive",
+    "name": "Vista Drive",
+    "tier": "common",
+    "aliases": [
+     "vista",
+     "vista dr",
+     "vista drive"
+    ]
+   },
+   {
+    "id": "grandview-road",
+    "name": "Grandview Road",
+    "tier": "common",
+    "aliases": [
+     "grandview",
+     "grandview rd",
+     "grandview road"
+    ]
+   },
+   {
+    "id": "slater-road",
+    "name": "Slater Road",
+    "tier": "common",
+    "aliases": [
+     "slater",
+     "slater rd",
+     "slater road"
+    ]
+   },
+   {
+    "id": "thornton-street",
+    "name": "Thornton Street",
+    "tier": "okay",
+    "aliases": [
+     "thornton",
+     "thornton rd",
+     "thornton road",
+     "thornton st",
+     "thornton street"
+    ]
+   },
+   {
+    "id": "church-road",
+    "name": "Church Road",
+    "tier": "okay",
+    "aliases": [
+     "church",
+     "church rd",
+     "church road"
+    ]
+   },
+   {
+    "id": "malloy-avenue",
+    "name": "Malloy Avenue",
+    "tier": "okay",
+    "aliases": [
+     "malloy",
+     "malloy ave",
+     "malloy avenue",
+     "malloy rd",
+     "malloy road"
+    ]
+   },
+   {
+    "id": "washington-street",
+    "name": "Washington Street",
+    "tier": "okay",
+    "aliases": [
+     "washington",
+     "washington st",
+     "washington street"
+    ]
+   },
+   {
+    "id": "second-avenue",
+    "name": "Second Avenue",
+    "tier": "okay",
+    "aliases": [
+     "2nd ave",
+     "2nd avenue",
+     "2nd st",
+     "2nd street",
+     "second",
+     "second ave",
+     "second avenue",
+     "second st",
+     "second street"
+    ]
+   },
+   {
+    "id": "ferndale-road",
+    "name": "Ferndale Road",
+    "tier": "okay",
+    "aliases": [
+     "ferndale",
+     "ferndale rd",
+     "ferndale road"
+    ]
+   },
+   {
+    "id": "axton-road",
+    "name": "Axton Road",
+    "tier": "okay",
+    "aliases": [
+     "axton",
+     "axton rd",
+     "axton road"
+    ]
+   },
+   {
+    "id": "mountain-view-road",
+    "name": "Mountain View Road",
+    "tier": "okay",
+    "aliases": [
+     "mountain view",
+     "mountain view rd",
+     "mountain view road"
+    ]
+   },
+   {
+    "id": "lake-terrell-road",
+    "name": "Lake Terrell Road",
+    "tier": "okay",
+    "aliases": [
+     "lake terrell",
+     "lake terrell rd",
+     "lake terrell road"
+    ]
+   },
+   {
+    "id": "smith-road",
+    "name": "Smith Road",
+    "tier": "okay",
+    "aliases": [
+     "smith",
+     "smith rd",
+     "smith road"
+    ]
+   },
+   {
+    "id": "douglas-road",
+    "name": "Douglas Road",
+    "tier": "rare",
+    "aliases": [
+     "douglas",
+     "douglas rd",
+     "douglas road"
+    ]
+   },
+   {
+    "id": "barrett-road",
+    "name": "Barrett Road",
+    "tier": "rare",
+    "aliases": [
+     "barrett",
+     "barrett rd",
+     "barrett road"
+    ]
+   },
+   {
+    "id": "labounty-road",
+    "name": "Labounty Road",
+    "tier": "rare",
+    "aliases": [
+     "la bounty",
+     "labounty",
+     "labounty dr",
+     "labounty drive",
+     "labounty rd",
+     "labounty road"
+    ]
+   },
+   {
+    "id": "northwest-drive",
+    "name": "Northwest Drive",
+    "tier": "rare",
+    "aliases": [
+     "northwest",
+     "northwest dr",
+     "northwest drive",
+     "northwest rd",
+     "northwest road"
+    ]
+   },
+   {
+    "id": "enterprise-road",
+    "name": "Enterprise Road",
+    "tier": "rare",
+    "aliases": [
+     "enterprise",
+     "enterprise rd",
+     "enterprise road"
+    ]
+   },
+   {
+    "id": "hendrickson-avenue",
+    "name": "Hendrickson Avenue",
+    "tier": "rare",
+    "aliases": [
+     "hendrickson",
+     "hendrickson ave",
+     "hendrickson avenue"
+    ]
+   },
+   {
+    "id": "bay-road",
+    "name": "Bay Road",
+    "tier": "rare",
+    "aliases": [
+     "bay",
+     "bay rd",
+     "bay road"
+    ]
+   },
+   {
+    "id": "kickerville-road",
+    "name": "Kickerville Road",
+    "tier": "rare",
+    "aliases": [
+     "kickerville",
+     "kickerville rd",
+     "kickerville road"
+    ]
+   },
+   {
+    "id": "brown-road",
+    "name": "Brown Road",
+    "tier": "rare",
+    "aliases": [
+     "brown",
+     "brown rd",
+     "brown road"
+    ]
+   },
+   {
+    "id": "aldrich-road",
+    "name": "Aldrich Road",
+    "tier": "superRare",
+    "aliases": [
+     "aldrich",
+     "aldrich rd",
+     "aldrich road"
+    ]
+   },
+   {
+    "id": "paradise-road",
+    "name": "Paradise Road",
+    "tier": "superRare",
+    "aliases": [
+     "paradise",
+     "paradise rd",
+     "paradise road"
+    ]
+   },
+   {
+    "id": "seamount-drive",
+    "name": "Seamount Drive",
+    "tier": "superRare",
+    "aliases": [
+     "seamount",
+     "seamount dr",
+     "seamount drive"
+    ]
+   },
+   {
+    "id": "sunset-avenue",
+    "name": "Sunset Avenue",
+    "tier": "superRare",
+    "aliases": [
+     "sunset",
+     "sunset ave",
+     "sunset avenue"
+    ]
+   },
+   {
+    "id": "cherry-street",
+    "name": "Cherry Street",
+    "tier": "superRare",
+    "aliases": [
+     "cherry",
+     "cherry st",
+     "cherry street"
+    ]
+   },
+   {
+    "id": "first-avenue",
+    "name": "First Avenue",
+    "tier": "superRare",
+    "aliases": [
+     "1st ave",
+     "1st avenue",
+     "first",
+     "first ave",
+     "first avenue"
+    ]
+   },
+   {
+    "id": "third-avenue",
+    "name": "Third Avenue",
+    "tier": "superRare",
+    "aliases": [
+     "3rd ave",
+     "3rd avenue",
+     "third",
+     "third ave",
+     "third avenue"
+    ]
+   },
+   {
+    "id": "ferndale-terrace",
+    "name": "Ferndale Terrace",
+    "tier": "superRare",
+    "aliases": [
+     "ferndale terrace"
+    ]
+   },
+   {
+    "id": "fernridge-drive",
+    "name": "Fernridge Drive",
+    "tier": "superRare",
+    "aliases": [
+     "fernridge",
+     "fernridge dr",
+     "fernridge drive"
+    ]
+   },
+   {
+    "id": "imhoff-road",
+    "name": "Imhoff Road",
+    "tier": "superRare",
+    "aliases": [
+     "imhof rd",
+     "imhof road",
+     "imhoff",
+     "imhoff rd",
+     "imhoff road"
+    ]
+   },
+   {
+    "id": "ham-road",
+    "name": "Ham Road",
+    "tier": "superRare",
+    "aliases": [
+     "ham",
+     "ham rd",
+     "ham road"
+    ]
+   },
+   {
+    "id": "henry-road",
+    "name": "Henry Road",
+    "tier": "superRare",
+    "aliases": [
+     "henry",
+     "henry rd",
+     "henry road"
+    ]
+   },
+   {
+    "id": "rural-avenue",
+    "name": "Rural Avenue",
+    "tier": "superRare",
+    "aliases": [
+     "rural",
+     "rural ave",
+     "rural avenue"
+    ]
+   },
+   {
+    "id": "haxton-way",
+    "name": "Haxton Way",
+    "tier": "superRare",
+    "aliases": [
+     "haxton",
+     "haxton way"
+    ]
+   },
+   {
+    "id": "interstate-5",
+    "name": "Interstate 5",
+    "tier": "common",
+    "aliases": [
+     "freeway",
+     "i 5",
+     "i5",
+     "interstate 5"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-parks",
+  "prompt": "Name a park or outdoor spot in or near Ferndale",
+  "note": "Ferndale city parks plus Whatcom County, Bellingham, and state parks",
+  "answers": [
+   {
+    "id": "hovander-homestead-park",
+    "name": "Hovander Homestead Park",
+    "tier": "common",
+    "aliases": [
+     "hovander",
+     "hovander homestead",
+     "hovander homestead park",
+     "hovander park"
+    ]
+   },
+   {
+    "id": "pioneer-park",
+    "name": "Pioneer Park",
+    "tier": "common",
+    "aliases": [
+     "pioneer",
+     "pioneer park"
+    ]
+   },
+   {
+    "id": "tennant-lake",
+    "name": "Tennant Lake",
+    "tier": "okay",
+    "aliases": [
+     "fragrance garden",
+     "tennant",
+     "tennant lake",
+     "tennant lake interpretive center",
+     "tennant lake park"
+    ]
+   },
+   {
+    "id": "lake-padden-park",
+    "name": "Lake Padden Park",
+    "tier": "okay",
+    "aliases": [
+     "lake padden",
+     "lake padden park",
+     "padden"
+    ]
+   },
+   {
+    "id": "whatcom-falls-park",
+    "name": "Whatcom Falls Park",
+    "tier": "okay",
+    "aliases": [
+     "whatcom falls",
+     "whatcom falls park"
+    ]
+   },
+   {
+    "id": "boulevard-park",
+    "name": "Boulevard Park",
+    "tier": "okay",
+    "aliases": [
+     "boulevard",
+     "boulevard park"
+    ]
+   },
+   {
+    "id": "birch-bay-state-park",
+    "name": "Birch Bay State Park",
+    "tier": "okay",
+    "aliases": [
+     "birch bay park",
+     "birch bay state park"
+    ]
+   },
+   {
+    "id": "larrabee-state-park",
+    "name": "Larrabee State Park",
+    "tier": "okay",
+    "aliases": [
+     "larrabee",
+     "larrabee park",
+     "larrabee state park"
+    ]
+   },
+   {
+    "id": "star-park",
+    "name": "Star Park",
+    "tier": "okay",
+    "aliases": [
+     "star",
+     "star park"
+    ]
+   },
+   {
+    "id": "centennial-riverwalk-park",
+    "name": "Centennial Riverwalk Park",
+    "tier": "rare",
+    "aliases": [
+     "centennial riverwalk",
+     "centennial riverwalk park",
+     "riverwalk",
+     "riverwalk park"
+    ]
+   },
+   {
+    "id": "vanderyacht-park",
+    "name": "VanderYacht Park",
+    "tier": "rare",
+    "aliases": [
+     "vander yacht",
+     "vander yacht park",
+     "vanderyacht",
+     "vanderyacht park"
+    ]
+   },
+   {
+    "id": "lake-terrell-wildlife-area",
+    "name": "Lake Terrell Wildlife Area",
+    "tier": "rare",
+    "aliases": [
+     "lake terrell",
+     "lake terrell park",
+     "lake terrell wildlife area"
+    ]
+   },
+   {
+    "id": "semiahmoo-park",
+    "name": "Semiahmoo Park",
+    "tier": "rare",
+    "aliases": [
+     "semiahmoo",
+     "semiahmoo park",
+     "semiahmoo spit"
+    ]
+   },
+   {
+    "id": "peace-arch-park",
+    "name": "Peace Arch Park",
+    "tier": "rare",
+    "aliases": [
+     "peace arch",
+     "peace arch park",
+     "peace arch state park"
+    ]
+   },
+   {
+    "id": "silver-lake-park",
+    "name": "Silver Lake Park",
+    "tier": "rare",
+    "aliases": [
+     "silver lake",
+     "silver lake park"
+    ]
+   },
+   {
+    "id": "cornwall-park",
+    "name": "Cornwall Park",
+    "tier": "rare",
+    "aliases": [
+     "cornwall",
+     "cornwall park"
+    ]
+   },
+   {
+    "id": "squalicum-creek-park",
+    "name": "Squalicum Creek Park",
+    "tier": "rare",
+    "aliases": [
+     "squalicum creek park",
+     "squalicum park"
+    ]
+   },
+   {
+    "id": "zuanich-point-park",
+    "name": "Zuanich Point Park",
+    "tier": "rare",
+    "aliases": [
+     "zuanich",
+     "zuanich park",
+     "zuanich point park",
+     "zuanich pt park"
+    ]
+   },
+   {
+    "id": "teddy-bear-cove",
+    "name": "Teddy Bear Cove",
+    "tier": "rare",
+    "aliases": [
+     "teddy bear cove"
+    ]
+   },
+   {
+    "id": "sehome-hill-arboretum",
+    "name": "Sehome Hill Arboretum",
+    "tier": "rare",
+    "aliases": [
+     "sehome arboretum",
+     "sehome hill",
+     "sehome hill arboretum"
+    ]
+   },
+   {
+    "id": "lighthouse-marine-park",
+    "name": "Lighthouse Marine Park",
+    "tier": "superRare",
+    "aliases": [
+     "lighthouse marine park",
+     "lighthouse park"
+    ]
+   },
+   {
+    "id": "griffintown-park",
+    "name": "Griffintown Park",
+    "tier": "superRare",
+    "aliases": [
+     "griffintown",
+     "griffintown park"
+    ]
+   },
+   {
+    "id": "metalworks-skate-park",
+    "name": "Metalworks Skate Park",
+    "tier": "superRare",
+    "aliases": [
+     "ferndale skate park",
+     "metalworks",
+     "metalworks skate park"
+    ]
+   },
+   {
+    "id": "cedar-creek-park",
+    "name": "Cedar Creek Park",
+    "tier": "superRare",
+    "aliases": [
+     "cedar creek park"
+    ]
+   },
+   {
+    "id": "horizon-view-park",
+    "name": "Horizon View Park",
+    "tier": "superRare",
+    "aliases": [
+     "horizon view park"
+    ]
+   },
+   {
+    "id": "michael-moore-park",
+    "name": "Michael Moore Park",
+    "tier": "superRare",
+    "aliases": [
+     "michael moore park"
+    ]
+   },
+   {
+    "id": "oxford-park",
+    "name": "Oxford Park",
+    "tier": "superRare",
+    "aliases": [
+     "oxford park"
+    ]
+   },
+   {
+    "id": "vista-ridge-park",
+    "name": "Vista Ridge Park",
+    "tier": "superRare",
+    "aliases": [
+     "vista ridge park"
+    ]
+   },
+   {
+    "id": "flair-park",
+    "name": "Flair Park",
+    "tier": "superRare",
+    "aliases": [
+     "flair park"
+    ]
+   },
+   {
+    "id": "ferndale-bmx-bike-park",
+    "name": "Ferndale BMX Bike Park",
+    "tier": "superRare",
+    "aliases": [
+     "bike park",
+     "bmx bike park",
+     "bmx park",
+     "ferndale bmx bike park"
+    ]
+   },
+   {
+    "id": "maritime-heritage-park",
+    "name": "Maritime Heritage Park",
+    "tier": "superRare",
+    "aliases": [
+     "maritime heritage",
+     "maritime heritage park",
+     "maritime park"
+    ]
+   },
+   {
+    "id": "marine-park",
+    "name": "Marine Park",
+    "tier": "superRare",
+    "aliases": [
+     "marine park"
+    ]
+   },
+   {
+    "id": "fairhaven-park",
+    "name": "Fairhaven Park",
+    "tier": "superRare",
+    "aliases": [
+     "fairhaven park"
+    ]
+   },
+   {
+    "id": "bloedel-donovan-park",
+    "name": "Bloedel Donovan Park",
+    "tier": "superRare",
+    "aliases": [
+     "bloedel",
+     "bloedel donovan",
+     "bloedel donovan park"
+    ]
+   },
+   {
+    "id": "galbraith-mountain",
+    "name": "Galbraith Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "galbraith",
+     "galbraith mountain"
+    ]
+   },
+   {
+    "id": "chuckanut-mountain-park",
+    "name": "Chuckanut Mountain Park",
+    "tier": "superRare",
+    "aliases": [
+     "chuckanut mountain",
+     "chuckanut mountain park"
+    ]
+   },
+   {
+    "id": "interurban-trail",
+    "name": "Interurban Trail",
+    "tier": "superRare",
+    "aliases": [
+     "interurban",
+     "interurban trail"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-schools",
+  "prompt": "Name a school or college in Whatcom County",
+  "note": "Any level; Ferndale School District schools count",
+  "answers": [
+   {
+    "id": "ferndale-high-school",
+    "name": "Ferndale High School",
+    "tier": "common",
+    "aliases": [
+     "ferndale high",
+     "ferndale high school",
+     "ferndale hs",
+     "fhs"
+    ]
+   },
+   {
+    "id": "western-washington-university",
+    "name": "Western Washington University",
+    "tier": "common",
+    "aliases": [
+     "western",
+     "western washington",
+     "western washington university",
+     "wwu"
+    ]
+   },
+   {
+    "id": "whatcom-community-college",
+    "name": "Whatcom Community College",
+    "tier": "common",
+    "aliases": [
+     "wcc",
+     "whatcom cc",
+     "whatcom college",
+     "whatcom community college"
+    ]
+   },
+   {
+    "id": "bellingham-high-school",
+    "name": "Bellingham High School",
+    "tier": "okay",
+    "aliases": [
+     "bellingham high",
+     "bellingham high school",
+     "bhs"
+    ]
+   },
+   {
+    "id": "sehome-high-school",
+    "name": "Sehome High School",
+    "tier": "okay",
+    "aliases": [
+     "sehome",
+     "sehome high",
+     "sehome high school"
+    ]
+   },
+   {
+    "id": "squalicum-high-school",
+    "name": "Squalicum High School",
+    "tier": "okay",
+    "aliases": [
+     "squalicum",
+     "squalicum high",
+     "squalicum high school"
+    ]
+   },
+   {
+    "id": "lynden-high-school",
+    "name": "Lynden High School",
+    "tier": "okay",
+    "aliases": [
+     "lynden high",
+     "lynden high school"
+    ]
+   },
+   {
+    "id": "meridian-high-school",
+    "name": "Meridian High School",
+    "tier": "okay",
+    "aliases": [
+     "meridian",
+     "meridian high",
+     "meridian high school"
+    ]
+   },
+   {
+    "id": "bellingham-technical-college",
+    "name": "Bellingham Technical College",
+    "tier": "okay",
+    "aliases": [
+     "bellingham tech",
+     "bellingham technical college",
+     "btc"
+    ]
+   },
+   {
+    "id": "vista-middle-school",
+    "name": "Vista Middle School",
+    "tier": "okay",
+    "aliases": [
+     "vista",
+     "vista middle",
+     "vista middle school"
+    ]
+   },
+   {
+    "id": "horizon-middle-school",
+    "name": "Horizon Middle School",
+    "tier": "okay",
+    "aliases": [
+     "horizon",
+     "horizon middle",
+     "horizon middle school"
+    ]
+   },
+   {
+    "id": "blaine-high-school",
+    "name": "Blaine High School",
+    "tier": "okay",
+    "aliases": [
+     "blaine high",
+     "blaine high school"
+    ]
+   },
+   {
+    "id": "nooksack-valley-high-school",
+    "name": "Nooksack Valley High School",
+    "tier": "rare",
+    "aliases": [
+     "nooksack valley",
+     "nooksack valley high",
+     "nooksack valley high school"
+    ]
+   },
+   {
+    "id": "mount-baker-high-school",
+    "name": "Mount Baker High School",
+    "tier": "rare",
+    "aliases": [
+     "mount baker high",
+     "mount baker high school",
+     "mount baker senior high",
+     "mt baker high",
+     "mt baker high school",
+     "mt baker senior high"
+    ]
+   },
+   {
+    "id": "lynden-christian",
+    "name": "Lynden Christian",
+    "tier": "rare",
+    "aliases": [
+     "lc",
+     "lynden christian",
+     "lynden christian high school",
+     "lynden christian school"
+    ]
+   },
+   {
+    "id": "northwest-indian-college",
+    "name": "Northwest Indian College",
+    "tier": "rare",
+    "aliases": [
+     "northwest indian college",
+     "nwic"
+    ]
+   },
+   {
+    "id": "options-high-school",
+    "name": "Options High School",
+    "tier": "rare",
+    "aliases": [
+     "options",
+     "options high school"
+    ]
+   },
+   {
+    "id": "lummi-nation-school",
+    "name": "Lummi Nation School",
+    "tier": "superRare",
+    "aliases": [
+     "lummi high school",
+     "lummi nation school",
+     "lummi school"
+    ]
+   },
+   {
+    "id": "central-elementary",
+    "name": "Central Elementary",
+    "tier": "rare",
+    "aliases": [
+     "central",
+     "central elementary",
+     "central elementary school"
+    ]
+   },
+   {
+    "id": "cascadia-elementary",
+    "name": "Cascadia Elementary",
+    "tier": "rare",
+    "aliases": [
+     "cascadia",
+     "cascadia elementary",
+     "cascadia elementary school"
+    ]
+   },
+   {
+    "id": "custer-elementary",
+    "name": "Custer Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "custer elementary",
+     "custer elementary school"
+    ]
+   },
+   {
+    "id": "eagleridge-elementary",
+    "name": "Eagleridge Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "eagle ridge",
+     "eagle ridge elementary",
+     "eagleridge",
+     "eagleridge elementary"
+    ]
+   },
+   {
+    "id": "skyline-elementary",
+    "name": "Skyline Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "skyline",
+     "skyline elementary",
+     "skyline elementary school"
+    ]
+   },
+   {
+    "id": "beach-elementary",
+    "name": "Beach Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "beach elementary",
+     "beach elementary school",
+     "beach school"
+    ]
+   },
+   {
+    "id": "mountain-view-elementary",
+    "name": "Mountain View Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "mountain view elementary",
+     "mountain view elementary school"
+    ]
+   },
+   {
+    "id": "windward-high-school",
+    "name": "Windward High School",
+    "tier": "superRare",
+    "aliases": [
+     "windward",
+     "windward high school"
+    ]
+   },
+   {
+    "id": "north-bellingham-elementary",
+    "name": "North Bellingham Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "north bell learning center",
+     "north bellingham",
+     "north bellingham elementary",
+     "north bellingham learning center"
+    ]
+   },
+   {
+    "id": "ferndale-virtual-academy",
+    "name": "Ferndale Virtual Academy",
+    "tier": "superRare",
+    "aliases": [
+     "ferndale virtual academy"
+    ]
+   },
+   {
+    "id": "whatcom-middle-school",
+    "name": "Whatcom Middle School",
+    "tier": "superRare",
+    "aliases": [
+     "whatcom middle",
+     "whatcom middle school"
+    ]
+   },
+   {
+    "id": "kulshan-middle-school",
+    "name": "Kulshan Middle School",
+    "tier": "superRare",
+    "aliases": [
+     "kulshan",
+     "kulshan middle school"
+    ]
+   },
+   {
+    "id": "shuksan-middle-school",
+    "name": "Shuksan Middle School",
+    "tier": "superRare",
+    "aliases": [
+     "shuksan middle",
+     "shuksan middle school"
+    ]
+   },
+   {
+    "id": "fairhaven-middle-school",
+    "name": "Fairhaven Middle School",
+    "tier": "superRare",
+    "aliases": [
+     "fairhaven middle",
+     "fairhaven middle school"
+    ]
+   },
+   {
+    "id": "happy-valley-elementary",
+    "name": "Happy Valley Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "happy valley elementary"
+    ]
+   },
+   {
+    "id": "silver-beach-elementary",
+    "name": "Silver Beach Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "silver beach elementary"
+    ]
+   },
+   {
+    "id": "wade-king-elementary",
+    "name": "Wade King Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "wade king",
+     "wade king elementary"
+    ]
+   },
+   {
+    "id": "carl-cozier-elementary",
+    "name": "Carl Cozier Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "carl cozier",
+     "carl cozier elementary"
+    ]
+   },
+   {
+    "id": "sunnyland-elementary",
+    "name": "Sunnyland Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "sunnyland elementary"
+    ]
+   },
+   {
+    "id": "cordata-elementary",
+    "name": "Cordata Elementary",
+    "tier": "superRare",
+    "aliases": [
+     "cordata elementary"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-peaks",
+  "prompt": "Name a mountain or peak in or visible from Whatcom County",
+  "note": "Includes peaks you can see on a clear day (Olympics, Golden Ears, Orcas Island)",
+  "answers": [
+   {
+    "id": "mount-baker",
+    "name": "Mount Baker",
+    "tier": "common",
+    "aliases": [
+     "baker",
+     "koma kulshan",
+     "kulshan",
+     "mount baker",
+     "mt baker"
+    ]
+   },
+   {
+    "id": "mount-shuksan",
+    "name": "Mount Shuksan",
+    "tier": "common",
+    "aliases": [
+     "mount shuksan",
+     "mt shuksan",
+     "shuksan"
+    ]
+   },
+   {
+    "id": "twin-sisters",
+    "name": "Twin Sisters",
+    "tier": "okay",
+    "aliases": [
+     "sisters",
+     "twin sisters",
+     "twin sisters mountain"
+    ]
+   },
+   {
+    "id": "church-mountain",
+    "name": "Church Mountain",
+    "tier": "okay",
+    "aliases": [
+     "church mountain"
+    ]
+   },
+   {
+    "id": "olympic-mountains",
+    "name": "Olympic Mountains",
+    "tier": "okay",
+    "aliases": [
+     "mount olympus",
+     "mt olympus",
+     "olympic mountains",
+     "olympics"
+    ]
+   },
+   {
+    "id": "chuckanut-mountain",
+    "name": "Chuckanut Mountain",
+    "tier": "okay",
+    "aliases": [
+     "chuckanut mountain",
+     "chuckanut mountains",
+     "chuckanuts"
+    ]
+   },
+   {
+    "id": "galbraith-mountain",
+    "name": "Galbraith Mountain",
+    "tier": "okay",
+    "aliases": [
+     "galbraith",
+     "galbraith mountain"
+    ]
+   },
+   {
+    "id": "table-mountain",
+    "name": "Table Mountain",
+    "tier": "okay",
+    "aliases": [
+     "table mountain"
+    ]
+   },
+   {
+    "id": "sumas-mountain",
+    "name": "Sumas Mountain",
+    "tier": "rare",
+    "aliases": [
+     "sumas mountain"
+    ]
+   },
+   {
+    "id": "lookout-mountain",
+    "name": "Lookout Mountain",
+    "tier": "rare",
+    "aliases": [
+     "lookout mountain"
+    ]
+   },
+   {
+    "id": "golden-ears",
+    "name": "Golden Ears",
+    "tier": "rare",
+    "aliases": [
+     "golden ears",
+     "golden ears mountain"
+    ]
+   },
+   {
+    "id": "american-border-peak",
+    "name": "American Border Peak",
+    "tier": "rare",
+    "aliases": [
+     "american border peak"
+    ]
+   },
+   {
+    "id": "tomyhoi-peak",
+    "name": "Tomyhoi Peak",
+    "tier": "rare",
+    "aliases": [
+     "tomyhoi",
+     "tomyhoi peak"
+    ]
+   },
+   {
+    "id": "winchester-mountain",
+    "name": "Winchester Mountain",
+    "tier": "rare",
+    "aliases": [
+     "winchester",
+     "winchester mountain"
+    ]
+   },
+   {
+    "id": "stewart-mountain",
+    "name": "Stewart Mountain",
+    "tier": "rare",
+    "aliases": [
+     "stewart mountain"
+    ]
+   },
+   {
+    "id": "goat-mountain",
+    "name": "Goat Mountain",
+    "tier": "rare",
+    "aliases": [
+     "goat mountain"
+    ]
+   },
+   {
+    "id": "mount-cheam",
+    "name": "Mount Cheam",
+    "tier": "superRare",
+    "aliases": [
+     "cheam",
+     "mount cheam",
+     "mt cheam"
+    ]
+   },
+   {
+    "id": "canadian-border-peak",
+    "name": "Canadian Border Peak",
+    "tier": "superRare",
+    "aliases": [
+     "canadian border peak"
+    ]
+   },
+   {
+    "id": "mount-larrabee",
+    "name": "Mount Larrabee",
+    "tier": "superRare",
+    "aliases": [
+     "larrabee",
+     "mount larrabee",
+     "mt larrabee",
+     "red mountain"
+    ]
+   },
+   {
+    "id": "mount-sefrit",
+    "name": "Mount Sefrit",
+    "tier": "superRare",
+    "aliases": [
+     "mount sefrit",
+     "mt sefrit",
+     "sefrit"
+    ]
+   },
+   {
+    "id": "ruth-mountain",
+    "name": "Ruth Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "ruth mountain"
+    ]
+   },
+   {
+    "id": "hadley-peak",
+    "name": "Hadley Peak",
+    "tier": "superRare",
+    "aliases": [
+     "hadley peak"
+    ]
+   },
+   {
+    "id": "colfax-peak",
+    "name": "Colfax Peak",
+    "tier": "superRare",
+    "aliases": [
+     "colfax peak"
+    ]
+   },
+   {
+    "id": "lincoln-peak",
+    "name": "Lincoln Peak",
+    "tier": "superRare",
+    "aliases": [
+     "lincoln peak"
+    ]
+   },
+   {
+    "id": "sherman-peak",
+    "name": "Sherman Peak",
+    "tier": "superRare",
+    "aliases": [
+     "sherman peak"
+    ]
+   },
+   {
+    "id": "bacon-peak",
+    "name": "Bacon Peak",
+    "tier": "superRare",
+    "aliases": [
+     "bacon peak"
+    ]
+   },
+   {
+    "id": "mount-blum",
+    "name": "Mount Blum",
+    "tier": "superRare",
+    "aliases": [
+     "blum",
+     "mount blum",
+     "mt blum"
+    ]
+   },
+   {
+    "id": "jack-mountain",
+    "name": "Jack Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "jack mountain"
+    ]
+   },
+   {
+    "id": "hozomeen-mountain",
+    "name": "Hozomeen Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "hozomeen",
+     "hozomeen mountain"
+    ]
+   },
+   {
+    "id": "desolation-peak",
+    "name": "Desolation Peak",
+    "tier": "superRare",
+    "aliases": [
+     "desolation peak"
+    ]
+   },
+   {
+    "id": "sourdough-mountain",
+    "name": "Sourdough Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "sourdough mountain"
+    ]
+   },
+   {
+    "id": "whatcom-peak",
+    "name": "Whatcom Peak",
+    "tier": "superRare",
+    "aliases": [
+     "whatcom peak"
+    ]
+   },
+   {
+    "id": "copper-mountain",
+    "name": "Copper Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "copper mountain"
+    ]
+   },
+   {
+    "id": "hannegan-peak",
+    "name": "Hannegan Peak",
+    "tier": "superRare",
+    "aliases": [
+     "hannegan peak"
+    ]
+   },
+   {
+    "id": "coleman-pinnacle",
+    "name": "Coleman Pinnacle",
+    "tier": "superRare",
+    "aliases": [
+     "coleman pinnacle"
+    ]
+   },
+   {
+    "id": "yellow-aster-butte",
+    "name": "Yellow Aster Butte",
+    "tier": "superRare",
+    "aliases": [
+     "yellow aster butte"
+    ]
+   },
+   {
+    "id": "mount-constitution",
+    "name": "Mount Constitution",
+    "tier": "superRare",
+    "aliases": [
+     "mount constitution",
+     "mt constitution"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-islands",
+  "prompt": "Name an island in the San Juans or near the Whatcom County coast",
+  "note": "San Juan Islands, Gulf Islands, and other nearby islands",
+  "answers": [
+   {
+    "id": "san-juan-island",
+    "name": "San Juan Island",
+    "tier": "common",
+    "aliases": [
+     "san juan",
+     "san juan island"
+    ]
+   },
+   {
+    "id": "orcas-island",
+    "name": "Orcas Island",
+    "tier": "common",
+    "aliases": [
+     "orcas",
+     "orcas island"
+    ]
+   },
+   {
+    "id": "lummi-island",
+    "name": "Lummi Island",
+    "tier": "common",
+    "aliases": [
+     "lummi",
+     "lummi island"
+    ]
+   },
+   {
+    "id": "lopez-island",
+    "name": "Lopez Island",
+    "tier": "okay",
+    "aliases": [
+     "lopez",
+     "lopez island"
+    ]
+   },
+   {
+    "id": "vancouver-island",
+    "name": "Vancouver Island",
+    "tier": "okay",
+    "aliases": [
+     "vancouver",
+     "vancouver island"
+    ]
+   },
+   {
+    "id": "whidbey-island",
+    "name": "Whidbey Island",
+    "tier": "okay",
+    "aliases": [
+     "whidbey",
+     "whidbey island"
+    ]
+   },
+   {
+    "id": "shaw-island",
+    "name": "Shaw Island",
+    "tier": "okay",
+    "aliases": [
+     "shaw",
+     "shaw island"
+    ]
+   },
+   {
+    "id": "fidalgo-island",
+    "name": "Fidalgo Island",
+    "tier": "rare",
+    "aliases": [
+     "fidalgo",
+     "fidalgo island"
+    ]
+   },
+   {
+    "id": "sucia-island",
+    "name": "Sucia Island",
+    "tier": "rare",
+    "aliases": [
+     "sucia",
+     "sucia island"
+    ]
+   },
+   {
+    "id": "guemes-island",
+    "name": "Guemes Island",
+    "tier": "rare",
+    "aliases": [
+     "guemes",
+     "guemes island"
+    ]
+   },
+   {
+    "id": "cypress-island",
+    "name": "Cypress Island",
+    "tier": "rare",
+    "aliases": [
+     "cypress",
+     "cypress island"
+    ]
+   },
+   {
+    "id": "portage-island",
+    "name": "Portage Island",
+    "tier": "rare",
+    "aliases": [
+     "portage",
+     "portage island"
+    ]
+   },
+   {
+    "id": "eliza-island",
+    "name": "Eliza Island",
+    "tier": "rare",
+    "aliases": [
+     "eliza",
+     "eliza island"
+    ]
+   },
+   {
+    "id": "blakely-island",
+    "name": "Blakely Island",
+    "tier": "rare",
+    "aliases": [
+     "blakely",
+     "blakely island"
+    ]
+   },
+   {
+    "id": "decatur-island",
+    "name": "Decatur Island",
+    "tier": "rare",
+    "aliases": [
+     "decatur",
+     "decatur island"
+    ]
+   },
+   {
+    "id": "waldron-island",
+    "name": "Waldron Island",
+    "tier": "superRare",
+    "aliases": [
+     "waldron",
+     "waldron island"
+    ]
+   },
+   {
+    "id": "stuart-island",
+    "name": "Stuart Island",
+    "tier": "superRare",
+    "aliases": [
+     "stuart",
+     "stuart island"
+    ]
+   },
+   {
+    "id": "patos-island",
+    "name": "Patos Island",
+    "tier": "superRare",
+    "aliases": [
+     "patos",
+     "patos island"
+    ]
+   },
+   {
+    "id": "matia-island",
+    "name": "Matia Island",
+    "tier": "superRare",
+    "aliases": [
+     "matia",
+     "matia island"
+    ]
+   },
+   {
+    "id": "spieden-island",
+    "name": "Spieden Island",
+    "tier": "superRare",
+    "aliases": [
+     "spieden",
+     "spieden island"
+    ]
+   },
+   {
+    "id": "sinclair-island",
+    "name": "Sinclair Island",
+    "tier": "superRare",
+    "aliases": [
+     "sinclair",
+     "sinclair island"
+    ]
+   },
+   {
+    "id": "vendovi-island",
+    "name": "Vendovi Island",
+    "tier": "superRare",
+    "aliases": [
+     "vendovi",
+     "vendovi island"
+    ]
+   },
+   {
+    "id": "clark-island",
+    "name": "Clark Island",
+    "tier": "superRare",
+    "aliases": [
+     "clark",
+     "clark island"
+    ]
+   },
+   {
+    "id": "barnes-island",
+    "name": "Barnes Island",
+    "tier": "superRare",
+    "aliases": [
+     "barnes",
+     "barnes island"
+    ]
+   },
+   {
+    "id": "jones-island",
+    "name": "Jones Island",
+    "tier": "superRare",
+    "aliases": [
+     "jones",
+     "jones island"
+    ]
+   },
+   {
+    "id": "henry-island",
+    "name": "Henry Island",
+    "tier": "superRare",
+    "aliases": [
+     "henry",
+     "henry island"
+    ]
+   },
+   {
+    "id": "saturna-island",
+    "name": "Saturna Island",
+    "tier": "superRare",
+    "aliases": [
+     "saturna",
+     "saturna island"
+    ]
+   },
+   {
+    "id": "pender-island",
+    "name": "Pender Island",
+    "tier": "superRare",
+    "aliases": [
+     "pender",
+     "pender island"
+    ]
+   },
+   {
+    "id": "mayne-island",
+    "name": "Mayne Island",
+    "tier": "superRare",
+    "aliases": [
+     "mayne",
+     "mayne island"
+    ]
+   },
+   {
+    "id": "salt-spring-island",
+    "name": "Salt Spring Island",
+    "tier": "superRare",
+    "aliases": [
+     "salt spring",
+     "salt spring island",
+     "saltspring",
+     "saltspring island"
+    ]
+   },
+   {
+    "id": "galiano-island",
+    "name": "Galiano Island",
+    "tier": "superRare",
+    "aliases": [
+     "galiano",
+     "galiano island"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-bham-neighborhoods",
+  "prompt": "Name a Bellingham neighborhood",
+  "note": "Official city neighborhoods plus Old Town",
+  "answers": [
+   {
+    "id": "fairhaven",
+    "name": "Fairhaven",
+    "tier": "common",
+    "aliases": [
+     "fairhaven"
+    ]
+   },
+   {
+    "id": "downtown",
+    "name": "Downtown",
+    "tier": "common",
+    "aliases": [
+     "city center",
+     "downtown",
+     "downtown bellingham"
+    ]
+   },
+   {
+    "id": "sehome",
+    "name": "Sehome",
+    "tier": "okay",
+    "aliases": [
+     "sehome"
+    ]
+   },
+   {
+    "id": "happy-valley",
+    "name": "Happy Valley",
+    "tier": "okay",
+    "aliases": [
+     "happy valley"
+    ]
+   },
+   {
+    "id": "lettered-streets",
+    "name": "Lettered Streets",
+    "tier": "okay",
+    "aliases": [
+     "letter streets",
+     "lettered streets",
+     "lettered streets neighborhood"
+    ]
+   },
+   {
+    "id": "barkley",
+    "name": "Barkley",
+    "tier": "okay",
+    "aliases": [
+     "barkley",
+     "barkley village"
+    ]
+   },
+   {
+    "id": "cordata",
+    "name": "Cordata",
+    "tier": "okay",
+    "aliases": [
+     "cordata"
+    ]
+   },
+   {
+    "id": "sunnyland",
+    "name": "Sunnyland",
+    "tier": "okay",
+    "aliases": [
+     "sunnyland"
+    ]
+   },
+   {
+    "id": "silver-beach",
+    "name": "Silver Beach",
+    "tier": "okay",
+    "aliases": [
+     "silver beach"
+    ]
+   },
+   {
+    "id": "edgemoor",
+    "name": "Edgemoor",
+    "tier": "okay",
+    "aliases": [
+     "edgemoor"
+    ]
+   },
+   {
+    "id": "birchwood",
+    "name": "Birchwood",
+    "tier": "rare",
+    "aliases": [
+     "birchwood"
+    ]
+   },
+   {
+    "id": "columbia",
+    "name": "Columbia",
+    "tier": "rare",
+    "aliases": [
+     "columbia"
+    ]
+   },
+   {
+    "id": "roosevelt",
+    "name": "Roosevelt",
+    "tier": "rare",
+    "aliases": [
+     "roosevelt"
+    ]
+   },
+   {
+    "id": "york",
+    "name": "York",
+    "tier": "rare",
+    "aliases": [
+     "york"
+    ]
+   },
+   {
+    "id": "samish",
+    "name": "Samish",
+    "tier": "rare",
+    "aliases": [
+     "samish"
+    ]
+   },
+   {
+    "id": "whatcom-falls",
+    "name": "Whatcom Falls",
+    "tier": "rare",
+    "aliases": [
+     "whatcom falls"
+    ]
+   },
+   {
+    "id": "south-hill",
+    "name": "South Hill",
+    "tier": "rare",
+    "aliases": [
+     "south hill"
+    ]
+   },
+   {
+    "id": "old-town",
+    "name": "Old Town",
+    "tier": "rare",
+    "aliases": [
+     "old town"
+    ]
+   },
+   {
+    "id": "meridian",
+    "name": "Meridian",
+    "tier": "rare",
+    "aliases": [
+     "meridian"
+    ]
+   },
+   {
+    "id": "alabama-hill",
+    "name": "Alabama Hill",
+    "tier": "superRare",
+    "aliases": [
+     "alabama hill"
+    ]
+   },
+   {
+    "id": "cornwall-park",
+    "name": "Cornwall Park",
+    "tier": "superRare",
+    "aliases": [
+     "cornwall park"
+    ]
+   },
+   {
+    "id": "puget",
+    "name": "Puget",
+    "tier": "superRare",
+    "aliases": [
+     "puget"
+    ]
+   },
+   {
+    "id": "king-mountain",
+    "name": "King Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "king mountain"
+    ]
+   },
+   {
+    "id": "irongate",
+    "name": "Irongate",
+    "tier": "superRare",
+    "aliases": [
+     "iron gate",
+     "irongate"
+    ]
+   },
+   {
+    "id": "south",
+    "name": "South",
+    "tier": "superRare",
+    "aliases": [
+     "south",
+     "south neighborhood"
+    ]
+   },
+   {
+    "id": "western-washington-university",
+    "name": "Western Washington University",
+    "tier": "superRare",
+    "aliases": [
+     "university",
+     "western",
+     "western washington university",
+     "wwu"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-bc-towns",
+  "prompt": "Name a British Columbia city or town near the Whatcom County border",
+  "note": "Lower Mainland and Fraser Valley",
+  "answers": [
+   {
+    "id": "vancouver",
+    "name": "Vancouver",
+    "tier": "common",
+    "aliases": [
+     "vancouver"
+    ]
+   },
+   {
+    "id": "surrey",
+    "name": "Surrey",
+    "tier": "common",
+    "aliases": [
+     "surrey"
+    ]
+   },
+   {
+    "id": "white-rock",
+    "name": "White Rock",
+    "tier": "common",
+    "aliases": [
+     "white rock"
+    ]
+   },
+   {
+    "id": "abbotsford",
+    "name": "Abbotsford",
+    "tier": "common",
+    "aliases": [
+     "abbotsford"
+    ]
+   },
+   {
+    "id": "langley",
+    "name": "Langley",
+    "tier": "common",
+    "aliases": [
+     "fort langley",
+     "langley"
+    ]
+   },
+   {
+    "id": "richmond",
+    "name": "Richmond",
+    "tier": "okay",
+    "aliases": [
+     "richmond"
+    ]
+   },
+   {
+    "id": "delta",
+    "name": "Delta",
+    "tier": "okay",
+    "aliases": [
+     "delta"
+    ]
+   },
+   {
+    "id": "tsawwassen",
+    "name": "Tsawwassen",
+    "tier": "okay",
+    "aliases": [
+     "tsawassen",
+     "tsawwassen"
+    ]
+   },
+   {
+    "id": "burnaby",
+    "name": "Burnaby",
+    "tier": "okay",
+    "aliases": [
+     "burnaby"
+    ]
+   },
+   {
+    "id": "chilliwack",
+    "name": "Chilliwack",
+    "tier": "okay",
+    "aliases": [
+     "chilliwack"
+    ]
+   },
+   {
+    "id": "aldergrove",
+    "name": "Aldergrove",
+    "tier": "okay",
+    "aliases": [
+     "aldergrove"
+    ]
+   },
+   {
+    "id": "north-vancouver",
+    "name": "North Vancouver",
+    "tier": "rare",
+    "aliases": [
+     "north van",
+     "north vancouver"
+    ]
+   },
+   {
+    "id": "west-vancouver",
+    "name": "West Vancouver",
+    "tier": "rare",
+    "aliases": [
+     "west van",
+     "west vancouver"
+    ]
+   },
+   {
+    "id": "new-westminster",
+    "name": "New Westminster",
+    "tier": "rare",
+    "aliases": [
+     "new west",
+     "new westminster"
+    ]
+   },
+   {
+    "id": "coquitlam",
+    "name": "Coquitlam",
+    "tier": "rare",
+    "aliases": [
+     "coquitlam"
+    ]
+   },
+   {
+    "id": "ladner",
+    "name": "Ladner",
+    "tier": "rare",
+    "aliases": [
+     "ladner"
+    ]
+   },
+   {
+    "id": "mission",
+    "name": "Mission",
+    "tier": "rare",
+    "aliases": [
+     "mission"
+    ]
+   },
+   {
+    "id": "maple-ridge",
+    "name": "Maple Ridge",
+    "tier": "rare",
+    "aliases": [
+     "maple ridge"
+    ]
+   },
+   {
+    "id": "cloverdale",
+    "name": "Cloverdale",
+    "tier": "rare",
+    "aliases": [
+     "cloverdale"
+    ]
+   },
+   {
+    "id": "hope",
+    "name": "Hope",
+    "tier": "rare",
+    "aliases": [
+     "hope"
+    ]
+   },
+   {
+    "id": "port-coquitlam",
+    "name": "Port Coquitlam",
+    "tier": "superRare",
+    "aliases": [
+     "poco",
+     "port coquitlam"
+    ]
+   },
+   {
+    "id": "port-moody",
+    "name": "Port Moody",
+    "tier": "superRare",
+    "aliases": [
+     "port moody"
+    ]
+   },
+   {
+    "id": "pitt-meadows",
+    "name": "Pitt Meadows",
+    "tier": "superRare",
+    "aliases": [
+     "pitt meadows"
+    ]
+   },
+   {
+    "id": "harrison-hot-springs",
+    "name": "Harrison Hot Springs",
+    "tier": "superRare",
+    "aliases": [
+     "harrison",
+     "harrison hot springs"
+    ]
+   },
+   {
+    "id": "agassiz",
+    "name": "Agassiz",
+    "tier": "superRare",
+    "aliases": [
+     "agassiz"
+    ]
+   },
+   {
+    "id": "crescent-beach",
+    "name": "Crescent Beach",
+    "tier": "superRare",
+    "aliases": [
+     "crescent beach"
+    ]
+   },
+   {
+    "id": "huntingdon",
+    "name": "Huntingdon",
+    "tier": "superRare",
+    "aliases": [
+     "huntingdon"
+    ]
+   },
+   {
+    "id": "yarrow",
+    "name": "Yarrow",
+    "tier": "superRare",
+    "aliases": [
+     "yarrow"
+    ]
+   },
+   {
+    "id": "sardis",
+    "name": "Sardis",
+    "tier": "superRare",
+    "aliases": [
+     "sardis"
+    ]
+   },
+   {
+    "id": "matsqui",
+    "name": "Matsqui",
+    "tier": "superRare",
+    "aliases": [
+     "matsqui"
+    ]
+   },
+   {
+    "id": "clearbrook",
+    "name": "Clearbrook",
+    "tier": "superRare",
+    "aliases": [
+     "clearbrook"
+    ]
+   }
+  ],
+  "reject": [
+   "victoria",
+   "whistler",
+   "kelowna"
+  ]
+ },
+ {
+  "id": "ferndale-coast",
+  "prompt": "Name a bay, beach, or saltwater spot on the Whatcom County coast",
+  "answers": [
+   {
+    "id": "birch-bay",
+    "name": "Birch Bay",
+    "tier": "common",
+    "aliases": [
+     "birch bay"
+    ]
+   },
+   {
+    "id": "bellingham-bay",
+    "name": "Bellingham Bay",
+    "tier": "common",
+    "aliases": [
+     "bellingham bay"
+    ]
+   },
+   {
+    "id": "semiahmoo-bay",
+    "name": "Semiahmoo Bay",
+    "tier": "okay",
+    "aliases": [
+     "semiahmoo",
+     "semiahmoo bay",
+     "semiahmoo spit"
+    ]
+   },
+   {
+    "id": "boulevard-park",
+    "name": "Boulevard Park",
+    "tier": "okay",
+    "aliases": [
+     "boulevard park"
+    ]
+   },
+   {
+    "id": "chuckanut-bay",
+    "name": "Chuckanut Bay",
+    "tier": "okay",
+    "aliases": [
+     "chuckanut",
+     "chuckanut bay"
+    ]
+   },
+   {
+    "id": "drayton-harbor",
+    "name": "Drayton Harbor",
+    "tier": "okay",
+    "aliases": [
+     "drayton",
+     "drayton harbor"
+    ]
+   },
+   {
+    "id": "cherry-point",
+    "name": "Cherry Point",
+    "tier": "okay",
+    "aliases": [
+     "cherry point",
+     "cherry pt"
+    ]
+   },
+   {
+    "id": "sandy-point",
+    "name": "Sandy Point",
+    "tier": "okay",
+    "aliases": [
+     "sandy point",
+     "sandy pt"
+    ]
+   },
+   {
+    "id": "lummi-bay",
+    "name": "Lummi Bay",
+    "tier": "okay",
+    "aliases": [
+     "lummi bay"
+    ]
+   },
+   {
+    "id": "larrabee-state-park",
+    "name": "Larrabee State Park",
+    "tier": "okay",
+    "aliases": [
+     "larrabee",
+     "larrabee state park"
+    ]
+   },
+   {
+    "id": "marine-park",
+    "name": "Marine Park",
+    "tier": "rare",
+    "aliases": [
+     "marine park"
+    ]
+   },
+   {
+    "id": "teddy-bear-cove",
+    "name": "Teddy Bear Cove",
+    "tier": "rare",
+    "aliases": [
+     "teddy bear cove"
+    ]
+   },
+   {
+    "id": "clayton-beach",
+    "name": "Clayton Beach",
+    "tier": "rare",
+    "aliases": [
+     "clayton beach"
+    ]
+   },
+   {
+    "id": "wildcat-cove",
+    "name": "Wildcat Cove",
+    "tier": "rare",
+    "aliases": [
+     "wildcat cove"
+    ]
+   },
+   {
+    "id": "boundary-bay",
+    "name": "Boundary Bay",
+    "tier": "rare",
+    "aliases": [
+     "boundary bay"
+    ]
+   },
+   {
+    "id": "point-whitehorn",
+    "name": "Point Whitehorn",
+    "tier": "rare",
+    "aliases": [
+     "point whitehorn",
+     "pt whitehorn",
+     "whitehorn"
+    ]
+   },
+   {
+    "id": "squalicum-harbor",
+    "name": "Squalicum Harbor",
+    "tier": "rare",
+    "aliases": [
+     "squalicum harbor"
+    ]
+   },
+   {
+    "id": "samish-bay",
+    "name": "Samish Bay",
+    "tier": "rare",
+    "aliases": [
+     "samish bay"
+    ]
+   },
+   {
+    "id": "point-roberts",
+    "name": "Point Roberts",
+    "tier": "rare",
+    "aliases": [
+     "lighthouse marine park",
+     "point roberts",
+     "pt roberts"
+    ]
+   },
+   {
+    "id": "gooseberry-point",
+    "name": "Gooseberry Point",
+    "tier": "superRare",
+    "aliases": [
+     "gooseberry point",
+     "gooseberry pt"
+    ]
+   },
+   {
+    "id": "neptune-beach",
+    "name": "Neptune Beach",
+    "tier": "superRare",
+    "aliases": [
+     "neptune beach"
+    ]
+   },
+   {
+    "id": "locust-beach",
+    "name": "Locust Beach",
+    "tier": "superRare",
+    "aliases": [
+     "locust beach"
+    ]
+   },
+   {
+    "id": "little-squalicum-beach",
+    "name": "Little Squalicum Beach",
+    "tier": "superRare",
+    "aliases": [
+     "little squalicum",
+     "little squalicum beach"
+    ]
+   },
+   {
+    "id": "post-point",
+    "name": "Post Point",
+    "tier": "superRare",
+    "aliases": [
+     "post point",
+     "post pt"
+    ]
+   },
+   {
+    "id": "hale-passage",
+    "name": "Hale Passage",
+    "tier": "superRare",
+    "aliases": [
+     "hale passage"
+    ]
+   },
+   {
+    "id": "rosario-strait",
+    "name": "Rosario Strait",
+    "tier": "superRare",
+    "aliases": [
+     "rosario strait"
+    ]
+   },
+   {
+    "id": "strait-of-georgia",
+    "name": "Strait of Georgia",
+    "tier": "superRare",
+    "aliases": [
+     "georgia strait",
+     "salish sea",
+     "strait of georgia"
+    ]
+   },
+   {
+    "id": "portage-island",
+    "name": "Portage Island",
+    "tier": "superRare",
+    "aliases": [
+     "portage island"
+    ]
+   },
+   {
+    "id": "lummi-peninsula",
+    "name": "Lummi Peninsula",
+    "tier": "superRare",
+    "aliases": [
+     "lummi peninsula"
+    ]
+   },
+   {
+    "id": "legoe-bay",
+    "name": "Legoe Bay",
+    "tier": "superRare",
+    "aliases": [
+     "legoe bay"
+    ]
+   },
+   {
+    "id": "inati-bay",
+    "name": "Inati Bay",
+    "tier": "superRare",
+    "aliases": [
+     "inati bay"
+    ]
+   },
+   {
+    "id": "zuanich-point",
+    "name": "Zuanich Point",
+    "tier": "superRare",
+    "aliases": [
+     "zuanich point",
+     "zuanich point park",
+     "zuanich pt",
+     "zuanich pt park"
+    ]
+   },
+   {
+    "id": "fairhaven",
+    "name": "Fairhaven",
+    "tier": "superRare",
+    "aliases": [
+     "fairhaven",
+     "fairhaven waterfront"
+    ]
+   },
+   {
+    "id": "marietta",
+    "name": "Marietta",
+    "tier": "superRare",
+    "aliases": [
+     "marietta"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-attractions",
+  "prompt": "Name a landmark or attraction in Whatcom County",
+  "answers": [
+   {
+    "id": "mount-baker-ski-area",
+    "name": "Mount Baker Ski Area",
+    "tier": "common",
+    "aliases": [
+     "baker ski area",
+     "mount baker ski area",
+     "mt baker ski area",
+     "ski area"
+    ]
+   },
+   {
+    "id": "bellis-fair-mall",
+    "name": "Bellis Fair Mall",
+    "tier": "common",
+    "aliases": [
+     "bellis fair",
+     "bellis fair mall"
+    ]
+   },
+   {
+    "id": "western-washington-university",
+    "name": "Western Washington University",
+    "tier": "okay",
+    "aliases": [
+     "western",
+     "western washington university",
+     "wwu"
+    ]
+   },
+   {
+    "id": "hovander-homestead",
+    "name": "Hovander Homestead",
+    "tier": "okay",
+    "aliases": [
+     "hovander",
+     "hovander homestead",
+     "hovander park"
+    ]
+   },
+   {
+    "id": "peace-arch",
+    "name": "Peace Arch",
+    "tier": "okay",
+    "aliases": [
+     "peace arch",
+     "peace arch park"
+    ]
+   },
+   {
+    "id": "artist-point",
+    "name": "Artist Point",
+    "tier": "okay",
+    "aliases": [
+     "artist point",
+     "artist pt"
+    ]
+   },
+   {
+    "id": "northwest-washington-fair",
+    "name": "Northwest Washington Fair",
+    "tier": "okay",
+    "aliases": [
+     "fair",
+     "lynden fair",
+     "northwest washington fair",
+     "nw washington fair"
+    ]
+   },
+   {
+    "id": "fairhaven",
+    "name": "Fairhaven",
+    "tier": "okay",
+    "aliases": [
+     "fairhaven",
+     "historic fairhaven"
+    ]
+   },
+   {
+    "id": "silver-reef-casino",
+    "name": "Silver Reef Casino",
+    "tier": "okay",
+    "aliases": [
+     "silver reef",
+     "silver reef casino"
+    ]
+   },
+   {
+    "id": "chuckanut-drive",
+    "name": "Chuckanut Drive",
+    "tier": "okay",
+    "aliases": [
+     "chuckanut",
+     "chuckanut dr",
+     "chuckanut drive"
+    ]
+   },
+   {
+    "id": "whatcom-falls",
+    "name": "Whatcom Falls",
+    "tier": "okay",
+    "aliases": [
+     "whatcom falls"
+    ]
+   },
+   {
+    "id": "pioneer-park",
+    "name": "Pioneer Park",
+    "tier": "rare",
+    "aliases": [
+     "pioneer park"
+    ]
+   },
+   {
+    "id": "lynden-windmill",
+    "name": "Lynden Windmill",
+    "tier": "rare",
+    "aliases": [
+     "dutch village",
+     "dutch village inn",
+     "lynden windmill",
+     "windmill"
+    ]
+   },
+   {
+    "id": "spark-museum",
+    "name": "Spark Museum",
+    "tier": "rare",
+    "aliases": [
+     "spark",
+     "spark museum",
+     "spark museum of electrical invention"
+    ]
+   },
+   {
+    "id": "whatcom-museum",
+    "name": "Whatcom Museum",
+    "tier": "rare",
+    "aliases": [
+     "whatcom museum"
+    ]
+   },
+   {
+    "id": "mount-baker-theatre",
+    "name": "Mount Baker Theatre",
+    "tier": "rare",
+    "aliases": [
+     "mount baker theater",
+     "mount baker theatre",
+     "mt baker theater",
+     "mt baker theatre"
+    ]
+   },
+   {
+    "id": "nooksack-falls",
+    "name": "Nooksack Falls",
+    "tier": "rare",
+    "aliases": [
+     "nooksack falls"
+    ]
+   },
+   {
+    "id": "picture-lake",
+    "name": "Picture Lake",
+    "tier": "rare",
+    "aliases": [
+     "picture lake"
+    ]
+   },
+   {
+    "id": "birch-bay",
+    "name": "Birch Bay",
+    "tier": "rare",
+    "aliases": [
+     "birch bay",
+     "birch bay beach"
+    ]
+   },
+   {
+    "id": "boulevard-park",
+    "name": "Boulevard Park",
+    "tier": "rare",
+    "aliases": [
+     "boulevard park"
+    ]
+   },
+   {
+    "id": "lynden-pioneer-museum",
+    "name": "Lynden Pioneer Museum",
+    "tier": "superRare",
+    "aliases": [
+     "lynden pioneer museum",
+     "pioneer museum"
+    ]
+   },
+   {
+    "id": "bellingham-railway-museum",
+    "name": "Bellingham Railway Museum",
+    "tier": "superRare",
+    "aliases": [
+     "bellingham railway museum",
+     "railway museum"
+    ]
+   },
+   {
+    "id": "pickford-film-center",
+    "name": "Pickford Film Center",
+    "tier": "superRare",
+    "aliases": [
+     "pickford",
+     "pickford film center"
+    ]
+   },
+   {
+    "id": "old-main",
+    "name": "Old Main",
+    "tier": "superRare",
+    "aliases": [
+     "old main"
+    ]
+   },
+   {
+    "id": "bellingham-cruise-terminal",
+    "name": "Bellingham Cruise Terminal",
+    "tier": "superRare",
+    "aliases": [
+     "alaska ferry",
+     "alaska ferry terminal",
+     "bellingham cruise terminal"
+    ]
+   },
+   {
+    "id": "bellingham-farmers-market",
+    "name": "Bellingham Farmers Market",
+    "tier": "superRare",
+    "aliases": [
+     "bellingham farmers market",
+     "farmers market"
+    ]
+   },
+   {
+    "id": "sehome-hill-arboretum",
+    "name": "Sehome Hill Arboretum",
+    "tier": "superRare",
+    "aliases": [
+     "sehome arboretum",
+     "sehome hill arboretum"
+    ]
+   },
+   {
+    "id": "semiahmoo-resort",
+    "name": "Semiahmoo Resort",
+    "tier": "superRare",
+    "aliases": [
+     "semiahmoo",
+     "semiahmoo resort"
+    ]
+   },
+   {
+    "id": "heather-meadows",
+    "name": "Heather Meadows",
+    "tier": "superRare",
+    "aliases": [
+     "heather meadows"
+    ]
+   },
+   {
+    "id": "bellingham-international-airport",
+    "name": "Bellingham International Airport",
+    "tier": "superRare",
+    "aliases": [
+     "bellingham airport",
+     "bellingham international airport",
+     "bli"
+    ]
+   },
+   {
+    "id": "tennant-lake",
+    "name": "Tennant Lake",
+    "tier": "superRare",
+    "aliases": [
+     "tennant lake"
+    ]
+   },
+   {
+    "id": "cherry-point-refinery",
+    "name": "Cherry Point Refinery",
+    "tier": "superRare",
+    "aliases": [
+     "bp cherry point",
+     "bp cherry pt",
+     "cherry point",
+     "cherry point refinery",
+     "cherry pt",
+     "cherry pt refinery",
+     "refinery"
+    ]
+   },
+   {
+    "id": "big-rock-garden",
+    "name": "Big Rock Garden",
+    "tier": "superRare",
+    "aliases": [
+     "big rock garden"
+    ]
+   },
+   {
+    "id": "squalicum-harbor",
+    "name": "Squalicum Harbor",
+    "tier": "superRare",
+    "aliases": [
+     "squalicum harbor"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-wildlife",
+  "prompt": "Name a wild animal you might see in Whatcom County",
+  "answers": [
+   {
+    "id": "bald-eagle",
+    "name": "Bald Eagle",
+    "tier": "common",
+    "aliases": [
+     "bald eagle",
+     "bald eagles",
+     "eagle"
+    ]
+   },
+   {
+    "id": "deer",
+    "name": "Deer",
+    "tier": "common",
+    "aliases": [
+     "black tailed deer",
+     "blacktail deer",
+     "deer"
+    ]
+   },
+   {
+    "id": "salmon",
+    "name": "Salmon",
+    "tier": "common",
+    "aliases": [
+     "salmon"
+    ]
+   },
+   {
+    "id": "black-bear",
+    "name": "Black Bear",
+    "tier": "common",
+    "aliases": [
+     "bear",
+     "black bear"
+    ]
+   },
+   {
+    "id": "raccoon",
+    "name": "Raccoon",
+    "tier": "okay",
+    "aliases": [
+     "raccoon"
+    ]
+   },
+   {
+    "id": "orca",
+    "name": "Orca",
+    "tier": "okay",
+    "aliases": [
+     "killer whale",
+     "orca",
+     "orca whale"
+    ]
+   },
+   {
+    "id": "harbor-seal",
+    "name": "Harbor Seal",
+    "tier": "okay",
+    "aliases": [
+     "harbor seal",
+     "seal"
+    ]
+   },
+   {
+    "id": "great-blue-heron",
+    "name": "Great Blue Heron",
+    "tier": "okay",
+    "aliases": [
+     "blue heron",
+     "great blue heron",
+     "heron"
+    ]
+   },
+   {
+    "id": "elk",
+    "name": "Elk",
+    "tier": "okay",
+    "aliases": [
+     "elk",
+     "nooksack elk",
+     "roosevelt elk"
+    ]
+   },
+   {
+    "id": "coyote",
+    "name": "Coyote",
+    "tier": "okay",
+    "aliases": [
+     "coyote"
+    ]
+   },
+   {
+    "id": "crow",
+    "name": "Crow",
+    "tier": "okay",
+    "aliases": [
+     "american crow",
+     "crow",
+     "northwestern crow"
+    ]
+   },
+   {
+    "id": "cougar",
+    "name": "Cougar",
+    "tier": "okay",
+    "aliases": [
+     "cougar",
+     "mountain lion",
+     "puma"
+    ]
+   },
+   {
+    "id": "squirrel",
+    "name": "Squirrel",
+    "tier": "okay",
+    "aliases": [
+     "douglas squirrel",
+     "gray squirrel",
+     "grey squirrel",
+     "squirrel"
+    ]
+   },
+   {
+    "id": "rabbit",
+    "name": "Rabbit",
+    "tier": "okay",
+    "aliases": [
+     "bunny",
+     "cottontail",
+     "rabbit"
+    ]
+   },
+   {
+    "id": "snow-goose",
+    "name": "Snow Goose",
+    "tier": "rare",
+    "aliases": [
+     "snow geese",
+     "snow goose"
+    ]
+   },
+   {
+    "id": "trumpeter-swan",
+    "name": "Trumpeter Swan",
+    "tier": "rare",
+    "aliases": [
+     "swan",
+     "trumpeter swan",
+     "tundra swan"
+    ]
+   },
+   {
+    "id": "beaver",
+    "name": "Beaver",
+    "tier": "rare",
+    "aliases": [
+     "beaver"
+    ]
+   },
+   {
+    "id": "river-otter",
+    "name": "River Otter",
+    "tier": "rare",
+    "aliases": [
+     "otter",
+     "river otter"
+    ]
+   },
+   {
+    "id": "sea-lion",
+    "name": "Sea Lion",
+    "tier": "rare",
+    "aliases": [
+     "california sea lion",
+     "sea lion",
+     "steller sea lion"
+    ]
+   },
+   {
+    "id": "humpback-whale",
+    "name": "Humpback Whale",
+    "tier": "rare",
+    "aliases": [
+     "humpback",
+     "humpback whale"
+    ]
+   },
+   {
+    "id": "gray-whale",
+    "name": "Gray Whale",
+    "tier": "rare",
+    "aliases": [
+     "gray whale",
+     "grey whale"
+    ]
+   },
+   {
+    "id": "mountain-goat",
+    "name": "Mountain Goat",
+    "tier": "rare",
+    "aliases": [
+     "mountain goat"
+    ]
+   },
+   {
+    "id": "hoary-marmot",
+    "name": "Hoary Marmot",
+    "tier": "rare",
+    "aliases": [
+     "hoary marmot",
+     "marmot"
+    ]
+   },
+   {
+    "id": "osprey",
+    "name": "Osprey",
+    "tier": "rare",
+    "aliases": [
+     "osprey"
+    ]
+   },
+   {
+    "id": "steelhead",
+    "name": "Steelhead",
+    "tier": "rare",
+    "aliases": [
+     "steelhead"
+    ]
+   },
+   {
+    "id": "dungeness-crab",
+    "name": "Dungeness Crab",
+    "tier": "rare",
+    "aliases": [
+     "crab",
+     "dungeness crab"
+    ]
+   },
+   {
+    "id": "steller-s-jay",
+    "name": "Steller's Jay",
+    "tier": "rare",
+    "aliases": [
+     "blue jay",
+     "steller s jay",
+     "stellers jay"
+    ]
+   },
+   {
+    "id": "canada-goose",
+    "name": "Canada Goose",
+    "tier": "rare",
+    "aliases": [
+     "canada geese",
+     "canada goose",
+     "canadian goose"
+    ]
+   },
+   {
+    "id": "bobcat",
+    "name": "Bobcat",
+    "tier": "superRare",
+    "aliases": [
+     "bobcat"
+    ]
+   },
+   {
+    "id": "pika",
+    "name": "Pika",
+    "tier": "superRare",
+    "aliases": [
+     "pika"
+    ]
+   },
+   {
+    "id": "mink",
+    "name": "Mink",
+    "tier": "superRare",
+    "aliases": [
+     "mink"
+    ]
+   },
+   {
+    "id": "harbor-porpoise",
+    "name": "Harbor Porpoise",
+    "tier": "superRare",
+    "aliases": [
+     "harbor porpoise",
+     "porpoise"
+    ]
+   },
+   {
+    "id": "red-tailed-hawk",
+    "name": "Red Tailed Hawk",
+    "tier": "superRare",
+    "aliases": [
+     "hawk",
+     "red tail hawk",
+     "red tailed hawk"
+    ]
+   },
+   {
+    "id": "barred-owl",
+    "name": "Barred Owl",
+    "tier": "superRare",
+    "aliases": [
+     "barred owl",
+     "owl"
+    ]
+   },
+   {
+    "id": "chinook-salmon",
+    "name": "Chinook Salmon",
+    "tier": "superRare",
+    "aliases": [
+     "chinook",
+     "chinook salmon",
+     "king salmon"
+    ]
+   },
+   {
+    "id": "coho-salmon",
+    "name": "Coho Salmon",
+    "tier": "superRare",
+    "aliases": [
+     "coho",
+     "coho salmon",
+     "silver salmon"
+    ]
+   },
+   {
+    "id": "chum-salmon",
+    "name": "Chum Salmon",
+    "tier": "superRare",
+    "aliases": [
+     "chum",
+     "chum salmon",
+     "dog salmon"
+    ]
+   },
+   {
+    "id": "pink-salmon",
+    "name": "Pink Salmon",
+    "tier": "superRare",
+    "aliases": [
+     "humpies",
+     "humpy",
+     "pink",
+     "pink salmon"
+    ]
+   },
+   {
+    "id": "sea-star",
+    "name": "Sea Star",
+    "tier": "superRare",
+    "aliases": [
+     "sea star",
+     "starfish"
+    ]
+   },
+   {
+    "id": "banana-slug",
+    "name": "Banana Slug",
+    "tier": "superRare",
+    "aliases": [
+     "banana slug",
+     "slug"
+    ]
+   },
+   {
+    "id": "pileated-woodpecker",
+    "name": "Pileated Woodpecker",
+    "tier": "superRare",
+    "aliases": [
+     "pileated woodpecker",
+     "woodpecker"
+    ]
+   },
+   {
+    "id": "belted-kingfisher",
+    "name": "Belted Kingfisher",
+    "tier": "superRare",
+    "aliases": [
+     "belted kingfisher",
+     "kingfisher"
+    ]
+   }
+  ],
+  "reject": [
+   "moose",
+   "grizzly",
+   "alligator"
+  ]
+ },
+ {
+  "id": "ferndale-farm",
+  "prompt": "Name something grown or raised on Whatcom County farms",
+  "note": "Whatcom grows most of the nation's frozen red raspberries",
+  "answers": [
+   {
+    "id": "raspberries",
+    "name": "Raspberries",
+    "tier": "common",
+    "aliases": [
+     "raspberries",
+     "raspberry",
+     "red raspberries"
+    ]
+   },
+   {
+    "id": "blueberries",
+    "name": "Blueberries",
+    "tier": "common",
+    "aliases": [
+     "blueberries",
+     "blueberry"
+    ]
+   },
+   {
+    "id": "dairy-cows",
+    "name": "Dairy Cows",
+    "tier": "common",
+    "aliases": [
+     "cow",
+     "cows",
+     "dairy",
+     "dairy cattle",
+     "dairy cows",
+     "milk"
+    ]
+   },
+   {
+    "id": "strawberries",
+    "name": "Strawberries",
+    "tier": "okay",
+    "aliases": [
+     "strawberries",
+     "strawberry"
+    ]
+   },
+   {
+    "id": "potatoes",
+    "name": "Potatoes",
+    "tier": "okay",
+    "aliases": [
+     "potato",
+     "potatoes",
+     "seed potatoes"
+    ]
+   },
+   {
+    "id": "corn",
+    "name": "Corn",
+    "tier": "okay",
+    "aliases": [
+     "corn",
+     "corn silage",
+     "silage"
+    ]
+   },
+   {
+    "id": "chickens",
+    "name": "Chickens",
+    "tier": "okay",
+    "aliases": [
+     "chicken",
+     "chickens",
+     "eggs",
+     "poultry"
+    ]
+   },
+   {
+    "id": "hay",
+    "name": "Hay",
+    "tier": "okay",
+    "aliases": [
+     "grass",
+     "grass hay",
+     "hay"
+    ]
+   },
+   {
+    "id": "beef-cattle",
+    "name": "Beef Cattle",
+    "tier": "okay",
+    "aliases": [
+     "beef",
+     "beef cattle",
+     "cattle"
+    ]
+   },
+   {
+    "id": "pumpkins",
+    "name": "Pumpkins",
+    "tier": "rare",
+    "aliases": [
+     "pumpkin",
+     "pumpkins"
+    ]
+   },
+   {
+    "id": "apples",
+    "name": "Apples",
+    "tier": "rare",
+    "aliases": [
+     "apple",
+     "apples"
+    ]
+   },
+   {
+    "id": "blackberries",
+    "name": "Blackberries",
+    "tier": "rare",
+    "aliases": [
+     "blackberries",
+     "blackberry"
+    ]
+   },
+   {
+    "id": "cheese",
+    "name": "Cheese",
+    "tier": "rare",
+    "aliases": [
+     "cheese"
+    ]
+   },
+   {
+    "id": "nursery-plants",
+    "name": "Nursery Plants",
+    "tier": "rare",
+    "aliases": [
+     "flowers",
+     "nursery",
+     "nursery plants",
+     "plants"
+    ]
+   },
+   {
+    "id": "flower-bulbs",
+    "name": "Flower Bulbs",
+    "tier": "superRare",
+    "aliases": [
+     "bulbs",
+     "daffodils",
+     "flower bulbs",
+     "tulips"
+    ]
+   },
+   {
+    "id": "pigs",
+    "name": "Pigs",
+    "tier": "rare",
+    "aliases": [
+     "hogs",
+     "pig",
+     "pigs",
+     "pork"
+    ]
+   },
+   {
+    "id": "horses",
+    "name": "Horses",
+    "tier": "rare",
+    "aliases": [
+     "horse",
+     "horses"
+    ]
+   },
+   {
+    "id": "goats",
+    "name": "Goats",
+    "tier": "rare",
+    "aliases": [
+     "goat",
+     "goats"
+    ]
+   },
+   {
+    "id": "sheep",
+    "name": "Sheep",
+    "tier": "rare",
+    "aliases": [
+     "lamb",
+     "sheep"
+    ]
+   },
+   {
+    "id": "turkeys",
+    "name": "Turkeys",
+    "tier": "superRare",
+    "aliases": [
+     "turkey",
+     "turkeys"
+    ]
+   },
+   {
+    "id": "honey",
+    "name": "Honey",
+    "tier": "superRare",
+    "aliases": [
+     "bees",
+     "honey",
+     "honeybees"
+    ]
+   },
+   {
+    "id": "christmas-trees",
+    "name": "Christmas Trees",
+    "tier": "superRare",
+    "aliases": [
+     "christmas trees"
+    ]
+   },
+   {
+    "id": "vegetables",
+    "name": "Vegetables",
+    "tier": "superRare",
+    "aliases": [
+     "vegetable",
+     "vegetables",
+     "veggies"
+    ]
+   },
+   {
+    "id": "cucumbers",
+    "name": "Cucumbers",
+    "tier": "superRare",
+    "aliases": [
+     "cucumber",
+     "cucumbers"
+    ]
+   },
+   {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "tier": "superRare",
+    "aliases": [
+     "lettuce"
+    ]
+   },
+   {
+    "id": "carrots",
+    "name": "Carrots",
+    "tier": "superRare",
+    "aliases": [
+     "carrot",
+     "carrots"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-highways",
+  "prompt": "Name a highway or major road in Whatcom County",
+  "note": "State routes, numbers, and big local roads",
+  "answers": [
+   {
+    "id": "interstate-5",
+    "name": "Interstate 5",
+    "tier": "common",
+    "aliases": [
+     "freeway",
+     "i 5",
+     "i5",
+     "interstate 5"
+    ]
+   },
+   {
+    "id": "mount-baker-highway",
+    "name": "Mount Baker Highway",
+    "tier": "common",
+    "aliases": [
+     "542",
+     "baker highway",
+     "baker hwy",
+     "highway 542",
+     "hwy 542",
+     "mount baker highway",
+     "mt baker hwy",
+     "sr 542"
+    ]
+   },
+   {
+    "id": "guide-meridian",
+    "name": "Guide Meridian",
+    "tier": "common",
+    "aliases": [
+     "539",
+     "guide",
+     "guide meridian",
+     "highway 539",
+     "hwy 539",
+     "meridian",
+     "sr 539"
+    ]
+   },
+   {
+    "id": "chuckanut-drive",
+    "name": "Chuckanut Drive",
+    "tier": "okay",
+    "aliases": [
+     "chuckanut",
+     "chuckanut dr",
+     "chuckanut drive",
+     "highway 11",
+     "hwy 11",
+     "sr 11"
+    ]
+   },
+   {
+    "id": "portal-way",
+    "name": "Portal Way",
+    "tier": "okay",
+    "aliases": [
+     "portal way"
+    ]
+   },
+   {
+    "id": "sunset-drive",
+    "name": "Sunset Drive",
+    "tier": "okay",
+    "aliases": [
+     "sunset",
+     "sunset dr",
+     "sunset drive"
+    ]
+   },
+   {
+    "id": "bakerview-road",
+    "name": "Bakerview Road",
+    "tier": "okay",
+    "aliases": [
+     "bakerview",
+     "bakerview rd",
+     "bakerview road"
+    ]
+   },
+   {
+    "id": "samish-way",
+    "name": "Samish Way",
+    "tier": "okay",
+    "aliases": [
+     "samish",
+     "samish way"
+    ]
+   },
+   {
+    "id": "lakeway-drive",
+    "name": "Lakeway Drive",
+    "tier": "okay",
+    "aliases": [
+     "lakeway",
+     "lakeway dr",
+     "lakeway drive"
+    ]
+   },
+   {
+    "id": "slater-road",
+    "name": "Slater Road",
+    "tier": "okay",
+    "aliases": [
+     "slater",
+     "slater rd",
+     "slater road"
+    ]
+   },
+   {
+    "id": "badger-road",
+    "name": "Badger Road",
+    "tier": "rare",
+    "aliases": [
+     "546",
+     "badger",
+     "badger rd",
+     "badger road",
+     "highway 546",
+     "hwy 546",
+     "sr 546"
+    ]
+   },
+   {
+    "id": "grandview-road",
+    "name": "Grandview Road",
+    "tier": "rare",
+    "aliases": [
+     "grandview",
+     "grandview rd",
+     "grandview road",
+     "highway 548",
+     "hwy 548",
+     "sr 548"
+    ]
+   },
+   {
+    "id": "hannegan-road",
+    "name": "Hannegan Road",
+    "tier": "rare",
+    "aliases": [
+     "hannegan",
+     "hannegan rd",
+     "hannegan road"
+    ]
+   },
+   {
+    "id": "northwest-avenue",
+    "name": "Northwest Avenue",
+    "tier": "rare",
+    "aliases": [
+     "northwest",
+     "northwest ave",
+     "northwest avenue"
+    ]
+   },
+   {
+    "id": "birch-bay-lynden-road",
+    "name": "Birch Bay Lynden Road",
+    "tier": "rare",
+    "aliases": [
+     "birch bay lynden",
+     "birch bay lynden rd",
+     "birch bay lynden road"
+    ]
+   },
+   {
+    "id": "alabama-street",
+    "name": "Alabama Street",
+    "tier": "rare",
+    "aliases": [
+     "alabama",
+     "alabama st",
+     "alabama street"
+    ]
+   },
+   {
+    "id": "state-street",
+    "name": "State Street",
+    "tier": "rare",
+    "aliases": [
+     "state st",
+     "state street"
+    ]
+   },
+   {
+    "id": "marine-drive",
+    "name": "Marine Drive",
+    "tier": "rare",
+    "aliases": [
+     "marine dr",
+     "marine drive"
+    ]
+   },
+   {
+    "id": "north-cascades-highway",
+    "name": "North Cascades Highway",
+    "tier": "rare",
+    "aliases": [
+     "highway 20",
+     "hwy 20",
+     "north cascades highway",
+     "north cascades hwy",
+     "sr 20"
+    ]
+   },
+   {
+    "id": "front-street",
+    "name": "Front Street",
+    "tier": "superRare",
+    "aliases": [
+     "front st",
+     "front street"
+    ]
+   },
+   {
+    "id": "peace-portal-drive",
+    "name": "Peace Portal Drive",
+    "tier": "superRare",
+    "aliases": [
+     "peace portal",
+     "peace portal dr",
+     "peace portal drive"
+    ]
+   },
+   {
+    "id": "sr-543",
+    "name": "SR 543",
+    "tier": "superRare",
+    "aliases": [
+     "543",
+     "highway 543",
+     "hwy 543",
+     "sr 543"
+    ]
+   },
+   {
+    "id": "sr-544",
+    "name": "SR 544",
+    "tier": "superRare",
+    "aliases": [
+     "544",
+     "highway 544",
+     "hwy 544",
+     "pole rd",
+     "pole road",
+     "sr 544"
+    ]
+   },
+   {
+    "id": "sr-547",
+    "name": "SR 547",
+    "tier": "superRare",
+    "aliases": [
+     "547",
+     "highway 547",
+     "hwy 547",
+     "kendall rd",
+     "kendall road",
+     "sr 547"
+    ]
+   },
+   {
+    "id": "sr-9",
+    "name": "SR 9",
+    "tier": "superRare",
+    "aliases": [
+     "highway 9",
+     "hwy 9",
+     "sr 9"
+    ]
+   },
+   {
+    "id": "smith-road",
+    "name": "Smith Road",
+    "tier": "superRare",
+    "aliases": [
+     "smith rd",
+     "smith road"
+    ]
+   },
+   {
+    "id": "axton-road",
+    "name": "Axton Road",
+    "tier": "superRare",
+    "aliases": [
+     "axton rd",
+     "axton road"
+    ]
+   },
+   {
+    "id": "mount-baker-scenic-byway",
+    "name": "Mount Baker Scenic Byway",
+    "tier": "superRare",
+    "aliases": [
+     "mount baker scenic byway",
+     "mt baker scenic byway",
+     "scenic byway"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-hikes",
+  "prompt": "Name a hike or trail in Whatcom County",
+  "answers": [
+   {
+    "id": "chain-lakes-loop",
+    "name": "Chain Lakes Loop",
+    "tier": "common",
+    "aliases": [
+     "chain lakes",
+     "chain lakes loop",
+     "chain lakes trail"
+    ]
+   },
+   {
+    "id": "lake-padden-loop",
+    "name": "Lake Padden Loop",
+    "tier": "common",
+    "aliases": [
+     "lake padden",
+     "lake padden loop",
+     "padden"
+    ]
+   },
+   {
+    "id": "whatcom-falls",
+    "name": "Whatcom Falls",
+    "tier": "common",
+    "aliases": [
+     "whatcom falls",
+     "whatcom falls trail"
+    ]
+   },
+   {
+    "id": "interurban-trail",
+    "name": "Interurban Trail",
+    "tier": "okay",
+    "aliases": [
+     "interurban",
+     "interurban trail"
+    ]
+   },
+   {
+    "id": "fragrance-lake",
+    "name": "Fragrance Lake",
+    "tier": "okay",
+    "aliases": [
+     "fragrance lake",
+     "fragrance lake trail"
+    ]
+   },
+   {
+    "id": "artist-point",
+    "name": "Artist Point",
+    "tier": "okay",
+    "aliases": [
+     "artist point",
+     "artist pt"
+    ]
+   },
+   {
+    "id": "heliotrope-ridge",
+    "name": "Heliotrope Ridge",
+    "tier": "okay",
+    "aliases": [
+     "heliotrope",
+     "heliotrope ridge"
+    ]
+   },
+   {
+    "id": "table-mountain",
+    "name": "Table Mountain",
+    "tier": "okay",
+    "aliases": [
+     "table mountain"
+    ]
+   },
+   {
+    "id": "galbraith-mountain",
+    "name": "Galbraith Mountain",
+    "tier": "okay",
+    "aliases": [
+     "galbraith",
+     "galbraith mountain"
+    ]
+   },
+   {
+    "id": "yellow-aster-butte",
+    "name": "Yellow Aster Butte",
+    "tier": "okay",
+    "aliases": [
+     "yellow aster butte"
+    ]
+   },
+   {
+    "id": "skyline-divide",
+    "name": "Skyline Divide",
+    "tier": "okay",
+    "aliases": [
+     "skyline divide"
+    ]
+   },
+   {
+    "id": "lake-ann",
+    "name": "Lake Ann",
+    "tier": "rare",
+    "aliases": [
+     "lake ann",
+     "lake ann trail"
+    ]
+   },
+   {
+    "id": "ptarmigan-ridge",
+    "name": "Ptarmigan Ridge",
+    "tier": "rare",
+    "aliases": [
+     "ptarmigan ridge"
+    ]
+   },
+   {
+    "id": "pine-and-cedar-lakes",
+    "name": "Pine and Cedar Lakes",
+    "tier": "rare",
+    "aliases": [
+     "cedar lake",
+     "pine and cedar",
+     "pine and cedar lakes",
+     "pine lake"
+    ]
+   },
+   {
+    "id": "teddy-bear-cove",
+    "name": "Teddy Bear Cove",
+    "tier": "rare",
+    "aliases": [
+     "teddy bear cove"
+    ]
+   },
+   {
+    "id": "clayton-beach",
+    "name": "Clayton Beach",
+    "tier": "rare",
+    "aliases": [
+     "clayton beach"
+    ]
+   },
+   {
+    "id": "chuckanut-ridge",
+    "name": "Chuckanut Ridge",
+    "tier": "rare",
+    "aliases": [
+     "chuckanut ridge"
+    ]
+   },
+   {
+    "id": "bagley-lakes",
+    "name": "Bagley Lakes",
+    "tier": "rare",
+    "aliases": [
+     "bagley lakes",
+     "bagley lakes loop"
+    ]
+   },
+   {
+    "id": "hannegan-pass",
+    "name": "Hannegan Pass",
+    "tier": "rare",
+    "aliases": [
+     "hannegan pass"
+    ]
+   },
+   {
+    "id": "church-mountain",
+    "name": "Church Mountain",
+    "tier": "rare",
+    "aliases": [
+     "church mountain"
+    ]
+   },
+   {
+    "id": "winchester-mountain",
+    "name": "Winchester Mountain",
+    "tier": "rare",
+    "aliases": [
+     "winchester lookout",
+     "winchester mountain"
+    ]
+   },
+   {
+    "id": "horseshoe-bend",
+    "name": "Horseshoe Bend",
+    "tier": "rare",
+    "aliases": [
+     "horseshoe bend"
+    ]
+   },
+   {
+    "id": "hertz-trail",
+    "name": "Hertz Trail",
+    "tier": "superRare",
+    "aliases": [
+     "hertz",
+     "hertz trail",
+     "lake whatcom trail"
+    ]
+   },
+   {
+    "id": "raptor-ridge",
+    "name": "Raptor Ridge",
+    "tier": "superRare",
+    "aliases": [
+     "raptor ridge"
+    ]
+   },
+   {
+    "id": "welcome-pass",
+    "name": "Welcome Pass",
+    "tier": "superRare",
+    "aliases": [
+     "welcome pass"
+    ]
+   },
+   {
+    "id": "excelsior-peak",
+    "name": "Excelsior Peak",
+    "tier": "superRare",
+    "aliases": [
+     "excelsior",
+     "excelsior peak",
+     "excelsior ridge"
+    ]
+   },
+   {
+    "id": "artist-ridge",
+    "name": "Artist Ridge",
+    "tier": "superRare",
+    "aliases": [
+     "artist ridge",
+     "huntoon point",
+     "huntoon pt"
+    ]
+   },
+   {
+    "id": "chuckanut-falls",
+    "name": "Chuckanut Falls",
+    "tier": "superRare",
+    "aliases": [
+     "chuckanut falls"
+    ]
+   },
+   {
+    "id": "sehome-hill-arboretum",
+    "name": "Sehome Hill Arboretum",
+    "tier": "superRare",
+    "aliases": [
+     "sehome arboretum",
+     "sehome hill arboretum"
+    ]
+   },
+   {
+    "id": "nooksack-falls",
+    "name": "Nooksack Falls",
+    "tier": "superRare",
+    "aliases": [
+     "nooksack falls"
+    ]
+   },
+   {
+    "id": "lost-lake",
+    "name": "Lost Lake",
+    "tier": "superRare",
+    "aliases": [
+     "lost lake"
+    ]
+   },
+   {
+    "id": "south-bay-trail",
+    "name": "South Bay Trail",
+    "tier": "superRare",
+    "aliases": [
+     "south bay trail"
+    ]
+   }
+  ],
+  "reject": []
+ },
+ {
+  "id": "ferndale-pastors",
+  "prompt": "Name a pastor in Ferndale",
+  "note": "Current or past pastors of Ferndale churches",
+  "minAnswers": 10,
+  "answers": [
+   {
+    "id": "adam-fox",
+    "name": "Adam Fox (CTK)",
+    "tier": "common",
+    "aliases": [
+     "adam fox",
+     "pastor adam",
+     "pastor adam fox",
+     "adam"
+    ]
+   },
+   {
+    "id": "andy-fox",
+    "name": "Andy Fox (WNLA)",
+    "tier": "common",
+    "aliases": [
+     "andy fox",
+     "pastor andy",
+     "pastor andy fox",
+     "andy",
+     "andrew fox"
+    ]
+   },
+   {
+    "id": "jon-mutchler",
+    "name": "Jon Mutchler",
+    "tier": "okay",
+    "aliases": [
+     "jon mutchler",
+     "john mutchler",
+     "mutchler",
+     "pastor jon",
+     "pastor mutchler"
+    ]
+   },
+   {
+    "id": "richard-finch",
+    "name": "Richard Finch",
+    "tier": "rare",
+    "aliases": [
+     "richard finch",
+     "rich finch",
+     "rick finch",
+     "finch",
+     "pastor finch",
+     "pastor richard"
+    ]
+   },
+   {
+    "id": "dave-lunsford",
+    "name": "Dave Lunsford",
+    "tier": "rare",
+    "aliases": [
+     "dave lunsford",
+     "david lunsford",
+     "lunsford",
+     "pastor dave",
+     "pastor lunsford"
+    ]
+   },
+   {
+    "id": "byron-sanders",
+    "name": "Byron Sanders",
+    "tier": "rare",
+    "aliases": [
+     "byron sanders",
+     "sanders",
+     "pastor byron",
+     "pastor sanders"
+    ]
+   },
+   {
+    "id": "joel-aosved",
+    "name": "Joel Aosved",
+    "tier": "superRare",
+    "aliases": [
+     "joel aosved",
+     "aosved",
+     "pastor joel",
+     "rev aosved"
+    ]
+   },
+   {
+    "id": "leigh-devries",
+    "name": "Leigh DeVries",
+    "tier": "superRare",
+    "aliases": [
+     "leigh devries",
+     "leigh de vries",
+     "devries",
+     "pastor leigh"
+    ]
+   },
+   {
+    "id": "luke-leviere",
+    "name": "Luke LeViere",
+    "tier": "superRare",
+    "aliases": [
+     "luke leviere",
+     "leviere",
+     "pastor luke"
+    ]
+   },
+   {
+    "id": "don-lopes",
+    "name": "Don Lopes",
+    "tier": "superRare",
+    "aliases": [
+     "don lopes",
+     "don lopez",
+     "lopes",
+     "pastor don"
+    ]
+   },
+   {
+    "id": "victor-kuksenko",
+    "name": "Victor Kuksenko",
+    "tier": "superRare",
+    "aliases": [
+     "victor kuksenko",
+     "kuksenko",
+     "pastor victor"
+    ]
+   }
+  ],
+  "reject": []
+ }
+]
