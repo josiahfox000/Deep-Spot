@@ -12,6 +12,7 @@ const CATEGORIES = [
   ['bible', 'BIBLE'], ['general', 'GENERAL KNOWLEDGE'], ['sports', 'SPORTS'], ['lotr', 'LORD OF THE RINGS'], ['disney', 'DISNEY PARKS'], ['ferndale', 'FERNDALE, WA'],
   ['disneymovies', 'DISNEY MOVIES'], ['christmas', 'CHRISTMAS MOVIES'], ['marvel', 'MARVEL MOVIES'],
   ['sports8090', '80s & 90s SPORTS'], ['music8090', '80s & 90s MUSIC'], ['canada', 'CANADA'],
+  ['ushistory', 'US HISTORY'], ['cahistory', 'CANADIAN HISTORY'],
 ];
 const SAVE_KEY = 'deepspot-host';
 const params = new URLSearchParams(location.search);

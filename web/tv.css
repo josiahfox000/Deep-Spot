@@ -23,13 +23,13 @@ html, body { overflow: hidden; background: #020308; }
 #board, #lobby { flex: 1; background: #071426; border-left: 6px solid #000; overflow: hidden; position: relative; }
 #lobby { display: flex; flex-direction: column; align-items: center; gap: .9vh; padding: 1.5vh 1.5vw; text-align: center; }
 .lobby-title { font-size: 1.4vw; color: #ffd23f; }
-#qr { width: 11.5vw; height: 11.5vw; image-rendering: pixelated; border: 8px solid #fff; background: #fff; }
+#qr { width: 9.5vw; height: 9.5vw; image-rendering: pixelated; border: 8px solid #fff; background: #fff; }
 #join-url { font-size: .75vw; color: #9fe3ff; word-break: break-all; }
 .code-label { font-size: .85vw; color: #9fe3ff; margin-top: .6vh; }
 #room-code { font-size: 3.2vw; color: #fff; letter-spacing: .6vw; text-shadow: 4px 4px 0 #1b4f7a; }
 #count { font-size: 1vw; }
 #cats { display: grid; grid-template-columns: 1fr 1fr; gap: 1vh .8vw; width: 100%; }
-.cat { font-size: .85vw; padding: 1vh .5vw; background: #123a5e; color: #fff; border: 4px solid #000; }
+.cat { font-size: .8vw; padding: .75vh .5vw; background: #123a5e; color: #fff; border: 4px solid #000; }
 .cat:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .cat.sel { background: #ffd23f; color: #1a1a2e; }
 #start { font-size: 1.3vw; padding: 1.6vh 2vw; margin-top: .6vh; }

@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { normalize, buildMatcher } from '../../src/core/match.js';
 
 const TIERS = new Set(['common', 'okay', 'rare', 'superRare']);
-const CATS = ['bible', 'general', 'sports', 'lotr', 'disney', 'ferndale', 'disneymovies', 'marvel', 'christmas', 'sports8090', 'music8090', 'canada'];
+const CATS = ['bible', 'general', 'sports', 'lotr', 'disney', 'ferndale', 'disneymovies', 'marvel', 'christmas', 'sports8090', 'music8090', 'canada', 'ushistory', 'cahistory'];
 // Local categories have smaller answer pools, so they use relaxed minimums.
 const MINS = { ferndale: { prompts: 12, answers: 15, superRare: 4 } };
 const DEFAULT_MINS = { prompts: 25, answers: 30, superRare: 8 };
