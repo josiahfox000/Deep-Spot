@@ -1,0 +1,4120 @@
+[
+ {
+  "id": "ragnarok-characters",
+  "prompt": "Name a character in Thor: Ragnarok",
+  "note": "Seen on screen",
+  "answers": [
+   {
+    "id": "thor",
+    "name": "Thor",
+    "tier": "common",
+    "aliases": [
+     "thor",
+     "thor odinson",
+     "god of thunder",
+     "thor odinsen"
+    ]
+   },
+   {
+    "id": "loki",
+    "name": "Loki",
+    "tier": "common",
+    "aliases": [
+     "loki",
+     "loki laufeyson",
+     "loki odinson",
+     "lokie"
+    ]
+   },
+   {
+    "id": "hulk",
+    "name": "Hulk",
+    "tier": "common",
+    "aliases": [
+     "hulk",
+     "the hulk",
+     "incredible hulk"
+    ]
+   },
+   {
+    "id": "bruce-banner",
+    "name": "Bruce Banner",
+    "tier": "okay",
+    "aliases": [
+     "bruce banner",
+     "banner",
+     "dr banner",
+     "doctor banner",
+     "bruce"
+    ]
+   },
+   {
+    "id": "hela",
+    "name": "Hela",
+    "tier": "common",
+    "aliases": [
+     "hela",
+     "goddess of death",
+     "hella",
+     "helah"
+    ]
+   },
+   {
+    "id": "valkyrie",
+    "name": "Valkyrie",
+    "tier": "common",
+    "aliases": [
+     "valkyrie",
+     "scrapper 142",
+     "brunnhilde",
+     "valkerie",
+     "valkyre",
+     "valkarie",
+     "valkyrie scrapper 142"
+    ]
+   },
+   {
+    "id": "grandmaster",
+    "name": "Grandmaster",
+    "tier": "common",
+    "aliases": [
+     "grandmaster",
+     "the grandmaster",
+     "en dwi gast",
+     "grand master"
+    ]
+   },
+   {
+    "id": "korg",
+    "name": "Korg",
+    "tier": "common",
+    "aliases": [
+     "korg",
+     "korge",
+     "corg"
+    ]
+   },
+   {
+    "id": "odin",
+    "name": "Odin",
+    "tier": "common",
+    "aliases": [
+     "odin",
+     "allfather",
+     "all father",
+     "odin allfather"
+    ]
+   },
+   {
+    "id": "heimdall",
+    "name": "Heimdall",
+    "tier": "okay",
+    "aliases": [
+     "heimdall",
+     "heimdal",
+     "hiemdall",
+     "heimdahl"
+    ]
+   },
+   {
+    "id": "skurge",
+    "name": "Skurge",
+    "tier": "okay",
+    "aliases": [
+     "skurge",
+     "the executioner",
+     "executioner",
+     "scurge",
+     "skurg"
+    ]
+   },
+   {
+    "id": "surtur",
+    "name": "Surtur",
+    "tier": "okay",
+    "aliases": [
+     "surtur",
+     "surter",
+     "surtr",
+     "surtur the fire demon"
+    ]
+   },
+   {
+    "id": "doctor-strange",
+    "name": "Doctor Strange",
+    "tier": "okay",
+    "aliases": [
+     "doctor strange",
+     "dr strange",
+     "stephen strange",
+     "strange"
+    ]
+   },
+   {
+    "id": "miek",
+    "name": "Miek",
+    "tier": "rare",
+    "aliases": [
+     "miek",
+     "meek",
+     "miek the bug",
+     "mek"
+    ]
+   },
+   {
+    "id": "topaz",
+    "name": "Topaz",
+    "tier": "rare",
+    "aliases": [
+     "topaz",
+     "topez"
+    ]
+   },
+   {
+    "id": "fenris",
+    "name": "Fenris",
+    "tier": "rare",
+    "aliases": [
+     "fenris",
+     "fenris wolf",
+     "fenrir",
+     "giant wolf",
+     "hela s wolf"
+    ]
+   },
+   {
+    "id": "volstagg",
+    "name": "Volstagg",
+    "tier": "rare",
+    "aliases": [
+     "volstagg",
+     "volstag"
+    ]
+   },
+   {
+    "id": "fandral",
+    "name": "Fandral",
+    "tier": "rare",
+    "aliases": [
+     "fandral",
+     "fandrel"
+    ]
+   },
+   {
+    "id": "hogun",
+    "name": "Hogun",
+    "tier": "rare",
+    "aliases": [
+     "hogun",
+     "hogan"
+    ]
+   },
+   {
+    "id": "warriors-three",
+    "name": "Warriors Three",
+    "tier": "rare",
+    "aliases": [
+     "warriors three",
+     "warriors 3",
+     "the warriors three"
+    ]
+   },
+   {
+    "id": "berserkers",
+    "name": "Berserkers",
+    "tier": "superRare",
+    "aliases": [
+     "berserkers",
+     "berserker",
+     "asgardian berserkers",
+     "hela s army",
+     "undead army",
+     "undead warriors"
+    ]
+   },
+   {
+    "id": "stan-lee-s-barber",
+    "name": "Stan Lee's barber",
+    "tier": "superRare",
+    "aliases": [
+     "stan lee s barber",
+     "stan lee",
+     "barber",
+     "the barber"
+    ]
+   },
+   {
+    "id": "actor-loki",
+    "name": "Actor Loki",
+    "tier": "superRare",
+    "aliases": [
+     "actor loki",
+     "actor playing loki",
+     "matt damon loki",
+     "matt damon"
+    ]
+   },
+   {
+    "id": "actor-thor",
+    "name": "Actor Thor",
+    "tier": "superRare",
+    "aliases": [
+     "actor thor",
+     "actor playing thor",
+     "luke hemsworth"
+    ]
+   },
+   {
+    "id": "actor-odin",
+    "name": "Actor Odin",
+    "tier": "superRare",
+    "aliases": [
+     "actor odin",
+     "actor playing odin",
+     "sam neill"
+    ]
+   },
+   {
+    "id": "black-widow",
+    "name": "Black Widow",
+    "tier": "superRare",
+    "aliases": [
+     "black widow",
+     "natasha romanoff",
+     "natasha",
+     "widow"
+    ]
+   },
+   {
+    "id": "carlo",
+    "name": "Carlo",
+    "tier": "superRare",
+    "aliases": [
+     "carlo",
+     "cousin carlo",
+     "melted guy"
+    ]
+   },
+   {
+    "id": "asgardian-refugees",
+    "name": "Asgardian refugees",
+    "tier": "superRare",
+    "aliases": [
+     "asgardian refugees",
+     "asgardians",
+     "refugees"
+    ]
+   },
+   {
+    "id": "sakaaran-guards",
+    "name": "Sakaaran guards",
+    "tier": "superRare",
+    "aliases": [
+     "sakaaran guards",
+     "sakaarans",
+     "sakaaran",
+     "grandmaster s guards"
+    ]
+   },
+   {
+    "id": "fire-demons",
+    "name": "Fire demons",
+    "tier": "superRare",
+    "aliases": [
+     "fire demons",
+     "fire demon",
+     "muspelheim demons"
+    ]
+   },
+   {
+    "id": "sakaar-scrappers",
+    "name": "Sakaar scrappers",
+    "tier": "superRare",
+    "aliases": [
+     "sakaar scrappers",
+     "scrappers",
+     "scrapper"
+    ]
+   }
+  ],
+  "reject": [
+   "sif",
+   "lady sif",
+   "jane foster",
+   "jane",
+   "thanos",
+   "iron man",
+   "tony stark",
+   "captain america",
+   "stormbreaker",
+   "malekith",
+   "frigga"
+  ]
+ },
+ {
+  "id": "ragnarok-cast",
+  "prompt": "Name an actor or actress in Thor: Ragnarok",
+  "note": "Including cameos and voices",
+  "answers": [
+   {
+    "id": "chris-hemsworth",
+    "name": "Chris Hemsworth",
+    "tier": "common",
+    "aliases": [
+     "chris hemsworth",
+     "hemsworth",
+     "chris hemsworh",
+     "chris hemsoworth"
+    ]
+   },
+   {
+    "id": "tom-hiddleston",
+    "name": "Tom Hiddleston",
+    "tier": "common",
+    "aliases": [
+     "tom hiddleston",
+     "hiddleston",
+     "tom hiddelston",
+     "hiddelston"
+    ]
+   },
+   {
+    "id": "mark-ruffalo",
+    "name": "Mark Ruffalo",
+    "tier": "common",
+    "aliases": [
+     "mark ruffalo",
+     "ruffalo",
+     "mark rufalo",
+     "rufalo",
+     "mark ruffallo"
+    ]
+   },
+   {
+    "id": "cate-blanchett",
+    "name": "Cate Blanchett",
+    "tier": "common",
+    "aliases": [
+     "cate blanchett",
+     "blanchett",
+     "kate blanchett",
+     "cate blanchet",
+     "kate blanchet"
+    ]
+   },
+   {
+    "id": "jeff-goldblum",
+    "name": "Jeff Goldblum",
+    "tier": "common",
+    "aliases": [
+     "jeff goldblum",
+     "goldblum",
+     "jeff goldbloom",
+     "goldbloom"
+    ]
+   },
+   {
+    "id": "tessa-thompson",
+    "name": "Tessa Thompson",
+    "tier": "common",
+    "aliases": [
+     "tessa thompson",
+     "tessa thomson",
+     "tessa"
+    ]
+   },
+   {
+    "id": "anthony-hopkins",
+    "name": "Anthony Hopkins",
+    "tier": "common",
+    "aliases": [
+     "anthony hopkins",
+     "hopkins",
+     "sir anthony hopkins",
+     "antony hopkins"
+    ]
+   },
+   {
+    "id": "idris-elba",
+    "name": "Idris Elba",
+    "tier": "okay",
+    "aliases": [
+     "idris elba",
+     "idris",
+     "elba",
+     "idris elbow"
+    ]
+   },
+   {
+    "id": "karl-urban",
+    "name": "Karl Urban",
+    "tier": "okay",
+    "aliases": [
+     "karl urban",
+     "karl urben",
+     "carl urban"
+    ]
+   },
+   {
+    "id": "taika-waititi",
+    "name": "Taika Waititi",
+    "tier": "okay",
+    "aliases": [
+     "taika waititi",
+     "taika",
+     "waititi",
+     "taika watiti",
+     "taika waititti"
+    ]
+   },
+   {
+    "id": "benedict-cumberbatch",
+    "name": "Benedict Cumberbatch",
+    "tier": "okay",
+    "aliases": [
+     "benedict cumberbatch",
+     "cumberbatch",
+     "benedict cumberbach",
+     "bennedict cumberbatch"
+    ]
+   },
+   {
+    "id": "matt-damon",
+    "name": "Matt Damon",
+    "tier": "okay",
+    "aliases": [
+     "matt damon",
+     "damon",
+     "mat damon"
+    ]
+   },
+   {
+    "id": "stan-lee",
+    "name": "Stan Lee",
+    "tier": "okay",
+    "aliases": [
+     "stan lee",
+     "stan"
+    ]
+   },
+   {
+    "id": "luke-hemsworth",
+    "name": "Luke Hemsworth",
+    "tier": "rare",
+    "aliases": [
+     "luke hemsworth",
+     "luke hemsworh"
+    ]
+   },
+   {
+    "id": "sam-neill",
+    "name": "Sam Neill",
+    "tier": "rare",
+    "aliases": [
+     "sam neill",
+     "sam neil",
+     "sam niell"
+    ]
+   },
+   {
+    "id": "rachel-house",
+    "name": "Rachel House",
+    "tier": "rare",
+    "aliases": [
+     "rachel house",
+     "rachel"
+    ]
+   },
+   {
+    "id": "tadanobu-asano",
+    "name": "Tadanobu Asano",
+    "tier": "superRare",
+    "aliases": [
+     "tadanobu asano",
+     "asano"
+    ]
+   },
+   {
+    "id": "ray-stevenson",
+    "name": "Ray Stevenson",
+    "tier": "superRare",
+    "aliases": [
+     "ray stevenson",
+     "stevenson"
+    ]
+   },
+   {
+    "id": "zachary-levi",
+    "name": "Zachary Levi",
+    "tier": "superRare",
+    "aliases": [
+     "zachary levi",
+     "zachary levy",
+     "zach levi"
+    ]
+   },
+   {
+    "id": "clancy-brown",
+    "name": "Clancy Brown",
+    "tier": "superRare",
+    "aliases": [
+     "clancy brown",
+     "clancy"
+    ]
+   },
+   {
+    "id": "scarlett-johansson",
+    "name": "Scarlett Johansson",
+    "tier": "superRare",
+    "aliases": [
+     "scarlett johansson",
+     "scarlett johanson",
+     "scarlet johansson",
+     "scarlett johannson"
+    ]
+   },
+   {
+    "id": "charlotte-nicdao",
+    "name": "Charlotte Nicdao",
+    "tier": "superRare",
+    "aliases": [
+     "charlotte nicdao",
+     "nicdao"
+    ]
+   },
+   {
+    "id": "ashley-ricardo",
+    "name": "Ashley Ricardo",
+    "tier": "superRare",
+    "aliases": [
+     "ashley ricardo",
+     "ricardo"
+    ]
+   }
+  ],
+  "reject": [
+   "chris evans",
+   "chris pratt",
+   "natalie portman",
+   "jaimie alexander",
+   "josh brolin",
+   "robert downey jr",
+   "liam hemsworth",
+   "christian bale",
+   "russell crowe",
+   "edward norton"
+  ]
+ },
+ {
+  "id": "ragnarok-places",
+  "prompt": "Name a place or planet in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "asgard",
+    "name": "Asgard",
+    "tier": "common",
+    "aliases": [
+     "asgard",
+     "asguard",
+     "asgard city"
+    ]
+   },
+   {
+    "id": "sakaar",
+    "name": "Sakaar",
+    "tier": "common",
+    "aliases": [
+     "sakaar",
+     "sakar",
+     "sakkar",
+     "sakarr",
+     "garbage planet",
+     "junk planet"
+    ]
+   },
+   {
+    "id": "earth",
+    "name": "Earth",
+    "tier": "common",
+    "aliases": [
+     "earth",
+     "midgard",
+     "midguard"
+    ]
+   },
+   {
+    "id": "muspelheim",
+    "name": "Muspelheim",
+    "tier": "okay",
+    "aliases": [
+     "muspelheim",
+     "muspelhiem",
+     "muspellheim",
+     "muspleheim",
+     "musplheim",
+     "muspelheim fire realm"
+    ]
+   },
+   {
+    "id": "norway",
+    "name": "Norway",
+    "tier": "okay",
+    "aliases": [
+     "norway",
+     "norwegian cliffs",
+     "cliffs of norway"
+    ]
+   },
+   {
+    "id": "new-york",
+    "name": "New York",
+    "tier": "okay",
+    "aliases": [
+     "new york",
+     "new york city",
+     "nyc",
+     "manhattan"
+    ]
+   },
+   {
+    "id": "the-devil-s-anus",
+    "name": "The Devil's Anus",
+    "tier": "okay",
+    "aliases": [
+     "the devil s anus",
+     "devils anus",
+     "devil s anus",
+     "the anus",
+     "big wormhole"
+    ]
+   },
+   {
+    "id": "bifrost",
+    "name": "Bifrost",
+    "tier": "okay",
+    "aliases": [
+     "bifrost",
+     "rainbow bridge",
+     "bifrost bridge",
+     "bi frost"
+    ]
+   },
+   {
+    "id": "sanctum-sanctorum",
+    "name": "Sanctum Sanctorum",
+    "tier": "rare",
+    "aliases": [
+     "sanctum sanctorum",
+     "sanctum",
+     "doctor strange s house",
+     "strange s sanctum"
+    ]
+   },
+   {
+    "id": "bleecker-street",
+    "name": "Bleecker Street",
+    "tier": "superRare",
+    "aliases": [
+     "bleecker street",
+     "177a bleecker street",
+     "bleeker street",
+     "bleecker st"
+    ]
+   },
+   {
+    "id": "shady-acres",
+    "name": "Shady Acres",
+    "tier": "superRare",
+    "aliases": [
+     "shady acres",
+     "nursing home",
+     "retirement home",
+     "shady acres nursing home"
+    ]
+   },
+   {
+    "id": "grandmaster-s-palace",
+    "name": "Grandmaster's palace",
+    "tier": "rare",
+    "aliases": [
+     "grandmaster s palace",
+     "grandmasters tower",
+     "grandmaster s tower",
+     "grandmasters palace",
+     "palace on sakaar"
+    ]
+   },
+   {
+    "id": "the-arena",
+    "name": "The arena",
+    "tier": "okay",
+    "aliases": [
+     "the arena",
+     "gladiator arena",
+     "contest of champions arena",
+     "arena",
+     "colosseum"
+    ]
+   },
+   {
+    "id": "odin-s-vault",
+    "name": "Odin's vault",
+    "tier": "rare",
+    "aliases": [
+     "odin s vault",
+     "the vault",
+     "asgard vault",
+     "weapons vault",
+     "odins vault",
+     "treasure vault"
+    ]
+   },
+   {
+    "id": "throne-room",
+    "name": "Throne room",
+    "tier": "rare",
+    "aliases": [
+     "throne room",
+     "asgard throne room",
+     "the throne room",
+     "odin s throne room"
+    ]
+   },
+   {
+    "id": "hulk-s-room",
+    "name": "Hulk's room",
+    "tier": "superRare",
+    "aliases": [
+     "hulk s room",
+     "hulk s quarters",
+     "hulks room",
+     "hulk s apartment",
+     "hulk s bedroom"
+    ]
+   },
+   {
+    "id": "heimdall-s-hideout",
+    "name": "Heimdall's hideout",
+    "tier": "superRare",
+    "aliases": [
+     "heimdall s hideout",
+     "mountain hideout",
+     "the mountain",
+     "heimdall s cave",
+     "refugee cave"
+    ]
+   },
+   {
+    "id": "the-statesman",
+    "name": "The Statesman",
+    "tier": "rare",
+    "aliases": [
+     "the statesman",
+     "statesman",
+     "asgardian refugee ship"
+    ]
+   },
+   {
+    "id": "nine-realms",
+    "name": "Nine Realms",
+    "tier": "superRare",
+    "aliases": [
+     "nine realms",
+     "the nine realms",
+     "9 realms"
+    ]
+   },
+   {
+    "id": "space",
+    "name": "Space",
+    "tier": "superRare",
+    "aliases": [
+     "space",
+     "outer space"
+    ]
+   },
+   {
+    "id": "gladiator-holding-cells",
+    "name": "Gladiator holding cells",
+    "tier": "superRare",
+    "aliases": [
+     "gladiator holding cells",
+     "the cells",
+     "gladiator cells",
+     "holding cells",
+     "korg s cell"
+    ]
+   }
+  ],
+  "reject": [
+   "jotunheim",
+   "vormir",
+   "titan",
+   "wakanda",
+   "svartalfheim",
+   "knowhere",
+   "xandar",
+   "new asgard",
+   "omnipotence city"
+  ]
+ },
+ {
+  "id": "ragnarok-objects",
+  "prompt": "Name an object or weapon in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "mjolnir",
+    "name": "Mjolnir",
+    "tier": "common",
+    "aliases": [
+     "mjolnir",
+     "hammer",
+     "thor s hammer",
+     "mjolnr",
+     "mjollnir",
+     "mj lnir",
+     "mijolnir",
+     "mjolner"
+    ]
+   },
+   {
+    "id": "eternal-flame",
+    "name": "Eternal Flame",
+    "tier": "okay",
+    "aliases": [
+     "eternal flame",
+     "the eternal flame",
+     "flame"
+    ]
+   },
+   {
+    "id": "surtur-s-crown",
+    "name": "Surtur's crown",
+    "tier": "okay",
+    "aliases": [
+     "surtur s crown",
+     "crown",
+     "surturs crown",
+     "surtur s skull crown",
+     "the crown"
+    ]
+   },
+   {
+    "id": "obedience-disk",
+    "name": "Obedience disk",
+    "tier": "okay",
+    "aliases": [
+     "obedience disk",
+     "control disk",
+     "obedience disc",
+     "shock disk",
+     "disk",
+     "disc",
+     "taser disk"
+    ]
+   },
+   {
+    "id": "tesseract",
+    "name": "Tesseract",
+    "tier": "okay",
+    "aliases": [
+     "tesseract",
+     "the tesseract",
+     "space stone",
+     "cosmic cube",
+     "blue cube"
+    ]
+   },
+   {
+    "id": "melt-stick",
+    "name": "Melt stick",
+    "tier": "rare",
+    "aliases": [
+     "melt stick",
+     "melting stick",
+     "the melt stick"
+    ]
+   },
+   {
+    "id": "hela-s-swords",
+    "name": "Hela's swords",
+    "tier": "okay",
+    "aliases": [
+     "hela s swords",
+     "necroswords",
+     "necrosword",
+     "hela s blades",
+     "black swords",
+     "hela s knives"
+    ]
+   },
+   {
+    "id": "hofund",
+    "name": "Hofund",
+    "tier": "rare",
+    "aliases": [
+     "hofund",
+     "heimdall s sword",
+     "heimdalls sword",
+     "bifrost sword",
+     "hofund sword"
+    ]
+   },
+   {
+    "id": "dragonfang",
+    "name": "Dragonfang",
+    "tier": "superRare",
+    "aliases": [
+     "dragonfang",
+     "dragon fang",
+     "valkyrie s sword",
+     "valkyries sword"
+    ]
+   },
+   {
+    "id": "des-and-troy",
+    "name": "Des and Troy",
+    "tier": "superRare",
+    "aliases": [
+     "des and troy",
+     "des",
+     "troy",
+     "skurge s guns",
+     "skurges guns",
+     "machine guns"
+    ]
+   },
+   {
+    "id": "infinity-gauntlet",
+    "name": "Infinity Gauntlet",
+    "tier": "rare",
+    "aliases": [
+     "infinity gauntlet",
+     "gauntlet",
+     "fake gauntlet",
+     "fake infinity gauntlet"
+    ]
+   },
+   {
+    "id": "casket-of-ancient-winters",
+    "name": "Casket of Ancient Winters",
+    "tier": "superRare",
+    "aliases": [
+     "casket of ancient winters",
+     "casket",
+     "ancient winters casket"
+    ]
+   },
+   {
+    "id": "hulk-s-axe",
+    "name": "Hulk's axe",
+    "tier": "rare",
+    "aliases": [
+     "hulk s axe",
+     "hulks axe",
+     "axe",
+     "battle axe"
+    ]
+   },
+   {
+    "id": "hulk-s-hammer",
+    "name": "Hulk's hammer",
+    "tier": "superRare",
+    "aliases": [
+     "hulk s hammer",
+     "hulks hammer",
+     "hulk s mace",
+     "mace"
+    ]
+   },
+   {
+    "id": "loki-s-daggers",
+    "name": "Loki's daggers",
+    "tier": "rare",
+    "aliases": [
+     "loki s daggers",
+     "loki s knives",
+     "daggers",
+     "knives",
+     "dagger"
+    ]
+   },
+   {
+    "id": "quinjet",
+    "name": "Quinjet",
+    "tier": "okay",
+    "aliases": [
+     "quinjet",
+     "the quinjet",
+     "avengers jet",
+     "quin jet"
+    ]
+   },
+   {
+    "id": "the-commodore",
+    "name": "The Commodore",
+    "tier": "rare",
+    "aliases": [
+     "the commodore",
+     "commodore",
+     "grandmaster s ship",
+     "orgy ship",
+     "party ship"
+    ]
+   },
+   {
+    "id": "tony-stark-s-shirt",
+    "name": "Tony Stark's shirt",
+    "tier": "superRare",
+    "aliases": [
+     "tony stark s shirt",
+     "duran duran shirt",
+     "tony s shirt",
+     "banner s shirt",
+     "duran duran t shirt"
+    ]
+   },
+   {
+    "id": "loki-s-horned-helmet",
+    "name": "Loki's horned helmet",
+    "tier": "superRare",
+    "aliases": [
+     "loki s horned helmet",
+     "loki s helmet",
+     "horned helmet",
+     "horns"
+    ]
+   },
+   {
+    "id": "thor-s-eye-patch",
+    "name": "Thor's eye patch",
+    "tier": "superRare",
+    "aliases": [
+     "thor s eye patch",
+     "eyepatch",
+     "eye patch"
+    ]
+   },
+   {
+    "id": "pamphlets",
+    "name": "Pamphlets",
+    "tier": "superRare",
+    "aliases": [
+     "pamphlets",
+     "pamphlet",
+     "korg s pamphlets"
+    ]
+   },
+   {
+    "id": "umbrella",
+    "name": "Umbrella",
+    "tier": "superRare",
+    "aliases": [
+     "umbrella",
+     "strange s umbrella",
+     "dr strange s umbrella"
+    ]
+   },
+   {
+    "id": "beer-mug",
+    "name": "Beer mug",
+    "tier": "superRare",
+    "aliases": [
+     "beer mug",
+     "bottomless beer",
+     "bottomless mug",
+     "mug of beer",
+     "beer"
+    ]
+   }
+  ],
+  "reject": [
+   "stormbreaker",
+   "mjolner hammer",
+   "infinity stones",
+   "mind stone",
+   "aether",
+   "gungnir",
+   "jarnbjorn",
+   "shield",
+   "vibranium shield"
+  ]
+ },
+ {
+  "id": "ragnarok-sakaar",
+  "prompt": "Name something found on Sakaar",
+  "answers": [
+   {
+    "id": "grandmaster",
+    "name": "Grandmaster",
+    "tier": "common",
+    "aliases": [
+     "grandmaster",
+     "the grandmaster",
+     "grand master"
+    ]
+   },
+   {
+    "id": "hulk",
+    "name": "Hulk",
+    "tier": "common",
+    "aliases": [
+     "hulk",
+     "the hulk",
+     "hulk champion",
+     "champion"
+    ]
+   },
+   {
+    "id": "contest-of-champions",
+    "name": "Contest of Champions",
+    "tier": "common",
+    "aliases": [
+     "contest of champions",
+     "the contest",
+     "gladiator fights",
+     "gladiators",
+     "gladiator"
+    ]
+   },
+   {
+    "id": "korg",
+    "name": "Korg",
+    "tier": "common",
+    "aliases": [
+     "korg",
+     "corg"
+    ]
+   },
+   {
+    "id": "miek",
+    "name": "Miek",
+    "tier": "okay",
+    "aliases": [
+     "miek",
+     "meek"
+    ]
+   },
+   {
+    "id": "valkyrie",
+    "name": "Valkyrie",
+    "tier": "common",
+    "aliases": [
+     "valkyrie",
+     "scrapper 142",
+     "valkerie",
+     "valkyre"
+    ]
+   },
+   {
+    "id": "topaz",
+    "name": "Topaz",
+    "tier": "okay",
+    "aliases": [
+     "topaz",
+     "topez"
+    ]
+   },
+   {
+    "id": "wormholes",
+    "name": "Wormholes",
+    "tier": "okay",
+    "aliases": [
+     "wormholes",
+     "wormhole",
+     "portals",
+     "portal"
+    ]
+   },
+   {
+    "id": "the-devil-s-anus",
+    "name": "The Devil's Anus",
+    "tier": "okay",
+    "aliases": [
+     "the devil s anus",
+     "devils anus",
+     "devil s anus"
+    ]
+   },
+   {
+    "id": "garbage",
+    "name": "Garbage",
+    "tier": "okay",
+    "aliases": [
+     "garbage",
+     "junk",
+     "trash",
+     "scrap",
+     "junkyard",
+     "dump",
+     "garbage heaps"
+    ]
+   },
+   {
+    "id": "melt-stick",
+    "name": "Melt stick",
+    "tier": "rare",
+    "aliases": [
+     "melt stick",
+     "melting stick"
+    ]
+   },
+   {
+    "id": "obedience-disk",
+    "name": "Obedience disk",
+    "tier": "rare",
+    "aliases": [
+     "obedience disk",
+     "control disk",
+     "obedience disc",
+     "disk",
+     "disc"
+    ]
+   },
+   {
+    "id": "scrappers",
+    "name": "Scrappers",
+    "tier": "rare",
+    "aliases": [
+     "scrappers",
+     "scrapper",
+     "scavengers"
+    ]
+   },
+   {
+    "id": "the-commodore",
+    "name": "The Commodore",
+    "tier": "rare",
+    "aliases": [
+     "the commodore",
+     "commodore",
+     "grandmaster s ship",
+     "orgy ship"
+    ]
+   },
+   {
+    "id": "grandmaster-s-tower",
+    "name": "Grandmaster's tower",
+    "tier": "rare",
+    "aliases": [
+     "grandmaster s tower",
+     "grandmaster s palace",
+     "tower",
+     "palace"
+    ]
+   },
+   {
+    "id": "hulk-s-hot-tub",
+    "name": "Hulk's hot tub",
+    "tier": "superRare",
+    "aliases": [
+     "hulk s hot tub",
+     "hot tub",
+     "jacuzzi",
+     "hulk s tub"
+    ]
+   },
+   {
+    "id": "revolution",
+    "name": "Revolution",
+    "tier": "rare",
+    "aliases": [
+     "revolution",
+     "uprising",
+     "rebellion",
+     "korg s revolution",
+     "revolt"
+    ]
+   },
+   {
+    "id": "sakaaran-guards",
+    "name": "Sakaaran guards",
+    "tier": "superRare",
+    "aliases": [
+     "sakaaran guards",
+     "guards",
+     "sakaaran soldiers"
+    ]
+   },
+   {
+    "id": "sakaaran-fighter-ships",
+    "name": "Sakaaran fighter ships",
+    "tier": "superRare",
+    "aliases": [
+     "sakaaran fighter ships",
+     "fighter ships",
+     "sakaaran ships",
+     "sakaaran fighters",
+     "ships"
+    ]
+   },
+   {
+    "id": "loki",
+    "name": "Loki",
+    "tier": "okay",
+    "aliases": [
+     "loki",
+     "lokie"
+    ]
+   },
+   {
+    "id": "thor",
+    "name": "Thor",
+    "tier": "common",
+    "aliases": [
+     "thor",
+     "lord of thunder"
+    ]
+   },
+   {
+    "id": "bruce-banner",
+    "name": "Bruce Banner",
+    "tier": "rare",
+    "aliases": [
+     "bruce banner",
+     "banner",
+     "bruce"
+    ]
+   },
+   {
+    "id": "quinjet",
+    "name": "Quinjet",
+    "tier": "rare",
+    "aliases": [
+     "quinjet",
+     "the quinjet",
+     "quin jet"
+    ]
+   },
+   {
+    "id": "grandmaster-s-music",
+    "name": "Grandmaster's music",
+    "tier": "superRare",
+    "aliases": [
+     "grandmaster s music",
+     "grandmaster s synth",
+     "synthesizer",
+     "keyboard",
+     "music"
+    ]
+   },
+   {
+    "id": "hulk-s-room",
+    "name": "Hulk's room",
+    "tier": "superRare",
+    "aliases": [
+     "hulk s room",
+     "hulk s quarters",
+     "hulks room",
+     "hulk s bedroom"
+    ]
+   },
+   {
+    "id": "elevator",
+    "name": "Elevator",
+    "tier": "superRare",
+    "aliases": [
+     "elevator",
+     "lift",
+     "grandmaster s elevator",
+     "elevator tunnel",
+     "rainbow tunnel"
+    ]
+   }
+  ],
+  "reject": [
+   "hela",
+   "surtur",
+   "odin",
+   "heimdall",
+   "fenris",
+   "thanos",
+   "star lord",
+   "rocket"
+  ]
+ },
+ {
+  "id": "ragnarok-plot",
+  "prompt": "Name something that happens in Thor: Ragnarok",
+  "note": "Describe it in a few words",
+  "answers": [
+   {
+    "id": "mjolnir-is-destroyed",
+    "name": "Mjolnir is destroyed",
+    "tier": "common",
+    "aliases": [
+     "mjolnir is destroyed",
+     "mjolnir destroyed",
+     "hela destroys mjolnir",
+     "hammer destroyed",
+     "hammer breaks",
+     "hela breaks the hammer",
+     "hammer crushed",
+     "mjolnir breaks",
+     "thor loses his hammer",
+     "hela crushes mjolnir"
+    ]
+   },
+   {
+    "id": "thor-loses-an-eye",
+    "name": "Thor loses an eye",
+    "tier": "common",
+    "aliases": [
+     "thor loses an eye",
+     "thor loses his eye",
+     "loses eye",
+     "eye gouged",
+     "hela cuts his eye",
+     "thor loses eye",
+     "eye patch",
+     "thor gets an eyepatch"
+    ]
+   },
+   {
+    "id": "asgard-is-destroyed",
+    "name": "Asgard is destroyed",
+    "tier": "common",
+    "aliases": [
+     "asgard is destroyed",
+     "asgard destroyed",
+     "ragnarok",
+     "asgard blows up",
+     "surtur destroys asgard",
+     "asgard explodes",
+     "destruction of asgard"
+    ]
+   },
+   {
+    "id": "odin-dies",
+    "name": "Odin dies",
+    "tier": "common",
+    "aliases": [
+     "odin dies",
+     "odin s death",
+     "death of odin",
+     "odin passes away",
+     "odin fades away",
+     "odin dies in norway"
+    ]
+   },
+   {
+    "id": "thor-s-hair-is-cut",
+    "name": "Thor's hair is cut",
+    "tier": "okay",
+    "aliases": [
+     "thor s hair is cut",
+     "haircut",
+     "thor gets a haircut",
+     "thor s haircut",
+     "thor gets his hair cut",
+     "hair cut",
+     "stan lee cuts thor s hair",
+     "thor gets shaved"
+    ]
+   },
+   {
+    "id": "thor-fights-hulk",
+    "name": "Thor fights Hulk",
+    "tier": "common",
+    "aliases": [
+     "thor fights hulk",
+     "thor vs hulk",
+     "hulk vs thor",
+     "thor fights the hulk",
+     "contest of champions fight",
+     "arena fight",
+     "gladiator fight"
+    ]
+   },
+   {
+    "id": "hela-returns",
+    "name": "Hela returns",
+    "tier": "okay",
+    "aliases": [
+     "hela returns",
+     "hela is freed",
+     "hela escapes",
+     "hela is released",
+     "hela comes back"
+    ]
+   },
+   {
+    "id": "thor-is-captured",
+    "name": "Thor is captured",
+    "tier": "okay",
+    "aliases": [
+     "thor is captured",
+     "thor captured",
+     "thor becomes a gladiator",
+     "thor is sold",
+     "thor sold to grandmaster",
+     "valkyrie captures thor"
+    ]
+   },
+   {
+    "id": "loki-impersonates-odin",
+    "name": "Loki impersonates Odin",
+    "tier": "okay",
+    "aliases": [
+     "loki impersonates odin",
+     "loki pretends to be odin",
+     "loki disguised as odin",
+     "loki as odin",
+     "loki is odin"
+    ]
+   },
+   {
+    "id": "thor-meets-doctor-strange",
+    "name": "Thor meets Doctor Strange",
+    "tier": "okay",
+    "aliases": [
+     "thor meets doctor strange",
+     "doctor strange helps thor",
+     "dr strange cameo",
+     "thor meets strange",
+     "strange cameo"
+    ]
+   },
+   {
+    "id": "surtur-is-released",
+    "name": "Surtur is released",
+    "tier": "rare",
+    "aliases": [
+     "surtur is released",
+     "surtur is reborn",
+     "surtur awakened",
+     "thor releases surtur",
+     "surtur returns",
+     "surtur resurrected"
+    ]
+   },
+   {
+    "id": "skurge-dies",
+    "name": "Skurge dies",
+    "tier": "rare",
+    "aliases": [
+     "skurge dies",
+     "skurge s death",
+     "skurge sacrifices himself",
+     "death of skurge",
+     "executioner dies"
+    ]
+   },
+   {
+    "id": "warriors-three-die",
+    "name": "Warriors Three die",
+    "tier": "rare",
+    "aliases": [
+     "warriors three die",
+     "hela kills the warriors three",
+     "death of the warriors three",
+     "fandral dies",
+     "volstagg dies",
+     "hogun dies"
+    ]
+   },
+   {
+    "id": "thor-becomes-king",
+    "name": "Thor becomes king",
+    "tier": "okay",
+    "aliases": [
+     "thor becomes king",
+     "thor is crowned",
+     "thor becomes king of asgard",
+     "king thor",
+     "thor takes the throne"
+    ]
+   },
+   {
+    "id": "thor-unlocks-his-lightning",
+    "name": "Thor unlocks his lightning",
+    "tier": "okay",
+    "aliases": [
+     "thor unlocks his lightning",
+     "thor uses lightning",
+     "god of thunder powers",
+     "thor gets his powers",
+     "thor s lightning powers",
+     "thor powers up"
+    ]
+   },
+   {
+    "id": "the-revengers-form",
+    "name": "The Revengers form",
+    "tier": "rare",
+    "aliases": [
+     "the revengers form",
+     "revengers",
+     "team revengers",
+     "revengers team up"
+    ]
+   },
+   {
+    "id": "banner-turns-back-into-banner",
+    "name": "Banner turns back into Banner",
+    "tier": "rare",
+    "aliases": [
+     "banner turns back into banner",
+     "hulk turns into banner",
+     "hulk changes back",
+     "banner returns",
+     "hulk becomes bruce banner"
+    ]
+   },
+   {
+    "id": "escape-through-the-devil-s-anus",
+    "name": "Escape through the Devil's Anus",
+    "tier": "rare",
+    "aliases": [
+     "escape through the devil s anus",
+     "devil s anus escape",
+     "escape from sakaar",
+     "fly through the wormhole",
+     "escape sakaar"
+    ]
+   },
+   {
+    "id": "korg-starts-a-revolution",
+    "name": "Korg starts a revolution",
+    "tier": "rare",
+    "aliases": [
+     "korg starts a revolution",
+     "revolution",
+     "sakaar revolution",
+     "uprising on sakaar",
+     "rebellion"
+    ]
+   },
+   {
+    "id": "loki-gets-help",
+    "name": "Loki gets help",
+    "tier": "okay",
+    "aliases": [
+     "loki gets help",
+     "get help",
+     "get help trick",
+     "get help scene",
+     "thor throws loki"
+    ]
+   },
+   {
+    "id": "asgardians-escape-on-the-statesman",
+    "name": "Asgardians escape on the Statesman",
+    "tier": "rare",
+    "aliases": [
+     "asgardians escape on the statesman",
+     "refugees escape",
+     "statesman escape",
+     "evacuation of asgard",
+     "asgardians evacuate",
+     "exodus"
+    ]
+   },
+   {
+    "id": "thanos-s-ship-appears",
+    "name": "Thanos's ship appears",
+    "tier": "rare",
+    "aliases": [
+     "thanos s ship appears",
+     "thanos ship",
+     "sanctuary ii",
+     "sanctuary 2",
+     "thanos shows up",
+     "post credits thanos"
+    ]
+   },
+   {
+    "id": "hela-raises-her-army",
+    "name": "Hela raises her army",
+    "tier": "rare",
+    "aliases": [
+     "hela raises her army",
+     "hela raises the dead",
+     "berserkers rise",
+     "undead army rises",
+     "hela resurrects her army"
+    ]
+   },
+   {
+    "id": "hulk-fights-fenris",
+    "name": "Hulk fights Fenris",
+    "tier": "rare",
+    "aliases": [
+     "hulk fights fenris",
+     "hulk vs fenris",
+     "hulk fights the wolf",
+     "hulk vs wolf"
+    ]
+   },
+   {
+    "id": "loki-falls-for-30-minutes",
+    "name": "Loki falls for 30 minutes",
+    "tier": "rare",
+    "aliases": [
+     "loki falls for 30 minutes",
+     "loki falls through portal",
+     "loki falling",
+     "strange drops loki",
+     "thirty minutes falling",
+     "falling for 30 minutes"
+    ]
+   },
+   {
+    "id": "banner-jumps-out-of-the-quinjet",
+    "name": "Banner jumps out of the Quinjet",
+    "tier": "superRare",
+    "aliases": [
+     "banner jumps out of the quinjet",
+     "banner jumps",
+     "banner falls on the bifrost",
+     "banner jumps out of ship",
+     "banner faceplant"
+    ]
+   },
+   {
+    "id": "loki-s-stage-play",
+    "name": "Loki's stage play",
+    "tier": "okay",
+    "aliases": [
+     "loki s stage play",
+     "the play",
+     "asgardian play",
+     "play about loki",
+     "loki s play",
+     "theater play"
+    ]
+   },
+   {
+    "id": "shady-acres-is-demolished",
+    "name": "Shady Acres is demolished",
+    "tier": "superRare",
+    "aliases": [
+     "shady acres is demolished",
+     "nursing home demolished",
+     "nursing home torn down",
+     "odin s nursing home is gone"
+    ]
+   },
+   {
+    "id": "grandmaster-calls-it-a-tie",
+    "name": "Grandmaster calls it a tie",
+    "tier": "superRare",
+    "aliases": [
+     "grandmaster calls it a tie",
+     "it s a tie",
+     "grandmaster declares a tie",
+     "tie"
+    ]
+   },
+   {
+    "id": "valkyrie-s-flashback",
+    "name": "Valkyrie's flashback",
+    "tier": "superRare",
+    "aliases": [
+     "valkyrie s flashback",
+     "valkyries die",
+     "valkyrie flashback",
+     "hela kills the valkyries"
+    ]
+   },
+   {
+    "id": "thor-s-vision-of-odin",
+    "name": "Thor's vision of Odin",
+    "tier": "superRare",
+    "aliases": [
+     "thor s vision of odin",
+     "odin appears to thor",
+     "odin s spirit",
+     "thor sees odin",
+     "vision of odin"
+    ]
+   },
+   {
+    "id": "thor-escapes-surtur",
+    "name": "Thor escapes Surtur",
+    "tier": "superRare",
+    "aliases": [
+     "thor escapes surtur",
+     "surtur s cage",
+     "thor in a cage",
+     "thor chained in muspelheim",
+     "thor fights surtur"
+    ]
+   },
+   {
+    "id": "hela-kills-heimdall-s-guards",
+    "name": "Hela kills Heimdall's guards",
+    "tier": "superRare",
+    "aliases": [
+     "hela kills heimdall s guards",
+     "hela destroys asgard army",
+     "hela kills the army",
+     "hela kills asgardian soldiers"
+    ]
+   }
+  ],
+  "reject": [
+   "thor gets stormbreaker",
+   "thanos snaps",
+   "thanos kills loki",
+   "loki dies",
+   "hulk dies",
+   "thor marries jane",
+   "heimdall dies",
+   "odin kills hela"
+  ]
+ },
+ {
+  "id": "ragnarok-quotes",
+  "prompt": "Finish or name a famous line from Thor: Ragnarok",
+  "note": "A short line or the gist",
+  "answers": [
+   {
+    "id": "he-s-a-friend-from-work",
+    "name": "He's a friend from work!",
+    "tier": "common",
+    "aliases": [
+     "he s a friend from work",
+     "friend from work",
+     "hes a friend from work",
+     "we know each other"
+    ]
+   },
+   {
+    "id": "get-help",
+    "name": "Get help!",
+    "tier": "common",
+    "aliases": [
+     "get help",
+     "get help help me",
+     "help me"
+    ]
+   },
+   {
+    "id": "point-break",
+    "name": "Point Break",
+    "tier": "okay",
+    "aliases": [
+     "point break",
+     "the code is point break",
+     "password point break"
+    ]
+   },
+   {
+    "id": "i-m-made-of-rocks",
+    "name": "I'm made of rocks",
+    "tier": "okay",
+    "aliases": [
+     "i m made of rocks",
+     "made of rocks",
+     "im made of rocks",
+     "im korg"
+    ]
+   },
+   {
+    "id": "asgard-is-not-a-place-it-s-a-people",
+    "name": "Asgard is not a place, it's a people",
+    "tier": "okay",
+    "aliases": [
+     "asgard is not a place it s a people",
+     "asgard is a people",
+     "asgard is not a place",
+     "it s a people"
+    ]
+   },
+   {
+    "id": "sun-s-getting-real-low",
+    "name": "Sun's getting real low",
+    "tier": "okay",
+    "aliases": [
+     "sun s getting real low",
+     "sun is getting real low",
+     "suns getting real low",
+     "the sun s getting real low",
+     "banner the sun s getting real low"
+    ]
+   },
+   {
+    "id": "hulk-like-fire",
+    "name": "Hulk like fire",
+    "tier": "rare",
+    "aliases": [
+     "hulk like fire",
+     "hulk like real fire",
+     "you like baby fire",
+     "thor like water",
+     "hulk like raging fire"
+    ]
+   },
+   {
+    "id": "i-have-been-falling-for-30-minutes",
+    "name": "I have been falling for 30 minutes!",
+    "tier": "rare",
+    "aliases": [
+     "i have been falling for 30 minutes",
+     "falling for 30 minutes",
+     "been falling for thirty minutes",
+     "i ve been falling for 30 minutes",
+     "falling for thirty minutes"
+    ]
+   },
+   {
+    "id": "god-of-thunder",
+    "name": "God of Thunder",
+    "tier": "rare",
+    "aliases": [
+     "god of thunder",
+     "i m the god of thunder",
+     "lord of thunder",
+     "god of hammers"
+    ]
+   },
+   {
+    "id": "strongest-avenger",
+    "name": "Strongest Avenger",
+    "tier": "rare",
+    "aliases": [
+     "strongest avenger",
+     "i m the strongest avenger",
+     "the strongest avenger"
+    ]
+   },
+   {
+    "id": "i-m-here",
+    "name": "I'm here",
+    "tier": "rare",
+    "aliases": [
+     "i m here",
+     "im here",
+     "i m here loki"
+    ]
+   },
+   {
+    "id": "didn-t-print-enough-pamphlets",
+    "name": "Didn't print enough pamphlets",
+    "tier": "superRare",
+    "aliases": [
+     "didn t print enough pamphlets",
+     "pamphlets",
+     "not enough pamphlets",
+     "didnt print enough pamphlets"
+    ]
+   },
+   {
+    "id": "paper-beats-rock",
+    "name": "Paper beats rock",
+    "tier": "superRare",
+    "aliases": [
+     "paper beats rock",
+     "paper beats rock whatever",
+     "scissors"
+    ]
+   },
+   {
+    "id": "the-revengers",
+    "name": "The Revengers",
+    "tier": "superRare",
+    "aliases": [
+     "the revengers",
+     "revengers"
+    ]
+   },
+   {
+    "id": "is-it-though",
+    "name": "Is it though?",
+    "tier": "superRare",
+    "aliases": [
+     "is it though",
+     "is it"
+    ]
+   }
+  ],
+  "reject": [
+   "puny god",
+   "another",
+   "i am iron man",
+   "avengers assemble",
+   "i am groot"
+  ]
+ },
+ {
+  "id": "ragnarok-loki",
+  "prompt": "Name something Loki does in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "pretends-to-be-odin",
+    "name": "Pretends to be Odin",
+    "tier": "common",
+    "aliases": [
+     "pretends to be odin",
+     "impersonates odin",
+     "disguised as odin",
+     "poses as odin",
+     "becomes odin",
+     "rules as odin",
+     "loki as odin"
+    ]
+   },
+   {
+    "id": "gets-help",
+    "name": "Gets help",
+    "tier": "common",
+    "aliases": [
+     "gets help",
+     "get help",
+     "get help trick",
+     "get help scene",
+     "pretends to be hurt"
+    ]
+   },
+   {
+    "id": "puts-on-a-play-about-himself",
+    "name": "Puts on a play about himself",
+    "tier": "okay",
+    "aliases": [
+     "puts on a play about himself",
+     "stage play",
+     "the play",
+     "play about his death",
+     "writes a play",
+     "theater play",
+     "statue of himself",
+     "builds a statue"
+    ]
+   },
+   {
+    "id": "steals-the-tesseract",
+    "name": "Steals the Tesseract",
+    "tier": "okay",
+    "aliases": [
+     "steals the tesseract",
+     "takes the tesseract",
+     "steals tesseract",
+     "grabs the tesseract",
+     "tesseract"
+    ]
+   },
+   {
+    "id": "falls-through-a-portal",
+    "name": "Falls through a portal",
+    "tier": "okay",
+    "aliases": [
+     "falls through a portal",
+     "falls for 30 minutes",
+     "falling for thirty minutes",
+     "doctor strange portal",
+     "falls through strange s portal"
+    ]
+   },
+   {
+    "id": "befriends-the-grandmaster",
+    "name": "Befriends the Grandmaster",
+    "tier": "okay",
+    "aliases": [
+     "befriends the grandmaster",
+     "works for grandmaster",
+     "sucks up to grandmaster",
+     "joins grandmaster",
+     "grandmaster s friend"
+    ]
+   },
+   {
+    "id": "betrays-thor",
+    "name": "Betrays Thor",
+    "tier": "okay",
+    "aliases": [
+     "betrays thor",
+     "betrays his brother",
+     "turns on thor",
+     "tricks thor",
+     "double cross",
+     "backstabs thor"
+    ]
+   },
+   {
+    "id": "saves-the-asgardians",
+    "name": "Saves the Asgardians",
+    "tier": "okay",
+    "aliases": [
+     "saves the asgardians",
+     "rescues the asgardians",
+     "brings the statesman",
+     "shows up with the ship",
+     "comes back to help",
+     "returns with the statesman"
+    ]
+   },
+   {
+    "id": "gets-electrocuted-by-thor",
+    "name": "Gets electrocuted by Thor",
+    "tier": "rare",
+    "aliases": [
+     "gets electrocuted by thor",
+     "gets shocked",
+     "obedience disk on loki",
+     "shocked by the disk",
+     "thor shocks loki",
+     "gets zapped"
+    ]
+   },
+   {
+    "id": "sent-odin-to-a-nursing-home",
+    "name": "Sent Odin to a nursing home",
+    "tier": "rare",
+    "aliases": [
+     "sent odin to a nursing home",
+     "put odin in a nursing home",
+     "shady acres",
+     "nursing home",
+     "sent odin to earth"
+    ]
+   },
+   {
+    "id": "fights-valkyrie",
+    "name": "Fights Valkyrie",
+    "tier": "rare",
+    "aliases": [
+     "fights valkyrie",
+     "valkyrie captures loki",
+     "valkyrie defeats loki"
+    ]
+   },
+   {
+    "id": "uses-illusions",
+    "name": "Uses illusions",
+    "tier": "rare",
+    "aliases": [
+     "uses illusions",
+     "illusion",
+     "projections",
+     "clones",
+     "shapeshifts",
+     "shape shifting",
+     "throws a beer at an illusion"
+    ]
+   },
+   {
+    "id": "throws-knives",
+    "name": "Throws knives",
+    "tier": "rare",
+    "aliases": [
+     "throws knives",
+     "throws daggers",
+     "daggers",
+     "knives",
+     "throws a knife"
+    ]
+   },
+   {
+    "id": "wears-his-horned-helmet",
+    "name": "Wears his horned helmet",
+    "tier": "superRare",
+    "aliases": [
+     "wears his horned helmet",
+     "horned helmet",
+     "helmet",
+     "horns"
+    ]
+   },
+   {
+    "id": "hides-from-hela",
+    "name": "Hides from Hela",
+    "tier": "superRare",
+    "aliases": [
+     "hides from hela",
+     "escapes hela",
+     "sneaks off the bifrost",
+     "flees hela"
+    ]
+   },
+   {
+    "id": "turned-into-a-snake",
+    "name": "Turned into a snake",
+    "tier": "superRare",
+    "aliases": [
+     "turned into a snake",
+     "snake",
+     "became a snake",
+     "snake story"
+    ]
+   },
+   {
+    "id": "says-i-m-here",
+    "name": "Says I'm here",
+    "tier": "superRare",
+    "aliases": [
+     "says i m here",
+     "i m here",
+     "im here",
+     "appears to thor"
+    ]
+   },
+   {
+    "id": "tells-thor-where-odin-is",
+    "name": "Tells Thor where Odin is",
+    "tier": "superRare",
+    "aliases": [
+     "tells thor where odin is",
+     "leads thor to odin",
+     "takes thor to new york"
+    ]
+   },
+   {
+    "id": "wakes-surtur",
+    "name": "Wakes Surtur",
+    "tier": "superRare",
+    "aliases": [
+     "wakes surtur",
+     "releases surtur",
+     "puts the crown in the flame",
+     "crown in the eternal flame"
+    ]
+   }
+  ],
+  "reject": [
+   "dies",
+   "kills thor",
+   "becomes king",
+   "snaps",
+   "steals mjolnir",
+   "kills odin",
+   "marries"
+  ]
+ },
+ {
+  "id": "ragnarok-hulk",
+  "prompt": "Name something about Hulk or Bruce Banner in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "fights-thor",
+    "name": "Fights Thor",
+    "tier": "common",
+    "aliases": [
+     "fights thor",
+     "fights thor in the arena",
+     "hulk vs thor",
+     "arena fight",
+     "beats thor"
+    ]
+   },
+   {
+    "id": "gladiator-champion",
+    "name": "Gladiator champion",
+    "tier": "common",
+    "aliases": [
+     "gladiator champion",
+     "champion",
+     "grandmaster s champion",
+     "contest of champions",
+     "gladiator"
+    ]
+   },
+   {
+    "id": "stuck-as-hulk-for-two-years",
+    "name": "Stuck as Hulk for two years",
+    "tier": "okay",
+    "aliases": [
+     "stuck as hulk for two years",
+     "hulk for 2 years",
+     "two years as hulk",
+     "2 years",
+     "two years"
+    ]
+   },
+   {
+    "id": "lives-on-sakaar",
+    "name": "Lives on Sakaar",
+    "tier": "okay",
+    "aliases": [
+     "lives on sakaar",
+     "sakaar",
+     "stranded on sakaar"
+    ]
+   },
+   {
+    "id": "wears-a-helmet",
+    "name": "Wears a helmet",
+    "tier": "rare",
+    "aliases": [
+     "wears a helmet",
+     "helmet",
+     "gladiator helmet",
+     "armor"
+    ]
+   },
+   {
+    "id": "hot-tub",
+    "name": "Hot tub",
+    "tier": "rare",
+    "aliases": [
+     "hot tub",
+     "jacuzzi",
+     "hulk s hot tub",
+     "takes a bath"
+    ]
+   },
+   {
+    "id": "turns-back-into-banner",
+    "name": "Turns back into Banner",
+    "tier": "common",
+    "aliases": [
+     "turns back into banner",
+     "changes back",
+     "becomes banner",
+     "turns into bruce banner",
+     "sees black widow video"
+    ]
+   },
+   {
+    "id": "wears-tony-stark-s-clothes",
+    "name": "Wears Tony Stark's clothes",
+    "tier": "rare",
+    "aliases": [
+     "wears tony stark s clothes",
+     "tony s shirt",
+     "tony stark s shirt",
+     "duran duran shirt",
+     "wears tony s clothes"
+    ]
+   },
+   {
+    "id": "flew-the-quinjet",
+    "name": "Flew the Quinjet",
+    "tier": "okay",
+    "aliases": [
+     "flew the quinjet",
+     "quinjet",
+     "crashed the quinjet",
+     "flew to sakaar in a quinjet"
+    ]
+   },
+   {
+    "id": "fights-fenris",
+    "name": "Fights Fenris",
+    "tier": "okay",
+    "aliases": [
+     "fights fenris",
+     "fights the wolf",
+     "hulk vs fenris",
+     "fights giant wolf"
+    ]
+   },
+   {
+    "id": "talks-in-short-sentences",
+    "name": "Talks in short sentences",
+    "tier": "rare",
+    "aliases": [
+     "talks in short sentences",
+     "talks",
+     "speaks",
+     "hulk talks",
+     "hulk smash",
+     "hulk like fire"
+    ]
+   },
+   {
+    "id": "throws-a-tantrum",
+    "name": "Throws a tantrum",
+    "tier": "rare",
+    "aliases": [
+     "throws a tantrum",
+     "tantrum",
+     "pouts",
+     "sulks",
+     "hulk is sad"
+    ]
+   },
+   {
+    "id": "mark-ruffalo",
+    "name": "Mark Ruffalo",
+    "tier": "okay",
+    "aliases": [
+     "mark ruffalo",
+     "ruffalo",
+     "mark rufalo"
+    ]
+   },
+   {
+    "id": "sun-s-getting-real-low",
+    "name": "Sun's getting real low",
+    "tier": "rare",
+    "aliases": [
+     "sun s getting real low",
+     "black widow lullaby"
+    ]
+   },
+   {
+    "id": "banner-jumps-on-the-bifrost",
+    "name": "Banner jumps on the Bifrost",
+    "tier": "superRare",
+    "aliases": [
+     "banner jumps on the bifrost",
+     "banner falls",
+     "banner jumps out",
+     "faceplant",
+     "falls on the bifrost"
+    ]
+   },
+   {
+    "id": "has-his-own-room",
+    "name": "Has his own room",
+    "tier": "superRare",
+    "aliases": [
+     "has his own room",
+     "hulk s room",
+     "hulk s quarters",
+     "bedroom"
+    ]
+   },
+   {
+    "id": "has-his-own-axe-and-hammer",
+    "name": "Has his own axe and hammer",
+    "tier": "superRare",
+    "aliases": [
+     "has his own axe and hammer",
+     "axe",
+     "hammer",
+     "mace",
+     "battle axe"
+    ]
+   },
+   {
+    "id": "has-seven-phds",
+    "name": "Has seven PhDs",
+    "tier": "superRare",
+    "aliases": [
+     "has seven phds",
+     "7 phds",
+     "seven phds",
+     "phd",
+     "scientist"
+    ]
+   },
+   {
+    "id": "uses-the-quinjet-s-computer",
+    "name": "Uses the Quinjet's computer",
+    "tier": "superRare",
+    "aliases": [
+     "uses the quinjet s computer",
+     "quinjet computer",
+     "point break password",
+     "password"
+    ]
+   }
+  ],
+  "reject": [
+   "green goblin",
+   "dies",
+   "red hulk",
+   "she hulk",
+   "snaps",
+   "professor hulk"
+  ]
+ },
+ {
+  "id": "ragnarok-thor",
+  "prompt": "Name something about Thor in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "loses-his-eye",
+    "name": "Loses his eye",
+    "tier": "common",
+    "aliases": [
+     "loses his eye",
+     "loses an eye",
+     "eye patch",
+     "eyepatch",
+     "one eye",
+     "loses eye"
+    ]
+   },
+   {
+    "id": "gets-a-haircut",
+    "name": "Gets a haircut",
+    "tier": "common",
+    "aliases": [
+     "gets a haircut",
+     "haircut",
+     "short hair",
+     "hair cut",
+     "stan lee cuts his hair",
+     "loses his hair"
+    ]
+   },
+   {
+    "id": "loses-mjolnir",
+    "name": "Loses Mjolnir",
+    "tier": "common",
+    "aliases": [
+     "loses mjolnir",
+     "hammer destroyed",
+     "mjolnir destroyed",
+     "loses his hammer",
+     "no hammer",
+     "hammer broken"
+    ]
+   },
+   {
+    "id": "god-of-thunder",
+    "name": "God of Thunder",
+    "tier": "common",
+    "aliases": [
+     "god of thunder",
+     "thunder",
+     "lightning",
+     "god of thunder powers",
+     "lightning powers"
+    ]
+   },
+   {
+    "id": "becomes-king",
+    "name": "Becomes king",
+    "tier": "okay",
+    "aliases": [
+     "becomes king",
+     "king of asgard",
+     "king",
+     "crowned king",
+     "sits on the throne"
+    ]
+   },
+   {
+    "id": "fights-the-hulk",
+    "name": "Fights the Hulk",
+    "tier": "okay",
+    "aliases": [
+     "fights the hulk",
+     "fights hulk",
+     "thor vs hulk",
+     "arena fight"
+    ]
+   },
+   {
+    "id": "becomes-a-gladiator",
+    "name": "Becomes a gladiator",
+    "tier": "okay",
+    "aliases": [
+     "becomes a gladiator",
+     "gladiator",
+     "contest of champions",
+     "fights in the arena"
+    ]
+   },
+   {
+    "id": "chris-hemsworth",
+    "name": "Chris Hemsworth",
+    "tier": "okay",
+    "aliases": [
+     "chris hemsworth",
+     "hemsworth",
+     "chris hemsworh"
+    ]
+   },
+   {
+    "id": "fights-surtur",
+    "name": "Fights Surtur",
+    "tier": "okay",
+    "aliases": [
+     "fights surtur",
+     "thor vs surtur",
+     "surtur fight",
+     "chained in a cage",
+     "cage"
+    ]
+   },
+   {
+    "id": "fights-hela",
+    "name": "Fights Hela",
+    "tier": "okay",
+    "aliases": [
+     "fights hela",
+     "thor vs hela",
+     "hela fight",
+     "hela beats him"
+    ]
+   },
+   {
+    "id": "captured-by-valkyrie",
+    "name": "Captured by Valkyrie",
+    "tier": "rare",
+    "aliases": [
+     "captured by valkyrie",
+     "captured",
+     "sold to the grandmaster",
+     "scrapper captures him",
+     "valkyrie captures him"
+    ]
+   },
+   {
+    "id": "called-lord-of-thunder",
+    "name": "Called Lord of Thunder",
+    "tier": "rare",
+    "aliases": [
+     "called lord of thunder",
+     "lord of thunder",
+     "grandmaster calls him lord of thunder"
+    ]
+   },
+   {
+    "id": "forms-the-revengers",
+    "name": "Forms the Revengers",
+    "tier": "rare",
+    "aliases": [
+     "forms the revengers",
+     "revengers",
+     "starts the revengers",
+     "names the revengers"
+    ]
+   },
+   {
+    "id": "uses-the-point-break-password",
+    "name": "Uses the Point Break password",
+    "tier": "rare",
+    "aliases": [
+     "uses the point break password",
+     "point break",
+     "password",
+     "quinjet password"
+    ]
+   },
+   {
+    "id": "gets-help",
+    "name": "Gets help",
+    "tier": "rare",
+    "aliases": [
+     "gets help",
+     "get help",
+     "throws loki"
+    ]
+   },
+   {
+    "id": "throws-a-ball-at-a-window",
+    "name": "Throws a ball at a window",
+    "tier": "superRare",
+    "aliases": [
+     "throws a ball at a window",
+     "ball",
+     "throws a ball",
+     "ball bounces back"
+    ]
+   },
+   {
+    "id": "gets-electrocuted-by-an-obedience-disk",
+    "name": "Gets electrocuted by an obedience disk",
+    "tier": "superRare",
+    "aliases": [
+     "gets electrocuted by an obedience disk",
+     "obedience disk",
+     "shocked",
+     "electrocuted",
+     "disk"
+    ]
+   },
+   {
+    "id": "visits-doctor-strange",
+    "name": "Visits Doctor Strange",
+    "tier": "okay",
+    "aliases": [
+     "visits doctor strange",
+     "doctor strange",
+     "dr strange",
+     "meets strange",
+     "beer"
+    ]
+   },
+   {
+    "id": "talks-to-a-skeleton",
+    "name": "Talks to a skeleton",
+    "tier": "superRare",
+    "aliases": [
+     "talks to a skeleton",
+     "skeleton",
+     "talks to skeleton",
+     "opening monologue"
+    ]
+   },
+   {
+    "id": "sees-a-vision-of-odin",
+    "name": "Sees a vision of Odin",
+    "tier": "superRare",
+    "aliases": [
+     "sees a vision of odin",
+     "vision",
+     "odin s spirit",
+     "sees odin"
+    ]
+   }
+  ],
+  "reject": [
+   "gets stormbreaker",
+   "fat thor",
+   "marries jane",
+   "dies",
+   "loses arm",
+   "loses his hair to sif"
+  ]
+ },
+ {
+  "id": "ragnarok-hela",
+  "prompt": "Name something about Hela",
+  "answers": [
+   {
+    "id": "goddess-of-death",
+    "name": "Goddess of Death",
+    "tier": "common",
+    "aliases": [
+     "goddess of death",
+     "death goddess",
+     "death"
+    ]
+   },
+   {
+    "id": "thor-s-sister",
+    "name": "Thor's sister",
+    "tier": "common",
+    "aliases": [
+     "thor s sister",
+     "sister",
+     "older sister",
+     "thor and loki s sister"
+    ]
+   },
+   {
+    "id": "odin-s-firstborn",
+    "name": "Odin's firstborn",
+    "tier": "common",
+    "aliases": [
+     "odin s firstborn",
+     "firstborn",
+     "first born",
+     "odin s daughter",
+     "daughter of odin",
+     "oldest child"
+    ]
+   },
+   {
+    "id": "destroys-mjolnir",
+    "name": "Destroys Mjolnir",
+    "tier": "common",
+    "aliases": [
+     "destroys mjolnir",
+     "crushes mjolnir",
+     "breaks the hammer",
+     "destroys thor s hammer",
+     "crushes the hammer"
+    ]
+   },
+   {
+    "id": "cate-blanchett",
+    "name": "Cate Blanchett",
+    "tier": "common",
+    "aliases": [
+     "cate blanchett",
+     "blanchett",
+     "kate blanchett",
+     "cate blanchet"
+    ]
+   },
+   {
+    "id": "antler-headdress",
+    "name": "Antler headdress",
+    "tier": "okay",
+    "aliases": [
+     "antler headdress",
+     "antlers",
+     "horns",
+     "headdress",
+     "horned headdress",
+     "horned helmet"
+    ]
+   },
+   {
+    "id": "kills-the-warriors-three",
+    "name": "Kills the Warriors Three",
+    "tier": "okay",
+    "aliases": [
+     "kills the warriors three",
+     "kills warriors three",
+     "kills fandral",
+     "kills hogun",
+     "kills volstagg"
+    ]
+   },
+   {
+    "id": "raises-the-berserkers",
+    "name": "Raises the Berserkers",
+    "tier": "okay",
+    "aliases": [
+     "raises the berserkers",
+     "raises the dead",
+     "undead army",
+     "berserkers",
+     "army of the dead",
+     "resurrects her army"
+    ]
+   },
+   {
+    "id": "fenris",
+    "name": "Fenris",
+    "tier": "okay",
+    "aliases": [
+     "fenris",
+     "wolf",
+     "giant wolf",
+     "fenris wolf",
+     "pet wolf"
+    ]
+   },
+   {
+    "id": "imprisoned-by-odin",
+    "name": "Imprisoned by Odin",
+    "tier": "okay",
+    "aliases": [
+     "imprisoned by odin",
+     "banished",
+     "locked away",
+     "imprisoned",
+     "odin locked her up"
+    ]
+   },
+   {
+    "id": "takes-thor-s-eye",
+    "name": "Takes Thor's eye",
+    "tier": "okay",
+    "aliases": [
+     "takes thor s eye",
+     "cuts thor s eye",
+     "blinds thor"
+    ]
+   },
+   {
+    "id": "throws-swords",
+    "name": "Throws swords",
+    "tier": "rare",
+    "aliases": [
+     "throws swords",
+     "necroswords",
+     "black swords",
+     "conjures blades",
+     "knives",
+     "swords"
+    ]
+   },
+   {
+    "id": "draws-power-from-asgard",
+    "name": "Draws power from Asgard",
+    "tier": "rare",
+    "aliases": [
+     "draws power from asgard",
+     "powered by asgard",
+     "gets stronger in asgard",
+     "power from asgard"
+    ]
+   },
+   {
+    "id": "skurge-is-her-executioner",
+    "name": "Skurge is her executioner",
+    "tier": "rare",
+    "aliases": [
+     "skurge is her executioner",
+     "skurge",
+     "executioner",
+     "hires skurge"
+    ]
+   },
+   {
+    "id": "kills-the-valkyries",
+    "name": "Kills the Valkyries",
+    "tier": "rare",
+    "aliases": [
+     "kills the valkyries",
+     "killed the valkyries",
+     "valkyries",
+     "destroyed the valkyries"
+    ]
+   },
+   {
+    "id": "conquered-the-nine-realms-with-odin",
+    "name": "Conquered the Nine Realms with Odin",
+    "tier": "superRare",
+    "aliases": [
+     "conquered the nine realms with odin",
+     "conquered nine realms",
+     "conquered the realms",
+     "nine realms"
+    ]
+   },
+   {
+    "id": "murals",
+    "name": "Murals",
+    "tier": "superRare",
+    "aliases": [
+     "murals",
+     "mural",
+     "painted over",
+     "hidden mural",
+     "ceiling painting"
+    ]
+   },
+   {
+    "id": "killed-by-surtur",
+    "name": "Killed by Surtur",
+    "tier": "superRare",
+    "aliases": [
+     "killed by surtur",
+     "surtur kills her",
+     "dies in ragnarok",
+     "destroyed with asgard"
+    ]
+   },
+   {
+    "id": "wears-black-and-green",
+    "name": "Wears black and green",
+    "tier": "superRare",
+    "aliases": [
+     "wears black and green",
+     "black and green",
+     "green and black",
+     "black costume"
+    ]
+   },
+   {
+    "id": "executioner-of-asgard-s-army",
+    "name": "Executioner of Asgard's army",
+    "tier": "superRare",
+    "aliases": [
+     "executioner of asgard s army",
+     "kills the asgardian army",
+     "kills asgard s soldiers",
+     "slaughters guards"
+    ]
+   }
+  ],
+  "reject": [
+   "frigga",
+   "thanos",
+   "marries",
+   "sif",
+   "mother of thor"
+  ]
+ },
+ {
+  "id": "ragnarok-asgard",
+  "prompt": "Name something in or from Asgard in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "bifrost",
+    "name": "Bifrost",
+    "tier": "common",
+    "aliases": [
+     "bifrost",
+     "rainbow bridge",
+     "bifrost bridge"
+    ]
+   },
+   {
+    "id": "odin-s-throne",
+    "name": "Odin's throne",
+    "tier": "okay",
+    "aliases": [
+     "odin s throne",
+     "throne",
+     "the throne",
+     "throne room"
+    ]
+   },
+   {
+    "id": "palace",
+    "name": "Palace",
+    "tier": "okay",
+    "aliases": [
+     "palace",
+     "asgard palace",
+     "golden palace",
+     "castle"
+    ]
+   },
+   {
+    "id": "heimdall",
+    "name": "Heimdall",
+    "tier": "common",
+    "aliases": [
+     "heimdall",
+     "heimdal"
+    ]
+   },
+   {
+    "id": "odin",
+    "name": "Odin",
+    "tier": "common",
+    "aliases": [
+     "odin",
+     "allfather"
+    ]
+   },
+   {
+    "id": "loki-statue",
+    "name": "Loki statue",
+    "tier": "rare",
+    "aliases": [
+     "loki statue",
+     "statue of loki",
+     "loki s statue",
+     "statue"
+    ]
+   },
+   {
+    "id": "stage-play",
+    "name": "Stage play",
+    "tier": "okay",
+    "aliases": [
+     "stage play",
+     "play",
+     "the play",
+     "theater",
+     "loki play"
+    ]
+   },
+   {
+    "id": "odin-s-vault",
+    "name": "Odin's vault",
+    "tier": "okay",
+    "aliases": [
+     "odin s vault",
+     "vault",
+     "weapons vault"
+    ]
+   },
+   {
+    "id": "eternal-flame",
+    "name": "Eternal Flame",
+    "tier": "okay",
+    "aliases": [
+     "eternal flame",
+     "the eternal flame",
+     "flame"
+    ]
+   },
+   {
+    "id": "tesseract",
+    "name": "Tesseract",
+    "tier": "rare",
+    "aliases": [
+     "tesseract",
+     "cosmic cube"
+    ]
+   },
+   {
+    "id": "infinity-gauntlet",
+    "name": "Infinity Gauntlet",
+    "tier": "rare",
+    "aliases": [
+     "infinity gauntlet",
+     "gauntlet",
+     "fake gauntlet"
+    ]
+   },
+   {
+    "id": "casket-of-ancient-winters",
+    "name": "Casket of Ancient Winters",
+    "tier": "superRare",
+    "aliases": [
+     "casket of ancient winters",
+     "casket"
+    ]
+   },
+   {
+    "id": "skurge",
+    "name": "Skurge",
+    "tier": "okay",
+    "aliases": [
+     "skurge",
+     "executioner",
+     "scurge"
+    ]
+   },
+   {
+    "id": "asgardian-guards",
+    "name": "Asgardian guards",
+    "tier": "rare",
+    "aliases": [
+     "asgardian guards",
+     "guards",
+     "soldiers",
+     "einherjar",
+     "asgardian army"
+    ]
+   },
+   {
+    "id": "hidden-mural",
+    "name": "Hidden mural",
+    "tier": "superRare",
+    "aliases": [
+     "hidden mural",
+     "mural",
+     "ceiling mural",
+     "painted ceiling",
+     "painting"
+    ]
+   },
+   {
+    "id": "hofund",
+    "name": "Hofund",
+    "tier": "superRare",
+    "aliases": [
+     "hofund",
+     "heimdall s sword",
+     "heimdalls sword",
+     "bifrost key"
+    ]
+   },
+   {
+    "id": "valkyries",
+    "name": "Valkyries",
+    "tier": "rare",
+    "aliases": [
+     "valkyries",
+     "valkyrie",
+     "winged horses",
+     "pegasus",
+     "pegasi"
+    ]
+   },
+   {
+    "id": "warriors-three",
+    "name": "Warriors Three",
+    "tier": "rare",
+    "aliases": [
+     "warriors three",
+     "warriors 3",
+     "fandral",
+     "volstagg",
+     "hogun"
+    ]
+   },
+   {
+    "id": "refugees",
+    "name": "Refugees",
+    "tier": "rare",
+    "aliases": [
+     "refugees",
+     "asgardians",
+     "citizens",
+     "people of asgard"
+    ]
+   },
+   {
+    "id": "statesman",
+    "name": "Statesman",
+    "tier": "superRare",
+    "aliases": [
+     "statesman",
+     "the statesman",
+     "refugee ship"
+    ]
+   },
+   {
+    "id": "golden-buildings",
+    "name": "Golden buildings",
+    "tier": "superRare",
+    "aliases": [
+     "golden buildings",
+     "gold",
+     "gold towers",
+     "golden city"
+    ]
+   }
+  ],
+  "reject": [
+   "stormbreaker",
+   "sif",
+   "new asgard",
+   "jotunheim",
+   "frost giants",
+   "dark elves"
+  ]
+ },
+ {
+  "id": "ragnarok-fights",
+  "prompt": "Name a fight or battle in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "thor-vs-hulk",
+    "name": "Thor vs Hulk",
+    "tier": "common",
+    "aliases": [
+     "thor vs hulk",
+     "hulk vs thor",
+     "arena fight",
+     "contest of champions",
+     "gladiator fight",
+     "thor fights hulk"
+    ]
+   },
+   {
+    "id": "thor-vs-surtur",
+    "name": "Thor vs Surtur",
+    "tier": "common",
+    "aliases": [
+     "thor vs surtur",
+     "surtur vs thor",
+     "thor fights surtur",
+     "muspelheim fight",
+     "fire demon fight"
+    ]
+   },
+   {
+    "id": "thor-vs-hela",
+    "name": "Thor vs Hela",
+    "tier": "common",
+    "aliases": [
+     "thor vs hela",
+     "hela vs thor",
+     "thor fights hela",
+     "final battle"
+    ]
+   },
+   {
+    "id": "battle-of-asgard",
+    "name": "Battle of Asgard",
+    "tier": "okay",
+    "aliases": [
+     "battle of asgard",
+     "final battle on asgard",
+     "bifrost battle",
+     "battle on the bifrost",
+     "fight on the bifrost"
+    ]
+   },
+   {
+    "id": "hulk-vs-fenris",
+    "name": "Hulk vs Fenris",
+    "tier": "okay",
+    "aliases": [
+     "hulk vs fenris",
+     "fenris vs hulk",
+     "hulk fights the wolf",
+     "hulk vs wolf"
+    ]
+   },
+   {
+    "id": "valkyrie-vs-hela",
+    "name": "Valkyrie vs Hela",
+    "tier": "okay",
+    "aliases": [
+     "valkyrie vs hela",
+     "valkyries vs hela",
+     "hela vs valkyries",
+     "valkyrie flashback"
+    ]
+   },
+   {
+    "id": "hela-vs-warriors-three",
+    "name": "Hela vs Warriors Three",
+    "tier": "rare",
+    "aliases": [
+     "hela vs warriors three",
+     "warriors three vs hela",
+     "hela kills warriors three"
+    ]
+   },
+   {
+    "id": "hela-vs-asgardian-army",
+    "name": "Hela vs Asgardian army",
+    "tier": "rare",
+    "aliases": [
+     "hela vs asgardian army",
+     "hela vs the guards",
+     "hela kills the army"
+    ]
+   },
+   {
+    "id": "thor-vs-the-berserkers",
+    "name": "Thor vs the Berserkers",
+    "tier": "rare",
+    "aliases": [
+     "thor vs the berserkers",
+     "thor vs undead army",
+     "berserkers fight",
+     "thor vs hela s army"
+    ]
+   },
+   {
+    "id": "skurge-vs-berserkers",
+    "name": "Skurge vs Berserkers",
+    "tier": "rare",
+    "aliases": [
+     "skurge vs berserkers",
+     "skurge s last stand",
+     "skurge fights the berserkers",
+     "des and troy fight"
+    ]
+   },
+   {
+    "id": "heimdall-vs-berserkers",
+    "name": "Heimdall vs Berserkers",
+    "tier": "rare",
+    "aliases": [
+     "heimdall vs berserkers",
+     "heimdall fights berserkers",
+     "heimdall vs hela s army"
+    ]
+   },
+   {
+    "id": "valkyrie-vs-loki",
+    "name": "Valkyrie vs Loki",
+    "tier": "rare",
+    "aliases": [
+     "valkyrie vs loki",
+     "loki vs valkyrie",
+     "valkyrie fights loki"
+    ]
+   },
+   {
+    "id": "spaceship-chase-on-sakaar",
+    "name": "Spaceship chase on Sakaar",
+    "tier": "rare",
+    "aliases": [
+     "spaceship chase on sakaar",
+     "ship chase",
+     "sakaar chase",
+     "dogfight",
+     "escape from sakaar",
+     "commodore chase"
+    ]
+   },
+   {
+    "id": "get-help",
+    "name": "Get help",
+    "tier": "okay",
+    "aliases": [
+     "get help",
+     "get help fight",
+     "thor and loki vs guards",
+     "elevator fight"
+    ]
+   },
+   {
+    "id": "korg-s-revolution",
+    "name": "Korg's revolution",
+    "tier": "rare",
+    "aliases": [
+     "korg s revolution",
+     "revolution",
+     "gladiator uprising",
+     "sakaar uprising"
+    ]
+   },
+   {
+    "id": "thor-vs-fire-demons",
+    "name": "Thor vs fire demons",
+    "tier": "rare",
+    "aliases": [
+     "thor vs fire demons",
+     "fire demons",
+     "thor fights fire demons",
+     "dragon fight",
+     "fire dragon"
+    ]
+   },
+   {
+    "id": "surtur-vs-hela",
+    "name": "Surtur vs Hela",
+    "tier": "superRare",
+    "aliases": [
+     "surtur vs hela",
+     "hela vs surtur",
+     "surtur destroys asgard",
+     "ragnarok"
+    ]
+   },
+   {
+    "id": "thor-vs-valkyrie",
+    "name": "Thor vs Valkyrie",
+    "tier": "superRare",
+    "aliases": [
+     "thor vs valkyrie",
+     "valkyrie vs thor",
+     "thor and valkyrie fight",
+     "valkyrie captures thor"
+    ]
+   },
+   {
+    "id": "thor-vs-loki",
+    "name": "Thor vs Loki",
+    "tier": "superRare",
+    "aliases": [
+     "thor vs loki",
+     "loki vs thor",
+     "thor fights loki",
+     "thor shocks loki"
+    ]
+   },
+   {
+    "id": "hulk-vs-thor-in-hulk-s-room",
+    "name": "Hulk vs Thor in Hulk's room",
+    "tier": "superRare",
+    "aliases": [
+     "hulk vs thor in hulk s room",
+     "hulk and thor argue",
+     "hulk throws things",
+     "hulk throws thor"
+    ]
+   },
+   {
+    "id": "thor-vs-hela-in-norway",
+    "name": "Thor vs Hela in Norway",
+    "tier": "superRare",
+    "aliases": [
+     "thor vs hela in norway",
+     "hela breaks mjolnir",
+     "norway fight",
+     "fight in norway"
+    ]
+   },
+   {
+    "id": "hulk-vs-hela",
+    "name": "Hulk vs Hela",
+    "tier": "superRare",
+    "aliases": [
+     "hulk vs hela",
+     "hela vs hulk"
+    ]
+   }
+  ],
+  "reject": [
+   "thor vs thanos",
+   "thor vs captain america",
+   "hulk vs abomination",
+   "thor vs malekith",
+   "battle of new york",
+   "thor vs gorr"
+  ]
+ },
+ {
+  "id": "ragnarok-crew",
+  "prompt": "Name someone who worked on Thor: Ragnarok behind the camera",
+  "note": "Director, writers, producers, crew, music, comic creators",
+  "answers": [
+   {
+    "id": "taika-waititi",
+    "name": "Taika Waititi",
+    "tier": "common",
+    "aliases": [
+     "taika waititi",
+     "taika",
+     "waititi",
+     "taika watiti"
+    ]
+   },
+   {
+    "id": "kevin-feige",
+    "name": "Kevin Feige",
+    "tier": "common",
+    "aliases": [
+     "kevin feige",
+     "feige",
+     "kevin fiege",
+     "kevin feigi"
+    ]
+   },
+   {
+    "id": "stan-lee",
+    "name": "Stan Lee",
+    "tier": "common",
+    "aliases": [
+     "stan lee",
+     "stan"
+    ]
+   },
+   {
+    "id": "jack-kirby",
+    "name": "Jack Kirby",
+    "tier": "okay",
+    "aliases": [
+     "jack kirby",
+     "kirby"
+    ]
+   },
+   {
+    "id": "mark-mothersbaugh",
+    "name": "Mark Mothersbaugh",
+    "tier": "okay",
+    "aliases": [
+     "mark mothersbaugh",
+     "mothersbaugh",
+     "mark mothersbough"
+    ]
+   },
+   {
+    "id": "led-zeppelin",
+    "name": "Led Zeppelin",
+    "tier": "okay",
+    "aliases": [
+     "led zeppelin",
+     "zeppelin",
+     "immigrant song",
+     "led zepplin"
+    ]
+   },
+   {
+    "id": "robert-plant",
+    "name": "Robert Plant",
+    "tier": "rare",
+    "aliases": [
+     "robert plant",
+     "plant"
+    ]
+   },
+   {
+    "id": "jimmy-page",
+    "name": "Jimmy Page",
+    "tier": "rare",
+    "aliases": [
+     "jimmy page",
+     "page"
+    ]
+   },
+   {
+    "id": "eric-pearson",
+    "name": "Eric Pearson",
+    "tier": "rare",
+    "aliases": [
+     "eric pearson",
+     "pearson"
+    ]
+   },
+   {
+    "id": "craig-kyle",
+    "name": "Craig Kyle",
+    "tier": "superRare",
+    "aliases": [
+     "craig kyle",
+     "kyle"
+    ]
+   },
+   {
+    "id": "christopher-yost",
+    "name": "Christopher Yost",
+    "tier": "superRare",
+    "aliases": [
+     "christopher yost",
+     "yost",
+     "chris yost"
+    ]
+   },
+   {
+    "id": "larry-lieber",
+    "name": "Larry Lieber",
+    "tier": "superRare",
+    "aliases": [
+     "larry lieber",
+     "lieber"
+    ]
+   },
+   {
+    "id": "louis-d-esposito",
+    "name": "Louis D'Esposito",
+    "tier": "superRare",
+    "aliases": [
+     "louis d esposito",
+     "d esposito",
+     "louis desposito"
+    ]
+   },
+   {
+    "id": "victoria-alonso",
+    "name": "Victoria Alonso",
+    "tier": "superRare",
+    "aliases": [
+     "victoria alonso",
+     "alonso"
+    ]
+   },
+   {
+    "id": "brad-winderbaum",
+    "name": "Brad Winderbaum",
+    "tier": "superRare",
+    "aliases": [
+     "brad winderbaum",
+     "winderbaum"
+    ]
+   },
+   {
+    "id": "javier-aguirresarobe",
+    "name": "Javier Aguirresarobe",
+    "tier": "superRare",
+    "aliases": [
+     "javier aguirresarobe",
+     "aguirresarobe"
+    ]
+   },
+   {
+    "id": "mayes-c-rubeo",
+    "name": "Mayes C. Rubeo",
+    "tier": "superRare",
+    "aliases": [
+     "mayes c rubeo",
+     "mayes rubeo",
+     "rubeo"
+    ]
+   },
+   {
+    "id": "dan-hennah",
+    "name": "Dan Hennah",
+    "tier": "superRare",
+    "aliases": [
+     "dan hennah",
+     "hennah"
+    ]
+   },
+   {
+    "id": "ra-vincent",
+    "name": "Ra Vincent",
+    "tier": "superRare",
+    "aliases": [
+     "ra vincent",
+     "vincent"
+    ]
+   },
+   {
+    "id": "walt-simonson",
+    "name": "Walt Simonson",
+    "tier": "superRare",
+    "aliases": [
+     "walt simonson",
+     "simonson"
+    ]
+   },
+   {
+    "id": "greg-pak",
+    "name": "Greg Pak",
+    "tier": "superRare",
+    "aliases": [
+     "greg pak",
+     "pak"
+    ]
+   }
+  ],
+  "reject": [
+   "jon favreau",
+   "joss whedon",
+   "kenneth branagh",
+   "alan taylor",
+   "russo brothers",
+   "james gunn",
+   "sam raimi",
+   "alan silvestri"
+  ]
+ },
+ {
+  "id": "ragnarok-valkyrie",
+  "prompt": "Name something about Valkyrie in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "scrapper-142",
+    "name": "Scrapper 142",
+    "tier": "common",
+    "aliases": [
+     "scrapper 142",
+     "scrapper",
+     "142",
+     "scrapper one four two"
+    ]
+   },
+   {
+    "id": "tessa-thompson",
+    "name": "Tessa Thompson",
+    "tier": "common",
+    "aliases": [
+     "tessa thompson",
+     "tessa",
+     "tessa thomson"
+    ]
+   },
+   {
+    "id": "drinks-a-lot",
+    "name": "Drinks a lot",
+    "tier": "common",
+    "aliases": [
+     "drinks a lot",
+     "drinks",
+     "alcohol",
+     "drunk",
+     "drinking",
+     "heavy drinker",
+     "booze"
+    ]
+   },
+   {
+    "id": "captures-thor",
+    "name": "Captures Thor",
+    "tier": "common",
+    "aliases": [
+     "captures thor",
+     "captured thor",
+     "sells thor",
+     "sold thor to the grandmaster"
+    ]
+   },
+   {
+    "id": "last-of-the-valkyries",
+    "name": "Last of the Valkyries",
+    "tier": "okay",
+    "aliases": [
+     "last of the valkyries",
+     "last valkyrie",
+     "the last valkyrie",
+     "only valkyrie left"
+    ]
+   },
+   {
+    "id": "asgardian-warrior",
+    "name": "Asgardian warrior",
+    "tier": "okay",
+    "aliases": [
+     "asgardian warrior",
+     "asgardian",
+     "warrior",
+     "from asgard"
+    ]
+   },
+   {
+    "id": "fought-hela",
+    "name": "Fought Hela",
+    "tier": "okay",
+    "aliases": [
+     "fought hela",
+     "hela killed her sisters",
+     "flashback"
+    ]
+   },
+   {
+    "id": "works-for-the-grandmaster",
+    "name": "Works for the Grandmaster",
+    "tier": "okay",
+    "aliases": [
+     "works for the grandmaster",
+     "grandmaster",
+     "bounty hunter",
+     "slave trader"
+    ]
+   },
+   {
+    "id": "joins-the-revengers",
+    "name": "Joins the Revengers",
+    "tier": "okay",
+    "aliases": [
+     "joins the revengers",
+     "revengers",
+     "joins thor"
+    ]
+   },
+   {
+    "id": "captures-loki",
+    "name": "Captures Loki",
+    "tier": "rare",
+    "aliases": [
+     "captures loki",
+     "fights loki",
+     "beats loki",
+     "knocks out loki"
+    ]
+   },
+   {
+    "id": "her-ship",
+    "name": "Her ship",
+    "tier": "rare",
+    "aliases": [
+     "her ship",
+     "ship",
+     "warsong",
+     "spaceship"
+    ]
+   },
+   {
+    "id": "valkyrie-tattoo",
+    "name": "Valkyrie tattoo",
+    "tier": "rare",
+    "aliases": [
+     "valkyrie tattoo",
+     "tattoo",
+     "arm tattoo",
+     "valkyrie mark"
+    ]
+   },
+   {
+    "id": "winged-horses",
+    "name": "Winged horses",
+    "tier": "rare",
+    "aliases": [
+     "winged horses",
+     "pegasus",
+     "pegasi",
+     "horses",
+     "flying horses"
+    ]
+   },
+   {
+    "id": "dragonfang",
+    "name": "Dragonfang",
+    "tier": "superRare",
+    "aliases": [
+     "dragonfang",
+     "dragon fang",
+     "sword"
+    ]
+   },
+   {
+    "id": "falls-off-her-ship-drunk",
+    "name": "Falls off her ship drunk",
+    "tier": "superRare",
+    "aliases": [
+     "falls off her ship drunk",
+     "bottle",
+     "falls off ship drunk",
+     "falls down drunk"
+    ]
+   },
+   {
+    "id": "fights-berserkers",
+    "name": "Fights Berserkers",
+    "tier": "superRare",
+    "aliases": [
+     "fights berserkers",
+     "berserkers",
+     "fights hela s army"
+    ]
+   },
+   {
+    "id": "uses-an-obedience-disk",
+    "name": "Uses an obedience disk",
+    "tier": "superRare",
+    "aliases": [
+     "uses an obedience disk",
+     "obedience disk",
+     "disk",
+     "control disk"
+    ]
+   }
+  ],
+  "reject": [
+   "sif",
+   "jane foster",
+   "black widow",
+   "gamora",
+   "scarlet witch"
+  ]
+ },
+ {
+  "id": "ragnarok-odin",
+  "prompt": "Name something about Odin in Thor: Ragnarok",
+  "answers": [
+   {
+    "id": "dies",
+    "name": "Dies",
+    "tier": "common",
+    "aliases": [
+     "dies",
+     "death",
+     "fades away",
+     "turns into gold dust",
+     "odin dies",
+     "passes away"
+    ]
+   },
+   {
+    "id": "anthony-hopkins",
+    "name": "Anthony Hopkins",
+    "tier": "common",
+    "aliases": [
+     "anthony hopkins",
+     "hopkins",
+     "sir anthony hopkins"
+    ]
+   },
+   {
+    "id": "found-in-norway",
+    "name": "Found in Norway",
+    "tier": "common",
+    "aliases": [
+     "found in norway",
+     "norway",
+     "cliff in norway",
+     "norwegian cliffs"
+    ]
+   },
+   {
+    "id": "impersonated-by-loki",
+    "name": "Impersonated by Loki",
+    "tier": "common",
+    "aliases": [
+     "impersonated by loki",
+     "loki pretends to be odin",
+     "loki as odin",
+     "loki disguised as odin"
+    ]
+   },
+   {
+    "id": "nursing-home",
+    "name": "Nursing home",
+    "tier": "okay",
+    "aliases": [
+     "nursing home",
+     "shady acres",
+     "retirement home",
+     "old folks home",
+     "nursing home in new york"
+    ]
+   },
+   {
+    "id": "thor-s-father",
+    "name": "Thor's father",
+    "tier": "okay",
+    "aliases": [
+     "thor s father",
+     "father",
+     "dad",
+     "allfather",
+     "father of thor"
+    ]
+   },
+   {
+    "id": "hela-s-father",
+    "name": "Hela's father",
+    "tier": "okay",
+    "aliases": [
+     "hela s father",
+     "father of hela",
+     "hela s dad"
+    ]
+   },
+   {
+    "id": "imprisoned-hela",
+    "name": "Imprisoned Hela",
+    "tier": "okay",
+    "aliases": [
+     "imprisoned hela",
+     "locked up hela",
+     "banished hela"
+    ]
+   },
+   {
+    "id": "asgard-is-a-people",
+    "name": "Asgard is a people",
+    "tier": "okay",
+    "aliases": [
+     "asgard is a people",
+     "asgard is not a place",
+     "asgard is not a place it s a people"
+    ]
+   },
+   {
+    "id": "spell-from-loki",
+    "name": "Spell from Loki",
+    "tier": "rare",
+    "aliases": [
+     "spell from loki",
+     "loki s spell",
+     "enchanted",
+     "forgot who he was",
+     "spellbound"
+    ]
+   },
+   {
+    "id": "doctor-strange-finds-him",
+    "name": "Doctor Strange finds him",
+    "tier": "rare",
+    "aliases": [
+     "doctor strange finds him",
+     "doctor strange",
+     "dr strange",
+     "strange"
+    ]
+   },
+   {
+    "id": "one-eye",
+    "name": "One eye",
+    "tier": "rare",
+    "aliases": [
+     "one eye",
+     "eyepatch",
+     "eye patch",
+     "missing eye"
+    ]
+   },
+   {
+    "id": "appears-in-thor-s-vision",
+    "name": "Appears in Thor's vision",
+    "tier": "rare",
+    "aliases": [
+     "appears in thor s vision",
+     "vision",
+     "spirit odin",
+     "ghost",
+     "odin s ghost"
+    ]
+   },
+   {
+    "id": "conquered-with-hela",
+    "name": "Conquered with Hela",
+    "tier": "superRare",
+    "aliases": [
+     "conquered with hela",
+     "conquered the nine realms",
+     "conquest with hela"
+    ]
+   },
+   {
+    "id": "covered-the-murals",
+    "name": "Covered the murals",
+    "tier": "superRare",
+    "aliases": [
+     "covered the murals",
+     "mural",
+     "painted over murals",
+     "hid the murals"
+    ]
+   },
+   {
+    "id": "sam-neill",
+    "name": "Sam Neill",
+    "tier": "superRare",
+    "aliases": [
+     "sam neill",
+     "sam neil",
+     "actor odin"
+    ]
+   },
+   {
+    "id": "wears-a-suit",
+    "name": "Wears a suit",
+    "tier": "superRare",
+    "aliases": [
+     "wears a suit",
+     "suit",
+     "overcoat",
+     "earth clothes"
+    ]
+   },
+   {
+    "id": "loves-his-sons",
+    "name": "Loves his sons",
+    "tier": "superRare",
+    "aliases": [
+     "loves his sons",
+     "i love you my sons",
+     "loves thor and loki"
+    ]
+   }
+  ],
+  "reject": [
+   "frigga dies",
+   "odin sleep",
+   "gungnir",
+   "thanos",
+   "bor",
+   "odin kills hela"
+  ]
+ }
+]
