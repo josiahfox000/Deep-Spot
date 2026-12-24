@@ -10,7 +10,7 @@ await esbuild.build({
 });
 cpSync('web', 'dist', { recursive: true });
 cpSync('node_modules/@fontsource/press-start-2p/files/press-start-2p-latin-400-normal.woff2', 'dist/pixel.woff2');
-for (const c of ['bible', 'general', 'sports', 'lotr', 'disney', 'ferndale', 'disneymovies', 'christmas', 'marvel']) {
+for (const c of ['bible', 'general', 'sports', 'lotr', 'disney', 'ferndale', 'disneymovies', 'christmas', 'marvel', 'sports8090', 'music8090', 'canada']) {
   if (existsSync(`content/${c}.json`)) cpSync(`content/${c}.json`, `dist/content/${c}.json`);
 }
 console.log('built dist/');
