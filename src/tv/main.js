@@ -13,7 +13,7 @@ const CATEGORIES = [
   ['disneymovies', 'DISNEY MOVIES'], ['christmas', 'CHRISTMAS MOVIES'], ['marvel', 'MARVEL MOVIES'],
   ['sports8090', '80s & 90s SPORTS'], ['music8090', '80s & 90s MUSIC'], ['canada', 'CANADA'],
   ['ushistory', 'US HISTORY'], ['cahistory', 'CANADIAN HISTORY'],
-  ['ragnarok', 'THOR: RAGNAROK'],
+  ['ragnarok', 'THOR: RAGNAROK'], ['fifties', 'THE 50s'],
 ];
 const SAVE_KEY = 'deepspot-host';
 const params = new URLSearchParams(location.search);
