@@ -209,8 +209,21 @@ function setTop(round, prompt, note, pop = false) {
   $('round').textContent = round;
   $('prompt').textContent = prompt;
   $('note').textContent = note;
+  fitPrompt();
   if (pop) { $('prompt').classList.remove('pop'); void $('prompt').offsetWidth; $('prompt').classList.add('pop'); }
 }
+
+// Shrink long prompts (and their notes) until everything fits in the top bar.
+function fitPrompt() {
+  const area = $('prompt-area'); const pr = $('prompt'); const nt = $('note');
+  let size = 2.3; let noteSize = 0.9;
+  pr.style.fontSize = size + 'vw'; nt.style.fontSize = noteSize + 'vw';
+  while (area.scrollHeight > area.clientHeight + 1 && size > 1.1) {
+    size -= 0.1; pr.style.fontSize = size.toFixed(2) + 'vw';
+    if (size < 1.7 && noteSize > 0.65) { noteSize -= 0.05; nt.style.fontSize = noteSize.toFixed(2) + 'vw'; }
+  }
+}
+addEventListener('resize', () => { if (pub) fitPrompt(); });
 
 let lastSecond = -1;
 function clockTick() {
