@@ -2,7 +2,7 @@
  {
   "id": "marvel-mcu-movies",
   "prompt": "Name an MCU movie",
-  "note": "Marvel Studios films through 2025, including the Disney+ special presentations",
+  "note": "Marvel Studios films through 2026, including the Disney+ special presentations",
   "answers": [
    {
     "id": "iron-man",
@@ -142,7 +142,7 @@
    {
     "id": "thor-ragnarok",
     "name": "Thor: Ragnarok",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "thor ragnarok",
      "ragnarok",
@@ -187,7 +187,7 @@
    {
     "id": "spider-man-no-way-home",
     "name": "Spider-Man: No Way Home",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "spider man no way home",
      "no way home",
@@ -253,7 +253,7 @@
    {
     "id": "guardians-of-the-galaxy-vol-2",
     "name": "Guardians of the Galaxy Vol. 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "guardians of the galaxy vol 2",
      "guardians of the galaxy 2",
@@ -270,7 +270,7 @@
    {
     "id": "guardians-of-the-galaxy-vol-3",
     "name": "Guardians of the Galaxy Vol. 3",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "guardians of the galaxy vol 3",
      "guardians of the galaxy 3",
@@ -287,7 +287,7 @@
    {
     "id": "black-widow",
     "name": "Black Widow",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "black widow",
      "black widow movie"
@@ -310,7 +310,7 @@
    {
     "id": "doctor-strange-in-the-multiverse-of-madness",
     "name": "Doctor Strange in the Multiverse of Madness",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "doctor strange in the multiverse of madness",
      "multiverse of madness",
@@ -325,7 +325,7 @@
    {
     "id": "thor-love-and-thunder",
     "name": "Thor: Love and Thunder",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "thor love and thunder",
      "love and thunder",
@@ -337,7 +337,7 @@
    {
     "id": "black-panther-wakanda-forever",
     "name": "Black Panther: Wakanda Forever",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "black panther wakanda forever",
      "wakanda forever",
@@ -360,7 +360,7 @@
    {
     "id": "ant-man-and-the-wasp",
     "name": "Ant-Man and the Wasp",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "ant man and the wasp",
      "ant man 2",
@@ -374,7 +374,7 @@
    {
     "id": "incredible-hulk",
     "name": "The Incredible Hulk",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "incredible hulk",
      "incredible hulk 2008",
@@ -440,7 +440,7 @@
    {
     "id": "fantastic-four-first-steps",
     "name": "The Fantastic Four: First Steps",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "fantastic four first steps",
      "first steps",
@@ -473,11 +473,33 @@
      "gotg holiday special",
      "guardians christmas special"
     ]
+   },
+   {
+    "id": "spider-man-brand-new-day",
+    "name": "Spider-Man: Brand New Day",
+    "tier": "common",
+    "aliases": [
+     "spider man brand new day",
+     "brand new day",
+     "spiderman brand new day",
+     "spider man 4",
+     "spiderman 4"
+    ]
+   },
+   {
+    "id": "avengers-doomsday",
+    "name": "Avengers: Doomsday",
+    "tier": "common",
+    "aliases": [
+     "avengers doomsday",
+     "doomsday",
+     "avengers 5",
+     "avengers five"
+    ]
    }
   ],
   "reject": [
    "iron man 4",
-   "avengers 5",
    "superman",
    "batman",
    "dark knight",
@@ -498,9 +520,9 @@
    "x men days of future past",
    "wolverine",
    "fantastic four 2015",
-   "avengers doomsday",
    "avengers secret wars",
-   "spider man brand new day"
+   "spider man 2",
+   "fantastic four 2005"
   ]
  },
  {
@@ -806,7 +828,7 @@
    {
     "id": "kraven-the-hunter",
     "name": "Kraven the Hunter",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kraven the hunter",
      "kraven"
@@ -815,7 +837,7 @@
    {
     "id": "wolverine",
     "name": "The Wolverine",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wolverine",
      "wolverine 2",
@@ -825,7 +847,7 @@
    {
     "id": "x-men-apocalypse",
     "name": "X-Men: Apocalypse",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "x men apocalypse",
      "apocalypse",
@@ -835,7 +857,7 @@
    {
     "id": "dark-phoenix",
     "name": "Dark Phoenix",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dark phoenix",
      "x men dark phoenix"
@@ -926,7 +948,7 @@
    {
     "id": "fantastic-four-2015",
     "name": "Fantastic Four (2015)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "fantastic four 2015",
      "fant4stic",
@@ -937,7 +959,7 @@
    {
     "id": "new-mutants",
     "name": "The New Mutants",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "new mutants"
     ]
@@ -1238,7 +1260,9 @@
    "spider man beyond the spider verse",
    "kick ass",
    "kingsman",
-   "men in black"
+   "men in black",
+   "black panther",
+   "justice league"
   ]
  },
  {
@@ -1553,7 +1577,7 @@
    {
     "id": "shang-chi",
     "name": "Shang-Chi",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "shang chi",
      "shaun",
@@ -1574,7 +1598,7 @@
    {
     "id": "moon-knight",
     "name": "Moon Knight",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "moon knight",
      "marc spector",
@@ -1584,7 +1608,7 @@
    {
     "id": "she-hulk",
     "name": "She-Hulk",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "she hulk",
      "jennifer walters",
@@ -2637,6 +2661,22 @@
      "mister knight",
      "mr knight"
     ]
+   },
+   {
+    "id": "hulkling",
+    "name": "Hulkling",
+    "tier": "superRare",
+    "aliases": [
+     "hulkling"
+    ]
+   },
+   {
+    "id": "spider-woman",
+    "name": "Spider-Woman",
+    "tier": "superRare",
+    "aliases": [
+     "spider woman"
+    ]
    }
   ],
   "reject": [
@@ -2657,7 +2697,8 @@
    "green arrow",
    "invincible",
    "spawn",
-   "the tick"
+   "the tick",
+   "the flash"
   ]
  },
  {
@@ -2802,7 +2843,7 @@
    {
     "id": "obadiah-stane",
     "name": "Obadiah Stane",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "obadiah stane",
      "iron monger",
@@ -2812,7 +2853,7 @@
    {
     "id": "aldrich-killian",
     "name": "Aldrich Killian",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "aldrich killian",
      "killian"
@@ -2830,7 +2871,7 @@
    {
     "id": "ronan-the-accuser",
     "name": "Ronan the Accuser",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ronan the accuser",
      "ronan",
@@ -2857,7 +2898,7 @@
    {
     "id": "dormammu",
     "name": "Dormammu",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dormammu"
     ]
@@ -2940,7 +2981,7 @@
    {
     "id": "gorr-the-god-butcher",
     "name": "Gorr the God Butcher",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gorr the god butcher",
      "gorr"
@@ -2949,7 +2990,7 @@
    {
     "id": "agatha-harkness",
     "name": "Agatha Harkness",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "agatha harkness",
      "agatha"
@@ -3022,7 +3063,7 @@
    {
     "id": "kingpin",
     "name": "Kingpin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kingpin",
      "wilson fisk"
@@ -3096,7 +3137,7 @@
    {
     "id": "red-hulk",
     "name": "Red Hulk",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "red hulk",
      "thaddeus ross",
@@ -3109,7 +3150,7 @@
    {
     "id": "wenwu",
     "name": "Wenwu",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wenwu",
      "mandarin",
@@ -3119,7 +3160,7 @@
    {
     "id": "galactus",
     "name": "Galactus",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "galactus",
      "galactus the devourer"
@@ -3256,7 +3297,7 @@
    {
     "id": "leader",
     "name": "The Leader",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "leader",
      "samuel sterns"
@@ -3431,7 +3472,7 @@
    {
     "id": "scarlet-witch",
     "name": "Scarlet Witch",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "scarlet witch",
      "wanda maximoff",
@@ -3539,11 +3580,12 @@
    {
     "id": "doctor-doom",
     "name": "Doctor Doom",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "doctor doom",
      "dr doom",
-     "victor von doom"
+     "victor von doom",
+     "doom"
     ]
    },
    {
@@ -3552,6 +3594,24 @@
     "tier": "superRare",
     "aliases": [
      "mephisto"
+    ]
+   },
+   {
+    "id": "john-walker",
+    "name": "John Walker",
+    "tier": "superRare",
+    "aliases": [
+     "john walker",
+     "us agent",
+     "u s agent"
+    ]
+   },
+   {
+    "id": "supergiant",
+    "name": "Supergiant",
+    "tier": "superRare",
+    "aliases": [
+     "supergiant"
     ]
    }
   ],
@@ -3563,7 +3623,8 @@
    "magneto",
    "voldemort",
    "darth vader",
-   "sauron"
+   "sauron",
+   "venom"
   ]
  },
  {
@@ -3757,7 +3818,7 @@
    {
     "id": "kitty-pryde",
     "name": "Kitty Pryde",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kitty pryde",
      "shadowcat",
@@ -3768,7 +3829,7 @@
    {
     "id": "jubilee",
     "name": "Jubilee",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jubilee"
     ]
@@ -3776,7 +3837,7 @@
    {
     "id": "pyro",
     "name": "Pyro",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "pyro",
      "john allerdyce",
@@ -3786,7 +3847,7 @@
    {
     "id": "toad",
     "name": "Toad",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "toad",
      "mortimer toynbee"
@@ -3795,7 +3856,7 @@
    {
     "id": "juggernaut",
     "name": "Juggernaut",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "juggernaut",
      "cain marko"
@@ -3804,7 +3865,7 @@
    {
     "id": "apocalypse",
     "name": "Apocalypse",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "apocalypse",
      "en sabah nur"
@@ -3822,7 +3883,7 @@
    {
     "id": "angel",
     "name": "Angel",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "angel",
      "warren worthington",
@@ -3850,7 +3911,7 @@
    {
     "id": "emma-frost",
     "name": "Emma Frost",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "emma frost"
     ]
@@ -3866,7 +3927,7 @@
    {
     "id": "william-stryker",
     "name": "William Stryker",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "william stryker",
      "stryker",
@@ -3886,7 +3947,7 @@
    {
     "id": "cable",
     "name": "Cable",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cable",
      "nathan summers"
@@ -3895,7 +3956,7 @@
    {
     "id": "domino",
     "name": "Domino",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "domino"
     ]
@@ -4523,7 +4584,7 @@
    {
     "id": "lizard",
     "name": "Lizard",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "lizard",
      "curt connors",
@@ -4556,7 +4617,7 @@
    {
     "id": "carnage",
     "name": "Carnage",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "carnage",
      "cletus kasady",
@@ -4566,7 +4627,7 @@
    {
     "id": "rhino",
     "name": "Rhino",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rhino",
      "aleksei sytsevich"
@@ -4575,7 +4636,7 @@
    {
     "id": "kraven-the-hunter",
     "name": "Kraven the Hunter",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kraven the hunter",
      "kraven",
@@ -4604,7 +4665,7 @@
    {
     "id": "spot",
     "name": "The Spot",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spot",
      "jonathan ohnn"
@@ -4623,7 +4684,7 @@
    {
     "id": "morbius",
     "name": "Morbius",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "morbius",
      "michael morbius",
@@ -4833,6 +4894,16 @@
      "bonesaw mcgraw",
      "bonesaw"
     ]
+   },
+   {
+    "id": "toxin",
+    "name": "Toxin",
+    "tier": "superRare",
+    "aliases": [
+     "toxin",
+     "patrick mulligan",
+     "mulligan"
+    ]
    }
   ],
   "reject": [
@@ -4844,7 +4915,9 @@
    "red skull",
    "bane",
    "scarecrow",
-   "penguin"
+   "penguin",
+   "loki",
+   "batman"
   ]
  },
  {
@@ -4945,7 +5018,7 @@
    {
     "id": "benedict-cumberbatch",
     "name": "Benedict Cumberbatch",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "benedict cumberbatch",
      "cumberbatch",
@@ -4955,7 +5028,7 @@
    {
     "id": "tom-hiddleston",
     "name": "Tom Hiddleston",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "tom hiddleston",
      "hiddleston"
@@ -4964,7 +5037,7 @@
    {
     "id": "chris-pratt",
     "name": "Chris Pratt",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "chris pratt",
      "pratt"
@@ -5143,7 +5216,7 @@
    {
     "id": "letitia-wright",
     "name": "Letitia Wright",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "letitia wright",
      "leticia wright"
@@ -5170,7 +5243,7 @@
    {
     "id": "michael-b-jordan",
     "name": "Michael B. Jordan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "michael b jordan",
      "michael jordan",
@@ -5228,7 +5301,7 @@
    {
     "id": "cate-blanchett",
     "name": "Cate Blanchett",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cate blanchett",
      "kate blanchett"
@@ -5237,7 +5310,7 @@
    {
     "id": "tessa-thompson",
     "name": "Tessa Thompson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tessa thompson"
     ]
@@ -5245,7 +5318,7 @@
    {
     "id": "jeff-goldblum",
     "name": "Jeff Goldblum",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jeff goldblum",
      "goldblum"
@@ -5262,7 +5335,7 @@
    {
     "id": "karen-gillan",
     "name": "Karen Gillan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "karen gillan"
     ]
@@ -5376,7 +5449,7 @@
    {
     "id": "michael-keaton",
     "name": "Michael Keaton",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "michael keaton"
     ]
@@ -5384,7 +5457,7 @@
    {
     "id": "jake-gyllenhaal",
     "name": "Jake Gyllenhaal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jake gyllenhaal",
      "jake gyllenhall",
@@ -5394,7 +5467,7 @@
    {
     "id": "willem-dafoe",
     "name": "Willem Dafoe",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "willem dafoe"
     ]
@@ -5410,7 +5483,7 @@
    {
     "id": "jamie-foxx",
     "name": "Jamie Foxx",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jamie foxx"
     ]
@@ -5418,7 +5491,7 @@
    {
     "id": "andrew-garfield",
     "name": "Andrew Garfield",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "andrew garfield"
     ]
@@ -5426,7 +5499,7 @@
    {
     "id": "tobey-maguire",
     "name": "Tobey Maguire",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tobey maguire"
     ]
@@ -5451,7 +5524,7 @@
    {
     "id": "florence-pugh",
     "name": "Florence Pugh",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "florence pugh"
     ]
@@ -5467,7 +5540,7 @@
    {
     "id": "harrison-ford",
     "name": "Harrison Ford",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "harrison ford"
     ]
@@ -5475,7 +5548,7 @@
    {
     "id": "pedro-pascal",
     "name": "Pedro Pascal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "pedro pascal"
     ]
@@ -5547,7 +5620,7 @@
    {
     "id": "taika-waititi",
     "name": "Taika Waititi",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "taika waititi",
      "taika"
@@ -7236,7 +7309,7 @@
    {
     "id": "earth",
     "name": "Earth",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "earth",
      "midgard",
@@ -7307,7 +7380,7 @@
    {
     "id": "kamar-taj",
     "name": "Kamar-Taj",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "kamar taj",
      "kamartaj",
@@ -7317,7 +7390,7 @@
    {
     "id": "sanctum-sanctorum",
     "name": "Sanctum Sanctorum",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "sanctum sanctorum",
      "sanctum",
@@ -7347,7 +7420,7 @@
    {
     "id": "hala",
     "name": "Hala",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hala",
      "kree homeworld",
@@ -7429,7 +7502,7 @@
    {
     "id": "new-asgard",
     "name": "New Asgard",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "new asgard",
      "tonsberg"
@@ -7455,7 +7528,7 @@
    {
     "id": "westview",
     "name": "Westview",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "westview"
     ]
@@ -7488,7 +7561,7 @@
    {
     "id": "tva",
     "name": "TVA",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tva",
      "time variance authority"
@@ -7534,13 +7607,14 @@
     "aliases": [
      "avengers compound",
      "avengers facility",
-     "new avengers facility"
+     "new avengers facility",
+     "avengers hq"
     ]
    },
    {
     "id": "xavier-s-school",
     "name": "Xavier's School",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "xavier s school",
      "x mansion",
@@ -7550,7 +7624,8 @@
      "xaviers school",
      "xavier school",
      "x men mansion",
-     "school for gifted youngsters"
+     "school for gifted youngsters",
+     "xavier mansion"
     ]
    },
    {
@@ -7565,7 +7640,7 @@
    {
     "id": "baxter-building",
     "name": "Baxter Building",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "baxter building"
     ]
@@ -7581,7 +7656,7 @@
    {
     "id": "spider-verse",
     "name": "Spider-Verse",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider verse",
      "spiderverse"
@@ -7943,6 +8018,38 @@
     "aliases": [
      "niflheim"
     ]
+   },
+   {
+    "id": "zenn-la",
+    "name": "Zenn-La",
+    "tier": "superRare",
+    "aliases": [
+     "zenn la"
+    ]
+   },
+   {
+    "id": "oscorp-tower",
+    "name": "Oscorp Tower",
+    "tier": "superRare",
+    "aliases": [
+     "oscorp tower"
+    ]
+   },
+   {
+    "id": "nine-realms",
+    "name": "Nine Realms",
+    "tier": "superRare",
+    "aliases": [
+     "nine realms"
+    ]
+   },
+   {
+    "id": "danger-room",
+    "name": "Danger Room",
+    "tier": "superRare",
+    "aliases": [
+     "danger room"
+    ]
    }
   ],
   "reject": [
@@ -7956,7 +8063,10 @@
    "gotham city",
    "oa",
    "themyscira",
-   "wakandia"
+   "wakandia",
+   "atlantis",
+   "paris",
+   "new york"
   ]
  },
  {
@@ -7975,7 +8085,9 @@
      "mjolner",
      "mjollnir",
      "mijolnir",
-     "thor s hammer"
+     "thor s hammer",
+     "hammer",
+     "mjolnir hammer"
     ]
    },
    {
@@ -7989,7 +8101,8 @@
      "captain americas shield",
      "cap shield",
      "shield",
-     "cap s shield"
+     "cap s shield",
+     "the shield"
     ]
    },
    {
@@ -8029,13 +8142,14 @@
     "aliases": [
      "tesseract",
      "cosmic cube",
-     "tessaract"
+     "tessaract",
+     "the cube"
     ]
    },
    {
     "id": "iron-man-suit",
     "name": "Iron Man Suit",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "iron man suit",
      "iron man armor",
@@ -8062,7 +8176,8 @@
     "name": "Arc Reactor",
     "tier": "okay",
     "aliases": [
-     "arc reactor"
+     "arc reactor",
+     "ark reactor"
     ]
    },
    {
@@ -8135,7 +8250,8 @@
     "tier": "okay",
     "aliases": [
      "power stone",
-     "orb"
+     "orb",
+     "the orb"
     ]
    },
    {
@@ -8144,7 +8260,8 @@
     "tier": "okay",
     "aliases": [
      "reality stone",
-     "aether"
+     "aether",
+     "the aether"
     ]
    },
    {
@@ -8189,7 +8306,7 @@
    {
     "id": "hulkbuster",
     "name": "Hulkbuster",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hulkbuster",
      "hulk buster",
@@ -8225,7 +8342,7 @@
    {
     "id": "cerebro",
     "name": "Cerebro",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cerebro"
     ]
@@ -8280,7 +8397,7 @@
    {
     "id": "jarvis",
     "name": "JARVIS",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jarvis",
      "j a r v i s"
@@ -8324,7 +8441,7 @@
    {
     "id": "super-soldier-serum",
     "name": "Super Soldier Serum",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "super soldier serum",
      "serum",
@@ -8344,7 +8461,7 @@
    {
     "id": "walkman",
     "name": "Walkman",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "walkman",
      "awesome mix",
@@ -8448,7 +8565,7 @@
    {
     "id": "adamantium-claws",
     "name": "Adamantium Claws",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "adamantium claws",
      "claws",
@@ -8528,7 +8645,7 @@
    {
     "id": "quinjet",
     "name": "Quinjet",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "quinjet",
      "quin jet"
@@ -8537,7 +8654,7 @@
    {
     "id": "helicarrier",
     "name": "Helicarrier",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "helicarrier",
      "heli carrier",
@@ -8725,7 +8842,7 @@
    {
     "id": "goblin-glider",
     "name": "Goblin Glider",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "goblin glider",
      "glider"
@@ -8877,6 +8994,104 @@
      "iron man helmet",
      "iron man mask"
     ]
+   },
+   {
+    "id": "quad-blasters",
+    "name": "Quad Blasters",
+    "tier": "superRare",
+    "aliases": [
+     "quad blasters",
+     "star lords blasters",
+     "element guns",
+     "star lord guns"
+    ]
+   },
+   {
+    "id": "draxs-knives",
+    "name": "Drax's Knives",
+    "tier": "superRare",
+    "aliases": [
+     "draxs knives",
+     "drax knives"
+    ]
+   },
+   {
+    "id": "lokis-daggers",
+    "name": "Loki's Daggers",
+    "tier": "superRare",
+    "aliases": [
+     "lokis daggers",
+     "loki daggers",
+     "lokis knives"
+    ]
+   },
+   {
+    "id": "thanos-double-edged-sword",
+    "name": "Thanos' Double-Edged Sword",
+    "tier": "superRare",
+    "aliases": [
+     "thanos double edged sword",
+     "thanos sword",
+     "thanos double sword"
+    ]
+   },
+   {
+    "id": "mysterios-helmet",
+    "name": "Mysterio's Helmet",
+    "tier": "superRare",
+    "aliases": [
+     "mysterios helmet",
+     "fishbowl helmet",
+     "mysterio fishbowl"
+    ]
+   },
+   {
+    "id": "daredevils-billy-club",
+    "name": "Daredevil's Billy Club",
+    "tier": "superRare",
+    "aliases": [
+     "daredevils billy club",
+     "billy club",
+     "billy clubs",
+     "daredevil batons"
+    ]
+   },
+   {
+    "id": "blades-sword",
+    "name": "Blade's Sword",
+    "tier": "superRare",
+    "aliases": [
+     "blades sword"
+    ]
+   },
+   {
+    "id": "hellfire-chain",
+    "name": "Hellfire Chain",
+    "tier": "superRare",
+    "aliases": [
+     "hellfire chain",
+     "ghost riders chain"
+    ]
+   },
+   {
+    "id": "venom-symbiote",
+    "name": "Venom Symbiote",
+    "tier": "superRare",
+    "aliases": [
+     "venom symbiote",
+     "symbiote",
+     "black suit",
+     "the symbiote",
+     "venom suit"
+    ]
+   },
+   {
+    "id": "jarnbjorn",
+    "name": "Jarnbjorn",
+    "tier": "superRare",
+    "aliases": [
+     "jarnbjorn"
+    ]
    }
   ],
   "reject": [
@@ -8932,7 +9147,8 @@
      "rocket raccoon",
      "raccoon",
      "rocket the raccoon",
-     "89p13"
+     "89p13",
+     "rocket racoon"
     ]
    },
    {
@@ -8957,7 +9173,7 @@
    {
     "id": "mantis",
     "name": "Mantis",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mantis",
      "mantas"
@@ -8966,7 +9182,7 @@
    {
     "id": "nebula",
     "name": "Nebula",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "nebula",
      "nebulla"
@@ -8975,7 +9191,7 @@
    {
     "id": "yondu",
     "name": "Yondu",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "yondu",
      "yondu udonta",
@@ -9040,7 +9256,7 @@
    {
     "id": "kraglin",
     "name": "Kraglin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kraglin",
      "kraglin obfonteri"
@@ -9049,7 +9265,7 @@
    {
     "id": "collector",
     "name": "The Collector",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "collector",
      "taneleer tivan"
@@ -9058,7 +9274,7 @@
    {
     "id": "ayesha",
     "name": "Ayesha",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ayesha"
     ]
@@ -9091,7 +9307,7 @@
    {
     "id": "taserface",
     "name": "Taserface",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "taserface"
     ]
@@ -9126,7 +9342,7 @@
    {
     "id": "howard-the-duck",
     "name": "Howard the Duck",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "howard the duck",
      "howard",
@@ -9354,6 +9570,15 @@
     "aliases": [
      "watchers"
     ]
+   },
+   {
+    "id": "recorder-theel",
+    "name": "Recorder Theel",
+    "tier": "superRare",
+    "aliases": [
+     "recorder theel",
+     "theel"
+    ]
    }
   ],
   "reject": [
@@ -9361,7 +9586,9 @@
    "chewie",
    "jar jar binks",
    "wookie",
-   "han solo"
+   "han solo",
+   "chewbacca",
+   "baby yoda"
   ]
  },
  {
@@ -9393,7 +9620,7 @@
    {
     "id": "odin",
     "name": "Odin",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "odin",
      "allfather",
@@ -9404,18 +9631,20 @@
    {
     "id": "jane-foster",
     "name": "Jane Foster",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jane foster",
      "jane",
      "mighty thor",
-     "jane foster thor"
+     "jane foster thor",
+     "lady thor",
+     "female thor"
     ]
    },
    {
     "id": "hela",
     "name": "Hela",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "hela",
      "goddess of death"
@@ -9489,7 +9718,7 @@
    {
     "id": "hulk",
     "name": "Hulk",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "hulk",
      "bruce banner"
@@ -9532,15 +9761,16 @@
    {
     "id": "malekith",
     "name": "Malekith",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
-     "malekith"
+     "malekith",
+     "malekith the accursed"
     ]
    },
    {
     "id": "erik-selvig",
     "name": "Erik Selvig",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "erik selvig",
      "selvig",
@@ -9843,13 +10073,53 @@
     "aliases": [
      "rapu"
     ]
+   },
+   {
+    "id": "actor-loki",
+    "name": "Actor Loki",
+    "tier": "superRare",
+    "aliases": [
+     "actor loki",
+     "matt damon",
+     "matt damon loki"
+    ]
+   },
+   {
+    "id": "actor-thor",
+    "name": "Actor Thor",
+    "tier": "superRare",
+    "aliases": [
+     "actor thor",
+     "luke hemsworth"
+    ]
+   },
+   {
+    "id": "actor-hela",
+    "name": "Actor Hela",
+    "tier": "superRare",
+    "aliases": [
+     "actor hela",
+     "melissa mccarthy"
+    ]
+   },
+   {
+    "id": "warriors-three",
+    "name": "Warriors Three",
+    "tier": "rare",
+    "aliases": [
+     "warriors three",
+     "the warriors three"
+    ]
    }
   ],
   "reject": [
    "gandalf",
    "superman",
    "dumbledore",
-   "zeus jr"
+   "zeus jr",
+   "iron man",
+   "captain america",
+   "wonder woman"
   ]
  },
  {
@@ -9908,7 +10178,7 @@
    {
     "id": "falcon-and-the-winter-soldier",
     "name": "The Falcon and the Winter Soldier",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "falcon and the winter soldier",
      "falcon and winter soldier",
@@ -9920,7 +10190,7 @@
    {
     "id": "moon-knight",
     "name": "Moon Knight",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "moon knight"
     ]
@@ -10011,7 +10281,7 @@
    {
     "id": "x-men-the-animated-series",
     "name": "X-Men: The Animated Series",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "x men the animated series",
      "x men animated series",
@@ -10078,7 +10348,7 @@
    {
     "id": "ironheart",
     "name": "Ironheart",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "ironheart"
     ]
@@ -10086,7 +10356,7 @@
    {
     "id": "spider-man-the-animated-series",
     "name": "Spider-Man: The Animated Series",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "spider man the animated series",
      "spider man 1994",
@@ -10097,7 +10367,7 @@
    {
     "id": "agent-carter",
     "name": "Agent Carter",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "agent carter",
      "marvels agent carter"
@@ -10264,7 +10534,7 @@
    {
     "id": "incredible-hulk-1977",
     "name": "The Incredible Hulk (1977)",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "incredible hulk 1977",
      "incredible hulk tv series",
@@ -10552,6 +10822,14 @@
      "spider man 1981",
      "spiderman 1981"
     ]
+   },
+   {
+    "id": "marvel-studios-legends",
+    "name": "Marvel Studios Legends",
+    "tier": "superRare",
+    "aliases": [
+     "marvel studios legends"
+    ]
    }
   ],
   "reject": [
@@ -10569,7 +10847,11 @@
    "justice league unlimited",
    "teen titans",
    "young justice",
-   "gen v"
+   "gen v",
+   "the flash",
+   "the boys",
+   "the walking dead",
+   "umbrella academy"
   ]
  },
  {
@@ -10643,7 +10925,7 @@
    {
     "id": "ryan-coogler",
     "name": "Ryan Coogler",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ryan coogler",
      "coogler",
@@ -10653,7 +10935,7 @@
    {
     "id": "jon-watts",
     "name": "Jon Watts",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jon watts",
      "watts"
@@ -10672,7 +10954,7 @@
    {
     "id": "shane-black",
     "name": "Shane Black",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "shane black"
     ]
@@ -10680,7 +10962,7 @@
    {
     "id": "peyton-reed",
     "name": "Peyton Reed",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "peyton reed"
     ]
@@ -10688,7 +10970,7 @@
    {
     "id": "scott-derrickson",
     "name": "Scott Derrickson",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "scott derrickson",
      "derrickson"
@@ -10706,7 +10988,7 @@
    {
     "id": "marc-webb",
     "name": "Marc Webb",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "marc webb"
     ]
@@ -10714,7 +10996,7 @@
    {
     "id": "matthew-vaughn",
     "name": "Matthew Vaughn",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "matthew vaughn"
     ]
@@ -10722,7 +11004,7 @@
    {
     "id": "james-mangold",
     "name": "James Mangold",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "james mangold",
      "mangold"
@@ -10731,7 +11013,7 @@
    {
     "id": "tim-miller",
     "name": "Tim Miller",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "tim miller"
     ]
@@ -10739,7 +11021,7 @@
    {
     "id": "david-leitch",
     "name": "David Leitch",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "david leitch"
     ]
@@ -10747,7 +11029,7 @@
    {
     "id": "chloe-zhao",
     "name": "Chloe Zhao",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "chloe zhao",
      "zhao"
@@ -10756,7 +11038,7 @@
    {
     "id": "joe-johnston",
     "name": "Joe Johnston",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "joe johnston"
     ]
@@ -10764,7 +11046,7 @@
    {
     "id": "ang-lee",
     "name": "Ang Lee",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "ang lee"
     ]
@@ -10856,7 +11138,7 @@
    {
     "id": "shawn-levy",
     "name": "Shawn Levy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "shawn levy"
     ]
@@ -11317,7 +11599,7 @@
    {
     "id": "mj-michelle-jones",
     "name": "MJ (Michelle Jones)",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mj michelle jones",
      "michelle jones",
@@ -11381,7 +11663,7 @@
    {
     "id": "luis",
     "name": "Luis",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "luis"
     ]
@@ -11426,7 +11708,7 @@
    {
     "id": "j-jonah-jameson",
     "name": "J. Jonah Jameson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "j jonah jameson",
      "jonah jameson",
@@ -11445,7 +11727,7 @@
    {
     "id": "jimmy-woo",
     "name": "Jimmy Woo",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jimmy woo"
     ]
@@ -11462,7 +11744,7 @@
    {
     "id": "flash-thompson",
     "name": "Flash Thompson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "flash thompson",
      "flash"
@@ -11543,7 +11825,7 @@
    {
     "id": "laura-barton",
     "name": "Laura Barton",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "laura barton"
     ]
@@ -11559,7 +11841,7 @@
    {
     "id": "ramonda",
     "name": "Ramonda",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ramonda"
     ]
@@ -11584,7 +11866,7 @@
    {
     "id": "mobius",
     "name": "Mobius",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mobius",
      "mobius m mobius"
@@ -11593,7 +11875,7 @@
    {
     "id": "miss-minutes",
     "name": "Miss Minutes",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "miss minutes"
     ]
@@ -11819,7 +12101,7 @@
    {
     "id": "casey",
     "name": "Casey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "casey"
     ]
@@ -11950,7 +12232,7 @@
    {
     "id": "talos",
     "name": "Talos",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "talos"
     ]
@@ -12368,6 +12650,15 @@
     "aliases": [
      "aisha"
     ]
+   },
+   {
+    "id": "okoye",
+    "name": "Okoye",
+    "tier": "rare",
+    "aliases": [
+     "okoye",
+     "general okoye"
+    ]
    }
   ],
   "reject": [
@@ -12449,7 +12740,7 @@
    {
     "id": "thunderbolts",
     "name": "Thunderbolts",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "thunderbolts",
      "new avengers",
@@ -12508,7 +12799,7 @@
    {
     "id": "stark-industries",
     "name": "Stark Industries",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "stark industries",
      "stark industries inc",
@@ -12571,7 +12862,7 @@
    {
     "id": "hellfire-club",
     "name": "Hellfire Club",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hellfire club"
     ]
@@ -12598,7 +12889,7 @@
    {
     "id": "howling-commandos",
     "name": "Howling Commandos",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "howling commandos"
     ]
@@ -12656,7 +12947,7 @@
    {
     "id": "revengers",
     "name": "Revengers",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "revengers"
     ]
@@ -12664,7 +12955,7 @@
    {
     "id": "x-force",
     "name": "X-Force",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "x force",
      "xforce"
@@ -12689,7 +12980,7 @@
    {
     "id": "inhumans",
     "name": "Inhumans",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "inhumans"
     ]
@@ -12814,7 +13105,7 @@
    {
     "id": "sinister-six",
     "name": "Sinister Six",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sinister six",
      "insidious six"
@@ -13138,6 +13429,16 @@
     "aliases": [
      "serpent society"
     ]
+   },
+   {
+    "id": "council-of-kangs",
+    "name": "Council of Kangs",
+    "tier": "superRare",
+    "aliases": [
+     "council of kangs",
+     "kang council",
+     "the council of kangs"
+    ]
    }
   ],
   "reject": [
@@ -13152,7 +13453,9 @@
    "avengers of justice",
    "sith order",
    "jedi order",
-   "justice society"
+   "justice society",
+   "legion of doom",
+   "power rangers"
   ]
  },
  {
@@ -13210,7 +13513,7 @@
    {
     "id": "galactus",
     "name": "Galactus",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "galactus"
     ]
@@ -13269,7 +13572,7 @@
    {
     "id": "silver-surfer",
     "name": "Silver Surfer",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "silver surfer",
      "norrin radd",
@@ -13279,7 +13582,7 @@
    {
     "id": "death",
     "name": "Death",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "death",
      "rio vidal",
@@ -13300,7 +13603,7 @@
    {
     "id": "apocalypse",
     "name": "Apocalypse",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "apocalypse",
      "en sabah nur"
@@ -13309,7 +13612,7 @@
    {
     "id": "hercules",
     "name": "Hercules",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hercules"
     ]
@@ -13349,7 +13652,7 @@
    {
     "id": "watcher",
     "name": "The Watcher",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "watcher",
      "uatu",
@@ -13367,7 +13670,7 @@
    {
     "id": "eternity",
     "name": "Eternity",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "eternity"
     ]
@@ -13679,7 +13982,8 @@
    "poseidon",
    "ares",
    "hades",
-   "krishna"
+   "krishna",
+   "kratos"
   ]
  },
  {
@@ -13856,7 +14160,7 @@
    {
     "id": "white-wolf",
     "name": "White Wolf",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "white wolf"
     ]
@@ -13873,7 +14177,7 @@
    {
     "id": "mockingbird",
     "name": "Mockingbird",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mockingbird"
     ]
@@ -13889,7 +14193,7 @@
    {
     "id": "sabretooth",
     "name": "Sabretooth",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sabretooth",
      "sabertooth"
@@ -13898,7 +14202,7 @@
    {
     "id": "spider-ham",
     "name": "Spider-Ham",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider ham",
      "spiderham"
@@ -13907,7 +14211,7 @@
    {
     "id": "spider-punk",
     "name": "Spider-Punk",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider punk",
      "spiderpunk"
@@ -13916,7 +14220,7 @@
    {
     "id": "spider-man-noir",
     "name": "Spider-Man Noir",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider man noir",
      "spiderman noir"
@@ -13925,7 +14229,7 @@
    {
     "id": "spider-man-2099",
     "name": "Spider-Man 2099",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider man 2099",
      "spiderman 2099"
@@ -13951,7 +14255,7 @@
    {
     "id": "iron-spider",
     "name": "Iron Spider",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "iron spider"
     ]
@@ -13959,7 +14263,7 @@
    {
     "id": "squirrel-girl",
     "name": "Squirrel Girl",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "squirrel girl"
     ]
@@ -13976,7 +14280,7 @@
    {
     "id": "cosmo-the-spacedog",
     "name": "Cosmo the Spacedog",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cosmo the spacedog",
      "cosmo",
@@ -14174,6 +14478,24 @@
     "aliases": [
      "spider uk"
     ]
+   },
+   {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "tier": "rare",
+    "aliases": [
+     "phoenix",
+     "dark phoenix",
+     "phoenix force"
+    ]
+   },
+   {
+    "id": "kitty-pryde",
+    "name": "Kitty Pryde",
+    "tier": "superRare",
+    "aliases": [
+     "kitty pryde"
+    ]
    }
   ],
   "reject": [
@@ -14189,7 +14511,8 @@
    "beast boy",
    "penguin man",
    "killer croc",
-   "man bat"
+   "man bat",
+   "animal man"
   ]
  },
  {
@@ -14252,7 +14575,7 @@
    {
     "id": "happy-hogan",
     "name": "Happy Hogan",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "happy hogan",
      "happy",
@@ -14262,7 +14585,7 @@
    {
     "id": "jarvis",
     "name": "JARVIS",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jarvis",
      "j a r v i s"
@@ -14271,7 +14594,7 @@
    {
     "id": "whiplash",
     "name": "Whiplash",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "whiplash",
      "ivan vanko",
@@ -14402,7 +14725,7 @@
    {
     "id": "harley-keener",
     "name": "Harley Keener",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "harley keener",
      "harley"
@@ -14788,12 +15111,13 @@
    {
     "id": "sam-wilson",
     "name": "Sam Wilson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "sam wilson",
      "falcon",
      "sam",
-     "sam wilson captain america"
+     "sam wilson captain america",
+     "the falcon"
     ]
    },
    {
@@ -14936,7 +15260,7 @@
    {
     "id": "brock-rumlow",
     "name": "Brock Rumlow",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "brock rumlow",
      "rumlow",
@@ -15339,7 +15663,7 @@
    {
     "id": "ned-leeds",
     "name": "Ned Leeds",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ned leeds",
      "ned"
@@ -15348,7 +15672,7 @@
    {
     "id": "harry-osborn",
     "name": "Harry Osborn",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "harry osborn",
      "harry"
@@ -15357,7 +15681,7 @@
    {
     "id": "michelle-jones",
     "name": "Michelle Jones",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "michelle jones",
      "michelle",
@@ -15367,7 +15691,7 @@
    {
     "id": "j-jonah-jameson",
     "name": "J. Jonah Jameson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "j jonah jameson",
      "jonah jameson",
@@ -15828,7 +16152,8 @@
    "superman",
    "bruce wayne",
    "lois lane",
-   "jimmy olsen"
+   "jimmy olsen",
+   "alfred"
   ]
  },
  {
@@ -15873,7 +16198,8 @@
     "aliases": [
      "bruce banner",
      "robert bruce banner",
-     "bruce"
+     "bruce",
+     "banner"
     ]
    },
    {
@@ -16010,7 +16336,7 @@
    {
     "id": "thor-odinson",
     "name": "Thor Odinson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "thor odinson"
     ]
@@ -16077,7 +16403,7 @@
    {
     "id": "erik-lehnsherr",
     "name": "Erik Lehnsherr",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "erik lehnsherr",
      "erik lensherr",
@@ -16096,7 +16422,7 @@
    {
     "id": "jean-grey",
     "name": "Jean Grey",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jean grey"
     ]
@@ -16173,7 +16499,7 @@
    {
     "id": "otto-octavius",
     "name": "Otto Octavius",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "otto octavius"
     ]
@@ -16181,7 +16507,7 @@
    {
     "id": "eddie-brock",
     "name": "Eddie Brock",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "eddie brock"
     ]
@@ -16222,7 +16548,7 @@
    {
     "id": "kamala-khan",
     "name": "Kamala Khan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kamala khan"
     ]
@@ -16254,7 +16580,7 @@
    {
     "id": "hope-van-dyne",
     "name": "Hope van Dyne",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hope van dyne"
     ]
@@ -16262,7 +16588,7 @@
    {
     "id": "hank-pym",
     "name": "Hank Pym",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hank pym",
      "henry pym"
@@ -16279,7 +16605,7 @@
    {
     "id": "jane-foster",
     "name": "Jane Foster",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jane foster"
     ]
@@ -16320,7 +16646,7 @@
    {
     "id": "wilson-fisk",
     "name": "Wilson Fisk",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wilson fisk"
     ]
@@ -17246,6 +17572,30 @@
     "aliases": [
      "seth voelker"
     ]
+   },
+   {
+    "id": "elsa-bloodstone",
+    "name": "Elsa Bloodstone",
+    "tier": "superRare",
+    "aliases": [
+     "elsa bloodstone"
+    ]
+   },
+   {
+    "id": "sam-alexander",
+    "name": "Sam Alexander",
+    "tier": "superRare",
+    "aliases": [
+     "sam alexander"
+    ]
+   },
+   {
+    "id": "peter-b-parker",
+    "name": "Peter B. Parker",
+    "tier": "superRare",
+    "aliases": [
+     "peter b parker"
+    ]
    }
   ],
   "reject": [
@@ -17270,7 +17620,8 @@
     "name": "Kree",
     "tier": "common",
     "aliases": [
-     "kree"
+     "kree",
+     "the kree"
     ]
    },
    {
@@ -17289,7 +17640,9 @@
     "tier": "common",
     "aliases": [
      "chitauri",
-     "chitari"
+     "chitari",
+     "the chitauri",
+     "chitauri army"
     ]
    },
    {
@@ -17463,7 +17816,7 @@
    {
     "id": "kronans",
     "name": "Kronans",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kronans",
      "kronan"
@@ -17515,7 +17868,7 @@
    {
     "id": "outriders",
     "name": "Outriders",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "outriders",
      "outrider"
@@ -17625,7 +17978,7 @@
    {
     "id": "lockjaw",
     "name": "Lockjaw",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "lockjaw"
     ]
@@ -17685,7 +18038,7 @@
    {
     "id": "venom",
     "name": "Venom",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "venom"
     ]
@@ -17899,7 +18252,9 @@
    "vulcan",
    "gremlin",
    "dementor",
-   "minion"
+   "minion",
+   "orcs",
+   "daleks"
   ]
  },
  {
@@ -17928,7 +18283,8 @@
      "scarlet witch",
      "wanda maximoff",
      "wanda",
-     "scarlet which"
+     "scarlet which",
+     "wanda maximoff scarlet witch"
     ]
    },
    {
@@ -17952,7 +18308,7 @@
    {
     "id": "loki",
     "name": "Loki",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "loki"
     ]
@@ -17960,7 +18316,7 @@
    {
     "id": "ancient-one",
     "name": "The Ancient One",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ancient one"
     ]
@@ -18023,7 +18379,7 @@
    {
     "id": "clea",
     "name": "Clea",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "clea"
     ]
@@ -18031,7 +18387,7 @@
    {
     "id": "america-chavez",
     "name": "America Chavez",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "america chavez"
     ]
@@ -18279,6 +18635,14 @@
      "dead strange",
      "zombie strange"
     ]
+   },
+   {
+    "id": "lorelei",
+    "name": "Lorelei",
+    "tier": "superRare",
+    "aliases": [
+     "lorelei"
+    ]
    }
   ],
   "reject": [
@@ -18296,7 +18660,8 @@
    "willow",
    "constantine",
    "john constantine",
-   "sabrina"
+   "sabrina",
+   "dr fate"
   ]
  },
  {
@@ -18334,7 +18699,9 @@
      "steve rogers",
      "cap",
      "steve",
-     "captain america steve rogers"
+     "captain america steve rogers",
+     "old steve",
+     "old cap"
     ]
    },
    {
@@ -18344,7 +18711,8 @@
     "aliases": [
      "thor",
      "fat thor",
-     "thor odinson"
+     "thor odinson",
+     "bro thor"
     ]
    },
    {
@@ -18356,7 +18724,8 @@
      "bruce banner",
      "professor hulk",
      "smart hulk",
-     "bruce"
+     "bruce",
+     "banner"
     ]
    },
    {
@@ -18399,7 +18768,8 @@
     "aliases": [
      "hawkeye",
      "clint barton",
-     "ronin"
+     "ronin",
+     "clint"
     ]
    },
    {
@@ -18443,7 +18813,7 @@
    {
     "id": "captain-marvel",
     "name": "Captain Marvel",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "captain marvel",
      "carol danvers",
@@ -18453,7 +18823,7 @@
    {
     "id": "ant-man",
     "name": "Ant-Man",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ant man",
      "scott lang",
@@ -18475,7 +18845,7 @@
    {
     "id": "gamora",
     "name": "Gamora",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "gamora",
      "gamora 2014"
@@ -18502,7 +18872,7 @@
    {
     "id": "nebula",
     "name": "Nebula",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "nebula",
      "nebula 2014"
@@ -18569,7 +18939,7 @@
    {
     "id": "wasp",
     "name": "Wasp",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wasp",
      "hope van dyne"
@@ -18578,7 +18948,7 @@
    {
     "id": "okoye",
     "name": "Okoye",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "okoye"
     ]
@@ -18586,7 +18956,7 @@
    {
     "id": "shuri",
     "name": "Shuri",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "shuri"
     ]
@@ -18594,7 +18964,7 @@
    {
     "id": "wong",
     "name": "Wong",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wong"
     ]
@@ -18611,7 +18981,7 @@
    {
     "id": "valkyrie",
     "name": "Valkyrie",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "valkyrie"
     ]
@@ -18619,7 +18989,7 @@
    {
     "id": "korg",
     "name": "Korg",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "korg"
     ]
@@ -18627,7 +18997,7 @@
    {
     "id": "nick-fury",
     "name": "Nick Fury",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "nick fury",
      "fury"
@@ -18644,7 +19014,7 @@
    {
     "id": "ebony-maw",
     "name": "Ebony Maw",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ebony maw"
     ]
@@ -18676,7 +19046,7 @@
    {
     "id": "red-skull",
     "name": "Red Skull",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "red skull",
      "stonekeeper"
@@ -18693,7 +19063,7 @@
    {
     "id": "happy-hogan",
     "name": "Happy Hogan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "happy hogan",
      "happy"
@@ -18702,7 +19072,7 @@
    {
     "id": "morgan-stark",
     "name": "Morgan Stark",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "morgan stark",
      "morgan"
@@ -18711,7 +19081,7 @@
    {
     "id": "ancient-one",
     "name": "The Ancient One",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ancient one",
      "sorcerer supreme"
@@ -18964,6 +19334,14 @@
     "aliases": [
      "chitauri"
     ]
+   },
+   {
+    "id": "korath",
+    "name": "Korath",
+    "tier": "superRare",
+    "aliases": [
+     "korath"
+    ]
    }
   ],
   "reject": [
@@ -19038,7 +19416,7 @@
    {
     "id": "sandman",
     "name": "Sandman",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "sandman",
      "flint marko"
@@ -19047,7 +19425,7 @@
    {
     "id": "lizard",
     "name": "Lizard",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "lizard",
      "curt connors"
@@ -19056,7 +19434,7 @@
    {
     "id": "electro",
     "name": "Electro",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "electro",
      "max dillon"
@@ -19105,7 +19483,7 @@
    {
     "id": "kingpin",
     "name": "Kingpin",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "kingpin",
      "wilson fisk"
@@ -19114,7 +19492,7 @@
    {
     "id": "bullseye",
     "name": "Bullseye",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "bullseye"
     ]
@@ -19131,7 +19509,7 @@
    {
     "id": "galactus",
     "name": "Galactus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "galactus"
     ]
@@ -19156,7 +19534,7 @@
    {
     "id": "rhino",
     "name": "Rhino",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rhino",
      "aleksei sytsevich"
@@ -19165,7 +19543,7 @@
    {
     "id": "kraven-the-hunter",
     "name": "Kraven the Hunter",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kraven the hunter",
      "kraven"
@@ -19971,6 +20349,16 @@
      "mordo",
      "baron mordo"
     ]
+   },
+   {
+    "id": "toxin",
+    "name": "Toxin",
+    "tier": "superRare",
+    "aliases": [
+     "toxin",
+     "mulligan",
+     "patrick mulligan"
+    ]
    }
   ],
   "reject": [
@@ -20005,7 +20393,8 @@
     "tier": "common",
     "aliases": [
      "vision",
-     "white vision"
+     "white vision",
+     "the vision"
     ]
    },
    {
@@ -20054,13 +20443,14 @@
     "tier": "common",
     "aliases": [
      "hawkeye",
-     "clint barton"
+     "clint barton",
+     "clint"
     ]
    },
    {
     "id": "agatha-harkness",
     "name": "Agatha Harkness",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "agatha harkness",
      "agatha",
@@ -20079,7 +20469,7 @@
    {
     "id": "mobius",
     "name": "Mobius",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mobius"
     ]
@@ -20100,7 +20490,8 @@
      "moon knight",
      "marc spector",
      "mr knight",
-     "mister knight"
+     "mister knight",
+     "marc"
     ]
    },
    {
@@ -20130,7 +20521,8 @@
      "she hulk",
      "jennifer walters",
      "jen walters",
-     "shehulk"
+     "shehulk",
+     "jen"
     ]
    },
    {
@@ -20159,16 +20551,18 @@
     "aliases": [
      "kingpin",
      "wilson fisk",
-     "mayor fisk"
+     "mayor fisk",
+     "fisk"
     ]
    },
    {
     "id": "daredevil",
     "name": "Daredevil",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "daredevil",
-     "matt murdock"
+     "matt murdock",
+     "matt"
     ]
    },
    {
@@ -20213,7 +20607,8 @@
     "aliases": [
      "echo",
      "maya lopez",
-     "echo maya"
+     "echo maya",
+     "maya"
     ]
    },
    {
@@ -20289,7 +20684,7 @@
    {
     "id": "hunter-b-15",
     "name": "Hunter B-15",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hunter b 15",
      "b 15",
@@ -20299,7 +20694,7 @@
    {
     "id": "he-who-remains",
     "name": "He Who Remains",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "he who remains"
     ]
@@ -20315,7 +20710,7 @@
    {
     "id": "ouroboros",
     "name": "Ouroboros",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ouroboros",
      "ob"
@@ -20384,7 +20779,7 @@
    {
     "id": "khonshu",
     "name": "Khonshu",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "khonshu"
     ]
@@ -20491,17 +20886,18 @@
    {
     "id": "billy-maximoff",
     "name": "Billy Maximoff",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "billy maximoff",
      "teen",
-     "wiccan"
+     "wiccan",
+     "billy"
     ]
    },
    {
     "id": "rio-vidal",
     "name": "Rio Vidal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rio vidal",
      "death"
@@ -20537,7 +20933,7 @@
    {
     "id": "riri-williams",
     "name": "Riri Williams",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "riri williams",
      "ironheart"
@@ -20564,7 +20960,7 @@
    {
     "id": "punisher",
     "name": "Punisher",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "punisher",
      "frank castle"
@@ -20581,7 +20977,7 @@
    {
     "id": "foggy-nelson",
     "name": "Foggy Nelson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "foggy nelson",
      "foggy"
@@ -20590,7 +20986,7 @@
    {
     "id": "karen-page",
     "name": "Karen Page",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "karen page"
     ]
@@ -21218,7 +21614,10 @@
    "obi wan",
    "starlight",
    "superboy",
-   "batgirl"
+   "batgirl",
+   "the mandalorian",
+   "grogu",
+   "baby yoda"
   ]
  },
  {
@@ -21280,17 +21679,20 @@
      "hawkeye",
      "clint barton",
      "agent barton",
-     "barton"
+     "barton",
+     "clint"
     ]
    },
    {
     "id": "sharon-carter",
     "name": "Sharon Carter",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "sharon carter",
      "agent 13",
-     "agent carter sharon"
+     "agent carter sharon",
+     "agent thirteen",
+     "sharon"
     ]
    },
    {
@@ -21301,7 +21703,8 @@
      "melinda may",
      "may",
      "cavalry",
-     "agent may"
+     "agent may",
+     "the cavalry"
     ]
    },
    {
@@ -21339,7 +21742,7 @@
    {
     "id": "grant-ward",
     "name": "Grant Ward",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "grant ward",
      "ward",
@@ -21349,7 +21752,7 @@
    {
     "id": "jasper-sitwell",
     "name": "Jasper Sitwell",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "jasper sitwell",
      "sitwell"
@@ -21368,7 +21771,7 @@
    {
     "id": "peggy-carter",
     "name": "Peggy Carter",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "peggy carter",
      "peggy",
@@ -21379,7 +21782,7 @@
    {
     "id": "alexander-pierce",
     "name": "Alexander Pierce",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "alexander pierce",
      "pierce"
@@ -21388,19 +21791,20 @@
    {
     "id": "alphonso-mackenzie",
     "name": "Alphonso Mackenzie",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "alphonso mackenzie",
      "mack",
      "alphonso mack mackenzie",
      "director mackenzie",
-     "director mack"
+     "director mack",
+     "agent mack"
     ]
    },
    {
     "id": "yo-yo-rodriguez",
     "name": "Yo-Yo Rodriguez",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "yo yo rodriguez",
      "yoyo",
@@ -21412,7 +21816,7 @@
    {
     "id": "bobbi-morse",
     "name": "Bobbi Morse",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bobbi morse",
      "mockingbird",
@@ -21431,7 +21835,7 @@
    {
     "id": "antoine-triplett",
     "name": "Antoine Triplett",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "antoine triplett",
      "trip",
@@ -21642,6 +22046,24 @@
      "mitchell carson",
      "carson"
     ]
+   },
+   {
+    "id": "jack-thompson",
+    "name": "Jack Thompson",
+    "tier": "superRare",
+    "aliases": [
+     "jack thompson",
+     "agent thompson"
+    ]
+   },
+   {
+    "id": "roger-dooley",
+    "name": "Roger Dooley",
+    "tier": "superRare",
+    "aliases": [
+     "roger dooley",
+     "chief dooley"
+    ]
    }
   ],
   "reject": [
@@ -21695,7 +22117,8 @@
     "aliases": [
      "steve rogers",
      "steve",
-     "steven rogers"
+     "steven rogers",
+     "captain steve rogers"
     ]
    },
    {
@@ -21710,7 +22133,7 @@
    {
     "id": "shuri",
     "name": "Shuri",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "shuri",
      "shuri wakanda"
@@ -21737,7 +22160,7 @@
    {
     "id": "shang-chi",
     "name": "Shang-Chi",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "shang chi",
      "shangchi"
@@ -21774,7 +22197,8 @@
     "name": "Sylvie",
     "tier": "okay",
     "aliases": [
-     "sylvie"
+     "sylvie",
+     "sylvie laufeydottir"
     ]
    },
    {
@@ -21782,7 +22206,8 @@
     "name": "Sif",
     "tier": "okay",
     "aliases": [
-     "sif"
+     "sif",
+     "lady sif"
     ]
    },
    {
@@ -21796,7 +22221,7 @@
    {
     "id": "scott-lang",
     "name": "Scott Lang",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "scott lang",
      "scott"
@@ -21816,7 +22241,8 @@
     "tier": "okay",
     "aliases": [
      "stephen strange",
-     "stephen"
+     "stephen",
+     "strange"
     ]
    },
    {
@@ -21825,7 +22251,8 @@
     "tier": "okay",
     "aliases": [
      "sue storm",
-     "susan storm"
+     "susan storm",
+     "sue"
     ]
    },
    {
@@ -21833,7 +22260,8 @@
     "name": "Selvig",
     "tier": "okay",
     "aliases": [
-     "selvig"
+     "selvig",
+     "erik selvig"
     ]
    },
    {
@@ -21855,7 +22283,7 @@
    {
     "id": "sentry",
     "name": "Sentry",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sentry"
     ]
@@ -21919,7 +22347,7 @@
    {
     "id": "spider-gwen",
     "name": "Spider-Gwen",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spider gwen",
      "spidergwen"
@@ -21973,7 +22401,8 @@
     "name": "Sitwell",
     "tier": "rare",
     "aliases": [
-     "sitwell"
+     "sitwell",
+     "jasper sitwell"
     ]
    },
    {
@@ -21981,7 +22410,8 @@
     "name": "Stryker",
     "tier": "rare",
     "aliases": [
-     "stryker"
+     "stryker",
+     "william stryker"
     ]
    },
    {
@@ -21989,7 +22419,9 @@
     "name": "Strucker",
     "tier": "rare",
     "aliases": [
-     "strucker"
+     "strucker",
+     "baron strucker",
+     "wolfgang von strucker"
     ]
    },
    {
@@ -22012,7 +22444,7 @@
    {
     "id": "shriek",
     "name": "Shriek",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "shriek"
     ]
@@ -22030,13 +22462,14 @@
     "name": "Shadowcat",
     "tier": "rare",
     "aliases": [
-     "shadowcat"
+     "shadowcat",
+     "kitty pryde"
     ]
    },
    {
     "id": "supreme-intelligence",
     "name": "Supreme Intelligence",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "supreme intelligence"
     ]
@@ -22071,7 +22504,7 @@
    {
     "id": "steven-grant",
     "name": "Steven Grant",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "steven grant"
     ]
@@ -22218,7 +22651,7 @@
    {
     "id": "squirrel-girl",
     "name": "Squirrel Girl",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "squirrel girl"
     ]
@@ -22292,7 +22725,8 @@
     "name": "Skye",
     "tier": "superRare",
     "aliases": [
-     "skye"
+     "skye",
+     "daisy johnson"
     ]
    },
    {
@@ -22352,6 +22786,23 @@
     "aliases": [
      "scrapper 142"
     ]
+   },
+   {
+    "id": "supergiant",
+    "name": "Supergiant",
+    "tier": "superRare",
+    "aliases": [
+     "supergiant"
+    ]
+   },
+   {
+    "id": "starfox",
+    "name": "Starfox",
+    "tier": "superRare",
+    "aliases": [
+     "starfox",
+     "eros"
+    ]
    }
   ],
   "reject": [
@@ -22363,7 +22814,10 @@
    "static",
    "swamp thing",
    "sinestro",
-   "starman"
+   "starman",
+   "scarecrow",
+   "static shock",
+   "shrek"
   ]
  },
  {
@@ -22390,7 +22844,7 @@
    {
     "id": "mantis",
     "name": "Mantis",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "mantis"
     ]
@@ -22401,17 +22855,19 @@
     "tier": "common",
     "aliases": [
      "mysterio",
-     "mysterio quentin"
+     "mysterio quentin",
+     "quentin beck"
     ]
    },
    {
     "id": "ms-marvel",
     "name": "Ms. Marvel",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "ms marvel",
      "miss marvel",
-     "ms marvel kamala"
+     "ms marvel kamala",
+     "kamala khan"
     ]
    },
    {
@@ -22427,17 +22883,19 @@
     "name": "Miles Morales",
     "tier": "common",
     "aliases": [
-     "miles morales"
+     "miles morales",
+     "miles"
     ]
    },
    {
     "id": "mister-fantastic",
     "name": "Mister Fantastic",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mister fantastic",
      "mr fantastic",
-     "mister fantastic reed"
+     "mister fantastic reed",
+     "reed richards"
     ]
    },
    {
@@ -22452,7 +22910,7 @@
    {
     "id": "mary-jane-watson",
     "name": "Mary Jane Watson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mary jane watson",
      "mary jane",
@@ -22462,7 +22920,7 @@
    {
     "id": "morbius",
     "name": "Morbius",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "morbius",
      "michael morbius"
@@ -22506,15 +22964,19 @@
     "name": "Mobius",
     "tier": "okay",
     "aliases": [
-     "mobius"
+     "mobius",
+     "mobius m mobius",
+     "agent mobius"
     ]
    },
    {
     "id": "matt-murdock",
     "name": "Matt Murdock",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
-     "matt murdock"
+     "matt murdock",
+     "matt",
+     "murdock"
     ]
    },
    {
@@ -22554,7 +23016,7 @@
    {
     "id": "monica-rambeau",
     "name": "Monica Rambeau",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "monica rambeau"
     ]
@@ -22742,9 +23204,11 @@
    {
     "id": "may-parker",
     "name": "May Parker",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
-     "may parker"
+     "may parker",
+     "aunt may",
+     "may"
     ]
    },
    {
@@ -22879,7 +23343,7 @@
    {
     "id": "michelle-jones",
     "name": "Michelle Jones",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "michelle jones"
     ]
@@ -22904,7 +23368,7 @@
    {
     "id": "mighty-thor",
     "name": "Mighty Thor",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mighty thor"
     ]
@@ -23017,6 +23481,14 @@
      "mister hyde",
      "mr hyde"
     ]
+   },
+   {
+    "id": "mattie-franklin",
+    "name": "Mattie Franklin",
+    "tier": "superRare",
+    "aliases": [
+     "mattie franklin"
+    ]
    }
   ],
   "reject": [
@@ -23026,7 +23498,11 @@
    "mister miracle",
    "metallo",
    "mxyzptlk",
-   "mongul"
+   "mongul",
+   "mister freeze",
+   "mad hatter",
+   "man bat",
+   "monsieur mallah"
   ]
  },
  {
@@ -23113,7 +23589,7 @@
    {
     "id": "emma-stone",
     "name": "Emma Stone",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "emma stone"
     ]
@@ -23244,7 +23720,7 @@
    {
     "id": "jessica-alba",
     "name": "Jessica Alba",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jessica alba",
      "alba"
@@ -23261,7 +23737,7 @@
    {
     "id": "hailee-steinfeld",
     "name": "Hailee Steinfeld",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "hailee steinfeld"
     ]
@@ -23269,7 +23745,7 @@
    {
     "id": "jared-leto",
     "name": "Jared Leto",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "jared leto"
     ]
@@ -23285,7 +23761,7 @@
    {
     "id": "topher-grace",
     "name": "Topher Grace",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "topher grace"
     ]
@@ -23325,7 +23801,7 @@
    {
     "id": "nicholas-hoult",
     "name": "Nicholas Hoult",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "nicholas hoult"
     ]
@@ -23333,7 +23809,7 @@
    {
     "id": "sophie-turner",
     "name": "Sophie Turner",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sophie turner"
     ]
@@ -23341,7 +23817,7 @@
    {
     "id": "evan-peters",
     "name": "Evan Peters",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "evan peters",
      "peters"
@@ -23390,7 +23866,7 @@
    {
     "id": "dafne-keen",
     "name": "Dafne Keen",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dafne keen"
     ]
@@ -23456,7 +23932,7 @@
    {
     "id": "liev-schreiber",
     "name": "Liev Schreiber",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "liev schreiber"
     ]
@@ -23530,7 +24006,7 @@
    {
     "id": "j-k-simmons",
     "name": "J. K. Simmons",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "j k simmons",
      "jk simmons"
@@ -23684,7 +24160,7 @@
    {
     "id": "michael-b-jordan",
     "name": "Michael B. Jordan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "michael b jordan"
     ]
@@ -25036,6 +25512,14 @@
     "aliases": [
      "stan lee"
     ]
+   },
+   {
+    "id": "reb-brown",
+    "name": "Reb Brown",
+    "tier": "superRare",
+    "aliases": [
+     "reb brown"
+    ]
    }
   ],
   "reject": [
@@ -25045,7 +25529,10 @@
    "henry cavill",
    "gal gadot",
    "henry cavil",
-   "tom holland"
+   "tom holland",
+   "robert pattinson",
+   "jason momoa",
+   "heath ledger"
   ]
  }
 ]

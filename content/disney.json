@@ -130,7 +130,7 @@
    {
     "id": "dumbo-the-flying-elephant",
     "name": "Dumbo the Flying Elephant",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "dumbo the flying elephant",
      "dumbo",
@@ -153,7 +153,8 @@
      "teacup ride",
      "tea cup ride",
      "teacup",
-     "spinning tea cups"
+     "spinning tea cups",
+     "tea party"
     ]
    },
    {
@@ -276,7 +277,10 @@
      "under the sea journey of the little mermaid",
      "little mermaid",
      "under the sea",
-     "journey of the little mermaid"
+     "journey of the little mermaid",
+     "ariel",
+     "ariels ride",
+     "little mermaid ride"
     ]
    },
    {
@@ -338,7 +342,8 @@
     "aliases": [
      "swiss family treehouse",
      "treehouse",
-     "swiss family robinson treehouse"
+     "swiss family robinson treehouse",
+     "swiss family robinson"
     ]
    },
    {
@@ -874,6 +879,137 @@
      "tomorrowland arcade",
      "space mountain arcade"
     ]
+   },
+   {
+    "id": "cinderella-castle",
+    "name": "Cinderella Castle",
+    "tier": "okay",
+    "aliases": [
+     "cinderella castle",
+     "cinderellas castle",
+     "castle"
+    ]
+   },
+   {
+    "id": "monorail",
+    "name": "Monorail",
+    "tier": "rare",
+    "aliases": [
+     "monorail",
+     "walt disney world monorail",
+     "monorail ride"
+    ]
+   },
+   {
+    "id": "dream-along-with-mickey",
+    "name": "Dream Along with Mickey",
+    "tier": "superRare",
+    "aliases": [
+     "dream along with mickey"
+    ]
+   },
+   {
+    "id": "celebrate-the-magic",
+    "name": "Celebrate the Magic",
+    "tier": "superRare",
+    "aliases": [
+     "celebrate the magic",
+     "castle projection show"
+    ]
+   },
+   {
+    "id": "once-upon-a-time",
+    "name": "Once Upon a Time",
+    "tier": "superRare",
+    "aliases": [
+     "once upon a time",
+     "once upon a time projection",
+     "once upon a time castle show"
+    ]
+   },
+   {
+    "id": "disney-enchantment",
+    "name": "Disney Enchantment",
+    "tier": "rare",
+    "aliases": [
+     "disney enchantment",
+     "enchantment fireworks",
+     "enchantment"
+    ]
+   },
+   {
+    "id": "mickeys-once-upon-a-christmastime-parade",
+    "name": "Mickey's Once Upon a Christmastime Parade",
+    "tier": "rare",
+    "aliases": [
+     "mickeys once upon a christmastime parade",
+     "once upon a christmastime parade",
+     "christmas parade",
+     "mickeys christmas parade"
+    ]
+   },
+   {
+    "id": "mickeys-boo-to-you-halloween-parade",
+    "name": "Mickey's Boo-to-You Halloween Parade",
+    "tier": "rare",
+    "aliases": [
+     "mickeys boo to you halloween parade",
+     "boo to you parade",
+     "boo to you",
+     "halloween parade"
+    ]
+   },
+   {
+    "id": "walt-disney-story",
+    "name": "The Walt Disney Story",
+    "tier": "superRare",
+    "aliases": [
+     "walt disney story"
+    ]
+   },
+   {
+    "id": "flag-retreat",
+    "name": "Flag Retreat",
+    "tier": "superRare",
+    "aliases": [
+     "flag retreat",
+     "flag retreat ceremony"
+    ]
+   },
+   {
+    "id": "main-street-philharmonic",
+    "name": "Main Street Philharmonic",
+    "tier": "superRare",
+    "aliases": [
+     "main street philharmonic"
+    ]
+   },
+   {
+    "id": "harmony-barber-shop",
+    "name": "Harmony Barber Shop",
+    "tier": "superRare",
+    "aliases": [
+     "harmony barber shop",
+     "barber shop",
+     "barbershop"
+    ]
+   },
+   {
+    "id": "tinker-bells-flight",
+    "name": "Tinker Bell's Flight",
+    "tier": "superRare",
+    "aliases": [
+     "tinker bells flight",
+     "tinkerbell flight"
+    ]
+   },
+   {
+    "id": "cinderellas-surprise-celebration",
+    "name": "Cinderella's Surprise Celebration",
+    "tier": "superRare",
+    "aliases": [
+     "cinderellas surprise celebration"
+    ]
    }
   ],
   "reject": [
@@ -990,7 +1126,8 @@
     "tier": "okay",
     "aliases": [
      "splash mountain",
-     "splash mtn"
+     "splash mtn",
+     "splash"
     ]
    },
    {
@@ -1008,7 +1145,7 @@
    {
     "id": "star-wars-rise-of-the-resistance",
     "name": "Star Wars Rise of the Resistance",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "star wars rise of the resistance",
      "rise of the resistance",
@@ -1067,7 +1204,7 @@
    {
     "id": "mad-tea-party",
     "name": "Mad Tea Party",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mad tea party",
      "teacups",
@@ -1276,7 +1413,8 @@
     "tier": "rare",
     "aliases": [
      "sailing ship columbia",
-     "columbia"
+     "columbia",
+     "sailing ship"
     ]
    },
    {
@@ -1336,7 +1474,8 @@
     "aliases": [
      "astro orbitor",
      "astro orbiter",
-     "rocket jets"
+     "rocket jets",
+     "astro jets"
     ]
    },
    {
@@ -1360,7 +1499,7 @@
    {
     "id": "skyway",
     "name": "Skyway",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "skyway"
     ]
@@ -1368,7 +1507,7 @@
    {
     "id": "peoplemover",
     "name": "PeopleMover",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "peoplemover",
      "people mover"
@@ -1413,7 +1552,7 @@
    {
     "id": "captain-eo",
     "name": "Captain EO",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "captain eo"
     ]
@@ -1750,6 +1889,100 @@
      "bibbidi bobbidi boutique",
      "bbb"
     ]
+   },
+   {
+    "id": "sleeping-beauty-castle",
+    "name": "Sleeping Beauty Castle",
+    "tier": "okay",
+    "aliases": [
+     "sleeping beauty castle",
+     "castle",
+     "sleeping beautys castle"
+    ]
+   },
+   {
+    "id": "pixie-hollow",
+    "name": "Pixie Hollow",
+    "tier": "superRare",
+    "aliases": [
+     "pixie hollow"
+    ]
+   },
+   {
+    "id": "fantasyland-theatre",
+    "name": "Fantasyland Theatre",
+    "tier": "superRare",
+    "aliases": [
+     "fantasyland theatre",
+     "fantasyland theater"
+    ]
+   },
+   {
+    "id": "mickeys-mix-magic",
+    "name": "Mickey's Mix Magic",
+    "tier": "superRare",
+    "aliases": [
+     "mickeys mix magic",
+     "mix magic"
+    ]
+   },
+   {
+    "id": "believe-in-holiday-magic",
+    "name": "Believe in Holiday Magic",
+    "tier": "superRare",
+    "aliases": [
+     "believe in holiday magic"
+    ]
+   },
+   {
+    "id": "light-magic",
+    "name": "Light Magic",
+    "tier": "superRare",
+    "aliases": [
+     "light magic"
+    ]
+   },
+   {
+    "id": "parade-of-dreams",
+    "name": "Parade of Dreams",
+    "tier": "superRare",
+    "aliases": [
+     "parade of dreams"
+    ]
+   },
+   {
+    "id": "halloween-screams",
+    "name": "Halloween Screams",
+    "tier": "superRare",
+    "aliases": [
+     "halloween screams"
+    ]
+   },
+   {
+    "id": "starcade",
+    "name": "Starcade",
+    "tier": "superRare",
+    "aliases": [
+     "starcade"
+    ]
+   },
+   {
+    "id": "tomorrowland-terrace",
+    "name": "Tomorrowland Terrace",
+    "tier": "superRare",
+    "aliases": [
+     "tomorrowland terrace"
+    ]
+   },
+   {
+    "id": "blueys-best-day-ever",
+    "name": "Bluey's Best Day Ever",
+    "tier": "superRare",
+    "aliases": [
+     "blueys best day ever",
+     "bluey show",
+     "bluey"
+    ]
    }
   ],
   "reject": [
@@ -1786,7 +2019,8 @@
      "the golf ball",
      "golf ball",
      "epcot ball",
-     "the big ball"
+     "the big ball",
+     "ball"
     ]
    },
    {
@@ -1918,7 +2152,9 @@
      "gran fiesta tour",
      "mexico boat ride",
      "three caballeros",
-     "el rio del tiempo"
+     "el rio del tiempo",
+     "gran fiesta",
+     "mexico ride"
     ]
    },
    {
@@ -2324,6 +2560,197 @@
      "magic eye theater",
      "journey into imagination 3d"
     ]
+   },
+   {
+    "id": "epcot-international-food-and-wine-festival",
+    "name": "EPCOT International Food and Wine Festival",
+    "tier": "okay",
+    "aliases": [
+     "epcot international food and wine festival",
+     "food and wine festival",
+     "food and wine",
+     "epcot food and wine",
+     "food and wine fest"
+    ]
+   },
+   {
+    "id": "epcot-international-flower-and-garden-festival",
+    "name": "EPCOT International Flower and Garden Festival",
+    "tier": "rare",
+    "aliases": [
+     "epcot international flower and garden festival",
+     "flower and garden festival",
+     "flower and garden"
+    ]
+   },
+   {
+    "id": "epcot-international-festival-of-the-arts",
+    "name": "EPCOT International Festival of the Arts",
+    "tier": "superRare",
+    "aliases": [
+     "epcot international festival of the arts",
+     "festival of the arts"
+    ]
+   },
+   {
+    "id": "epcot-international-festival-of-the-holidays",
+    "name": "EPCOT International Festival of the Holidays",
+    "tier": "rare",
+    "aliases": [
+     "epcot international festival of the holidays",
+     "festival of the holidays"
+    ]
+   },
+   {
+    "id": "candlelight-processional",
+    "name": "Candlelight Processional",
+    "tier": "rare",
+    "aliases": [
+     "candlelight processional",
+     "candlelight"
+    ]
+   },
+   {
+    "id": "mexico-pavilion",
+    "name": "Mexico Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "mexico pavilion",
+     "mexico",
+     "mexico pyramid"
+    ]
+   },
+   {
+    "id": "norway-pavilion",
+    "name": "Norway Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "norway pavilion",
+     "norway"
+    ]
+   },
+   {
+    "id": "china-pavilion",
+    "name": "China Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "china pavilion",
+     "china"
+    ]
+   },
+   {
+    "id": "germany-pavilion",
+    "name": "Germany Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "germany pavilion",
+     "germany"
+    ]
+   },
+   {
+    "id": "italy-pavilion",
+    "name": "Italy Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "italy pavilion",
+     "italy"
+    ]
+   },
+   {
+    "id": "japan-pavilion",
+    "name": "Japan Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "japan pavilion",
+     "japan"
+    ]
+   },
+   {
+    "id": "morocco-pavilion",
+    "name": "Morocco Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "morocco pavilion",
+     "morocco"
+    ]
+   },
+   {
+    "id": "france-pavilion",
+    "name": "France Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "france pavilion",
+     "france"
+    ]
+   },
+   {
+    "id": "united-kingdom-pavilion",
+    "name": "United Kingdom Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "united kingdom pavilion",
+     "uk pavilion",
+     "united kingdom",
+     "england pavilion",
+     "england",
+     "uk"
+    ]
+   },
+   {
+    "id": "canada-pavilion",
+    "name": "Canada Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "canada pavilion",
+     "canada"
+    ]
+   },
+   {
+    "id": "land-pavilion",
+    "name": "The Land Pavilion",
+    "tier": "rare",
+    "aliases": [
+     "land pavilion",
+     "land"
+    ]
+   },
+   {
+    "id": "kidcot-fun-stops",
+    "name": "Kidcot Fun Stops",
+    "tier": "superRare",
+    "aliases": [
+     "kidcot fun stops",
+     "kidcot",
+     "kidcot fun stop"
+    ]
+   },
+   {
+    "id": "wondrous-china",
+    "name": "Wondrous China",
+    "tier": "superRare",
+    "aliases": [
+     "wondrous china"
+    ]
+   },
+   {
+    "id": "germany-model-train-village",
+    "name": "Germany Model Train Village",
+    "tier": "superRare",
+    "aliases": [
+     "germany model train village",
+     "germany train",
+     "model train",
+     "epcot model train",
+     "train village"
+    ]
+   },
+   {
+    "id": "world-showcase",
+    "name": "World Showcase",
+    "tier": "rare",
+    "aliases": [
+     "world showcase"
+    ]
    }
   ],
   "reject": [
@@ -2378,7 +2805,10 @@
      "rocknroller coaster",
      "rock n roll coaster",
      "rock and roll coaster",
-     "rockin roller"
+     "rockin roller",
+     "muppets rock n roller coaster",
+     "muppet roller coaster",
+     "aerosmith"
     ]
    },
    {
@@ -2389,7 +2819,8 @@
      "toy story mania",
      "toy story midway mania",
      "toy story ride",
-     "midway mania"
+     "midway mania",
+     "toy story midway"
     ]
    },
    {
@@ -2905,6 +3336,57 @@
     "aliases": [
      "ink and paint club"
     ]
+   },
+   {
+    "id": "star-wars-galaxys-edge",
+    "name": "Star Wars Galaxy's Edge",
+    "tier": "rare",
+    "aliases": [
+     "star wars galaxys edge",
+     "galaxys edge",
+     "star wars land",
+     "galaxy edge",
+     "batuu"
+    ]
+   },
+   {
+    "id": "toy-story-land",
+    "name": "Toy Story Land",
+    "tier": "rare",
+    "aliases": [
+     "toy story land"
+    ]
+   },
+   {
+    "id": "tcl-chinese-theatre-replica",
+    "name": "TCL Chinese Theatre replica",
+    "tier": "rare",
+    "aliases": [
+     "tcl chinese theatre replica",
+     "chinese theater",
+     "chinese theatre",
+     "graumans chinese theater"
+    ]
+   },
+   {
+    "id": "sorcerers-hat",
+    "name": "Sorcerer's Hat",
+    "tier": "superRare",
+    "aliases": [
+     "sorcerers hat",
+     "sorcerer mickey hat",
+     "big hat",
+     "mickey hat"
+    ]
+   },
+   {
+    "id": "earful-tower",
+    "name": "Earful Tower",
+    "tier": "superRare",
+    "aliases": [
+     "earful tower",
+     "water tower with ears"
+    ]
    }
   ],
   "reject": [
@@ -2918,7 +3400,6 @@
    "jurassic park",
    "et adventure",
    "spider man universal",
-   "toy story midway",
    "rock n roller muppet show",
    "tower of terra"
   ]
@@ -3052,7 +3533,10 @@
     "aliases": [
      "maharajah jungle trek",
      "jungle trek",
-     "maharaja jungle trek"
+     "maharaja jungle trek",
+     "maharajah",
+     "tiger trail",
+     "tigers"
     ]
    },
    {
@@ -3128,7 +3612,8 @@
     "tier": "rare",
     "aliases": [
      "up a great bird adventure",
-     "up bird show"
+     "up bird show",
+     "up"
     ]
    },
    {
@@ -3380,6 +3865,62 @@
      "caring for giants",
      "caring for giants tour"
     ]
+   },
+   {
+    "id": "pandora-the-world-of-avatar",
+    "name": "Pandora The World of Avatar",
+    "tier": "rare",
+    "aliases": [
+     "pandora the world of avatar",
+     "pandora",
+     "avatar land",
+     "world of avatar"
+    ]
+   },
+   {
+    "id": "dinoland-usa",
+    "name": "DinoLand USA",
+    "tier": "rare",
+    "aliases": [
+     "dinoland usa",
+     "dinoland",
+     "dino land"
+    ]
+   },
+   {
+    "id": "bluey-and-bingo-at-conservation-station",
+    "name": "Bluey and Bingo at Conservation Station",
+    "tier": "superRare",
+    "aliases": [
+     "bluey and bingo at conservation station",
+     "bluey",
+     "bingo",
+     "bluey and bingo"
+    ]
+   },
+   {
+    "id": "dino-institute",
+    "name": "Dino Institute",
+    "tier": "superRare",
+    "aliases": [
+     "dino institute"
+    ]
+   },
+   {
+    "id": "valley-of-moara",
+    "name": "Valley of Mo'ara",
+    "tier": "superRare",
+    "aliases": [
+     "valley of moara"
+    ]
+   },
+   {
+    "id": "adventurers-outpost",
+    "name": "Adventurers Outpost",
+    "tier": "superRare",
+    "aliases": [
+     "adventurers outpost"
+    ]
    }
   ],
   "reject": [
@@ -3487,7 +4028,7 @@
    {
     "id": "toy-story-midway-mania",
     "name": "Toy Story Midway Mania",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "toy story midway mania",
      "toy story mania",
@@ -3504,7 +4045,9 @@
      "spider man ride",
      "webslingers",
      "spiderman ride",
-     "webslinger"
+     "webslinger",
+     "spider man",
+     "spiderman"
     ]
    },
    {
@@ -3558,7 +4101,8 @@
     "aliases": [
      "maters junkyard jamboree",
      "mater",
-     "maters"
+     "maters",
+     "maters junkyard"
     ]
    },
    {
@@ -3663,7 +4207,9 @@
      "frozen live at the hyperion",
      "frozen live",
      "frozen musical",
-     "hyperion"
+     "hyperion",
+     "frozen",
+     "frozen show"
     ]
    },
    {
@@ -3779,7 +4325,7 @@
    {
     "id": "muppet-vision-3d",
     "name": "Muppet*Vision 3D",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "muppet vision 3d",
      "muppet vision",
@@ -3813,7 +4359,7 @@
    {
     "id": "its-tough-to-be-a-bug",
     "name": "It's Tough to Be a Bug",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "its tough to be a bug",
      "tough to be a bug"
@@ -3946,6 +4492,80 @@
      "ariel s grotto",
      "ariels grotto"
     ]
+   },
+   {
+    "id": "cars-land",
+    "name": "Cars Land",
+    "tier": "rare",
+    "aliases": [
+     "cars land",
+     "carsland"
+    ]
+   },
+   {
+    "id": "pixar-pier",
+    "name": "Pixar Pier",
+    "tier": "rare",
+    "aliases": [
+     "pixar pier"
+    ]
+   },
+   {
+    "id": "avengers-campus",
+    "name": "Avengers Campus",
+    "tier": "rare",
+    "aliases": [
+     "avengers campus",
+     "marvel land",
+     "avengers"
+    ]
+   },
+   {
+    "id": "disneys-electrical-parade",
+    "name": "Disney's Electrical Parade",
+    "tier": "okay",
+    "aliases": [
+     "disneys electrical parade",
+     "electrical parade dca"
+    ]
+   },
+   {
+    "id": "bountiful-valley-farm",
+    "name": "Bountiful Valley Farm",
+    "tier": "superRare",
+    "aliases": [
+     "bountiful valley farm"
+    ]
+   },
+   {
+    "id": "doctor-strange-mysteries-of-the-mystic-arts",
+    "name": "Doctor Strange Mysteries of the Mystic Arts",
+    "tier": "superRare",
+    "aliases": [
+     "doctor strange mysteries of the mystic arts",
+     "doctor strange show",
+     "mysteries of the mystic arts",
+     "dr strange"
+    ]
+   },
+   {
+    "id": "better-together-a-pixar-pals-celebration",
+    "name": "Better Together A Pixar Pals Celebration",
+    "tier": "superRare",
+    "aliases": [
+     "better together a pixar pals celebration",
+     "better together parade",
+     "better together"
+    ]
+   },
+   {
+    "id": "bugs-land",
+    "name": "A Bug's Land",
+    "tier": "rare",
+    "aliases": [
+     "bugs land",
+     "bug land"
+    ]
    }
   ],
   "reject": [
@@ -3971,7 +4591,7 @@
    {
     "id": "journey-to-the-center-of-the-earth",
     "name": "Journey to the Center of the Earth",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "journey to the center of the earth",
      "center of the earth",
@@ -4048,7 +4668,7 @@
    {
     "id": "haunted-mansion",
     "name": "Haunted Mansion",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "haunted mansion",
      "haunted mansion holiday nightmare"
@@ -4057,7 +4677,7 @@
    {
     "id": "pirates-of-the-caribbean",
     "name": "Pirates of the Caribbean",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "pirates of the caribbean",
      "pirates"
@@ -4066,7 +4686,7 @@
    {
     "id": "its-a-small-world",
     "name": "It's a Small World",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "its a small world",
      "small world"
@@ -4189,7 +4809,9 @@
     "aliases": [
      "nemo and friends searider",
      "searider",
-     "nemo searider"
+     "nemo searider",
+     "nemo",
+     "finding nemo"
     ]
    },
    {
@@ -4386,7 +5008,7 @@
    {
     "id": "dumbo-the-flying-elephant",
     "name": "Dumbo the Flying Elephant",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dumbo the flying elephant",
      "dumbo"
@@ -4442,7 +5064,7 @@
    {
     "id": "jungle-cruise-wildlife-expeditions",
     "name": "Jungle Cruise Wildlife Expeditions",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jungle cruise wildlife expeditions",
      "jungle cruise"
@@ -4473,7 +5095,7 @@
    {
     "id": "buzz-lightyears-astro-blasters",
     "name": "Buzz Lightyear's Astro Blasters",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "buzz lightyears astro blasters",
      "buzz lightyear",
@@ -4485,13 +5107,14 @@
     "name": "Stitch Encounter",
     "tier": "rare",
     "aliases": [
-     "stitch encounter"
+     "stitch encounter",
+     "stitch"
     ]
    },
    {
     "id": "star-tours",
     "name": "Star Tours",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "star tours",
      "star tours the adventures continue"
@@ -4543,7 +5166,7 @@
    {
     "id": "mickeys-philharmagic",
     "name": "Mickey's PhilharMagic",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys philharmagic",
      "philharmagic"
@@ -4609,7 +5232,7 @@
    {
     "id": "peter-pans-flight",
     "name": "Peter Pan's Flight",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "peter pan s flight",
      "peter pans flight"
@@ -4735,6 +5358,74 @@
      "minnie s style studio",
      "minnies style studio"
     ]
+   },
+   {
+    "id": "mystic-rhythms",
+    "name": "Mystic Rhythms",
+    "tier": "superRare",
+    "aliases": [
+     "mystic rhythms"
+    ]
+   },
+   {
+    "id": "dreaming-up",
+    "name": "Dreaming Up",
+    "tier": "superRare",
+    "aliases": [
+     "dreaming up",
+     "dreaming up parade"
+    ]
+   },
+   {
+    "id": "disney-happiness-is-here",
+    "name": "Disney Happiness is Here",
+    "tier": "superRare",
+    "aliases": [
+     "disney happiness is here",
+     "happiness is here"
+    ]
+   },
+   {
+    "id": "minnie-oh-minnie",
+    "name": "Minnie Oh Minnie",
+    "tier": "superRare",
+    "aliases": [
+     "minnie oh minnie"
+    ]
+   },
+   {
+    "id": "cinderella-castle",
+    "name": "Cinderella Castle",
+    "tier": "rare",
+    "aliases": [
+     "cinderella castle",
+     "cinderellas castle"
+    ]
+   },
+   {
+    "id": "mount-prometheus",
+    "name": "Mount Prometheus",
+    "tier": "superRare",
+    "aliases": [
+     "mount prometheus",
+     "volcano"
+    ]
+   },
+   {
+    "id": "fantasy-springs",
+    "name": "Fantasy Springs",
+    "tier": "superRare",
+    "aliases": [
+     "fantasy springs"
+    ]
+   },
+   {
+    "id": "jamboree-mickey",
+    "name": "Jamboree Mickey",
+    "tier": "superRare",
+    "aliases": [
+     "jamboree mickey"
+    ]
    }
   ],
   "reject": [
@@ -4782,7 +5473,7 @@
    {
     "id": "phantom-manor",
     "name": "Phantom Manor",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "phantom manor",
      "haunted mansion",
@@ -4875,7 +5566,7 @@
    {
     "id": "peter-pans-flight",
     "name": "Peter Pan's Flight",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "peter pans flight",
      "peter pan"
@@ -4907,7 +5598,10 @@
     "aliases": [
      "alices curious labyrinth",
      "labyrinth",
-     "maze"
+     "maze",
+     "alice",
+     "alice in wonderland",
+     "alices labyrinth"
     ]
    },
    {
@@ -4919,7 +5613,8 @@
      "flight force",
      "avengers assemble",
      "avengers coaster",
-     "iron man coaster"
+     "iron man coaster",
+     "avengers"
     ]
    },
    {
@@ -5323,7 +6018,9 @@
      "raiponce tangled spin",
      "tangled spin",
      "raiponce",
-     "rapunzel ride"
+     "rapunzel ride",
+     "tangled",
+     "rapunzel"
     ]
    },
    {
@@ -5408,6 +6105,60 @@
     "tier": "superRare",
     "aliases": [
      "fantillusion"
+    ]
+   },
+   {
+    "id": "disney-cascade-of-lights",
+    "name": "Disney Cascade of Lights",
+    "tier": "superRare",
+    "aliases": [
+     "disney cascade of lights",
+     "cascade of lights"
+    ]
+   },
+   {
+    "id": "disney-tales-of-magic",
+    "name": "Disney Tales of Magic",
+    "tier": "superRare",
+    "aliases": [
+     "disney tales of magic",
+     "tales of magic"
+    ]
+   },
+   {
+    "id": "discoveryland-theatre",
+    "name": "Discoveryland Theatre",
+    "tier": "superRare",
+    "aliases": [
+     "discoveryland theatre",
+     "discoveryland theater"
+    ]
+   },
+   {
+    "id": "world-of-frozen",
+    "name": "World of Frozen",
+    "tier": "rare",
+    "aliases": [
+     "world of frozen",
+     "frozen land",
+     "arendelle"
+    ]
+   },
+   {
+    "id": "adventure-bay",
+    "name": "Adventure Bay",
+    "tier": "superRare",
+    "aliases": [
+     "adventure bay"
+    ]
+   },
+   {
+    "id": "mickeys-philharmagic",
+    "name": "Mickey's PhilharMagic",
+    "tier": "superRare",
+    "aliases": [
+     "mickeys philharmagic",
+     "philharmagic"
     ]
    }
   ],
@@ -5504,7 +6255,7 @@
    {
     "id": "mr-toads-wild-ride",
     "name": "Mr Toad's Wild Ride",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mr toads wild ride",
      "mr toad",
@@ -5587,7 +6338,7 @@
    {
     "id": "muppet-vision-3d",
     "name": "Muppet*Vision 3D",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "muppet vision 3d",
      "muppet vision",
@@ -6125,7 +6876,8 @@
      "rock n roller coaster starring aerosmith",
      "aerosmith coaster",
      "aerosmith rock n roller coaster",
-     "aerosmith roller coaster"
+     "aerosmith roller coaster",
+     "aerosmith"
     ]
    },
    {
@@ -6283,6 +7035,87 @@
      "mission tortilla factory",
      "tortilla factory"
     ]
+   },
+   {
+    "id": "dinosaur",
+    "name": "Dinosaur",
+    "tier": "okay",
+    "aliases": [
+     "dinosaur",
+     "dinosaur ride",
+     "countdown to extinction"
+    ]
+   },
+   {
+    "id": "dinoland-usa",
+    "name": "DinoLand USA",
+    "tier": "rare",
+    "aliases": [
+     "dinoland usa",
+     "dinoland"
+    ]
+   },
+   {
+    "id": "tarzans-treehouse",
+    "name": "Tarzan's Treehouse",
+    "tier": "rare",
+    "aliases": [
+     "tarzans treehouse"
+    ]
+   },
+   {
+    "id": "swiss-family-treehouse-at-disneyland",
+    "name": "Swiss Family Treehouse at Disneyland",
+    "tier": "superRare",
+    "aliases": [
+     "swiss family treehouse at disneyland",
+     "swiss family treehouse disneyland"
+    ]
+   },
+   {
+    "id": "wishes",
+    "name": "Wishes",
+    "tier": "rare",
+    "aliases": [
+     "wishes",
+     "wishes fireworks"
+    ]
+   },
+   {
+    "id": "magic-of-disney-animation",
+    "name": "The Magic of Disney Animation",
+    "tier": "rare",
+    "aliases": [
+     "magic of disney animation",
+     "animation tour"
+    ]
+   },
+   {
+    "id": "lights-motors-action-extreme-stunt-show",
+    "name": "Lights Motors Action Extreme Stunt Show",
+    "tier": "rare",
+    "aliases": [
+     "lights motors action extreme stunt show",
+     "lights motors action",
+     "stunt show",
+     "car stunt show"
+    ]
+   },
+   {
+    "id": "flights-of-wonder",
+    "name": "Flights of Wonder",
+    "tier": "rare",
+    "aliases": [
+     "flights of wonder"
+    ]
+   },
+   {
+    "id": "restaurantosaurus",
+    "name": "Restaurantosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "restaurantosaurus"
+    ]
    }
   ],
   "reject": [
@@ -6353,7 +7186,8 @@
      "muppets coaster",
      "muppets roller coaster",
      "rock n roller coaster starring aerosmith",
-     "rock and roller coaster"
+     "rock and roller coaster",
+     "muppet coaster"
     ]
    },
    {
@@ -6407,7 +7241,9 @@
     "aliases": [
      "guardians of the galaxy cosmic rewind",
      "cosmic rewind",
-     "guardians of the galaxy"
+     "guardians of the galaxy",
+     "guardians",
+     "guardians coaster"
     ]
    },
    {
@@ -6537,7 +7373,8 @@
      "big grizzly mountain runaway mine cars",
      "big grizzly mountain",
      "grizzly mountain",
-     "runaway mine cars"
+     "runaway mine cars",
+     "big grizzly"
     ]
    },
    {
@@ -6617,6 +7454,16 @@
      "wandering oakens sliding sleighs",
      "sliding sleighs",
      "wandering oaken"
+    ]
+   },
+   {
+    "id": "ironcycle-test-run",
+    "name": "Ironcycle Test Run",
+    "tier": "superRare",
+    "aliases": [
+     "ironcycle test run",
+     "ironcycle",
+     "iron cycle test run"
     ]
    }
   ],
@@ -6722,7 +7569,9 @@
     "aliases": [
      "frozen ever after",
      "frozen boat ride",
-     "frozen ride"
+     "frozen ride",
+     "frozen ever after paris",
+     "frozen"
     ]
    },
    {
@@ -7119,7 +7968,10 @@
     "aliases": [
      "the many adventures of winnie the pooh",
      "many adventures of winnie the pooh",
-     "winnie the pooh"
+     "winnie the pooh",
+     "pooh",
+     "pooh ride",
+     "winnie the pooh ride"
     ]
    },
    {
@@ -7424,7 +8276,7 @@
    {
     "id": "tianas-bayou-adventure",
     "name": "Tiana's Bayou Adventure",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tianas bayou adventure",
      "tiana"
@@ -7478,7 +8330,7 @@
    {
     "id": "splash-mountain",
     "name": "Splash Mountain",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "splash mountain"
     ]
@@ -7571,13 +8423,31 @@
     ]
    },
    {
-    "id": "le-passage-enchante-d-aladdin",
-    "name": "Le Passage Enchante d'Aladdin",
+    "id": "guardians-of-the-galaxy-cosmic-rewind",
+    "name": "Guardians of the Galaxy Cosmic Rewind",
+    "tier": "rare",
+    "aliases": [
+     "guardians of the galaxy cosmic rewind",
+     "cosmic rewind",
+     "guardians coaster"
+    ]
+   },
+   {
+    "id": "buzz-lightyear-planet-rescue",
+    "name": "Buzz Lightyear Planet Rescue",
     "tier": "superRare",
     "aliases": [
-     "le passage enchante d aladdin",
-     "passage enchante",
-     "le passage enchante daladdin"
+     "buzz lightyear planet rescue",
+     "planet rescue"
+    ]
+   },
+   {
+    "id": "adventures-of-winnie-the-pooh",
+    "name": "The Adventures of Winnie the Pooh",
+    "tier": "superRare",
+    "aliases": [
+     "adventures of winnie the pooh",
+     "adventures of winnie the pooh shanghai"
     ]
    }
   ],
@@ -8254,6 +9124,14 @@
     "aliases": [
      "adventure way"
     ]
+   },
+   {
+    "id": "fantasy-faire",
+    "name": "Fantasy Faire",
+    "tier": "superRare",
+    "aliases": [
+     "fantasy faire"
+    ]
    }
   ],
   "reject": [
@@ -8331,7 +9209,9 @@
      "mickey bar",
      "mickey premium bar",
      "mickey ice cream",
-     "mickey ice cream bars"
+     "mickey ice cream bars",
+     "ice cream bar",
+     "mickey bars"
     ]
    },
    {
@@ -8425,7 +9305,7 @@
    {
     "id": "green-milk",
     "name": "Green Milk",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "green milk",
      "thala siren milk"
@@ -8434,7 +9314,7 @@
    {
     "id": "ronto-wrap",
     "name": "Ronto Wrap",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "ronto wrap",
      "ronto wraps"
@@ -8443,7 +9323,7 @@
    {
     "id": "lefous-brew",
     "name": "LeFou's Brew",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "lefous brew",
      "lefou"
@@ -8541,7 +9421,7 @@
    {
     "id": "funnel-cake",
     "name": "Funnel Cake",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "funnel cake",
      "funnel cakes"
@@ -8563,7 +9443,10 @@
     "tier": "rare",
     "aliases": [
      "mickey sugar cookie",
-     "sugar cookie"
+     "sugar cookie",
+     "cookie",
+     "cookies",
+     "mickey cookie"
     ]
    },
    {
@@ -8679,7 +9562,8 @@
     "aliases": [
      "pineapple spears",
      "pineapple spear",
-     "fresh pineapple"
+     "fresh pineapple",
+     "pineapple"
     ]
    },
    {
@@ -8746,7 +9630,9 @@
      "cinnamon almonds",
      "glazed nuts",
      "candied pecans",
-     "glazed pecans"
+     "glazed pecans",
+     "almonds",
+     "nuts"
     ]
    },
    {
@@ -8765,7 +9651,8 @@
     "aliases": [
      "mickey pancakes",
      "mickey pancake",
-     "mickey shaped pancakes"
+     "mickey shaped pancakes",
+     "pancakes"
     ]
    },
    {
@@ -8775,7 +9662,9 @@
     "aliases": [
      "kitchen sink sundae",
      "kitchen sink",
-     "the kitchen sink"
+     "the kitchen sink",
+     "sundae",
+     "ice cream sundae"
     ]
    },
    {
@@ -8840,6 +9729,57 @@
     "aliases": [
      "beverly",
      "beverly soda"
+    ]
+   },
+   {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "tier": "rare",
+    "aliases": [
+     "hot dog",
+     "hot dogs",
+     "caseys hot dog",
+     "caseys corner hot dog",
+     "foot long hot dog"
+    ]
+   },
+   {
+    "id": "candy-cane",
+    "name": "Candy Cane",
+    "tier": "superRare",
+    "aliases": [
+     "candy cane",
+     "handmade candy cane",
+     "candy canes"
+    ]
+   },
+   {
+    "id": "gideons-cookie",
+    "name": "Gideon's Cookie",
+    "tier": "rare",
+    "aliases": [
+     "gideons cookie",
+     "gideons cookies",
+     "gideons",
+     "gideon cookie"
+    ]
+   },
+   {
+    "id": "ice-cream-cone",
+    "name": "Ice Cream Cone",
+    "tier": "rare",
+    "aliases": [
+     "ice cream cone",
+     "ice cream",
+     "soft serve"
+    ]
+   },
+   {
+    "id": "baklava",
+    "name": "Baklava",
+    "tier": "superRare",
+    "aliases": [
+     "baklava"
     ]
    }
   ],
@@ -8962,7 +9902,8 @@
     "aliases": [
      "50s prime time cafe",
      "prime time cafe",
-     "fifties prime time cafe"
+     "fifties prime time cafe",
+     "50s prime time"
     ]
    },
    {
@@ -9079,7 +10020,7 @@
    {
     "id": "akershus-royal-banquet-hall",
     "name": "Akershus Royal Banquet Hall",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "akershus royal banquet hall",
      "akershus",
@@ -9089,7 +10030,7 @@
    {
     "id": "tiffins",
     "name": "Tiffins",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "tiffins"
     ]
@@ -9428,7 +10369,8 @@
     "name": "Cape May Cafe",
     "tier": "rare",
     "aliases": [
-     "cape may cafe"
+     "cape may cafe",
+     "cape may"
     ]
    },
    {
@@ -9480,7 +10422,8 @@
     "name": "Morimoto Asia",
     "tier": "rare",
     "aliases": [
-     "morimoto asia"
+     "morimoto asia",
+     "morimoto"
     ]
    },
    {
@@ -9706,7 +10649,7 @@
    {
     "id": "planet-hollywood",
     "name": "Planet Hollywood",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "planet hollywood"
     ]
@@ -9731,9 +10674,10 @@
    {
     "id": "aloha-isle",
     "name": "Aloha Isle",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
-     "aloha isle"
+     "aloha isle",
+     "dole whip stand"
     ]
    },
    {
@@ -9850,7 +10794,7 @@
    {
     "id": "house-of-blues",
     "name": "House of Blues",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "house of blues"
     ]
@@ -10083,7 +11027,8 @@
     "name": "Lotus Blossom Cafe",
     "tier": "superRare",
     "aliases": [
-     "lotus blossom cafe"
+     "lotus blossom cafe",
+     "lotus blossom"
     ]
    },
    {
@@ -10461,6 +11406,372 @@
     "tier": "superRare",
     "aliases": [
      "blue ribbon bakery"
+    ]
+   },
+   {
+    "id": "ghirardelli-soda-fountain-and-chocolate-shop",
+    "name": "Ghirardelli Soda Fountain and Chocolate Shop",
+    "tier": "rare",
+    "aliases": [
+     "ghirardelli soda fountain and chocolate shop",
+     "ghirardelli",
+     "ghirardelli soda fountain",
+     "ghiradelli"
+    ]
+   },
+   {
+    "id": "napa-rose",
+    "name": "Napa Rose",
+    "tier": "rare",
+    "aliases": [
+     "napa rose"
+    ]
+   },
+   {
+    "id": "jolly-holiday-bakery-cafe",
+    "name": "Jolly Holiday Bakery Cafe",
+    "tier": "rare",
+    "aliases": [
+     "jolly holiday bakery cafe",
+     "jolly holiday",
+     "jolly holiday bakery"
+    ]
+   },
+   {
+    "id": "starbucks",
+    "name": "Starbucks",
+    "tier": "rare",
+    "aliases": [
+     "starbucks"
+    ]
+   },
+   {
+    "id": "ganachery",
+    "name": "The Ganachery",
+    "tier": "superRare",
+    "aliases": [
+     "ganachery"
+    ]
+   },
+   {
+    "id": "splitsville",
+    "name": "Splitsville",
+    "tier": "superRare",
+    "aliases": [
+     "splitsville",
+     "splitsville luxury lanes"
+    ]
+   },
+   {
+    "id": "city-works-eatery-and-pour-house",
+    "name": "City Works Eatery and Pour House",
+    "tier": "superRare",
+    "aliases": [
+     "city works eatery and pour house",
+     "city works"
+    ]
+   },
+   {
+    "id": "salt-and-straw",
+    "name": "Salt and Straw",
+    "tier": "superRare",
+    "aliases": [
+     "salt and straw"
+    ]
+   },
+   {
+    "id": "wetzels-pretzels",
+    "name": "Wetzel's Pretzels",
+    "tier": "superRare",
+    "aliases": [
+     "wetzels pretzels",
+     "wetzels"
+    ]
+   },
+   {
+    "id": "naples-ristorante-e-bar",
+    "name": "Naples Ristorante e Bar",
+    "tier": "superRare",
+    "aliases": [
+     "naples ristorante e bar",
+     "naples ristorante",
+     "naples"
+    ]
+   },
+   {
+    "id": "red-rose-taverne",
+    "name": "Red Rose Taverne",
+    "tier": "superRare",
+    "aliases": [
+     "red rose taverne",
+     "red rose tavern"
+    ]
+   },
+   {
+    "id": "tiki-juice-bar",
+    "name": "Tiki Juice Bar",
+    "tier": "superRare",
+    "aliases": [
+     "tiki juice bar"
+    ]
+   },
+   {
+    "id": "tortuga-tavern",
+    "name": "Tortuga Tavern",
+    "tier": "superRare",
+    "aliases": [
+     "tortuga tavern"
+    ]
+   },
+   {
+    "id": "friars-nook",
+    "name": "Friar's Nook",
+    "tier": "superRare",
+    "aliases": [
+     "friars nook"
+    ]
+   },
+   {
+    "id": "storybook-treats",
+    "name": "Storybook Treats",
+    "tier": "superRare",
+    "aliases": [
+     "storybook treats"
+    ]
+   },
+   {
+    "id": "electric-umbrella",
+    "name": "Electric Umbrella",
+    "tier": "superRare",
+    "aliases": [
+     "electric umbrella"
+    ]
+   },
+   {
+    "id": "shiki-sai-sushi-izakaya",
+    "name": "Shiki-Sai Sushi Izakaya",
+    "tier": "superRare",
+    "aliases": [
+     "shiki sai sushi izakaya",
+     "shiki sai"
+    ]
+   },
+   {
+    "id": "pongu-pongu",
+    "name": "Pongu Pongu",
+    "tier": "superRare",
+    "aliases": [
+     "pongu pongu"
+    ]
+   },
+   {
+    "id": "ale-and-compass",
+    "name": "Ale and Compass",
+    "tier": "superRare",
+    "aliases": [
+     "ale and compass"
+    ]
+   },
+   {
+    "id": "landscape-of-flavors",
+    "name": "Landscape of Flavors",
+    "tier": "superRare",
+    "aliases": [
+     "landscape of flavors"
+    ]
+   },
+   {
+    "id": "spoodles",
+    "name": "Spoodles",
+    "tier": "superRare",
+    "aliases": [
+     "spoodles"
+    ]
+   },
+   {
+    "id": "terralina-crafted-italian",
+    "name": "Terralina Crafted Italian",
+    "tier": "superRare",
+    "aliases": [
+     "terralina crafted italian",
+     "terralina"
+    ]
+   },
+   {
+    "id": "frontera-cocina",
+    "name": "Frontera Cocina",
+    "tier": "superRare",
+    "aliases": [
+     "frontera cocina"
+    ]
+   },
+   {
+    "id": "summer-house-on-the-lake",
+    "name": "Summer House on the Lake",
+    "tier": "superRare",
+    "aliases": [
+     "summer house on the lake",
+     "summerhouse"
+    ]
+   },
+   {
+    "id": "sprinkles",
+    "name": "Sprinkles",
+    "tier": "superRare",
+    "aliases": [
+     "sprinkles",
+     "sprinkles cupcakes"
+    ]
+   },
+   {
+    "id": "vivoli-il-gelato",
+    "name": "Vivoli il Gelato",
+    "tier": "superRare",
+    "aliases": [
+     "vivoli il gelato",
+     "vivoli"
+    ]
+   },
+   {
+    "id": "amorettes-patisserie",
+    "name": "Amorette's Patisserie",
+    "tier": "superRare",
+    "aliases": [
+     "amorettes patisserie",
+     "amorettes"
+    ]
+   },
+   {
+    "id": "blaze-pizza",
+    "name": "Blaze Pizza",
+    "tier": "superRare",
+    "aliases": [
+     "blaze pizza",
+     "blaze"
+    ]
+   },
+   {
+    "id": "bongos-cuban-cafe",
+    "name": "Bongos Cuban Cafe",
+    "tier": "superRare",
+    "aliases": [
+     "bongos cuban cafe",
+     "bongos"
+    ]
+   },
+   {
+    "id": "golden-horseshoe",
+    "name": "Golden Horseshoe",
+    "tier": "superRare",
+    "aliases": [
+     "golden horseshoe",
+     "golden horseshoe saloon"
+    ]
+   },
+   {
+    "id": "stage-door-cafe",
+    "name": "Stage Door Cafe",
+    "tier": "superRare",
+    "aliases": [
+     "stage door cafe"
+    ]
+   },
+   {
+    "id": "mint-julep-bar",
+    "name": "Mint Julep Bar",
+    "tier": "superRare",
+    "aliases": [
+     "mint julep bar"
+    ]
+   },
+   {
+    "id": "royal-street-veranda",
+    "name": "Royal Street Veranda",
+    "tier": "superRare",
+    "aliases": [
+     "royal street veranda"
+    ]
+   },
+   {
+    "id": "tropical-hideaway",
+    "name": "Tropical Hideaway",
+    "tier": "superRare",
+    "aliases": [
+     "tropical hideaway"
+    ]
+   },
+   {
+    "id": "gibson-girl-ice-cream-parlor",
+    "name": "Gibson Girl Ice Cream Parlor",
+    "tier": "superRare",
+    "aliases": [
+     "gibson girl ice cream parlor",
+     "gibson girl"
+    ]
+   },
+   {
+    "id": "refreshment-corner",
+    "name": "Refreshment Corner",
+    "tier": "superRare",
+    "aliases": [
+     "refreshment corner"
+    ]
+   },
+   {
+    "id": "fiddler-fifer-and-practical-cafe",
+    "name": "Fiddler Fifer and Practical Cafe",
+    "tier": "superRare",
+    "aliases": [
+     "fiddler fifer and practical cafe",
+     "fiddler fifer practical cafe"
+    ]
+   },
+   {
+    "id": "cocina-cucamonga",
+    "name": "Cocina Cucamonga",
+    "tier": "superRare",
+    "aliases": [
+     "cocina cucamonga"
+    ]
+   },
+   {
+    "id": "lucky-fortune-cookery",
+    "name": "Lucky Fortune Cookery",
+    "tier": "superRare",
+    "aliases": [
+     "lucky fortune cookery"
+    ]
+   },
+   {
+    "id": "corn-dog-castle",
+    "name": "Corn Dog Castle",
+    "tier": "superRare",
+    "aliases": [
+     "corn dog castle"
+    ]
+   },
+   {
+    "id": "tangaroa-terrace",
+    "name": "Tangaroa Terrace",
+    "tier": "superRare",
+    "aliases": [
+     "tangaroa terrace"
+    ]
+   },
+   {
+    "id": "makahiki",
+    "name": "Makahiki",
+    "tier": "superRare",
+    "aliases": [
+     "makahiki"
+    ]
+   },
+   {
+    "id": "ama-ama",
+    "name": "Ama Ama",
+    "tier": "superRare",
+    "aliases": [
+     "ama ama"
     ]
    }
   ],
@@ -11016,6 +12327,62 @@
     "aliases": [
      "disney s golf resort",
      "golf resort"
+    ]
+   },
+   {
+    "id": "tokyo-disney-celebration-hotel",
+    "name": "Tokyo Disney Celebration Hotel",
+    "tier": "superRare",
+    "aliases": [
+     "tokyo disney celebration hotel"
+    ]
+   },
+   {
+    "id": "wyndham-garden-lake-buena-vista",
+    "name": "Wyndham Garden Lake Buena Vista",
+    "tier": "superRare",
+    "aliases": [
+     "wyndham garden lake buena vista",
+     "wyndham garden",
+     "wyndham lake buena vista"
+    ]
+   },
+   {
+    "id": "holiday-inn-orlando-disney-springs",
+    "name": "Holiday Inn Orlando Disney Springs",
+    "tier": "superRare",
+    "aliases": [
+     "holiday inn orlando disney springs",
+     "holiday inn disney springs"
+    ]
+   },
+   {
+    "id": "b-resort-and-spa",
+    "name": "B Resort and Spa",
+    "tier": "superRare",
+    "aliases": [
+     "b resort and spa",
+     "b resort"
+    ]
+   },
+   {
+    "id": "doubletree-suites-by-hilton-disney-springs",
+    "name": "DoubleTree Suites by Hilton Disney Springs",
+    "tier": "superRare",
+    "aliases": [
+     "doubletree suites by hilton disney springs",
+     "doubletree",
+     "doubletree suites"
+    ]
+   },
+   {
+    "id": "drury-plaza-hotel-orlando",
+    "name": "Drury Plaza Hotel Orlando",
+    "tier": "superRare",
+    "aliases": [
+     "drury plaza hotel orlando",
+     "drury plaza",
+     "drury hotel"
     ]
    }
   ],
@@ -12648,7 +14015,7 @@
    {
     "id": "bluey",
     "name": "Bluey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bluey"
     ]
@@ -12656,7 +14023,7 @@
    {
     "id": "bingo",
     "name": "Bingo",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bingo"
     ]
@@ -12734,6 +14101,234 @@
     "tier": "superRare",
     "aliases": [
      "mushu"
+    ]
+   },
+   {
+    "id": "happy",
+    "name": "Happy",
+    "tier": "superRare",
+    "aliases": [
+     "happy",
+     "happy the dwarf"
+    ]
+   },
+   {
+    "id": "doc",
+    "name": "Doc",
+    "tier": "superRare",
+    "aliases": [
+     "doc",
+     "doc the dwarf"
+    ]
+   },
+   {
+    "id": "sneezy",
+    "name": "Sneezy",
+    "tier": "superRare",
+    "aliases": [
+     "sneezy"
+    ]
+   },
+   {
+    "id": "sleepy",
+    "name": "Sleepy",
+    "tier": "superRare",
+    "aliases": [
+     "sleepy"
+    ]
+   },
+   {
+    "id": "bashful",
+    "name": "Bashful",
+    "tier": "superRare",
+    "aliases": [
+     "bashful"
+    ]
+   },
+   {
+    "id": "kanga",
+    "name": "Kanga",
+    "tier": "superRare",
+    "aliases": [
+     "kanga"
+    ]
+   },
+   {
+    "id": "christopher-robin",
+    "name": "Christopher Robin",
+    "tier": "superRare",
+    "aliases": [
+     "christopher robin"
+    ]
+   },
+   {
+    "id": "simba",
+    "name": "Simba",
+    "tier": "rare",
+    "aliases": [
+     "simba"
+    ]
+   },
+   {
+    "id": "li-shang",
+    "name": "Li Shang",
+    "tier": "superRare",
+    "aliases": [
+     "li shang",
+     "shang"
+    ]
+   },
+   {
+    "id": "cogsworth",
+    "name": "Cogsworth",
+    "tier": "superRare",
+    "aliases": [
+     "cogsworth"
+    ]
+   },
+   {
+    "id": "mrs-potts",
+    "name": "Mrs Potts",
+    "tier": "superRare",
+    "aliases": [
+     "mrs potts"
+    ]
+   },
+   {
+    "id": "silvermist",
+    "name": "Silvermist",
+    "tier": "superRare",
+    "aliases": [
+     "silvermist"
+    ]
+   },
+   {
+    "id": "iridessa",
+    "name": "Iridessa",
+    "tier": "superRare",
+    "aliases": [
+     "iridessa"
+    ]
+   },
+   {
+    "id": "rosetta",
+    "name": "Rosetta",
+    "tier": "superRare",
+    "aliases": [
+     "rosetta"
+    ]
+   },
+   {
+    "id": "fawn",
+    "name": "Fawn",
+    "tier": "superRare",
+    "aliases": [
+     "fawn"
+    ]
+   },
+   {
+    "id": "vidia",
+    "name": "Vidia",
+    "tier": "superRare",
+    "aliases": [
+     "vidia"
+    ]
+   },
+   {
+    "id": "periwinkle",
+    "name": "Periwinkle",
+    "tier": "superRare",
+    "aliases": [
+     "periwinkle"
+    ]
+   },
+   {
+    "id": "jose-carioca",
+    "name": "Jose Carioca",
+    "tier": "superRare",
+    "aliases": [
+     "jose carioca"
+    ]
+   },
+   {
+    "id": "panchito",
+    "name": "Panchito",
+    "tier": "superRare",
+    "aliases": [
+     "panchito"
+    ]
+   },
+   {
+    "id": "wall-e",
+    "name": "WALL-E",
+    "tier": "superRare",
+    "aliases": [
+     "wall e",
+     "walle"
+    ]
+   },
+   {
+    "id": "ant-man",
+    "name": "Ant-Man",
+    "tier": "superRare",
+    "aliases": [
+     "ant man",
+     "antman"
+    ]
+   },
+   {
+    "id": "wasp",
+    "name": "The Wasp",
+    "tier": "superRare",
+    "aliases": [
+     "wasp"
+    ]
+   },
+   {
+    "id": "bb-8",
+    "name": "BB-8",
+    "tier": "rare",
+    "aliases": [
+     "bb 8",
+     "bb8"
+    ]
+   },
+   {
+    "id": "r2-d2",
+    "name": "R2-D2",
+    "tier": "superRare",
+    "aliases": [
+     "r2 d2",
+     "r2d2",
+     "r2"
+    ]
+   },
+   {
+    "id": "jawa",
+    "name": "Jawa",
+    "tier": "superRare",
+    "aliases": [
+     "jawa",
+     "jawas"
+    ]
+   },
+   {
+    "id": "elena-of-avalor",
+    "name": "Elena of Avalor",
+    "tier": "superRare",
+    "aliases": [
+     "elena of avalor",
+     "elena",
+     "princess elena"
+    ]
+   },
+   {
+    "id": "hiro",
+    "name": "Hiro",
+    "tier": "superRare",
+    "aliases": [
+     "hiro",
+     "hiro hamada"
     ]
    }
   ],
@@ -12907,7 +14502,7 @@
    {
     "id": "wondrous-journeys",
     "name": "Wondrous Journeys",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "wondrous journeys"
     ]
@@ -12915,7 +14510,7 @@
    {
     "id": "together-forever",
     "name": "Together Forever",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "together forever",
      "together forever a pixar nighttime spectacular"
@@ -12932,7 +14527,7 @@
    {
     "id": "remember-dreams-come-true",
     "name": "Remember Dreams Come True",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "remember dreams come true",
      "remember"
@@ -12944,7 +14539,10 @@
     "tier": "okay",
     "aliases": [
      "disney starlight",
-     "disney starlight dream the night away"
+     "disney starlight dream the night away",
+     "starlight",
+     "starlight parade",
+     "disney starlight nighttime parade"
     ]
    },
    {
@@ -13386,6 +14984,115 @@
     "aliases": [
      "halloween screams"
     ]
+   },
+   {
+    "id": "disney-cascade-of-lights",
+    "name": "Disney Cascade of Lights",
+    "tier": "superRare",
+    "aliases": [
+     "disney cascade of lights",
+     "cascade of lights"
+    ]
+   },
+   {
+    "id": "celebrate-the-magic",
+    "name": "Celebrate the Magic",
+    "tier": "superRare",
+    "aliases": [
+     "celebrate the magic"
+    ]
+   },
+   {
+    "id": "once-upon-a-time",
+    "name": "Once Upon a Time",
+    "tier": "superRare",
+    "aliases": [
+     "once upon a time",
+     "once upon a time projection"
+    ]
+   },
+   {
+    "id": "hocus-pocus-villain-spellebration",
+    "name": "Hocus Pocus Villain Spellebration",
+    "tier": "superRare",
+    "aliases": [
+     "hocus pocus villain spellebration",
+     "hocus pocus show",
+     "hocus pocus"
+    ]
+   },
+   {
+    "id": "candlelight-processional",
+    "name": "Candlelight Processional",
+    "tier": "rare",
+    "aliases": [
+     "candlelight processional",
+     "candlelight"
+    ]
+   },
+   {
+    "id": "disneys-party-gras-parade",
+    "name": "Disney's Party Gras Parade",
+    "tier": "superRare",
+    "aliases": [
+     "disneys party gras parade",
+     "party gras",
+     "party gras parade"
+    ]
+   },
+   {
+    "id": "hercules-victory-parade",
+    "name": "Hercules Victory Parade",
+    "tier": "superRare",
+    "aliases": [
+     "hercules victory parade",
+     "hercules parade"
+    ]
+   },
+   {
+    "id": "mulan-parade",
+    "name": "Mulan Parade",
+    "tier": "superRare",
+    "aliases": [
+     "mulan parade"
+    ]
+   },
+   {
+    "id": "disney-stars-and-motor-cars-parade",
+    "name": "Disney Stars and Motor Cars Parade",
+    "tier": "superRare",
+    "aliases": [
+     "disney stars and motor cars parade",
+     "stars and motor cars",
+     "motor cars parade"
+    ]
+   },
+   {
+    "id": "dreaming-up",
+    "name": "Dreaming Up",
+    "tier": "superRare",
+    "aliases": [
+     "dreaming up",
+     "dreaming up parade"
+    ]
+   },
+   {
+    "id": "disney-happiness-is-here",
+    "name": "Disney Happiness is Here",
+    "tier": "superRare",
+    "aliases": [
+     "disney happiness is here",
+     "happiness is here"
+    ]
+   },
+   {
+    "id": "disney-tales-of-magic",
+    "name": "Disney Tales of Magic",
+    "tier": "superRare",
+    "aliases": [
+     "disney tales of magic",
+     "tales of magic"
+    ]
    }
   ],
   "reject": [
@@ -13408,7 +15115,10 @@
      "leota",
      "madam leota",
      "crystal ball lady",
-     "head in the crystal ball"
+     "head in the crystal ball",
+     "crystal ball",
+     "floating head in crystal ball",
+     "head in a crystal ball"
     ]
    },
    {
@@ -13538,7 +15248,8 @@
      "stretching portraits",
      "changing paintings",
      "portrait hall",
-     "lightning portraits"
+     "lightning portraits",
+     "stretching paintings"
     ]
    },
    {
@@ -13778,7 +15489,9 @@
     "aliases": [
      "coffin",
      "coffin with hands",
-     "let me out"
+     "let me out",
+     "hands coming out of the coffin",
+     "coffin hands"
     ]
    },
    {
@@ -13866,7 +15579,9 @@
     "aliases": [
      "jack skellington",
      "haunted mansion holiday",
-     "jack"
+     "jack",
+     "nightmare before christmas",
+     "holiday overlay"
     ]
    },
    {
@@ -13957,7 +15672,9 @@
     "tier": "superRare",
     "aliases": [
      "brides beating heart",
-     "beating heart"
+     "beating heart",
+     "bride with the heart",
+     "bride heart"
     ]
    },
    {
@@ -14058,6 +15775,60 @@
     "aliases": [
      "mr toad tombstone",
      "mr toad grave"
+    ]
+   },
+   {
+    "id": "following-busts",
+    "name": "Following Busts",
+    "tier": "rare",
+    "aliases": [
+     "following busts",
+     "busts that follow you",
+     "staring busts",
+     "library busts",
+     "marble busts"
+    ]
+   },
+   {
+    "id": "headless-knight",
+    "name": "Headless Knight",
+    "tier": "superRare",
+    "aliases": [
+     "headless knight",
+     "headless ghost"
+    ]
+   },
+   {
+    "id": "ghost-piano-player",
+    "name": "Ghost Piano Player",
+    "tier": "superRare",
+    "aliases": [
+     "ghost piano player",
+     "piano player",
+     "shadow piano player"
+    ]
+   },
+   {
+    "id": "escher-staircases",
+    "name": "Escher Staircases",
+    "tier": "rare",
+    "aliases": [
+     "escher staircases",
+     "escher stairs",
+     "upside down stairs",
+     "upside down staircase",
+     "endless staircase",
+     "stairs"
+    ]
+   },
+   {
+    "id": "ghosts",
+    "name": "Ghosts",
+    "tier": "rare",
+    "aliases": [
+     "ghosts",
+     "ghost",
+     "spirits"
     ]
    }
   ],
@@ -14169,7 +15940,7 @@
    {
     "id": "black-spire-outpost",
     "name": "Black Spire Outpost",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "black spire outpost",
      "black spire"
@@ -14187,7 +15958,7 @@
    {
     "id": "ronto-roasters",
     "name": "Ronto Roasters",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "ronto roasters"
     ]
@@ -14442,7 +16213,8 @@
     "name": "Fuzzy Tauntaun",
     "tier": "rare",
     "aliases": [
-     "fuzzy tauntaun"
+     "fuzzy tauntaun",
+     "tauntaun"
     ]
    },
    {
@@ -14510,7 +16282,7 @@
    {
     "id": "star-tours",
     "name": "Star Tours",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "star tours"
     ]
@@ -14518,7 +16290,7 @@
    {
     "id": "jedi-training",
     "name": "Jedi Training",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jedi training",
      "jedi training trials of the temple"
@@ -14892,6 +16664,63 @@
      "wookiee",
      "wookie"
     ]
+   },
+   {
+    "id": "star-wars-galaxys-edge",
+    "name": "Star Wars Galaxy's Edge",
+    "tier": "common",
+    "aliases": [
+     "star wars galaxys edge",
+     "galaxys edge",
+     "galaxy edge",
+     "star wars land",
+     "galaxys edge land"
+    ]
+   },
+   {
+    "id": "finn",
+    "name": "Finn",
+    "tier": "superRare",
+    "aliases": [
+     "finn"
+    ]
+   },
+   {
+    "id": "poe-dameron",
+    "name": "Poe Dameron",
+    "tier": "superRare",
+    "aliases": [
+     "poe dameron",
+     "poe"
+    ]
+   },
+   {
+    "id": "general-hux",
+    "name": "General Hux",
+    "tier": "superRare",
+    "aliases": [
+     "general hux",
+     "hux"
+    ]
+   },
+   {
+    "id": "lieutenant-bek",
+    "name": "Lieutenant Bek",
+    "tier": "superRare",
+    "aliases": [
+     "lieutenant bek",
+     "lt bek",
+     "bek"
+    ]
+   },
+   {
+    "id": "jawa",
+    "name": "Jawa",
+    "tier": "superRare",
+    "aliases": [
+     "jawa",
+     "jawas"
+    ]
    }
   ],
   "reject": []
@@ -14991,7 +16820,8 @@
      "auction scene",
      "the auction",
      "auction",
-     "wench auction"
+     "wench auction",
+     "bride auction"
     ]
    },
    {
@@ -15144,7 +16974,9 @@
      "skeleton at the helm",
      "helmsman",
      "skeleton captain",
-     "storm scene"
+     "storm scene",
+     "skeleton at the wheel",
+     "skeleton steering"
     ]
    },
    {
@@ -15270,7 +17102,7 @@
    {
     "id": "rum-barrels",
     "name": "Rum Barrels",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "rum barrels",
      "rum",
@@ -15309,7 +17141,7 @@
    {
     "id": "drunken-pirates",
     "name": "Drunken Pirates",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "drunken pirates",
      "drunk pirates",
@@ -15394,6 +17226,17 @@
      "pirate with map",
      "treasure map",
      "map"
+    ]
+   },
+   {
+    "id": "frogs",
+    "name": "Frogs",
+    "tier": "rare",
+    "aliases": [
+     "frogs",
+     "frog",
+     "croaking frogs",
+     "bullfrogs"
     ]
    }
   ],
@@ -16051,7 +17894,7 @@
    {
     "id": "light-up-ears",
     "name": "Light-Up Ears",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "light up ears"
     ]
@@ -16107,7 +17950,7 @@
    {
     "id": "sweatshirt",
     "name": "Sweatshirt",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sweatshirt",
      "hoodie",
@@ -16138,7 +17981,7 @@
    {
     "id": "tote-bag",
     "name": "Tote Bag",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "tote bag",
      "tote",
@@ -16157,7 +18000,7 @@
    {
     "id": "stickers",
     "name": "Stickers",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "stickers",
      "sticker"
@@ -16166,7 +18009,7 @@
    {
     "id": "pajamas",
     "name": "Pajamas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "pajamas",
      "pyjamas",
@@ -16176,7 +18019,7 @@
    {
     "id": "toy-sword",
     "name": "Toy Sword",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "toy sword",
      "pirate sword",
@@ -16186,11 +18029,98 @@
    {
     "id": "candy",
     "name": "Candy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "candy",
      "fudge",
      "candy apple"
+    ]
+   },
+   {
+    "id": "socks",
+    "name": "Socks",
+    "tier": "rare",
+    "aliases": [
+     "socks",
+     "disney socks"
+    ]
+   },
+   {
+    "id": "throw-pillow",
+    "name": "Throw Pillow",
+    "tier": "superRare",
+    "aliases": [
+     "throw pillow",
+     "pillow"
+    ]
+   },
+   {
+    "id": "art-print",
+    "name": "Art Print",
+    "tier": "superRare",
+    "aliases": [
+     "art print",
+     "lithograph",
+     "artwork",
+     "poster"
+    ]
+   },
+   {
+    "id": "belt-bag",
+    "name": "Belt Bag",
+    "tier": "superRare",
+    "aliases": [
+     "belt bag",
+     "fanny pack"
+    ]
+   },
+   {
+    "id": "crocs",
+    "name": "Crocs",
+    "tier": "superRare",
+    "aliases": [
+     "crocs",
+     "mickey crocs"
+    ]
+   },
+   {
+    "id": "shot-glass",
+    "name": "Shot Glass",
+    "tier": "rare",
+    "aliases": [
+     "shot glass",
+     "shot glasses"
+    ]
+   },
+   {
+    "id": "purse",
+    "name": "Purse",
+    "tier": "rare",
+    "aliases": [
+     "purse",
+     "handbag",
+     "crossbody bag",
+     "wallet"
+    ]
+   },
+   {
+    "id": "pen",
+    "name": "Pen",
+    "tier": "superRare",
+    "aliases": [
+     "pen",
+     "pens",
+     "mickey pen"
+    ]
+   },
+   {
+    "id": "book",
+    "name": "Book",
+    "tier": "superRare",
+    "aliases": [
+     "book",
+     "books",
+     "storybook"
     ]
    }
   ],
@@ -16233,7 +18163,9 @@
      "individual lightning lane",
      "ll",
      "lightning lane premier pass",
-     "premier pass"
+     "premier pass",
+     "multi pass",
+     "llmp"
     ]
    },
    {
@@ -16243,7 +18175,8 @@
     "aliases": [
      "cast member",
      "cast members",
-     "cm"
+     "cm",
+     "cms"
     ]
    },
    {
@@ -17031,6 +18964,117 @@
      "magic moment",
      "magical moment"
     ]
+   },
+   {
+    "id": "meet-and-greet",
+    "name": "Meet and Greet",
+    "tier": "okay",
+    "aliases": [
+     "meet and greet",
+     "character meet and greet",
+     "meet n greet"
+    ]
+   },
+   {
+    "id": "disney-adult",
+    "name": "Disney Adult",
+    "tier": "okay",
+    "aliases": [
+     "disney adult",
+     "disney adults"
+    ]
+   },
+   {
+    "id": "quick-service",
+    "name": "Quick Service",
+    "tier": "okay",
+    "aliases": [
+     "quick service",
+     "qs",
+     "counter service"
+    ]
+   },
+   {
+    "id": "table-service",
+    "name": "Table Service",
+    "tier": "okay",
+    "aliases": [
+     "table service",
+     "ts",
+     "sit down restaurant"
+    ]
+   },
+   {
+    "id": "signature-dining",
+    "name": "Signature Dining",
+    "tier": "rare",
+    "aliases": [
+     "signature dining",
+     "signature restaurant"
+    ]
+   },
+   {
+    "id": "snack-credit",
+    "name": "Snack Credit",
+    "tier": "rare",
+    "aliases": [
+     "snack credit",
+     "snack credits"
+    ]
+   },
+   {
+    "id": "free-dining",
+    "name": "Free Dining",
+    "tier": "superRare",
+    "aliases": [
+     "free dining"
+    ]
+   },
+   {
+    "id": "magic-shot",
+    "name": "Magic Shot",
+    "tier": "rare",
+    "aliases": [
+     "magic shot",
+     "magic shots"
+    ]
+   },
+   {
+    "id": "happiest-place-on-earth",
+    "name": "Happiest Place on Earth",
+    "tier": "rare",
+    "aliases": [
+     "happiest place on earth"
+    ]
+   },
+   {
+    "id": "most-magical-place-on-earth",
+    "name": "Most Magical Place on Earth",
+    "tier": "rare",
+    "aliases": [
+     "most magical place on earth"
+    ]
+   },
+   {
+    "id": "parade-route",
+    "name": "Parade Route",
+    "tier": "superRare",
+    "aliases": [
+     "parade route"
+    ]
+   },
+   {
+    "id": "hard-ticket-event",
+    "name": "Hard-Ticket Event",
+    "tier": "rare",
+    "aliases": [
+     "hard ticket event",
+     "hard ticket",
+     "hard ticket party",
+     "mnsshp",
+     "mvmcp",
+     "separate ticket event"
+    ]
    }
   ],
   "reject": []
@@ -17348,7 +19392,7 @@
    {
     "id": "rideshare",
     "name": "Rideshare",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rideshare",
      "uber",
@@ -17418,7 +19462,7 @@
    {
     "id": "wheelchair",
     "name": "Wheelchair",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "wheelchair",
      "wheelchairs"
@@ -17427,7 +19471,7 @@
    {
     "id": "bicycle",
     "name": "Bicycle",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bicycle",
      "bike",
@@ -17657,7 +19701,7 @@
    {
     "id": "melt-away-bay",
     "name": "Melt-Away Bay",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "melt away bay"
     ]
@@ -17674,7 +19718,7 @@
    {
     "id": "miss-tilly",
     "name": "Miss Tilly",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "miss tilly",
      "shrimp boat",
@@ -17684,7 +19728,7 @@
    {
     "id": "chairlift",
     "name": "Chairlift",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "chairlift",
      "ski lift"
@@ -17982,6 +20026,49 @@
     "aliases": [
      "bay cove"
     ]
+   },
+   {
+    "id": "volcanic-waterslide",
+    "name": "Volcanic Waterslide",
+    "tier": "superRare",
+    "aliases": [
+     "volcanic waterslide"
+    ]
+   },
+   {
+    "id": "tubestone-curl",
+    "name": "Tubestone Curl",
+    "tier": "superRare",
+    "aliases": [
+     "tubestone curl"
+    ]
+   },
+   {
+    "id": "ka-maka-grotto",
+    "name": "Ka Maka Grotto",
+    "tier": "superRare",
+    "aliases": [
+     "ka maka grotto"
+    ]
+   },
+   {
+    "id": "blustery-bay",
+    "name": "Blustery Bay",
+    "tier": "superRare",
+    "aliases": [
+     "blustery bay"
+    ]
+   },
+   {
+    "id": "aulani-waikolohe-valley",
+    "name": "Aulani Waikolohe Valley",
+    "tier": "rare",
+    "aliases": [
+     "aulani waikolohe valley",
+     "aulani",
+     "waikolohe valley",
+     "aulani water park"
+    ]
    }
   ],
   "reject": [
@@ -18261,7 +20348,9 @@
     "name": "Cabanas",
     "tier": "rare",
     "aliases": [
-     "cabanas"
+     "cabanas",
+     "buffet",
+     "cabanas buffet"
     ]
    },
    {
@@ -18270,7 +20359,9 @@
     "tier": "rare",
     "aliases": [
      "arendelle a frozen dining adventure",
-     "arendelle"
+     "arendelle",
+     "frozen dining",
+     "frozen restaurant"
     ]
    },
    {
@@ -18374,7 +20465,9 @@
     "tier": "rare",
     "aliases": [
      "quiet cove",
-     "quiet cove pool"
+     "quiet cove pool",
+     "adult pool",
+     "adults only pool"
     ]
    },
    {
@@ -18440,7 +20533,7 @@
    {
     "id": "serenity-bay",
     "name": "Serenity Bay",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "serenity bay"
     ]
@@ -18600,7 +20693,7 @@
    {
     "id": "nassau",
     "name": "Nassau",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "nassau",
      "bahamas"
@@ -18609,7 +20702,7 @@
    {
     "id": "alaska",
     "name": "Alaska",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "alaska"
     ]
@@ -18702,7 +20795,7 @@
    {
     "id": "formal-night",
     "name": "Formal Night",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "formal night",
      "semi formal night",
@@ -18790,6 +20883,148 @@
      "navigator",
      "dcl navigator app"
     ]
+   },
+   {
+    "id": "caribbean",
+    "name": "Caribbean",
+    "tier": "rare",
+    "aliases": [
+     "caribbean",
+     "caribbean cruise"
+    ]
+   },
+   {
+    "id": "mexico",
+    "name": "Mexico",
+    "tier": "rare",
+    "aliases": [
+     "mexico",
+     "mexican riviera"
+    ]
+   },
+   {
+    "id": "mediterranean",
+    "name": "Mediterranean",
+    "tier": "superRare",
+    "aliases": [
+     "mediterranean",
+     "europe",
+     "european cruise"
+    ]
+   },
+   {
+    "id": "hawaii",
+    "name": "Hawaii",
+    "tier": "superRare",
+    "aliases": [
+     "hawaii",
+     "hawaiian cruise"
+    ]
+   },
+   {
+    "id": "key-west",
+    "name": "Key West",
+    "tier": "superRare",
+    "aliases": [
+     "key west"
+    ]
+   },
+   {
+    "id": "san-diego",
+    "name": "San Diego",
+    "tier": "rare",
+    "aliases": [
+     "san diego"
+    ]
+   },
+   {
+    "id": "port-adventures",
+    "name": "Port Adventures",
+    "tier": "rare",
+    "aliases": [
+     "port adventures",
+     "port adventure",
+     "excursions",
+     "shore excursions"
+    ]
+   },
+   {
+    "id": "muster-drill",
+    "name": "Muster Drill",
+    "tier": "rare",
+    "aliases": [
+     "muster drill",
+     "safety drill",
+     "lifeboat drill"
+    ]
+   },
+   {
+    "id": "stateroom",
+    "name": "Stateroom",
+    "tier": "rare",
+    "aliases": [
+     "stateroom",
+     "staterooms",
+     "cabin"
+    ]
+   },
+   {
+    "id": "verandah",
+    "name": "Verandah",
+    "tier": "superRare",
+    "aliases": [
+     "verandah",
+     "veranda",
+     "balcony"
+    ]
+   },
+   {
+    "id": "towel-animals",
+    "name": "Towel Animals",
+    "tier": "rare",
+    "aliases": [
+     "towel animals",
+     "towel animal"
+    ]
+   },
+   {
+    "id": "concierge",
+    "name": "Concierge",
+    "tier": "superRare",
+    "aliases": [
+     "concierge",
+     "concierge level"
+    ]
+   },
+   {
+    "id": "frozen-a-musical-spectacular",
+    "name": "Frozen A Musical Spectacular",
+    "tier": "superRare",
+    "aliases": [
+     "frozen a musical spectacular",
+     "frozen musical",
+     "frozen show"
+    ]
+   },
+   {
+    "id": "believe",
+    "name": "Believe",
+    "tier": "superRare",
+    "aliases": [
+     "believe",
+     "believe show",
+     "disneys believe"
+    ]
+   },
+   {
+    "id": "ironcycle-test-run",
+    "name": "Ironcycle Test Run",
+    "tier": "superRare",
+    "aliases": [
+     "ironcycle test run",
+     "ironcycle",
+     "iron cycle"
+    ]
    }
   ],
   "reject": [
@@ -18861,7 +21096,7 @@
    {
     "id": "matterhorn",
     "name": "Matterhorn",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "matterhorn",
      "matterhorn mountain"
@@ -19134,7 +21369,9 @@
     "tier": "rare",
     "aliases": [
      "s s columbia",
-     "ss columbia"
+     "ss columbia",
+     "columbia",
+     "sailing ship columbia"
     ]
    },
    {
@@ -19301,7 +21538,7 @@
    {
     "id": "eiffel-tower-replica",
     "name": "Eiffel Tower Replica",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eiffel tower replica",
      "eiffel tower",
@@ -19311,7 +21548,7 @@
    {
     "id": "mayan-pyramid",
     "name": "Mayan Pyramid",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mayan pyramid",
      "pyramid",
@@ -19378,7 +21615,9 @@
     "aliases": [
      "echo lake dinosaur",
      "gertie",
-     "gertie the dinosaur"
+     "gertie the dinosaur",
+     "dinosaur gertie",
+     "gerties ice cream"
     ]
    },
    {
@@ -19502,6 +21741,46 @@
      "american adventure building",
      "american adventure"
     ]
+   },
+   {
+    "id": "collectors-fortress",
+    "name": "Collector's Fortress",
+    "tier": "rare",
+    "aliases": [
+     "collectors fortress",
+     "mission breakout building"
+    ]
+   },
+   {
+    "id": "avengers-headquarters",
+    "name": "Avengers Headquarters",
+    "tier": "superRare",
+    "aliases": [
+     "avengers headquarters",
+     "avengers hq",
+     "avengers tower"
+    ]
+   },
+   {
+    "id": "small-world-clock-tower",
+    "name": "Small World Clock Tower",
+    "tier": "rare",
+    "aliases": [
+     "small world clock tower",
+     "small world clock",
+     "small world facade",
+     "its a small world clock"
+    ]
+   },
+   {
+    "id": "moonliner",
+    "name": "Moonliner",
+    "tier": "superRare",
+    "aliases": [
+     "moonliner",
+     "tomorrowland rocket",
+     "rocket"
+    ]
    }
   ],
   "reject": []
@@ -19588,7 +21867,7 @@
    {
     "id": "baroque-hoedown",
     "name": "Baroque Hoedown",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "baroque hoedown",
      "electrical parade song",
@@ -19639,7 +21918,7 @@
    {
     "id": "sweet-emotion",
     "name": "Sweet Emotion",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "sweet emotion"
     ]
@@ -19655,7 +21934,7 @@
    {
     "id": "love-in-an-elevator",
     "name": "Love in an Elevator",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "love in an elevator"
     ]
@@ -19671,7 +21950,7 @@
    {
     "id": "everybody-wants-to-rule-the-world",
     "name": "Everybody Wants to Rule the World",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "everybody wants to rule the world"
     ]
@@ -19695,7 +21974,7 @@
    {
     "id": "in-summer",
     "name": "In Summer",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "in summer"
     ]
@@ -19712,7 +21991,7 @@
    {
     "id": "happily-ever-after",
     "name": "Happily Ever After",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "happily ever after",
      "happily ever after song"
@@ -19979,7 +22258,7 @@
    {
     "id": "heigh-ho",
     "name": "Heigh-Ho",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "heigh ho",
      "hi ho"
@@ -20173,6 +22452,129 @@
      "how far i ll go",
      "how far ill go"
     ]
+   },
+   {
+    "id": "hawaiian-war-chant",
+    "name": "The Hawaiian War Chant",
+    "tier": "superRare",
+    "aliases": [
+     "hawaiian war chant"
+    ]
+   },
+   {
+    "id": "lets-all-sing-like-the-birdies-sing",
+    "name": "Let's All Sing Like the Birdies Sing",
+    "tier": "superRare",
+    "aliases": [
+     "lets all sing like the birdies sing",
+     "sing like the birdies sing"
+    ]
+   },
+   {
+    "id": "twilight-zone-theme",
+    "name": "The Twilight Zone Theme",
+    "tier": "rare",
+    "aliases": [
+     "twilight zone theme",
+     "twilight zone"
+    ]
+   },
+   {
+    "id": "raiders-march",
+    "name": "Raiders March",
+    "tier": "okay",
+    "aliases": [
+     "raiders march",
+     "indiana jones theme",
+     "indiana jones song"
+    ]
+   },
+   {
+    "id": "star-wars-main-theme",
+    "name": "Star Wars Main Theme",
+    "tier": "okay",
+    "aliases": [
+     "star wars main theme",
+     "star wars theme",
+     "main title",
+     "star wars song"
+    ]
+   },
+   {
+    "id": "imperial-march",
+    "name": "The Imperial March",
+    "tier": "okay",
+    "aliases": [
+     "imperial march",
+     "darth vader theme",
+     "darth vaders theme"
+    ]
+   },
+   {
+    "id": "nothing-can-stop-us-now",
+    "name": "Nothing Can Stop Us Now",
+    "tier": "rare",
+    "aliases": [
+     "nothing can stop us now"
+    ]
+   },
+   {
+    "id": "un-poco-loco",
+    "name": "Un Poco Loco",
+    "tier": "rare",
+    "aliases": [
+     "un poco loco"
+    ]
+   },
+   {
+    "id": "prince-ali",
+    "name": "Prince Ali",
+    "tier": "rare",
+    "aliases": [
+     "prince ali"
+    ]
+   },
+   {
+    "id": "zero-to-hero",
+    "name": "Zero to Hero",
+    "tier": "rare",
+    "aliases": [
+     "zero to hero"
+    ]
+   },
+   {
+    "id": "i-see-the-light",
+    "name": "I See the Light",
+    "tier": "rare",
+    "aliases": [
+     "i see the light"
+    ]
+   },
+   {
+    "id": "born-to-be-wild",
+    "name": "Born to Be Wild",
+    "tier": "rare",
+    "aliases": [
+     "born to be wild"
+    ]
+   },
+   {
+    "id": "walking-on-sunshine",
+    "name": "Walking on Sunshine",
+    "tier": "rare",
+    "aliases": [
+     "walking on sunshine"
+    ]
+   },
+   {
+    "id": "song-2",
+    "name": "Song 2",
+    "tier": "superRare",
+    "aliases": [
+     "song 2",
+     "song two",
+     "woo hoo"
+    ]
    }
   ],
   "reject": []
@@ -20294,7 +22696,8 @@
     "tier": "okay",
     "aliases": [
      "incredicoaster",
-     "incredibles coaster"
+     "incredibles coaster",
+     "incredibles"
     ]
    },
    {
@@ -20362,7 +22765,8 @@
      "finding nemo the big blue and beyond",
      "finding nemo the musical",
      "nemo musical",
-     "big blue and beyond"
+     "big blue and beyond",
+     "finding nemo musical"
     ]
    },
    {
@@ -20389,7 +22793,8 @@
     "tier": "okay",
     "aliases": [
      "lightning mcqueens racing academy",
-     "racing academy"
+     "racing academy",
+     "lightning mcqueen"
     ]
    },
    {
@@ -20398,7 +22803,9 @@
     "tier": "rare",
     "aliases": [
      "heimlichs chew chew train",
-     "chew chew train"
+     "chew chew train",
+     "heimlich",
+     "heimlichs"
     ]
    },
    {
@@ -20406,7 +22813,10 @@
     "name": "Flik's Flyers",
     "tier": "rare",
     "aliases": [
-     "fliks flyers"
+     "fliks flyers",
+     "flik",
+     "fliks",
+     "flik flyers"
     ]
    },
    {
@@ -20441,7 +22851,9 @@
     "tier": "rare",
     "aliases": [
      "jessies critter carousel",
-     "critter carousel"
+     "critter carousel",
+     "jessie",
+     "jessies carousel"
     ]
    },
    {
@@ -20475,7 +22887,9 @@
     "tier": "rare",
     "aliases": [
      "toy soldiers parachute drop",
-     "parachute drop"
+     "parachute drop",
+     "toy soldiers",
+     "army men"
     ]
    },
    {
@@ -20560,7 +22974,7 @@
    {
     "id": "a-bugs-land",
     "name": "A Bug's Land",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "a bugs land",
      "bugs land"
@@ -20569,7 +22983,7 @@
    {
     "id": "toy-story-hotel",
     "name": "Toy Story Hotel",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "toy story hotel"
     ]
@@ -20577,7 +22991,7 @@
    {
     "id": "pixar-place-hotel",
     "name": "Pixar Place Hotel",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "pixar place hotel"
     ]
@@ -20585,7 +22999,7 @@
    {
     "id": "pixar-pier",
     "name": "Pixar Pier",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "pixar pier"
     ]
@@ -20593,7 +23007,7 @@
    {
     "id": "toy-story-land",
     "name": "Toy Story Land",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "toy story land"
     ]
@@ -20601,7 +23015,7 @@
    {
     "id": "cars-land",
     "name": "Cars Land",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "cars land"
     ]
@@ -20617,7 +23031,7 @@
    {
     "id": "disney-pixar-short-film-festival",
     "name": "Disney Pixar Short Film Festival",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "disney pixar short film festival",
      "short film festival"
@@ -20682,6 +23096,16 @@
     "aliases": [
      "toy story pizza planet arcade",
      "pizza planet arcade"
+    ]
+   },
+   {
+    "id": "better-together-a-pixar-pals-celebration",
+    "name": "Better Together A Pixar Pals Celebration",
+    "tier": "superRare",
+    "aliases": [
+     "better together a pixar pals celebration",
+     "better together",
+     "better together parade"
     ]
    }
   ],
@@ -20757,7 +23181,8 @@
      "astro orbitor",
      "rocket jets",
      "star jets",
-     "orbitron"
+     "orbitron",
+     "astro jets"
     ]
    },
    {
@@ -21281,6 +23706,39 @@
     "tier": "superRare",
     "aliases": [
      "carousel theater"
+    ]
+   },
+   {
+    "id": "ufo-zone",
+    "name": "UFO Zone",
+    "tier": "superRare",
+    "aliases": [
+     "ufo zone"
+    ]
+   },
+   {
+    "id": "moonliner",
+    "name": "Moonliner",
+    "tier": "superRare",
+    "aliases": [
+     "moonliner"
+    ]
+   },
+   {
+    "id": "magic-eye-theater",
+    "name": "Magic Eye Theater",
+    "tier": "superRare",
+    "aliases": [
+     "magic eye theater",
+     "magic eye theatre"
+    ]
+   },
+   {
+    "id": "cool-ship",
+    "name": "Cool Ship",
+    "tier": "superRare",
+    "aliases": [
+     "cool ship"
     ]
    }
   ],

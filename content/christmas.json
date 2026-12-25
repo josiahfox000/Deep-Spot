@@ -11,7 +11,8 @@
     "aliases": [
      "its a wonderful life",
      "wonderful life",
-     "its a wonderful life 1946"
+     "its a wonderful life 1946",
+     "greatest gift"
     ]
    },
    {
@@ -24,7 +25,9 @@
      "miracle on thirty fourth street",
      "miracle on 34th",
      "miracle on 34 street",
-     "miracle on thirty fourth st"
+     "miracle on thirty fourth st",
+     "miracle on 34th street 1947",
+     "miracle on 34th street 1994"
     ]
    },
    {
@@ -140,9 +143,12 @@
    {
     "id": "babes-in-toyland",
     "name": "Babes in Toyland",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
-     "babes in toyland"
+     "babes in toyland",
+     "march of the wooden soldiers",
+     "babes in toyland 1934",
+     "babes in toyland 1961"
     ]
    },
    {
@@ -196,7 +202,7 @@
    {
     "id": "bells-of-st-marys",
     "name": "The Bells of St. Mary's",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bells of st marys",
      "bells of saint marys"
@@ -269,7 +275,7 @@
    {
     "id": "mr-magoos-christmas-carol",
     "name": "Mr. Magoo's Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr magoos christmas carol",
      "mister magoos christmas carol",
@@ -578,7 +584,7 @@
    {
     "id": "garfield-christmas",
     "name": "A Garfield Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "garfield christmas"
     ]
@@ -602,7 +608,7 @@
    {
     "id": "snowman",
     "name": "The Snowman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "snowman"
     ]
@@ -761,7 +767,7 @@
    {
     "id": "beauty-and-the-beast-the-enchanted-christmas",
     "name": "Beauty and the Beast: The Enchanted Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "beauty and the beast the enchanted christmas",
      "beauty and the beast",
@@ -771,7 +777,7 @@
    {
     "id": "mickeys-once-upon-a-christmas",
     "name": "Mickey's Once Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys once upon a christmas"
     ]
@@ -812,7 +818,7 @@
    {
     "id": "die-hard-2",
     "name": "Die Hard 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "die hard 2",
      "die hard 2 die harder",
@@ -823,7 +829,7 @@
    {
     "id": "edward-scissorhands",
     "name": "Edward Scissorhands",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "edward scissorhands"
     ]
@@ -831,7 +837,7 @@
    {
     "id": "batman-returns",
     "name": "Batman Returns",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "batman returns"
     ]
@@ -908,7 +914,9 @@
     "aliases": [
      "elf",
      "elf movie",
-     "buddy the elf movie"
+     "buddy the elf movie",
+     "elf the movie",
+     "elf 2003"
     ]
    },
    {
@@ -917,7 +925,8 @@
     "tier": "common",
     "aliases": [
      "polar express",
-     "polar expess"
+     "polar expess",
+     "polar express 2004"
     ]
    },
    {
@@ -954,7 +963,7 @@
    {
     "id": "surviving-christmas",
     "name": "Surviving Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "surviving christmas"
     ]
@@ -1003,7 +1012,7 @@
    {
     "id": "this-christmas",
     "name": "This Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "this christmas"
     ]
@@ -1059,7 +1068,7 @@
    {
     "id": "home-alone-4",
     "name": "Home Alone 4",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "home alone 4",
      "home alone 4 taking back the house",
@@ -1069,7 +1078,7 @@
    {
     "id": "national-lampoons-christmas-vacation-2",
     "name": "National Lampoon's Christmas Vacation 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "national lampoons christmas vacation 2",
      "christmas vacation 2",
@@ -1079,7 +1088,7 @@
    {
     "id": "mickeys-twice-upon-a-christmas",
     "name": "Mickey's Twice Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys twice upon a christmas"
     ]
@@ -1087,7 +1096,7 @@
    {
     "id": "shrek-the-halls",
     "name": "Shrek the Halls",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "shrek the halls"
     ]
@@ -1278,7 +1287,7 @@
    {
     "id": "madea-christmas",
     "name": "A Madea Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "madea christmas",
      "tyler perrys a madea christmas"
@@ -1295,7 +1304,7 @@
    {
     "id": "daddys-home-2",
     "name": "Daddy's Home 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "daddys home 2"
     ]
@@ -1311,7 +1320,7 @@
    {
     "id": "man-who-invented-christmas",
     "name": "The Man Who Invented Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "man who invented christmas"
     ]
@@ -1462,7 +1471,7 @@
    {
     "id": "christmas-story-christmas",
     "name": "A Christmas Story Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas story christmas"
     ]
@@ -1470,7 +1479,7 @@
    {
     "id": "falling-for-christmas",
     "name": "Falling for Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "falling for christmas"
     ]
@@ -1529,7 +1538,7 @@
    {
     "id": "olafs-frozen-adventure",
     "name": "Olaf's Frozen Adventure",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "olafs frozen adventure"
     ]
@@ -1537,7 +1546,7 @@
    {
     "id": "rise-of-the-guardians",
     "name": "Rise of the Guardians",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "rise of the guardians"
     ]
@@ -2071,7 +2080,7 @@
    {
     "id": "love-actually",
     "name": "Love Actually",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "love actually"
     ]
@@ -2087,7 +2096,7 @@
    {
     "id": "bad-santa-2",
     "name": "Bad Santa 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad santa 2",
      "bad santa two"
@@ -2096,7 +2105,7 @@
    {
     "id": "night-before",
     "name": "The Night Before",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "night before",
      "night before 2015"
@@ -2105,7 +2114,7 @@
    {
     "id": "office-christmas-party",
     "name": "Office Christmas Party",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "office christmas party"
     ]
@@ -2129,7 +2138,7 @@
    {
     "id": "lethal-weapon",
     "name": "Lethal Weapon",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "lethal weapon"
     ]
@@ -2137,7 +2146,7 @@
    {
     "id": "bad-moms-christmas",
     "name": "A Bad Moms Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad moms christmas",
      "bad moms 2"
@@ -2199,7 +2208,7 @@
    {
     "id": "family-man",
     "name": "The Family Man",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "family man"
     ]
@@ -2559,7 +2568,7 @@
    {
     "id": "candy-cane-lane",
     "name": "Candy Cane Lane",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "candy cane lane"
     ]
@@ -2822,6 +2831,247 @@
     "aliases": [
      "very merry cricket"
     ]
+   },
+   {
+    "id": "serendipity",
+    "name": "Serendipity",
+    "tier": "superRare",
+    "aliases": [
+     "serendipity"
+    ]
+   },
+   {
+    "id": "holdovers",
+    "name": "The Holdovers",
+    "tier": "rare",
+    "aliases": [
+     "holdovers"
+    ]
+   },
+   {
+    "id": "very-murray-christmas",
+    "name": "A Very Murray Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "very murray christmas"
+    ]
+   },
+   {
+    "id": "christmas-eve-in-miller-s-point",
+    "name": "Christmas Eve in Miller's Point",
+    "tier": "superRare",
+    "aliases": [
+     "christmas eve in miller s point",
+     "christmas eve in millers point"
+    ]
+   },
+   {
+    "id": "christmas-with-the-chosen-holy-night",
+    "name": "Christmas with The Chosen: Holy Night",
+    "tier": "superRare",
+    "aliases": [
+     "christmas with the chosen holy night",
+     "chosen holy night",
+     "holy night"
+    ]
+   },
+   {
+    "id": "in-the-good-old-summertime",
+    "name": "In the Good Old Summertime",
+    "tier": "superRare",
+    "aliases": [
+     "in the good old summertime"
+    ]
+   },
+   {
+    "id": "grumpy-old-men",
+    "name": "Grumpy Old Men",
+    "tier": "superRare",
+    "aliases": [
+     "grumpy old men"
+    ]
+   },
+   {
+    "id": "merry-christmas-drake-and-josh",
+    "name": "Merry Christmas, Drake & Josh",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas drake and josh",
+     "drake and josh christmas"
+    ]
+   },
+   {
+    "id": "snow-2004",
+    "name": "Snow (2004)",
+    "tier": "superRare",
+    "aliases": [
+     "snow 2004",
+     "snow",
+     "snow abc family"
+    ]
+   },
+   {
+    "id": "christmas-blessing",
+    "name": "The Christmas Blessing",
+    "tier": "superRare",
+    "aliases": [
+     "christmas blessing"
+    ]
+   },
+   {
+    "id": "christmas-hope",
+    "name": "The Christmas Hope",
+    "tier": "superRare",
+    "aliases": [
+     "christmas hope"
+    ]
+   },
+   {
+    "id": "christmas-in-canaan",
+    "name": "Christmas in Canaan",
+    "tier": "superRare",
+    "aliases": [
+     "christmas in canaan"
+    ]
+   },
+   {
+    "id": "claus-family",
+    "name": "The Claus Family",
+    "tier": "superRare",
+    "aliases": [
+     "claus family"
+    ]
+   },
+   {
+    "id": "best-christmas-ever",
+    "name": "The Best Christmas Ever",
+    "tier": "superRare",
+    "aliases": [
+     "best christmas ever"
+    ]
+   },
+   {
+    "id": "christmas-on-mistletoe-farm",
+    "name": "Christmas on Mistletoe Farm",
+    "tier": "superRare",
+    "aliases": [
+     "christmas on mistletoe farm"
+    ]
+   },
+   {
+    "id": "shepherd-2023",
+    "name": "The Shepherd (2023)",
+    "tier": "superRare",
+    "aliases": [
+     "shepherd 2023",
+     "shepherd"
+    ]
+   },
+   {
+    "id": "merry-little-batman",
+    "name": "Merry Little Batman",
+    "tier": "superRare",
+    "aliases": [
+     "merry little batman"
+    ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
+   },
+   {
+    "id": "search-for-santa-paws",
+    "name": "The Search for Santa Paws",
+    "tier": "superRare",
+    "aliases": [
+     "search for santa paws",
+     "santa paws"
+    ]
+   },
+   {
+    "id": "ice-age-a-mammoth-christmas",
+    "name": "Ice Age: A Mammoth Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "ice age a mammoth christmas",
+     "mammoth christmas",
+     "ice age christmas"
+    ]
+   },
+   {
+    "id": "how-murray-saved-christmas",
+    "name": "How Murray Saved Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "how murray saved christmas"
+    ]
+   },
+   {
+    "id": "elf-s-story-the-elf-on-the-shelf",
+    "name": "An Elf's Story: The Elf on the Shelf",
+    "tier": "superRare",
+    "aliases": [
+     "elf s story the elf on the shelf",
+     "elfs story",
+     "elf on the shelf an elfs story",
+     "elf on the shelf"
+    ]
+   },
+   {
+    "id": "reindeer-in-here",
+    "name": "Reindeer in Here",
+    "tier": "superRare",
+    "aliases": [
+     "reindeer in here"
+    ]
+   },
+   {
+    "id": "santa-s-apprentice",
+    "name": "Santa's Apprentice",
+    "tier": "superRare",
+    "aliases": [
+     "santa s apprentice",
+     "santas apprentice"
+    ]
+   },
+   {
+    "id": "bear-who-slept-through-christmas",
+    "name": "The Bear Who Slept Through Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "bear who slept through christmas"
+    ]
+   },
+   {
+    "id": "mr-willowby-s-christmas-tree",
+    "name": "Mr. Willowby's Christmas Tree",
+    "tier": "superRare",
+    "aliases": [
+     "mr willowby s christmas tree",
+     "mr willowbys christmas tree"
+    ]
+   },
+   {
+    "id": "gift-of-the-magi",
+    "name": "The Gift of the Magi",
+    "tier": "superRare",
+    "aliases": [
+     "gift of the magi"
+    ]
+   },
+   {
+    "id": "nutcracker-ballet-film",
+    "name": "The Nutcracker (ballet film)",
+    "tier": "superRare",
+    "aliases": [
+     "nutcracker ballet film",
+     "nutcracker",
+     "nutcracker in 3d"
+    ]
    }
   ],
   "reject": [
@@ -2893,7 +3143,7 @@
    {
     "id": "mr-magoos-christmas-carol",
     "name": "Mr. Magoo's Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr magoos christmas carol",
      "mister magoos christmas carol",
@@ -2945,7 +3195,7 @@
    {
     "id": "twas-the-night-before-christmas",
     "name": "'Twas the Night Before Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "twas the night before christmas",
      "night before christmas"
@@ -2979,7 +3229,7 @@
    {
     "id": "jack-frost",
     "name": "Jack Frost",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jack frost"
     ]
@@ -3023,7 +3273,7 @@
    {
     "id": "flintstone-christmas",
     "name": "A Flintstone Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "flintstone christmas",
      "flintstones christmas"
@@ -3040,7 +3290,7 @@
    {
     "id": "garfield-christmas",
     "name": "A Garfield Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "garfield christmas"
     ]
@@ -3048,7 +3298,7 @@
    {
     "id": "snowman",
     "name": "The Snowman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "snowman"
     ]
@@ -3091,7 +3341,7 @@
    {
     "id": "beauty-and-the-beast-the-enchanted-christmas",
     "name": "Beauty and the Beast: The Enchanted Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "beauty and the beast the enchanted christmas",
      "beauty and the beast",
@@ -3101,7 +3351,7 @@
    {
     "id": "mickeys-once-upon-a-christmas",
     "name": "Mickey's Once Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys once upon a christmas"
     ]
@@ -3166,7 +3416,7 @@
    {
     "id": "frosty-returns",
     "name": "Frosty Returns",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "frosty returns"
     ]
@@ -3200,7 +3450,7 @@
    {
     "id": "shrek-the-halls",
     "name": "Shrek the Halls",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "shrek the halls"
     ]
@@ -3208,7 +3458,7 @@
    {
     "id": "prep-and-landing",
     "name": "Prep & Landing",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "prep and landing"
     ]
@@ -3290,7 +3540,7 @@
    {
     "id": "olafs-frozen-adventure",
     "name": "Olaf's Frozen Adventure",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "olafs frozen adventure"
     ]
@@ -3298,7 +3548,7 @@
    {
     "id": "rise-of-the-guardians",
     "name": "Rise of the Guardians",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "rise of the guardians"
     ]
@@ -3398,7 +3648,9 @@
     "tier": "superRare",
     "aliases": [
      "veggietales the toy that saved christmas",
-     "toy that saved christmas"
+     "toy that saved christmas",
+     "veggietales",
+     "veggie tales"
     ]
    },
    {
@@ -3620,10 +3872,103 @@
     "aliases": [
      "very merry cricket"
     ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
+   },
+   {
+    "id": "search-for-santa-paws",
+    "name": "The Search for Santa Paws",
+    "tier": "superRare",
+    "aliases": [
+     "search for santa paws",
+     "santa paws"
+    ]
+   },
+   {
+    "id": "ice-age-a-mammoth-christmas",
+    "name": "Ice Age: A Mammoth Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "ice age a mammoth christmas",
+     "mammoth christmas",
+     "ice age christmas"
+    ]
+   },
+   {
+    "id": "how-murray-saved-christmas",
+    "name": "How Murray Saved Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "how murray saved christmas"
+    ]
+   },
+   {
+    "id": "elf-s-story-the-elf-on-the-shelf",
+    "name": "An Elf's Story: The Elf on the Shelf",
+    "tier": "superRare",
+    "aliases": [
+     "elf s story the elf on the shelf",
+     "elfs story",
+     "elf on the shelf an elfs story",
+     "elf on the shelf"
+    ]
+   },
+   {
+    "id": "reindeer-in-here",
+    "name": "Reindeer in Here",
+    "tier": "superRare",
+    "aliases": [
+     "reindeer in here"
+    ]
+   },
+   {
+    "id": "santa-s-apprentice",
+    "name": "Santa's Apprentice",
+    "tier": "superRare",
+    "aliases": [
+     "santa s apprentice",
+     "santas apprentice"
+    ]
+   },
+   {
+    "id": "bear-who-slept-through-christmas",
+    "name": "The Bear Who Slept Through Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "bear who slept through christmas"
+    ]
+   },
+   {
+    "id": "merry-little-batman",
+    "name": "Merry Little Batman",
+    "tier": "superRare",
+    "aliases": [
+     "merry little batman"
+    ]
+   },
+   {
+    "id": "mr-willowby-s-christmas-tree",
+    "name": "Mr. Willowby's Christmas Tree",
+    "tier": "superRare",
+    "aliases": [
+     "mr willowby s christmas tree",
+     "mr willowbys christmas tree"
+    ]
    }
   ],
   "reject": [
-   "elf"
+   "elf",
+   "home alone",
+   "jingle all the way",
+   "frozen",
+   "emmet otter",
+   "muppet christmas carol"
   ]
  },
  {
@@ -3651,7 +3996,8 @@
      "miracle on thirty fourth street",
      "miracle on 34th",
      "miracle on 34 street",
-     "miracle on thirty fourth st"
+     "miracle on thirty fourth st",
+     "miracle on 34th street 1947"
     ]
    },
    {
@@ -3659,7 +4005,8 @@
     "name": "White Christmas",
     "tier": "common",
     "aliases": [
-     "white christmas"
+     "white christmas",
+     "white christmas 1954"
     ]
    },
    {
@@ -3667,7 +4014,8 @@
     "name": "Holiday Inn",
     "tier": "okay",
     "aliases": [
-     "holiday inn"
+     "holiday inn",
+     "holiday inn 1942"
     ]
    },
    {
@@ -3767,9 +4115,12 @@
    {
     "id": "babes-in-toyland",
     "name": "Babes in Toyland",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
-     "babes in toyland"
+     "babes in toyland",
+     "march of the wooden soldiers",
+     "babes in toyland 1934",
+     "babes in toyland 1961"
     ]
    },
    {
@@ -3824,7 +4175,7 @@
    {
     "id": "bells-of-st-marys",
     "name": "The Bells of St. Mary's",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bells of st marys",
      "bells of saint marys"
@@ -3898,7 +4249,7 @@
    {
     "id": "little-drummer-boy",
     "name": "The Little Drummer Boy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "little drummer boy"
     ]
@@ -3906,7 +4257,7 @@
    {
     "id": "mr-magoos-christmas-carol",
     "name": "Mr. Magoo's Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr magoos christmas carol",
      "mister magoos christmas carol",
@@ -4084,9 +4435,30 @@
     "aliases": [
      "stingiest man in town"
     ]
+   },
+   {
+    "id": "in-the-good-old-summertime",
+    "name": "In the Good Old Summertime",
+    "tier": "superRare",
+    "aliases": [
+     "in the good old summertime"
+    ]
+   },
+   {
+    "id": "night-before-christmas-1933-disney-1941-tom-and-jerry-short",
+    "name": "The Night Before Christmas (1933 Disney / 1941 Tom and Jerry short)",
+    "tier": "superRare",
+    "aliases": [
+     "night before christmas 1933 disney 1941 tom and jerry short",
+     "night before christmas"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "santa claus is comin to town",
+   "the year without a santa claus",
+   "twas the night before christmas"
+  ]
  },
  {
   "id": "xmas-80s-90s",
@@ -4151,7 +4523,8 @@
     "name": "Jack Frost",
     "tier": "rare",
     "aliases": [
-     "jack frost"
+     "jack frost",
+     "jack frost 1998"
     ]
    },
    {
@@ -4197,7 +4570,7 @@
    {
     "id": "gremlins",
     "name": "Gremlins",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gremlins"
     ]
@@ -4222,7 +4595,7 @@
    {
     "id": "one-magic-christmas",
     "name": "One Magic Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "one magic christmas"
     ]
@@ -4278,7 +4651,7 @@
    {
     "id": "garfield-christmas",
     "name": "A Garfield Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "garfield christmas"
     ]
@@ -4302,7 +4675,7 @@
    {
     "id": "snowman",
     "name": "The Snowman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "snowman"
     ]
@@ -4345,7 +4718,8 @@
     "name": "Home Alone",
     "tier": "common",
     "aliases": [
-     "home alone"
+     "home alone",
+     "home alone 1990"
     ]
    },
    {
@@ -4363,7 +4737,7 @@
    {
     "id": "home-alone-3",
     "name": "Home Alone 3",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "home alone 3",
      "home alone three"
@@ -4397,7 +4771,8 @@
      "santa clause",
      "santa clause 1",
      "santa clause one",
-     "santa claus movie tim allen"
+     "santa claus movie tim allen",
+     "santa clause 1994"
     ]
    },
    {
@@ -4419,7 +4794,7 @@
    {
     "id": "ill-be-home-for-christmas-1998",
     "name": "I'll Be Home for Christmas (1998)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ill be home for christmas 1998",
      "ill be home for christmas"
@@ -4428,7 +4803,7 @@
    {
     "id": "all-i-want-for-christmas-1991",
     "name": "All I Want for Christmas (1991)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "all i want for christmas 1991",
      "all i want for christmas"
@@ -4461,7 +4836,7 @@
    {
     "id": "beauty-and-the-beast-the-enchanted-christmas",
     "name": "Beauty and the Beast: The Enchanted Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "beauty and the beast the enchanted christmas",
      "beauty and the beast",
@@ -4471,7 +4846,7 @@
    {
     "id": "mickeys-once-upon-a-christmas",
     "name": "Mickey's Once Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys once upon a christmas"
     ]
@@ -4513,7 +4888,7 @@
    {
     "id": "die-hard-2",
     "name": "Die Hard 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "die hard 2",
      "die hard 2 die harder",
@@ -4524,7 +4899,7 @@
    {
     "id": "edward-scissorhands",
     "name": "Edward Scissorhands",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "edward scissorhands"
     ]
@@ -4532,7 +4907,7 @@
    {
     "id": "batman-returns",
     "name": "Batman Returns",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "batman returns"
     ]
@@ -4623,7 +4998,7 @@
    {
     "id": "lethal-weapon",
     "name": "Lethal Weapon",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "lethal weapon"
     ]
@@ -4726,9 +5101,32 @@
     "aliases": [
      "christmas memory"
     ]
+   },
+   {
+    "id": "grumpy-old-men",
+    "name": "Grumpy Old Men",
+    "tier": "superRare",
+    "aliases": [
+     "grumpy old men"
+    ]
+   },
+   {
+    "id": "mr-willowby-s-christmas-tree",
+    "name": "Mr. Willowby's Christmas Tree",
+    "tier": "superRare",
+    "aliases": [
+     "mr willowby s christmas tree",
+     "mr willowbys christmas tree"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "elf",
+   "the polar express",
+   "the family man",
+   "reindeer games",
+   "its a wonderful life"
+  ]
  },
  {
   "id": "xmas-2000s",
@@ -4771,7 +5169,7 @@
    {
     "id": "year-without-a-santa-claus",
     "name": "The Year Without a Santa Claus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "year without a santa claus",
      "year without santa"
@@ -4784,7 +5182,8 @@
     "aliases": [
      "elf",
      "elf movie",
-     "buddy the elf movie"
+     "buddy the elf movie",
+     "elf 2003"
     ]
    },
    {
@@ -4793,7 +5192,8 @@
     "tier": "common",
     "aliases": [
      "polar express",
-     "polar expess"
+     "polar expess",
+     "polar express 2004"
     ]
    },
    {
@@ -4809,7 +5209,7 @@
    {
     "id": "santa-clause-3-the-escape-clause",
     "name": "The Santa Clause 3: The Escape Clause",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "santa clause 3 the escape clause",
      "santa clause 3",
@@ -4830,7 +5230,7 @@
    {
     "id": "surviving-christmas",
     "name": "Surviving Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "surviving christmas"
     ]
@@ -4846,7 +5246,7 @@
    {
     "id": "deck-the-halls-2006",
     "name": "Deck the Halls (2006)",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "deck the halls 2006",
      "deck the halls"
@@ -4879,7 +5279,7 @@
    {
     "id": "this-christmas",
     "name": "This Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "this christmas"
     ]
@@ -4895,7 +5295,7 @@
    {
     "id": "unaccompanied-minors",
     "name": "Unaccompanied Minors",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "unaccompanied minors"
     ]
@@ -4935,7 +5335,7 @@
    {
     "id": "home-alone-4",
     "name": "Home Alone 4",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "home alone 4",
      "home alone 4 taking back the house",
@@ -4955,7 +5355,7 @@
    {
     "id": "mickeys-twice-upon-a-christmas",
     "name": "Mickey's Twice Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys twice upon a christmas"
     ]
@@ -4963,7 +5363,7 @@
    {
     "id": "shrek-the-halls",
     "name": "Shrek the Halls",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "shrek the halls"
     ]
@@ -4971,7 +5371,7 @@
    {
     "id": "prep-and-landing",
     "name": "Prep & Landing",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "prep and landing"
     ]
@@ -5182,7 +5582,7 @@
    {
     "id": "family-man",
     "name": "The Family Man",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "family man"
     ]
@@ -5234,7 +5634,8 @@
     "name": "Noel (2004)",
     "tier": "superRare",
     "aliases": [
-     "noel 2004"
+     "noel 2004",
+     "noel"
     ]
    },
    {
@@ -5338,7 +5739,9 @@
     "tier": "superRare",
     "aliases": [
      "saint nicholas a story of joyful giving",
-     "veggietales saint nicholas"
+     "veggietales saint nicholas",
+     "saint nicholas",
+     "st nicholas"
     ]
    },
    {
@@ -5348,9 +5751,71 @@
     "aliases": [
      "life and adventures of santa claus"
     ]
+   },
+   {
+    "id": "serendipity",
+    "name": "Serendipity",
+    "tier": "superRare",
+    "aliases": [
+     "serendipity"
+    ]
+   },
+   {
+    "id": "merry-christmas-drake-and-josh",
+    "name": "Merry Christmas, Drake & Josh",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas drake and josh",
+     "drake and josh christmas"
+    ]
+   },
+   {
+    "id": "snow-2004",
+    "name": "Snow (2004)",
+    "tier": "superRare",
+    "aliases": [
+     "snow 2004",
+     "snow",
+     "snow abc family"
+    ]
+   },
+   {
+    "id": "christmas-blessing",
+    "name": "The Christmas Blessing",
+    "tier": "superRare",
+    "aliases": [
+     "christmas blessing"
+    ]
+   },
+   {
+    "id": "christmas-hope",
+    "name": "The Christmas Hope",
+    "tier": "superRare",
+    "aliases": [
+     "christmas hope"
+    ]
+   },
+   {
+    "id": "christmas-in-canaan",
+    "name": "Christmas in Canaan",
+    "tier": "superRare",
+    "aliases": [
+     "christmas in canaan"
+    ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "olive the other reindeer",
+   "harry potter"
+  ]
  },
  {
   "id": "xmas-2010s",
@@ -5470,7 +5935,7 @@
    {
     "id": "daddys-home-2",
     "name": "Daddy's Home 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "daddys home 2"
     ]
@@ -5486,7 +5951,7 @@
    {
     "id": "man-who-invented-christmas",
     "name": "The Man Who Invented Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "man who invented christmas"
     ]
@@ -5558,7 +6023,7 @@
    {
     "id": "let-it-snow-2019",
     "name": "Let It Snow (2019)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "let it snow 2019",
      "let it snow",
@@ -5568,7 +6033,7 @@
    {
     "id": "knight-before-christmas",
     "name": "The Knight Before Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "knight before christmas"
     ]
@@ -5637,7 +6102,7 @@
    {
     "id": "christmas-story-christmas",
     "name": "A Christmas Story Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas story christmas"
     ]
@@ -5645,7 +6110,7 @@
    {
     "id": "falling-for-christmas",
     "name": "Falling for Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "falling for christmas"
     ]
@@ -5653,7 +6118,7 @@
    {
     "id": "scrooge-a-christmas-carol",
     "name": "Scrooge: A Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "scrooge a christmas carol",
      "scrooge"
@@ -5662,7 +6127,7 @@
    {
     "id": "journey-to-bethlehem",
     "name": "Journey to Bethlehem",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "journey to bethlehem"
     ]
@@ -5678,7 +6143,7 @@
    {
     "id": "that-christmas",
     "name": "That Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "that christmas"
     ]
@@ -5699,13 +6164,16 @@
     "tier": "superRare",
     "aliases": [
      "christmas with the chosen the messengers",
-     "christmas with the chosen"
+     "christmas with the chosen",
+     "chosen",
+     "messengers",
+     "chosen christmas"
     ]
    },
    {
     "id": "olafs-frozen-adventure",
     "name": "Olaf's Frozen Adventure",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "olafs frozen adventure"
     ]
@@ -5713,7 +6181,7 @@
    {
     "id": "rise-of-the-guardians",
     "name": "Rise of the Guardians",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "rise of the guardians"
     ]
@@ -6160,7 +6628,7 @@
    {
     "id": "bad-santa-2",
     "name": "Bad Santa 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad santa 2",
      "bad santa two"
@@ -6178,7 +6646,7 @@
    {
     "id": "office-christmas-party",
     "name": "Office Christmas Party",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "office christmas party"
     ]
@@ -6194,7 +6662,7 @@
    {
     "id": "bad-moms-christmas",
     "name": "A Bad Moms Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad moms christmas",
      "bad moms 2"
@@ -6239,7 +6707,7 @@
    {
     "id": "iron-man-3",
     "name": "Iron Man 3",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "iron man 3",
      "iron man three"
@@ -6256,7 +6724,7 @@
    {
     "id": "single-all-the-way",
     "name": "Single All the Way",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "single all the way"
     ]
@@ -6264,7 +6732,7 @@
    {
     "id": "8-bit-christmas",
     "name": "8-Bit Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "8 bit christmas",
      "eight bit christmas"
@@ -6281,7 +6749,7 @@
    {
     "id": "boy-called-christmas",
     "name": "A Boy Called Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "boy called christmas"
     ]
@@ -6289,7 +6757,7 @@
    {
     "id": "holidate",
     "name": "Holidate",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "holidate"
     ]
@@ -6354,7 +6822,7 @@
    {
     "id": "hot-frosty",
     "name": "Hot Frosty",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hot frosty"
     ]
@@ -6362,7 +6830,7 @@
    {
     "id": "our-little-secret",
     "name": "Our Little Secret",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "our little secret"
     ]
@@ -6378,7 +6846,7 @@
    {
     "id": "candy-cane-lane",
     "name": "Candy Cane Lane",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "candy cane lane"
     ]
@@ -6488,10 +6956,154 @@
      "stick man",
      "stickman"
     ]
+   },
+   {
+    "id": "holdovers",
+    "name": "The Holdovers",
+    "tier": "rare",
+    "aliases": [
+     "holdovers"
+    ]
+   },
+   {
+    "id": "very-murray-christmas",
+    "name": "A Very Murray Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "very murray christmas"
+    ]
+   },
+   {
+    "id": "christmas-eve-in-miller-s-point",
+    "name": "Christmas Eve in Miller's Point",
+    "tier": "superRare",
+    "aliases": [
+     "christmas eve in miller s point",
+     "christmas eve in millers point"
+    ]
+   },
+   {
+    "id": "christmas-with-the-chosen-holy-night",
+    "name": "Christmas with The Chosen: Holy Night",
+    "tier": "superRare",
+    "aliases": [
+     "christmas with the chosen holy night",
+     "chosen holy night",
+     "holy night"
+    ]
+   },
+   {
+    "id": "claus-family",
+    "name": "The Claus Family",
+    "tier": "superRare",
+    "aliases": [
+     "claus family"
+    ]
+   },
+   {
+    "id": "best-christmas-ever",
+    "name": "The Best Christmas Ever",
+    "tier": "superRare",
+    "aliases": [
+     "best christmas ever"
+    ]
+   },
+   {
+    "id": "christmas-on-mistletoe-farm",
+    "name": "Christmas on Mistletoe Farm",
+    "tier": "superRare",
+    "aliases": [
+     "christmas on mistletoe farm"
+    ]
+   },
+   {
+    "id": "shepherd-2023",
+    "name": "The Shepherd (2023)",
+    "tier": "superRare",
+    "aliases": [
+     "shepherd 2023",
+     "shepherd"
+    ]
+   },
+   {
+    "id": "merry-little-batman",
+    "name": "Merry Little Batman",
+    "tier": "superRare",
+    "aliases": [
+     "merry little batman"
+    ]
+   },
+   {
+    "id": "search-for-santa-paws",
+    "name": "The Search for Santa Paws",
+    "tier": "superRare",
+    "aliases": [
+     "search for santa paws",
+     "santa paws"
+    ]
+   },
+   {
+    "id": "ice-age-a-mammoth-christmas",
+    "name": "Ice Age: A Mammoth Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "ice age a mammoth christmas",
+     "mammoth christmas",
+     "ice age christmas"
+    ]
+   },
+   {
+    "id": "how-murray-saved-christmas",
+    "name": "How Murray Saved Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "how murray saved christmas"
+    ]
+   },
+   {
+    "id": "elf-s-story-the-elf-on-the-shelf",
+    "name": "An Elf's Story: The Elf on the Shelf",
+    "tier": "superRare",
+    "aliases": [
+     "elf s story the elf on the shelf",
+     "elfs story",
+     "elf on the shelf an elfs story",
+     "elf on the shelf"
+    ]
+   },
+   {
+    "id": "reindeer-in-here",
+    "name": "Reindeer in Here",
+    "tier": "superRare",
+    "aliases": [
+     "reindeer in here"
+    ]
+   },
+   {
+    "id": "santa-s-apprentice",
+    "name": "Santa's Apprentice",
+    "tier": "superRare",
+    "aliases": [
+     "santa s apprentice",
+     "santas apprentice"
+    ]
+   },
+   {
+    "id": "christmas-carol-2019-miniseries",
+    "name": "A Christmas Carol (2019 miniseries)",
+    "tier": "superRare",
+    "aliases": [
+     "christmas carol 2019 miniseries",
+     "christmas carol",
+     "christmas carol 2019"
+    ]
    }
   ],
   "reject": [
-   "elf"
+   "elf",
+   "the polar express",
+   "the santa clause",
+   "the holiday"
   ]
  },
  {
@@ -6561,7 +7173,7 @@
    {
     "id": "mr-magoos-christmas-carol",
     "name": "Mr. Magoo's Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr magoos christmas carol",
      "mister magoos christmas carol",
@@ -6746,7 +7358,7 @@
    {
     "id": "garfield-christmas",
     "name": "A Garfield Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "garfield christmas"
     ]
@@ -6787,7 +7399,7 @@
    {
     "id": "best-christmas-pageant-ever",
     "name": "The Best Christmas Pageant Ever",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "best christmas pageant ever"
     ]
@@ -6833,7 +7445,7 @@
    {
     "id": "beauty-and-the-beast-the-enchanted-christmas",
     "name": "Beauty and the Beast: The Enchanted Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "beauty and the beast the enchanted christmas",
      "beauty and the beast",
@@ -6900,7 +7512,7 @@
    {
     "id": "surviving-christmas",
     "name": "Surviving Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "surviving christmas"
     ]
@@ -6916,7 +7528,7 @@
    {
     "id": "this-christmas",
     "name": "This Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "this christmas"
     ]
@@ -6932,7 +7544,7 @@
    {
     "id": "national-lampoons-christmas-vacation-2",
     "name": "National Lampoon's Christmas Vacation 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "national lampoons christmas vacation 2",
      "christmas vacation 2",
@@ -7034,7 +7646,7 @@
    {
     "id": "madea-christmas",
     "name": "A Madea Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "madea christmas",
      "tyler perrys a madea christmas"
@@ -7051,7 +7663,7 @@
    {
     "id": "man-who-invented-christmas",
     "name": "The Man Who Invented Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "man who invented christmas"
     ]
@@ -7059,7 +7671,7 @@
    {
     "id": "christmas-prince",
     "name": "A Christmas Prince",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "christmas prince"
     ]
@@ -7083,7 +7695,7 @@
    {
     "id": "last-christmas",
     "name": "Last Christmas",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "last christmas"
     ]
@@ -7091,7 +7703,7 @@
    {
     "id": "knight-before-christmas",
     "name": "The Knight Before Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "knight before christmas"
     ]
@@ -7099,7 +7711,7 @@
    {
     "id": "jingle-jangle-a-christmas-journey",
     "name": "Jingle Jangle: A Christmas Journey",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jingle jangle a christmas journey",
      "jingle jangle"
@@ -7128,7 +7740,7 @@
    {
     "id": "christmas-story-christmas",
     "name": "A Christmas Story Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas story christmas"
     ]
@@ -7136,7 +7748,7 @@
    {
     "id": "falling-for-christmas",
     "name": "Falling for Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "falling for christmas"
     ]
@@ -7170,7 +7782,7 @@
    {
     "id": "its-a-spongebob-christmas",
     "name": "It's a SpongeBob Christmas!",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "its a spongebob christmas",
      "spongebob christmas"
@@ -7516,7 +8128,7 @@
    {
     "id": "castle-for-christmas",
     "name": "A Castle for Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "castle for christmas"
     ]
@@ -7524,7 +8136,7 @@
    {
     "id": "office-christmas-party",
     "name": "Office Christmas Party",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "office christmas party"
     ]
@@ -7532,7 +8144,7 @@
    {
     "id": "bad-moms-christmas",
     "name": "A Bad Moms Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad moms christmas",
      "bad moms 2"
@@ -7560,7 +8172,7 @@
    {
     "id": "8-bit-christmas",
     "name": "8-Bit Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "8 bit christmas",
      "eight bit christmas"
@@ -7569,7 +8181,7 @@
    {
     "id": "boy-called-christmas",
     "name": "A Boy Called Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "boy called christmas"
     ]
@@ -7775,11 +8387,138 @@
     "aliases": [
      "doras christmas carol adventure"
     ]
+   },
+   {
+    "id": "very-murray-christmas",
+    "name": "A Very Murray Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "very murray christmas"
+    ]
+   },
+   {
+    "id": "christmas-eve-in-miller-s-point",
+    "name": "Christmas Eve in Miller's Point",
+    "tier": "superRare",
+    "aliases": [
+     "christmas eve in miller s point",
+     "christmas eve in millers point"
+    ]
+   },
+   {
+    "id": "christmas-with-the-chosen-holy-night",
+    "name": "Christmas with The Chosen: Holy Night",
+    "tier": "superRare",
+    "aliases": [
+     "christmas with the chosen holy night",
+     "chosen holy night",
+     "holy night"
+    ]
+   },
+   {
+    "id": "merry-christmas-drake-and-josh",
+    "name": "Merry Christmas, Drake & Josh",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas drake and josh",
+     "drake and josh christmas"
+    ]
+   },
+   {
+    "id": "christmas-on-mistletoe-farm",
+    "name": "Christmas on Mistletoe Farm",
+    "tier": "superRare",
+    "aliases": [
+     "christmas on mistletoe farm"
+    ]
+   },
+   {
+    "id": "best-christmas-ever",
+    "name": "The Best Christmas Ever",
+    "tier": "superRare",
+    "aliases": [
+     "best christmas ever"
+    ]
+   },
+   {
+    "id": "how-murray-saved-christmas",
+    "name": "How Murray Saved Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "how murray saved christmas"
+    ]
+   },
+   {
+    "id": "ice-age-a-mammoth-christmas",
+    "name": "Ice Age: A Mammoth Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "ice age a mammoth christmas",
+     "mammoth christmas",
+     "ice age christmas"
+    ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
+   },
+   {
+    "id": "christmas-blessing",
+    "name": "The Christmas Blessing",
+    "tier": "superRare",
+    "aliases": [
+     "christmas blessing"
+    ]
+   },
+   {
+    "id": "christmas-hope",
+    "name": "The Christmas Hope",
+    "tier": "superRare",
+    "aliases": [
+     "christmas hope"
+    ]
+   },
+   {
+    "id": "christmas-in-canaan",
+    "name": "Christmas in Canaan",
+    "tier": "superRare",
+    "aliases": [
+     "christmas in canaan"
+    ]
+   },
+   {
+    "id": "merry-christmas-mr-bean",
+    "name": "Merry Christmas Mr. Bean",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas mr bean",
+     "mr bean christmas"
+    ]
+   },
+   {
+    "id": "mr-willowby-s-christmas-tree",
+    "name": "Mr. Willowby's Christmas Tree",
+    "tier": "superRare",
+    "aliases": [
+     "mr willowby s christmas tree",
+     "mr willowbys christmas tree"
+    ]
    }
   ],
   "reject": [
    "elf",
-   "home alone"
+   "home alone",
+   "the polar express",
+   "the santa clause",
+   "miracle on 34th street",
+   "its a wonderful life",
+   "the holiday",
+   "jingle all the way",
+   "the year without a santa claus"
   ]
  },
  {
@@ -7929,7 +8668,7 @@
    {
     "id": "eloise-at-christmastime",
     "name": "Eloise at Christmastime",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eloise at christmastime"
     ]
@@ -7937,7 +8676,7 @@
    {
     "id": "snowglobe",
     "name": "Snowglobe",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "snowglobe"
     ]
@@ -7953,7 +8692,7 @@
    {
     "id": "home-alone-4",
     "name": "Home Alone 4",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "home alone 4",
      "home alone 4 taking back the house",
@@ -8065,7 +8804,7 @@
    {
     "id": "noelle",
     "name": "Noelle",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "noelle"
     ]
@@ -8091,7 +8830,7 @@
    {
     "id": "holiday-in-the-wild",
     "name": "Holiday in the Wild",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "holiday in the wild"
     ]
@@ -8099,7 +8838,7 @@
    {
     "id": "jingle-jangle-a-christmas-journey",
     "name": "Jingle Jangle: A Christmas Journey",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "jingle jangle a christmas journey",
      "jingle jangle"
@@ -8128,7 +8867,7 @@
    {
     "id": "godmothered",
     "name": "Godmothered",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "godmothered"
     ]
@@ -8136,7 +8875,7 @@
    {
     "id": "home-sweet-home-alone",
     "name": "Home Sweet Home Alone",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "home sweet home alone"
     ]
@@ -8251,7 +8990,7 @@
    {
     "id": "christmas-under-wraps",
     "name": "Christmas Under Wraps",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "christmas under wraps"
     ]
@@ -8275,7 +9014,7 @@
    {
     "id": "christmas-in-evergreen",
     "name": "Christmas in Evergreen",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "christmas in evergreen"
     ]
@@ -8599,7 +9338,7 @@
    {
     "id": "single-all-the-way",
     "name": "Single All the Way",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "single all the way"
     ]
@@ -8607,7 +9346,7 @@
    {
     "id": "8-bit-christmas",
     "name": "8-Bit Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "8 bit christmas",
      "eight bit christmas"
@@ -8731,7 +9470,7 @@
    {
     "id": "operation-christmas-drop",
     "name": "Operation Christmas Drop",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "operation christmas drop"
     ]
@@ -8739,7 +9478,7 @@
    {
     "id": "hot-frosty",
     "name": "Hot Frosty",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hot frosty"
     ]
@@ -8747,7 +9486,7 @@
    {
     "id": "our-little-secret",
     "name": "Our Little Secret",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "our little secret"
     ]
@@ -8763,7 +9502,7 @@
    {
     "id": "candy-cane-lane",
     "name": "Candy Cane Lane",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "candy cane lane"
     ]
@@ -8860,9 +9599,106 @@
     "aliases": [
      "holiday affair"
     ]
+   },
+   {
+    "id": "merry-christmas-drake-and-josh",
+    "name": "Merry Christmas, Drake & Josh",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas drake and josh",
+     "drake and josh christmas"
+    ]
+   },
+   {
+    "id": "snow-2004",
+    "name": "Snow (2004)",
+    "tier": "superRare",
+    "aliases": [
+     "snow 2004",
+     "snow",
+     "snow abc family"
+    ]
+   },
+   {
+    "id": "christmas-blessing",
+    "name": "The Christmas Blessing",
+    "tier": "superRare",
+    "aliases": [
+     "christmas blessing"
+    ]
+   },
+   {
+    "id": "christmas-hope",
+    "name": "The Christmas Hope",
+    "tier": "superRare",
+    "aliases": [
+     "christmas hope"
+    ]
+   },
+   {
+    "id": "christmas-in-canaan",
+    "name": "Christmas in Canaan",
+    "tier": "superRare",
+    "aliases": [
+     "christmas in canaan"
+    ]
+   },
+   {
+    "id": "claus-family",
+    "name": "The Claus Family",
+    "tier": "superRare",
+    "aliases": [
+     "claus family"
+    ]
+   },
+   {
+    "id": "best-christmas-ever",
+    "name": "The Best Christmas Ever",
+    "tier": "superRare",
+    "aliases": [
+     "best christmas ever"
+    ]
+   },
+   {
+    "id": "christmas-on-mistletoe-farm",
+    "name": "Christmas on Mistletoe Farm",
+    "tier": "superRare",
+    "aliases": [
+     "christmas on mistletoe farm"
+    ]
+   },
+   {
+    "id": "shepherd-2023",
+    "name": "The Shepherd (2023)",
+    "tier": "superRare",
+    "aliases": [
+     "shepherd 2023",
+     "shepherd"
+    ]
+   },
+   {
+    "id": "boy-called-christmas",
+    "name": "A Boy Called Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "boy called christmas"
+    ]
+   },
+   {
+    "id": "christmas-with-a-capital-c",
+    "name": "Christmas with a Capital C",
+    "tier": "superRare",
+    "aliases": [
+     "christmas with a capital c"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "elf",
+   "the polar express",
+   "the santa clause",
+   "klaus"
+  ]
  },
  {
   "id": "xmas-santa-movies",
@@ -8940,7 +9776,7 @@
    {
     "id": "twas-the-night-before-christmas",
     "name": "'Twas the Night Before Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "twas the night before christmas",
      "night before christmas"
@@ -8992,7 +9828,8 @@
     "name": "Ernest Saves Christmas",
     "tier": "rare",
     "aliases": [
-     "ernest saves christmas"
+     "ernest saves christmas",
+     "ernest"
     ]
    },
    {
@@ -9006,7 +9843,7 @@
    {
     "id": "snowman",
     "name": "The Snowman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "snowman"
     ]
@@ -9113,7 +9950,7 @@
    {
     "id": "santa-clause-3-the-escape-clause",
     "name": "The Santa Clause 3: The Escape Clause",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "santa clause 3 the escape clause",
      "santa clause 3",
@@ -9133,7 +9970,7 @@
    {
     "id": "mickeys-twice-upon-a-christmas",
     "name": "Mickey's Twice Upon a Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mickeys twice upon a christmas"
     ]
@@ -9141,7 +9978,7 @@
    {
     "id": "prep-and-landing",
     "name": "Prep & Landing",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "prep and landing"
     ]
@@ -9197,7 +10034,7 @@
    {
     "id": "get-santa",
     "name": "Get Santa",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "get santa"
     ]
@@ -9221,7 +10058,7 @@
    {
     "id": "noelle",
     "name": "Noelle",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "noelle"
     ]
@@ -9229,7 +10066,7 @@
    {
     "id": "christmas-chronicles-2",
     "name": "The Christmas Chronicles 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "christmas chronicles 2",
      "christmas chronicles part two",
@@ -9240,7 +10077,7 @@
    {
     "id": "red-one",
     "name": "Red One",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "red one"
     ]
@@ -9248,7 +10085,7 @@
    {
     "id": "rise-of-the-guardians",
     "name": "Rise of the Guardians",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "rise of the guardians"
     ]
@@ -9300,7 +10137,7 @@
    {
     "id": "fatman",
     "name": "Fatman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "fatman",
      "fat man"
@@ -9309,7 +10146,7 @@
    {
     "id": "boy-called-christmas",
     "name": "A Boy Called Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "boy called christmas"
     ]
@@ -9435,12 +10272,78 @@
      "little drummer boy book 2",
      "little drummer boy 2"
     ]
+   },
+   {
+    "id": "claus-family",
+    "name": "The Claus Family",
+    "tier": "superRare",
+    "aliases": [
+     "claus family"
+    ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
+   },
+   {
+    "id": "search-for-santa-paws",
+    "name": "The Search for Santa Paws",
+    "tier": "superRare",
+    "aliases": [
+     "search for santa paws",
+     "santa paws"
+    ]
+   },
+   {
+    "id": "elf-s-story-the-elf-on-the-shelf",
+    "name": "An Elf's Story: The Elf on the Shelf",
+    "tier": "superRare",
+    "aliases": [
+     "elf s story the elf on the shelf",
+     "elfs story",
+     "elf on the shelf an elfs story",
+     "elf on the shelf"
+    ]
+   },
+   {
+    "id": "how-murray-saved-christmas",
+    "name": "How Murray Saved Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "how murray saved christmas"
+    ]
+   },
+   {
+    "id": "reindeer-in-here",
+    "name": "Reindeer in Here",
+    "tier": "superRare",
+    "aliases": [
+     "reindeer in here"
+    ]
+   },
+   {
+    "id": "santa-s-apprentice",
+    "name": "Santa's Apprentice",
+    "tier": "superRare",
+    "aliases": [
+     "santa s apprentice",
+     "santas apprentice"
+    ]
    }
   ],
   "reject": [
    "home alone",
    "a christmas story",
-   "jingle all the way"
+   "jingle all the way",
+   "its a wonderful life",
+   "white christmas",
+   "bad santa",
+   "the grinch",
+   "home alone 2"
   ]
  },
  {
@@ -9505,7 +10408,7 @@
    {
     "id": "year-without-a-santa-claus",
     "name": "The Year Without a Santa Claus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "year without a santa claus",
      "year without santa"
@@ -9568,7 +10471,7 @@
    {
     "id": "home-alone-3",
     "name": "Home Alone 3",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "home alone 3",
      "home alone three"
@@ -9605,7 +10508,7 @@
    {
     "id": "die-hard-2",
     "name": "Die Hard 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "die hard 2",
      "die hard 2 die harder",
@@ -9624,7 +10527,7 @@
    {
     "id": "santa-clause-2",
     "name": "The Santa Clause 2",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "santa clause 2",
      "santa clause two",
@@ -9634,7 +10537,7 @@
    {
     "id": "santa-clause-3-the-escape-clause",
     "name": "The Santa Clause 3: The Escape Clause",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "santa clause 3 the escape clause",
      "santa clause 3",
@@ -9646,7 +10549,7 @@
    {
     "id": "home-alone-4",
     "name": "Home Alone 4",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "home alone 4",
      "home alone 4 taking back the house",
@@ -9674,7 +10577,7 @@
    {
     "id": "shrek-the-halls",
     "name": "Shrek the Halls",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "shrek the halls"
     ]
@@ -9728,7 +10631,7 @@
    {
     "id": "home-sweet-home-alone",
     "name": "Home Sweet Home Alone",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "home sweet home alone"
     ]
@@ -9736,7 +10639,7 @@
    {
     "id": "christmas-story-christmas",
     "name": "A Christmas Story Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas story christmas"
     ]
@@ -9744,7 +10647,7 @@
    {
     "id": "olafs-frozen-adventure",
     "name": "Olaf's Frozen Adventure",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "olafs frozen adventure"
     ]
@@ -9777,7 +10680,7 @@
    {
     "id": "princess-switch-switched-again",
     "name": "The Princess Switch: Switched Again",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "princess switch switched again",
      "princess switch",
@@ -9846,7 +10749,7 @@
    {
     "id": "bad-santa-2",
     "name": "Bad Santa 2",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad santa 2",
      "bad santa two"
@@ -9855,7 +10758,7 @@
    {
     "id": "bad-moms-christmas",
     "name": "A Bad Moms Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bad moms christmas",
      "bad moms 2"
@@ -9965,7 +10868,7 @@
    {
     "id": "batman-returns",
     "name": "Batman Returns",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "batman returns"
     ]
@@ -9985,25 +10888,89 @@
     "aliases": [
      "very brady christmas"
     ]
+   },
+   {
+    "id": "ice-age-a-mammoth-christmas",
+    "name": "Ice Age: A Mammoth Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "ice age a mammoth christmas",
+     "mammoth christmas",
+     "ice age christmas"
+    ]
+   },
+   {
+    "id": "muppet-christmas-carol",
+    "name": "The Muppet Christmas Carol",
+    "tier": "rare",
+    "aliases": [
+     "muppet christmas carol",
+     "muppets christmas carol"
+    ]
+   },
+   {
+    "id": "scrooge-a-christmas-carol",
+    "name": "Scrooge: A Christmas Carol",
+    "tier": "superRare",
+    "aliases": [
+     "scrooge a christmas carol"
+    ]
+   },
+   {
+    "id": "search-for-santa-paws",
+    "name": "The Search for Santa Paws",
+    "tier": "superRare",
+    "aliases": [
+     "search for santa paws",
+     "santa paws"
+    ]
+   },
+   {
+    "id": "in-the-good-old-summertime",
+    "name": "In the Good Old Summertime",
+    "tier": "superRare",
+    "aliases": [
+     "in the good old summertime"
+    ]
+   },
+   {
+    "id": "all-dogs-christmas-carol",
+    "name": "An All Dogs Christmas Carol",
+    "tier": "superRare",
+    "aliases": [
+     "all dogs christmas carol"
+    ]
+   },
+   {
+    "id": "miser-brothers-christmas",
+    "name": "A Miser Brothers' Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "miser brothers christmas"
+    ]
    }
   ],
   "reject": [
-   "elf"
+   "elf",
+   "white christmas",
+   "the shop around the corner",
+   "lethal weapon"
   ]
  },
  {
   "id": "xmas-books",
   "prompt": "Name a Christmas movie or special based on a book, short story, poem or play",
-  "note": "Any adaptation, including versions of A Christmas Carol",
+  "note": "Any adaptation of a book, story, poem, play or comic strip, including versions of A Christmas Carol",
   "answers": [
    {
     "id": "its-a-wonderful-life",
     "name": "It's a Wonderful Life",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "its a wonderful life",
      "wonderful life",
-     "its a wonderful life 1946"
+     "its a wonderful life 1946",
+     "greatest gift"
     ]
    },
    {
@@ -10086,7 +11053,7 @@
    {
     "id": "mr-magoos-christmas-carol",
     "name": "Mr. Magoo's Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr magoos christmas carol",
      "mister magoos christmas carol",
@@ -10129,7 +11096,7 @@
    {
     "id": "twas-the-night-before-christmas",
     "name": "'Twas the Night Before Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "twas the night before christmas",
      "night before christmas"
@@ -10171,7 +11138,7 @@
    {
     "id": "christmas-story",
     "name": "A Christmas Story",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "christmas story",
      "christmas story 1983",
@@ -10181,7 +11148,7 @@
    {
     "id": "die-hard",
     "name": "Die Hard",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "die hard"
     ]
@@ -10213,7 +11180,7 @@
    {
     "id": "snowman",
     "name": "The Snowman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "snowman"
     ]
@@ -10229,7 +11196,7 @@
    {
     "id": "best-christmas-pageant-ever",
     "name": "The Best Christmas Pageant Ever",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "best christmas pageant ever"
     ]
@@ -10307,7 +11274,8 @@
     "tier": "okay",
     "aliases": [
      "christmas with the kranks",
-     "kranks"
+     "kranks",
+     "skipping christmas"
     ]
    },
    {
@@ -10371,7 +11339,7 @@
    {
     "id": "man-who-invented-christmas",
     "name": "The Man Who Invented Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "man who invented christmas"
     ]
@@ -10397,7 +11365,7 @@
    {
     "id": "scrooge-a-christmas-carol",
     "name": "Scrooge: A Christmas Carol",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "scrooge a christmas carol"
     ]
@@ -10405,7 +11373,7 @@
    {
     "id": "nutcracker-and-the-four-realms",
     "name": "The Nutcracker and the Four Realms",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "nutcracker and the four realms"
     ]
@@ -10618,9 +11586,67 @@
     "aliases": [
      "were no angels"
     ]
+   },
+   {
+    "id": "nutcracker-ballet-film",
+    "name": "The Nutcracker (ballet film)",
+    "tier": "rare",
+    "aliases": [
+     "nutcracker ballet film",
+     "nutcracker",
+     "nutcracker in 3d"
+    ]
+   },
+   {
+    "id": "gift-of-the-magi",
+    "name": "The Gift of the Magi",
+    "tier": "superRare",
+    "aliases": [
+     "gift of the magi"
+    ]
+   },
+   {
+    "id": "mr-willowby-s-christmas-tree",
+    "name": "Mr. Willowby's Christmas Tree",
+    "tier": "superRare",
+    "aliases": [
+     "mr willowby s christmas tree",
+     "mr willowbys christmas tree"
+    ]
+   },
+   {
+    "id": "shepherd-2023",
+    "name": "The Shepherd (2023)",
+    "tier": "superRare",
+    "aliases": [
+     "shepherd 2023",
+     "shepherd"
+    ]
+   },
+   {
+    "id": "charlie-brown-christmas",
+    "name": "A Charlie Brown Christmas",
+    "tier": "okay",
+    "aliases": [
+     "charlie brown christmas"
+    ]
+   },
+   {
+    "id": "garfield-christmas",
+    "name": "A Garfield Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "garfield christmas"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "frosty the snowman",
+   "miracle on 34th street",
+   "home alone",
+   "elf",
+   "jingle all the way"
+  ]
  },
  {
   "id": "xmas-faith",
@@ -10734,7 +11760,7 @@
    {
     "id": "christmas-shoes",
     "name": "The Christmas Shoes",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas shoes"
     ]
@@ -10784,7 +11810,7 @@
    {
     "id": "star",
     "name": "The Star",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "star"
     ]
@@ -10792,7 +11818,7 @@
    {
     "id": "journey-to-bethlehem",
     "name": "Journey to Bethlehem",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "journey to bethlehem"
     ]
@@ -10800,7 +11826,7 @@
    {
     "id": "mary-2024",
     "name": "Mary (2024)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mary 2024",
      "mary",
@@ -10810,19 +11836,24 @@
    {
     "id": "christmas-with-the-chosen-the-messengers",
     "name": "Christmas with The Chosen: The Messengers",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas with the chosen the messengers",
-     "christmas with the chosen"
+     "christmas with the chosen",
+     "chosen",
+     "messengers",
+     "chosen christmas"
     ]
    },
    {
     "id": "veggietales-the-toy-that-saved-christmas",
     "name": "VeggieTales: The Toy That Saved Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "veggietales the toy that saved christmas",
-     "toy that saved christmas"
+     "toy that saved christmas",
+     "veggietales",
+     "veggie tales"
     ]
    },
    {
@@ -10862,7 +11893,7 @@
    {
     "id": "jesus-of-nazareth",
     "name": "Jesus of Nazareth",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jesus of nazareth"
     ]
@@ -10941,7 +11972,9 @@
     "tier": "superRare",
     "aliases": [
      "saint nicholas a story of joyful giving",
-     "veggietales saint nicholas"
+     "veggietales saint nicholas",
+     "saint nicholas",
+     "st nicholas"
     ]
    },
    {
@@ -10964,19 +11997,59 @@
    {
     "id": "bells-of-st-marys",
     "name": "The Bells of St. Mary's",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bells of st marys",
      "bells of saint marys"
     ]
+   },
+   {
+    "id": "christmas-with-the-chosen-holy-night",
+    "name": "Christmas with The Chosen: Holy Night",
+    "tier": "rare",
+    "aliases": [
+     "christmas with the chosen holy night",
+     "chosen holy night",
+     "holy night"
+    ]
+   },
+   {
+    "id": "christmas-hope",
+    "name": "The Christmas Hope",
+    "tier": "superRare",
+    "aliases": [
+     "christmas hope"
+    ]
+   },
+   {
+    "id": "christmas-blessing",
+    "name": "The Christmas Blessing",
+    "tier": "superRare",
+    "aliases": [
+     "christmas blessing"
+    ]
+   },
+   {
+    "id": "star-of-bethlehem-2007-documentary",
+    "name": "The Star of Bethlehem (2007 documentary)",
+    "tier": "superRare",
+    "aliases": [
+     "star of bethlehem 2007 documentary",
+     "star of bethlehem"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "the polar express",
+   "the grinch",
+   "a christmas carol",
+   "going my way"
+  ]
  },
  {
   "id": "xmas-musicals",
   "prompt": "Name a Christmas musical (film, TV or stage)",
-  "note": "Ballets count too (The Nutcracker)",
+  "note": "Ballets and oratorios count too (The Nutcracker, Handel's Messiah)",
   "answers": [
    {
     "id": "white-christmas",
@@ -11022,7 +12095,7 @@
    {
     "id": "babes-in-toyland",
     "name": "Babes in Toyland",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "babes in toyland"
     ]
@@ -11185,7 +12258,7 @@
    {
     "id": "spirited",
     "name": "Spirited",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "spirited"
     ]
@@ -11221,7 +12294,8 @@
     "tier": "rare",
     "aliases": [
      "elf the musical",
-     "elf musical"
+     "elf musical",
+     "elf"
     ]
    },
    {
@@ -11247,7 +12321,7 @@
    {
     "id": "nutcracker",
     "name": "The Nutcracker",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "nutcracker",
      "nutcracker ballet",
@@ -11270,7 +12344,8 @@
     "name": "Here's Love",
     "tier": "superRare",
     "aliases": [
-     "heres love"
+     "heres love",
+     "miracle on 34th street the musical"
     ]
    },
    {
@@ -11336,9 +12411,62 @@
     "aliases": [
      "babes in toyland operetta"
     ]
+   },
+   {
+    "id": "handel-s-messiah",
+    "name": "Handel's Messiah",
+    "tier": "rare",
+    "aliases": [
+     "handel s messiah",
+     "messiah",
+     "handels messiah",
+     "hallelujah chorus"
+    ]
+   },
+   {
+    "id": "twas-the-night-before-christmas-1974",
+    "name": "'Twas the Night Before Christmas (1974)",
+    "tier": "superRare",
+    "aliases": [
+     "twas the night before christmas 1974",
+     "twas the night before christmas"
+    ]
+   },
+   {
+    "id": "olaf-s-frozen-adventure",
+    "name": "Olaf's Frozen Adventure",
+    "tier": "superRare",
+    "aliases": [
+     "olaf s frozen adventure",
+     "olafs frozen adventure"
+    ]
+   },
+   {
+    "id": "snowman-stage-show",
+    "name": "The Snowman (stage show)",
+    "tier": "superRare",
+    "aliases": [
+     "snowman stage show",
+     "snowman"
+    ]
+   },
+   {
+    "id": "wonderful-life-stage-musical",
+    "name": "A Wonderful Life (stage musical)",
+    "tier": "superRare",
+    "aliases": [
+     "wonderful life stage musical",
+     "wonderful life",
+     "its a wonderful life the musical"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "frozen",
+   "the sound of music",
+   "mary poppins",
+   "the polar express"
+  ]
  },
  {
   "id": "xmas-santa-actors",
@@ -11361,7 +12489,8 @@
     "aliases": [
      "edmund gwenn",
      "gwenn",
-     "edmund gwen"
+     "edmund gwen",
+     "ed gwenn"
     ]
    },
    {
@@ -11431,7 +12560,7 @@
    {
     "id": "j-k-simmons",
     "name": "J.K. Simmons",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "j k simmons",
      "jk simmons",
@@ -11588,7 +12717,7 @@
    {
     "id": "david-harbour",
     "name": "David Harbour",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "david harbour",
      "harbour"
@@ -11606,7 +12735,7 @@
    {
     "id": "billy-bob-thornton",
     "name": "Billy Bob Thornton",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "billy bob thornton",
      "thornton"
@@ -11647,16 +12776,25 @@
     ]
    },
    {
-    "id": "burl-ives",
-    "name": "Burl Ives",
+    "id": "james-cosmo",
+    "name": "James Cosmo",
     "tier": "superRare",
     "aliases": [
-     "burl ives"
+     "james cosmo",
+     "cosmo"
     ]
    }
   ],
   "reject": [
-   "santa claus"
+   "santa claus",
+   "kris kringle",
+   "santa",
+   "burl ives",
+   "vince vaughn",
+   "will ferrell",
+   "jim carrey",
+   "dwayne johnson",
+   "bob newhart"
   ]
  },
  {
@@ -11726,7 +12864,8 @@
     "tier": "okay",
     "aliases": [
      "bill murray",
-     "murray"
+     "murray",
+     "frank cross"
     ]
    },
    {
@@ -11741,7 +12880,7 @@
    {
     "id": "reginald-owen",
     "name": "Reginald Owen",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "reginald owen"
     ]
@@ -11749,7 +12888,7 @@
    {
     "id": "kelsey-grammer",
     "name": "Kelsey Grammer",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "kelsey grammer",
      "grammer"
@@ -11800,7 +12939,7 @@
    {
     "id": "henry-winkler",
     "name": "Henry Winkler",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "henry winkler",
      "winkler",
@@ -11836,7 +12975,7 @@
    {
     "id": "luke-evans",
     "name": "Luke Evans",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "luke evans"
     ]
@@ -11966,7 +13105,7 @@
    {
     "id": "matthew-mcconaughey",
     "name": "Matthew McConaughey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "matthew mcconaughey",
      "mcconaughey"
@@ -11987,11 +13126,34 @@
     "aliases": [
      "tim curry"
     ]
+   },
+   {
+    "id": "lionel-barrymore",
+    "name": "Lionel Barrymore",
+    "tier": "superRare",
+    "aliases": [
+     "lionel barrymore",
+     "barrymore"
+    ]
+   },
+   {
+    "id": "rhys-ifans",
+    "name": "Rhys Ifans",
+    "tier": "superRare",
+    "aliases": [
+     "rhys ifans",
+     "ifans"
+    ]
    }
   ],
   "reject": [
    "ebenezer scrooge",
-   "scrooge"
+   "scrooge",
+   "ebenezer",
+   "jacob marley",
+   "marley",
+   "kermit",
+   "tom hanks"
   ]
  },
  {
@@ -12014,7 +13176,8 @@
     "aliases": [
      "clarence odbody",
      "clarence",
-     "clarence the angel"
+     "clarence the angel",
+     "angel clarence"
     ]
    },
    {
@@ -12079,7 +13242,9 @@
     "tier": "okay",
     "aliases": [
      "marv murchins",
-     "marv"
+     "marv",
+     "marv merchants",
+     "marv merchant"
     ]
    },
    {
@@ -12184,7 +13349,8 @@
     "name": "Ellen Griswold",
     "tier": "rare",
     "aliases": [
-     "ellen griswold"
+     "ellen griswold",
+     "ellen"
     ]
    },
    {
@@ -12220,7 +13386,8 @@
     "name": "Aunt Bethany",
     "tier": "superRare",
     "aliases": [
-     "aunt bethany"
+     "aunt bethany",
+     "bethany"
     ]
    },
    {
@@ -12228,7 +13395,8 @@
     "name": "Uncle Lewis",
     "tier": "superRare",
     "aliases": [
-     "uncle lewis"
+     "uncle lewis",
+     "lewis"
     ]
    },
    {
@@ -12273,7 +13441,8 @@
     "name": "Michael Hobbs",
     "tier": "superRare",
     "aliases": [
-     "michael hobbs"
+     "michael hobbs",
+     "michael"
     ]
    },
    {
@@ -12315,7 +13484,8 @@
     "tier": "okay",
     "aliases": [
      "cindy lou who",
-     "cindy lou"
+     "cindy lou",
+     "cindy"
     ]
    },
    {
@@ -12454,7 +13624,8 @@
     "name": "Kris Kringle",
     "tier": "rare",
     "aliases": [
-     "kris kringle"
+     "kris kringle",
+     "kris"
     ]
    },
    {
@@ -12462,7 +13633,8 @@
     "name": "Doris Walker",
     "tier": "superRare",
     "aliases": [
-     "doris walker"
+     "doris walker",
+     "doris"
     ]
    },
    {
@@ -12685,7 +13857,8 @@
     "name": "Jamie Langston",
     "tier": "superRare",
     "aliases": [
-     "jamie langston"
+     "jamie langston",
+     "jamie"
     ]
    },
    {
@@ -13125,7 +14298,8 @@
     "name": "Megan McCallister",
     "tier": "superRare",
     "aliases": [
-     "megan mccallister"
+     "megan mccallister",
+     "megan"
     ]
    },
    {
@@ -13152,7 +14326,9 @@
     "tier": "rare",
     "aliases": [
      "hector the concierge",
-     "hector"
+     "hector",
+     "concierge",
+     "mr hector"
     ]
    },
    {
@@ -13179,7 +14355,8 @@
     "tier": "superRare",
     "aliases": [
      "cousin catherine",
-     "catherine johnson"
+     "catherine johnson",
+     "catherine"
     ]
    },
    {
@@ -13195,7 +14372,8 @@
     "name": "Emily Hobbs",
     "tier": "superRare",
     "aliases": [
-     "emily hobbs"
+     "emily hobbs",
+     "emily"
     ]
    },
    {
@@ -13353,7 +14531,8 @@
     "name": "Violet Bick",
     "tier": "superRare",
     "aliases": [
-     "violet bick"
+     "violet bick",
+     "violet"
     ]
    },
    {
@@ -13712,6 +14891,566 @@
     "aliases": [
      "ralphies old man"
     ]
+   },
+   {
+    "id": "dasher",
+    "name": "Dasher",
+    "tier": "rare",
+    "aliases": [
+     "dasher"
+    ]
+   },
+   {
+    "id": "dancer",
+    "name": "Dancer",
+    "tier": "rare",
+    "aliases": [
+     "dancer"
+    ]
+   },
+   {
+    "id": "prancer",
+    "name": "Prancer",
+    "tier": "rare",
+    "aliases": [
+     "prancer"
+    ]
+   },
+   {
+    "id": "vixen",
+    "name": "Vixen",
+    "tier": "rare",
+    "aliases": [
+     "vixen"
+    ]
+   },
+   {
+    "id": "comet",
+    "name": "Comet",
+    "tier": "rare",
+    "aliases": [
+     "comet"
+    ]
+   },
+   {
+    "id": "cupid",
+    "name": "Cupid",
+    "tier": "rare",
+    "aliases": [
+     "cupid"
+    ]
+   },
+   {
+    "id": "blitzen",
+    "name": "Blitzen",
+    "tier": "rare",
+    "aliases": [
+     "blitzen"
+    ]
+   },
+   {
+    "id": "baby-jesus",
+    "name": "Baby Jesus",
+    "tier": "rare",
+    "aliases": [
+     "baby jesus",
+     "jesus"
+    ]
+   },
+   {
+    "id": "mary-mother-of-jesus",
+    "name": "Mary (mother of Jesus)",
+    "tier": "rare",
+    "aliases": [
+     "mary mother of jesus",
+     "mary",
+     "virgin mary",
+     "mother mary"
+    ]
+   },
+   {
+    "id": "joseph",
+    "name": "Joseph",
+    "tier": "rare",
+    "aliases": [
+     "joseph",
+     "saint joseph"
+    ]
+   },
+   {
+    "id": "wise-men",
+    "name": "The Wise Men",
+    "tier": "rare",
+    "aliases": [
+     "wise men",
+     "three wise men",
+     "magi",
+     "three kings"
+    ]
+   },
+   {
+    "id": "shepherds",
+    "name": "The Shepherds",
+    "tier": "superRare",
+    "aliases": [
+     "shepherds"
+    ]
+   },
+   {
+    "id": "king-herod",
+    "name": "King Herod",
+    "tier": "rare",
+    "aliases": [
+     "king herod",
+     "herod"
+    ]
+   },
+   {
+    "id": "angel-gabriel",
+    "name": "Angel Gabriel",
+    "tier": "superRare",
+    "aliases": [
+     "angel gabriel",
+     "gabriel"
+    ]
+   },
+   {
+    "id": "scrooge-mcduck",
+    "name": "Scrooge McDuck",
+    "tier": "rare",
+    "aliases": [
+     "scrooge mcduck"
+    ]
+   },
+   {
+    "id": "mickey-mouse",
+    "name": "Mickey Mouse",
+    "tier": "rare",
+    "aliases": [
+     "mickey mouse",
+     "mickey"
+    ]
+   },
+   {
+    "id": "goofy",
+    "name": "Goofy",
+    "tier": "superRare",
+    "aliases": [
+     "goofy"
+    ]
+   },
+   {
+    "id": "donald-duck",
+    "name": "Donald Duck",
+    "tier": "superRare",
+    "aliases": [
+     "donald duck"
+    ]
+   },
+   {
+    "id": "minnie-mouse",
+    "name": "Minnie Mouse",
+    "tier": "superRare",
+    "aliases": [
+     "minnie mouse",
+     "minnie"
+    ]
+   },
+   {
+    "id": "ming-ming",
+    "name": "Ming Ming",
+    "tier": "superRare",
+    "aliases": [
+     "ming ming"
+    ]
+   },
+   {
+    "id": "snots",
+    "name": "Snots",
+    "tier": "superRare",
+    "aliases": [
+     "snots",
+     "snot",
+     "snots the dog"
+    ]
+   },
+   {
+    "id": "ruby-sue-johnson",
+    "name": "Ruby Sue Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "ruby sue johnson",
+     "ruby sue"
+    ]
+   },
+   {
+    "id": "rocky-johnson",
+    "name": "Rocky Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "rocky johnson",
+     "rocky"
+    ]
+   },
+   {
+    "id": "art-smith-ellen-s-dad",
+    "name": "Art Smith (Ellen's dad)",
+    "tier": "superRare",
+    "aliases": [
+     "art smith ellen s dad",
+     "art smith",
+     "art",
+     "grandpa art"
+    ]
+   },
+   {
+    "id": "nora-griswold",
+    "name": "Nora Griswold",
+    "tier": "superRare",
+    "aliases": [
+     "nora griswold",
+     "nora"
+    ]
+   },
+   {
+    "id": "clark-griswold-sr",
+    "name": "Clark Griswold Sr.",
+    "tier": "superRare",
+    "aliases": [
+     "clark griswold sr"
+    ]
+   },
+   {
+    "id": "leslie-mccallister",
+    "name": "Leslie McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "leslie mccallister",
+     "leslie",
+     "aunt leslie"
+    ]
+   },
+   {
+    "id": "linnie-mccallister",
+    "name": "Linnie McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "linnie mccallister",
+     "linnie"
+    ]
+   },
+   {
+    "id": "jeff-mccallister",
+    "name": "Jeff McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "jeff mccallister",
+     "jeff"
+    ]
+   },
+   {
+    "id": "tracy-mccallister",
+    "name": "Tracy McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "tracy mccallister",
+     "tracy"
+    ]
+   },
+   {
+    "id": "brooke-mccallister",
+    "name": "Brooke McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "brooke mccallister",
+     "brooke"
+    ]
+   },
+   {
+    "id": "rod-mccallister",
+    "name": "Rod McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "rod mccallister",
+     "rod"
+    ]
+   },
+   {
+    "id": "heather-mccallister",
+    "name": "Heather McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "heather mccallister",
+     "heather"
+    ]
+   },
+   {
+    "id": "sondra-mccallister",
+    "name": "Sondra McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "sondra mccallister",
+     "sondra"
+    ]
+   },
+   {
+    "id": "cedric-the-bellhop",
+    "name": "Cedric the Bellhop",
+    "tier": "superRare",
+    "aliases": [
+     "cedric the bellhop",
+     "cedric"
+    ]
+   },
+   {
+    "id": "deb-elf",
+    "name": "Deb (Elf)",
+    "tier": "superRare",
+    "aliases": [
+     "deb elf",
+     "deb"
+    ]
+   },
+   {
+    "id": "betty-lou-who",
+    "name": "Betty Lou Who",
+    "tier": "superRare",
+    "aliases": [
+     "betty lou who"
+    ]
+   },
+   {
+    "id": "hero-girl",
+    "name": "Hero Girl",
+    "tier": "superRare",
+    "aliases": [
+     "hero girl"
+    ]
+   },
+   {
+    "id": "know-it-all",
+    "name": "Know-It-All",
+    "tier": "superRare",
+    "aliases": [
+     "know it all"
+    ]
+   },
+   {
+    "id": "steamer-and-smokey",
+    "name": "Steamer and Smokey",
+    "tier": "superRare",
+    "aliases": [
+     "steamer and smokey",
+     "steamer",
+     "smokey"
+    ]
+   },
+   {
+    "id": "mr-macy",
+    "name": "Mr. Macy",
+    "tier": "superRare",
+    "aliases": [
+     "mr macy",
+     "macy"
+    ]
+   },
+   {
+    "id": "mr-shellhammer",
+    "name": "Mr. Shellhammer",
+    "tier": "superRare",
+    "aliases": [
+     "mr shellhammer",
+     "shellhammer"
+    ]
+   },
+   {
+    "id": "granville-sawyer",
+    "name": "Granville Sawyer",
+    "tier": "superRare",
+    "aliases": [
+     "granville sawyer",
+     "sawyer",
+     "mr sawyer"
+    ]
+   },
+   {
+    "id": "emma-allen",
+    "name": "Emma Allen",
+    "tier": "superRare",
+    "aliases": [
+     "emma allen"
+    ]
+   },
+   {
+    "id": "linda-mason",
+    "name": "Linda Mason",
+    "tier": "superRare",
+    "aliases": [
+     "linda mason"
+    ]
+   },
+   {
+    "id": "lila-dixon",
+    "name": "Lila Dixon",
+    "tier": "superRare",
+    "aliases": [
+     "lila dixon"
+    ]
+   },
+   {
+    "id": "harry-ellis",
+    "name": "Harry Ellis",
+    "tier": "superRare",
+    "aliases": [
+     "harry ellis",
+     "ellis"
+    ]
+   },
+   {
+    "id": "joseph-takagi",
+    "name": "Joseph Takagi",
+    "tier": "superRare",
+    "aliases": [
+     "joseph takagi",
+     "takagi"
+    ]
+   },
+   {
+    "id": "theo",
+    "name": "Theo",
+    "tier": "superRare",
+    "aliases": [
+     "theo"
+    ]
+   },
+   {
+    "id": "dwayne-t-robinson",
+    "name": "Dwayne T. Robinson",
+    "tier": "superRare",
+    "aliases": [
+     "dwayne t robinson",
+     "dwayne robinson"
+    ]
+   },
+   {
+    "id": "richard-thornburg",
+    "name": "Richard Thornburg",
+    "tier": "superRare",
+    "aliases": [
+     "richard thornburg",
+     "thornburg"
+    ]
+   },
+   {
+    "id": "sam-wainwright",
+    "name": "Sam Wainwright",
+    "tier": "superRare",
+    "aliases": [
+     "sam wainwright"
+    ]
+   },
+   {
+    "id": "ernie-bishop",
+    "name": "Ernie Bishop",
+    "tier": "superRare",
+    "aliases": [
+     "ernie bishop",
+     "ernie the cab driver"
+    ]
+   },
+   {
+    "id": "bert-the-cop",
+    "name": "Bert the Cop",
+    "tier": "superRare",
+    "aliases": [
+     "bert the cop"
+    ]
+   },
+   {
+    "id": "janie-bailey",
+    "name": "Janie Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "janie bailey",
+     "janie"
+    ]
+   },
+   {
+    "id": "pete-bailey",
+    "name": "Pete Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "pete bailey",
+     "pete"
+    ]
+   },
+   {
+    "id": "tommy-bailey",
+    "name": "Tommy Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "tommy bailey",
+     "tommy"
+    ]
+   },
+   {
+    "id": "annie-bailey-housekeeper",
+    "name": "Annie (Bailey housekeeper)",
+    "tier": "superRare",
+    "aliases": [
+     "annie bailey housekeeper",
+     "annie"
+    ]
+   },
+   {
+    "id": "mr-martini",
+    "name": "Mr. Martini",
+    "tier": "superRare",
+    "aliases": [
+     "mr martini",
+     "martini"
+    ]
+   },
+   {
+    "id": "nick-the-bartender",
+    "name": "Nick the Bartender",
+    "tier": "superRare",
+    "aliases": [
+     "nick the bartender"
+    ]
+   },
+   {
+    "id": "ma-bailey",
+    "name": "Ma Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "ma bailey"
+    ]
+   },
+   {
+    "id": "belsnickel",
+    "name": "Belsnickel",
+    "tier": "superRare",
+    "aliases": [
+     "belsnickel"
+    ]
+   },
+   {
+    "id": "journey-jangle",
+    "name": "Journey Jangle",
+    "tier": "superRare",
+    "aliases": [
+     "journey jangle",
+     "journey"
+    ]
+   },
+   {
+    "id": "margu",
+    "name": "Margu",
+    "tier": "superRare",
+    "aliases": [
+     "margu"
+    ]
    }
   ],
   "reject": [
@@ -13783,7 +15522,8 @@
     "tier": "okay",
     "aliases": [
      "marv murchins",
-     "marv"
+     "marv",
+     "marv merchants"
     ]
    },
    {
@@ -13822,7 +15562,7 @@
    {
     "id": "bumble",
     "name": "Bumble",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bumble",
      "abominable snowman"
@@ -13831,7 +15571,7 @@
    {
     "id": "jack-frost",
     "name": "Jack Frost",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jack frost"
     ]
@@ -13855,7 +15595,7 @@
    {
     "id": "stripe",
     "name": "Stripe",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "stripe"
     ]
@@ -13944,7 +15684,7 @@
    {
     "id": "king-herod",
     "name": "King Herod",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "king herod",
      "herod"
@@ -14080,7 +15820,9 @@
     "name": "Granville Sawyer",
     "tier": "superRare",
     "aliases": [
-     "granville sawyer"
+     "granville sawyer",
+     "sawyer",
+     "mr sawyer"
     ]
    },
    {
@@ -14098,7 +15840,7 @@
    {
     "id": "krampus",
     "name": "Krampus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "krampus"
     ]
@@ -14160,7 +15902,7 @@
    {
     "id": "gremlins",
     "name": "Gremlins",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gremlins",
      "gremlin"
@@ -14181,6 +15923,88 @@
     "tier": "superRare",
     "aliases": [
      "scrooge mcduck"
+    ]
+   },
+   {
+    "id": "walter-hobbs",
+    "name": "Walter Hobbs",
+    "tier": "rare",
+    "aliases": [
+     "walter hobbs",
+     "walter"
+    ]
+   },
+   {
+    "id": "luther-krank",
+    "name": "Luther Krank",
+    "tier": "superRare",
+    "aliases": [
+     "luther krank"
+    ]
+   },
+   {
+    "id": "clint-briggs",
+    "name": "Clint Briggs",
+    "tier": "superRare",
+    "aliases": [
+     "clint briggs"
+    ]
+   },
+   {
+    "id": "silas-barnaby",
+    "name": "Silas Barnaby",
+    "tier": "superRare",
+    "aliases": [
+     "silas barnaby",
+     "barnaby"
+    ]
+   },
+   {
+    "id": "belsnickel",
+    "name": "Belsnickel",
+    "tier": "superRare",
+    "aliases": [
+     "belsnickel"
+    ]
+   },
+   {
+    "id": "mr-twitchell",
+    "name": "Mr. Twitchell",
+    "tier": "superRare",
+    "aliases": [
+     "mr twitchell",
+     "twitchell"
+    ]
+   },
+   {
+    "id": "randolph-and-mortimer-duke",
+    "name": "Randolph and Mortimer Duke",
+    "tier": "superRare",
+    "aliases": [
+     "randolph and mortimer duke",
+     "duke brothers",
+     "dukes"
+    ]
+   },
+   {
+    "id": "mrs-krum-and-mr-ellingboe",
+    "name": "Mrs. Krum and Mr. Ellingboe",
+    "tier": "superRare",
+    "aliases": [
+     "mrs krum and mr ellingboe",
+     "krum",
+     "ellingboe",
+     "krums",
+     "ellingboes"
+    ]
+   },
+   {
+    "id": "bumpus-hounds",
+    "name": "Bumpus Hounds",
+    "tier": "superRare",
+    "aliases": [
+     "bumpus hounds",
+     "bumpus dogs"
     ]
    }
   ],
@@ -14219,7 +16043,8 @@
     "tier": "common",
     "aliases": [
      "cindy lou who",
-     "cindy lou"
+     "cindy lou",
+     "cindy"
     ]
    },
    {
@@ -14228,7 +16053,9 @@
     "tier": "common",
     "aliases": [
      "tiny tim",
-     "tiny tim cratchit"
+     "tiny tim cratchit",
+     "tim",
+     "tim cratchit"
     ]
    },
    {
@@ -14365,7 +16192,8 @@
     "tier": "rare",
     "aliases": [
      "billy the lonely boy",
-     "billy"
+     "billy",
+     "lonely boy"
     ]
    },
    {
@@ -14407,7 +16235,8 @@
     "name": "Pete Bailey",
     "tier": "superRare",
     "aliases": [
-     "pete bailey"
+     "pete bailey",
+     "pete"
     ]
    },
    {
@@ -14415,7 +16244,8 @@
     "name": "Tommy Bailey",
     "tier": "superRare",
     "aliases": [
-     "tommy bailey"
+     "tommy bailey",
+     "tommy"
     ]
    },
    {
@@ -14439,7 +16269,8 @@
     "name": "Teddy Pierce",
     "tier": "superRare",
     "aliases": [
-     "teddy pierce"
+     "teddy pierce",
+     "teddy"
     ]
    },
    {
@@ -14508,7 +16339,8 @@
     "name": "Jessica Riggs",
     "tier": "superRare",
     "aliases": [
-     "jessica riggs"
+     "jessica riggs",
+     "jessica"
     ]
    },
    {
@@ -14516,7 +16348,8 @@
     "name": "Michael Hobbs",
     "tier": "superRare",
     "aliases": [
-     "michael hobbs"
+     "michael hobbs",
+     "michael"
     ]
    },
    {
@@ -14559,7 +16392,8 @@
     "name": "Beth Bradley",
     "tier": "superRare",
     "aliases": [
-     "beth bradley"
+     "beth bradley",
+     "beth"
     ]
    },
    {
@@ -14736,7 +16570,8 @@
     "name": "Belinda Cratchit",
     "tier": "superRare",
     "aliases": [
-     "belinda cratchit"
+     "belinda cratchit",
+     "belinda"
     ]
    },
    {
@@ -14752,7 +16587,8 @@
     "name": "Gladys Herdman",
     "tier": "superRare",
     "aliases": [
-     "gladys herdman"
+     "gladys herdman",
+     "gladys"
     ]
    },
    {
@@ -14795,6 +16631,176 @@
     "aliases": [
      "nikolas"
     ]
+   },
+   {
+    "id": "leroy-herdman",
+    "name": "Leroy Herdman",
+    "tier": "superRare",
+    "aliases": [
+     "leroy herdman",
+     "leroy"
+    ]
+   },
+   {
+    "id": "claude-herdman",
+    "name": "Claude Herdman",
+    "tier": "superRare",
+    "aliases": [
+     "claude herdman",
+     "claude"
+    ]
+   },
+   {
+    "id": "ollie-herdman",
+    "name": "Ollie Herdman",
+    "tier": "superRare",
+    "aliases": [
+     "ollie herdman",
+     "ollie"
+    ]
+   },
+   {
+    "id": "alice-wendleken",
+    "name": "Alice Wendleken",
+    "tier": "superRare",
+    "aliases": [
+     "alice wendleken",
+     "alice"
+    ]
+   },
+   {
+    "id": "young-ebenezer-scrooge",
+    "name": "Young Ebenezer Scrooge",
+    "tier": "superRare",
+    "aliases": [
+     "young ebenezer scrooge",
+     "young scrooge",
+     "young ebenezer"
+    ]
+   },
+   {
+    "id": "fan-scrooge",
+    "name": "Fan Scrooge",
+    "tier": "superRare",
+    "aliases": [
+     "fan scrooge",
+     "fan"
+    ]
+   },
+   {
+    "id": "turkey-boy",
+    "name": "Turkey Boy",
+    "tier": "superRare",
+    "aliases": [
+     "turkey boy"
+    ]
+   },
+   {
+    "id": "young-george-bailey",
+    "name": "Young George Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "young george bailey",
+     "young george"
+    ]
+   },
+   {
+    "id": "young-mary-hatch",
+    "name": "Young Mary Hatch",
+    "tier": "superRare",
+    "aliases": [
+     "young mary hatch",
+     "young mary",
+     "mary hatch"
+    ]
+   },
+   {
+    "id": "heather-mccallister",
+    "name": "Heather McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "heather mccallister",
+     "heather"
+    ]
+   },
+   {
+    "id": "rod-mccallister",
+    "name": "Rod McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "rod mccallister",
+     "rod"
+    ]
+   },
+   {
+    "id": "sondra-mccallister",
+    "name": "Sondra McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "sondra mccallister",
+     "sondra"
+    ]
+   },
+   {
+    "id": "steffan-mccallister",
+    "name": "Steffan McCallister",
+    "tier": "superRare",
+    "aliases": [
+     "steffan mccallister",
+     "steffan"
+    ]
+   },
+   {
+    "id": "journey-jangle",
+    "name": "Journey Jangle",
+    "tier": "rare",
+    "aliases": [
+     "journey jangle",
+     "journey"
+    ]
+   },
+   {
+    "id": "gwen-hines",
+    "name": "Gwen Hines",
+    "tier": "superRare",
+    "aliases": [
+     "gwen hines",
+     "gwen"
+    ]
+   },
+   {
+    "id": "peppermint-patty",
+    "name": "Peppermint Patty",
+    "tier": "superRare",
+    "aliases": [
+     "peppermint patty"
+    ]
+   },
+   {
+    "id": "marcie",
+    "name": "Marcie",
+    "tier": "superRare",
+    "aliases": [
+     "marcie"
+    ]
+   },
+   {
+    "id": "esther-jane-alberry",
+    "name": "Esther Jane Alberry",
+    "tier": "superRare",
+    "aliases": [
+     "esther jane alberry",
+     "esther jane"
+    ]
+   },
+   {
+    "id": "baby-jesus",
+    "name": "Baby Jesus",
+    "tier": "rare",
+    "aliases": [
+     "baby jesus",
+     "jesus"
+    ]
    }
   ],
   "reject": [
@@ -14829,7 +16835,7 @@
    {
     "id": "hermey",
     "name": "Hermey",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "hermey",
      "hermie",
@@ -14916,7 +16922,9 @@
     "tier": "common",
     "aliases": [
      "max the grinchs dog",
-     "max"
+     "max",
+     "max the dog",
+     "grinchs dog"
     ]
    },
    {
@@ -14925,7 +16933,8 @@
     "tier": "okay",
     "aliases": [
      "bernard the elf",
-     "bernard"
+     "bernard",
+     "bernard the arch elf"
     ]
    },
    {
@@ -15061,7 +17070,7 @@
    {
     "id": "sven",
     "name": "Sven",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sven"
     ]
@@ -15085,7 +17094,7 @@
    {
     "id": "gizmo",
     "name": "Gizmo",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gizmo"
     ]
@@ -15118,7 +17127,7 @@
    {
     "id": "kermit-the-frog",
     "name": "Kermit the Frog",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kermit the frog",
      "kermit"
@@ -15398,7 +17407,155 @@
     "name": "Mogwai",
     "tier": "superRare",
     "aliases": [
-     "mogwai"
+     "mogwai",
+     "gremlins",
+     "gremlin"
+    ]
+   },
+   {
+    "id": "zero-ghost-dog",
+    "name": "Zero (ghost dog)",
+    "tier": "rare",
+    "aliases": [
+     "zero ghost dog",
+     "zero"
+    ]
+   },
+   {
+    "id": "bumble-abominable-snowman",
+    "name": "Bumble (Abominable Snowman)",
+    "tier": "rare",
+    "aliases": [
+     "bumble abominable snowman",
+     "bumble",
+     "abominable snowman"
+    ]
+   },
+   {
+    "id": "chippey-elf-on-the-shelf",
+    "name": "Chippey (Elf on the Shelf)",
+    "tier": "superRare",
+    "aliases": [
+     "chippey elf on the shelf",
+     "chippey",
+     "elf on the shelf"
+    ]
+   },
+   {
+    "id": "bean-bunny",
+    "name": "Bean Bunny",
+    "tier": "superRare",
+    "aliases": [
+     "bean bunny"
+    ]
+   },
+   {
+    "id": "donkey-shrek",
+    "name": "Donkey (Shrek)",
+    "tier": "superRare",
+    "aliases": [
+     "donkey shrek",
+     "donkey"
+    ]
+   },
+   {
+    "id": "puss-in-boots",
+    "name": "Puss in Boots",
+    "tier": "superRare",
+    "aliases": [
+     "puss in boots",
+     "puss"
+    ]
+   },
+   {
+    "id": "po-kung-fu-panda",
+    "name": "Po (Kung Fu Panda)",
+    "tier": "superRare",
+    "aliases": [
+     "po kung fu panda",
+     "po"
+    ]
+   },
+   {
+    "id": "alex-the-lion",
+    "name": "Alex the Lion",
+    "tier": "superRare",
+    "aliases": [
+     "alex the lion",
+     "alex"
+    ]
+   },
+   {
+    "id": "marty-the-zebra",
+    "name": "Marty the Zebra",
+    "tier": "superRare",
+    "aliases": [
+     "marty the zebra",
+     "marty"
+    ]
+   },
+   {
+    "id": "gloria-the-hippo",
+    "name": "Gloria the Hippo",
+    "tier": "superRare",
+    "aliases": [
+     "gloria the hippo",
+     "gloria"
+    ]
+   },
+   {
+    "id": "melman",
+    "name": "Melman",
+    "tier": "superRare",
+    "aliases": [
+     "melman"
+    ]
+   },
+   {
+    "id": "penguins-of-madagascar",
+    "name": "The Penguins of Madagascar",
+    "tier": "superRare",
+    "aliases": [
+     "penguins of madagascar",
+     "skipper",
+     "penguins"
+    ]
+   },
+   {
+    "id": "e-aster-bunnymund",
+    "name": "E. Aster Bunnymund",
+    "tier": "superRare",
+    "aliases": [
+     "e aster bunnymund",
+     "bunnymund",
+     "easter bunny"
+    ]
+   },
+   {
+    "id": "puppy-paws",
+    "name": "Puppy Paws",
+    "tier": "superRare",
+    "aliases": [
+     "puppy paws"
+    ]
+   },
+   {
+    "id": "rufus-and-thaddeus",
+    "name": "Rufus and Thaddeus",
+    "tier": "superRare",
+    "aliases": [
+     "rufus and thaddeus",
+     "rufus",
+     "thaddeus"
+    ]
+   },
+   {
+    "id": "evelyn-reindeer",
+    "name": "Evelyn (reindeer)",
+    "tier": "superRare",
+    "aliases": [
+     "evelyn reindeer",
+     "evelyn"
     ]
    }
   ],
@@ -15620,7 +17777,7 @@
    {
     "id": "matthew-broderick",
     "name": "Matthew Broderick",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "matthew broderick"
     ]
@@ -15628,7 +17785,7 @@
    {
     "id": "ben-affleck",
     "name": "Ben Affleck",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "ben affleck"
     ]
@@ -15636,7 +17793,7 @@
    {
     "id": "peter-billingsley",
     "name": "Peter Billingsley",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "peter billingsley"
     ]
@@ -15644,7 +17801,7 @@
    {
     "id": "darren-mcgavin",
     "name": "Darren McGavin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "darren mcgavin"
     ]
@@ -15668,7 +17825,7 @@
    {
     "id": "denzel-washington",
     "name": "Denzel Washington",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "denzel washington"
     ]
@@ -15684,7 +17841,7 @@
    {
     "id": "james-caan",
     "name": "James Caan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "james caan"
     ]
@@ -15692,7 +17849,7 @@
    {
     "id": "bob-newhart",
     "name": "Bob Newhart",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bob newhart"
     ]
@@ -15700,7 +17857,7 @@
    {
     "id": "ed-asner",
     "name": "Ed Asner",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ed asner",
      "edward asner"
@@ -15709,7 +17866,7 @@
    {
     "id": "alan-rickman",
     "name": "Alan Rickman",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "alan rickman"
     ]
@@ -15717,7 +17874,7 @@
    {
     "id": "michael-keaton",
     "name": "Michael Keaton",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "michael keaton"
     ]
@@ -15741,7 +17898,7 @@
    {
     "id": "jim-varney",
     "name": "Jim Varney",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jim varney"
     ]
@@ -15749,7 +17906,7 @@
    {
     "id": "sinbad",
     "name": "Sinbad",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "sinbad"
     ]
@@ -15765,7 +17922,7 @@
    {
     "id": "ryan-reynolds",
     "name": "Ryan Reynolds",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ryan reynolds"
     ]
@@ -15790,7 +17947,7 @@
    {
     "id": "steve-martin",
     "name": "Steve Martin",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "steve martin"
     ]
@@ -15798,7 +17955,7 @@
    {
     "id": "john-candy",
     "name": "John Candy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "john candy"
     ]
@@ -15822,7 +17979,7 @@
    {
     "id": "mel-gibson",
     "name": "Mel Gibson",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mel gibson"
     ]
@@ -15830,7 +17987,7 @@
    {
     "id": "mark-wahlberg",
     "name": "Mark Wahlberg",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "mark wahlberg"
     ]
@@ -15862,7 +18019,7 @@
    {
     "id": "dan-aykroyd",
     "name": "Dan Aykroyd",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "dan aykroyd"
     ]
@@ -15902,7 +18059,7 @@
    {
     "id": "lionel-barrymore",
     "name": "Lionel Barrymore",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "lionel barrymore"
     ]
@@ -15910,7 +18067,7 @@
    {
     "id": "henry-travers",
     "name": "Henry Travers",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "henry travers"
     ]
@@ -15926,7 +18083,7 @@
    {
     "id": "bob-hope",
     "name": "Bob Hope",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bob hope"
     ]
@@ -16023,7 +18180,7 @@
    {
     "id": "albert-finney",
     "name": "Albert Finney",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "albert finney"
     ]
@@ -16031,7 +18188,7 @@
    {
     "id": "alastair-sim",
     "name": "Alastair Sim",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "alastair sim"
     ]
@@ -16039,7 +18196,7 @@
    {
     "id": "george-c-scott",
     "name": "George C. Scott",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "george c scott"
     ]
@@ -16047,7 +18204,7 @@
    {
     "id": "patrick-stewart",
     "name": "Patrick Stewart",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "patrick stewart"
     ]
@@ -16129,7 +18286,7 @@
    {
     "id": "colin-firth",
     "name": "Colin Firth",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "colin firth",
      "firth"
@@ -16138,7 +18295,7 @@
    {
     "id": "liam-neeson",
     "name": "Liam Neeson",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "liam neeson",
      "neeson"
@@ -16180,7 +18337,7 @@
    {
     "id": "eddie-murphy",
     "name": "Eddie Murphy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eddie murphy"
     ]
@@ -16348,9 +18505,151 @@
     "aliases": [
      "john cho"
     ]
+   },
+   {
+    "id": "chris-pine",
+    "name": "Chris Pine",
+    "tier": "superRare",
+    "aliases": [
+     "chris pine"
+    ]
+   },
+   {
+    "id": "ben-stiller",
+    "name": "Ben Stiller",
+    "tier": "superRare",
+    "aliases": [
+     "ben stiller"
+    ]
+   },
+   {
+    "id": "nicolas-cage",
+    "name": "Nicolas Cage",
+    "tier": "superRare",
+    "aliases": [
+     "nicolas cage",
+     "nic cage"
+    ]
+   },
+   {
+    "id": "alec-baldwin",
+    "name": "Alec Baldwin",
+    "tier": "superRare",
+    "aliases": [
+     "alec baldwin"
+    ]
+   },
+   {
+    "id": "dan-levy",
+    "name": "Dan Levy",
+    "tier": "superRare",
+    "aliases": [
+     "dan levy"
+    ]
+   },
+   {
+    "id": "gary-oldman",
+    "name": "Gary Oldman",
+    "tier": "superRare",
+    "aliases": [
+     "gary oldman"
+    ]
+   },
+   {
+    "id": "mickey-rooney",
+    "name": "Mickey Rooney",
+    "tier": "superRare",
+    "aliases": [
+     "mickey rooney"
+    ]
+   },
+   {
+    "id": "forest-whitaker",
+    "name": "Forest Whitaker",
+    "tier": "superRare",
+    "aliases": [
+     "forest whitaker"
+    ]
+   },
+   {
+    "id": "keegan-michael-key",
+    "name": "Keegan-Michael Key",
+    "tier": "superRare",
+    "aliases": [
+     "keegan michael key"
+    ]
+   },
+   {
+    "id": "john-leguizamo",
+    "name": "John Leguizamo",
+    "tier": "superRare",
+    "aliases": [
+     "john leguizamo"
+    ]
+   },
+   {
+    "id": "jonathan-groff",
+    "name": "Jonathan Groff",
+    "tier": "superRare",
+    "aliases": [
+     "jonathan groff"
+    ]
+   },
+   {
+    "id": "thomas-mitchell",
+    "name": "Thomas Mitchell",
+    "tier": "superRare",
+    "aliases": [
+     "thomas mitchell"
+    ]
+   },
+   {
+    "id": "monty-woolley",
+    "name": "Monty Woolley",
+    "tier": "superRare",
+    "aliases": [
+     "monty woolley"
+    ]
+   },
+   {
+    "id": "peter-ustinov",
+    "name": "Peter Ustinov",
+    "tier": "superRare",
+    "aliases": [
+     "peter ustinov"
+    ]
+   },
+   {
+    "id": "aldo-ray",
+    "name": "Aldo Ray",
+    "tier": "superRare",
+    "aliases": [
+     "aldo ray"
+    ]
+   },
+   {
+    "id": "reginald-veljohnson",
+    "name": "Reginald VelJohnson",
+    "tier": "superRare",
+    "aliases": [
+     "reginald veljohnson",
+     "reggie veljohnson"
+    ]
+   },
+   {
+    "id": "ludacris",
+    "name": "Ludacris",
+    "tier": "superRare",
+    "aliases": [
+     "ludacris"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "adam sandler",
+   "jimmy",
+   "frank capra"
+  ]
  },
  {
   "id": "xmas-actresses",
@@ -16407,7 +18706,7 @@
    {
     "id": "kate-winslet",
     "name": "Kate Winslet",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "kate winslet",
      "winslet"
@@ -16443,7 +18742,7 @@
    {
     "id": "mara-wilson",
     "name": "Mara Wilson",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "mara wilson"
     ]
@@ -16453,7 +18752,8 @@
     "name": "Jamie Lee Curtis",
     "tier": "okay",
     "aliases": [
-     "jamie lee curtis"
+     "jamie lee curtis",
+     "curtis"
     ]
    },
    {
@@ -16479,7 +18779,8 @@
     "aliases": [
      "candace cameron bure",
      "candace cameron",
-     "candace bure"
+     "candace bure",
+     "bure"
     ]
    },
    {
@@ -16502,9 +18803,10 @@
    {
     "id": "reese-witherspoon",
     "name": "Reese Witherspoon",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
-     "reese witherspoon"
+     "reese witherspoon",
+     "witherspoon"
     ]
    },
    {
@@ -16598,7 +18900,7 @@
    {
     "id": "darby-camp",
     "name": "Darby Camp",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "darby camp"
     ]
@@ -16703,7 +19005,7 @@
    {
     "id": "lindsay-lohan",
     "name": "Lindsay Lohan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "lindsay lohan",
      "lohan"
@@ -16728,7 +19030,7 @@
    {
     "id": "emma-thompson",
     "name": "Emma Thompson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "emma thompson",
      "thompson"
@@ -17071,6 +19373,94 @@
     "aliases": [
      "winona ryder"
     ]
+   },
+   {
+    "id": "emma-roberts",
+    "name": "Emma Roberts",
+    "tier": "superRare",
+    "aliases": [
+     "emma roberts"
+    ]
+   },
+   {
+    "id": "kathy-bates",
+    "name": "Kathy Bates",
+    "tier": "superRare",
+    "aliases": [
+     "kathy bates"
+    ]
+   },
+   {
+    "id": "whoopi-goldberg",
+    "name": "Whoopi Goldberg",
+    "tier": "superRare",
+    "aliases": [
+     "whoopi goldberg"
+    ]
+   },
+   {
+    "id": "vanessa-williams",
+    "name": "Vanessa Williams",
+    "tier": "superRare",
+    "aliases": [
+     "vanessa williams"
+    ]
+   },
+   {
+    "id": "tori-spelling",
+    "name": "Tori Spelling",
+    "tier": "superRare",
+    "aliases": [
+     "tori spelling"
+    ]
+   },
+   {
+    "id": "susan-lucci",
+    "name": "Susan Lucci",
+    "tier": "superRare",
+    "aliases": [
+     "susan lucci"
+    ]
+   },
+   {
+    "id": "carol-kane",
+    "name": "Carol Kane",
+    "tier": "superRare",
+    "aliases": [
+     "carol kane"
+    ]
+   },
+   {
+    "id": "amy-sedaris",
+    "name": "Amy Sedaris",
+    "tier": "superRare",
+    "aliases": [
+     "amy sedaris"
+    ]
+   },
+   {
+    "id": "phylicia-rashad",
+    "name": "Phylicia Rashad",
+    "tier": "superRare",
+    "aliases": [
+     "phylicia rashad"
+    ]
+   },
+   {
+    "id": "aubrey-plaza",
+    "name": "Aubrey Plaza",
+    "tier": "superRare",
+    "aliases": [
+     "aubrey plaza"
+    ]
+   },
+   {
+    "id": "alison-brie",
+    "name": "Alison Brie",
+    "tier": "superRare",
+    "aliases": [
+     "alison brie"
+    ]
    }
   ],
   "reject": []
@@ -17133,7 +19523,9 @@
      "rockin around the christmas tree",
      "rocking around the christmas tree",
      "rocking around the xmas tree",
-     "rockin round the christmas tree"
+     "rockin round the christmas tree",
+     "rockin around",
+     "rocking around"
     ]
    },
    {
@@ -17213,13 +19605,14 @@
     "tier": "okay",
     "aliases": [
      "holly jolly christmas",
-     "have a holly jolly christmas"
+     "have a holly jolly christmas",
+     "holly jolly"
     ]
    },
    {
     "id": "santa-claus-is-comin-to-town",
     "name": "Santa Claus Is Comin' to Town",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "santa claus is comin to town",
      "santa claus is coming to town"
@@ -17230,7 +19623,8 @@
     "name": "Here Comes Santa Claus",
     "tier": "okay",
     "aliases": [
-     "here comes santa claus"
+     "here comes santa claus",
+     "here comes santa"
     ]
    },
    {
@@ -17295,7 +19689,7 @@
    {
     "id": "up-on-the-housetop",
     "name": "Up on the Housetop",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "up on the housetop",
      "up on the rooftop",
@@ -17323,7 +19717,7 @@
    {
     "id": "baby-its-cold-outside",
     "name": "Baby, It's Cold Outside",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "baby its cold outside"
     ]
@@ -17344,7 +19738,8 @@
      "happy xmas war is over",
      "happy xmas",
      "happy christmas war is over",
-     "war is over"
+     "war is over",
+     "happy christmas"
     ]
    },
    {
@@ -17376,9 +19771,10 @@
    {
     "id": "grandma-got-run-over-by-a-reindeer",
     "name": "Grandma Got Run Over by a Reindeer",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
-     "grandma got run over by a reindeer"
+     "grandma got run over by a reindeer",
+     "grandma got ran over"
     ]
    },
    {
@@ -17464,7 +19860,7 @@
    {
     "id": "happy-holiday",
     "name": "Happy Holiday",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "happy holiday",
      "happy holidays"
@@ -17473,7 +19869,7 @@
    {
     "id": "silver-and-gold",
     "name": "Silver and Gold",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "silver and gold"
     ]
@@ -17481,11 +19877,13 @@
    {
     "id": "youre-a-mean-one-mr-grinch",
     "name": "You're a Mean One, Mr. Grinch",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "youre a mean one mr grinch",
      "mr grinch",
-     "youre a mean one"
+     "youre a mean one",
+     "mean one",
+     "grinch song"
     ]
    },
    {
@@ -17507,7 +19905,7 @@
    {
     "id": "welcome-christmas",
     "name": "Welcome Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "welcome christmas"
     ]
@@ -17515,7 +19913,7 @@
    {
     "id": "merry-christmas-darling",
     "name": "Merry Christmas Darling",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "merry christmas darling"
     ]
@@ -17563,7 +19961,7 @@
    {
     "id": "christmas-tree-farm",
     "name": "Christmas Tree Farm",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "christmas tree farm"
     ]
@@ -17580,7 +19978,7 @@
    {
     "id": "my-only-wish-this-year",
     "name": "My Only Wish (This Year)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "my only wish this year",
      "my only wish"
@@ -17597,7 +19995,7 @@
    {
     "id": "step-into-christmas",
     "name": "Step into Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "step into christmas"
     ]
@@ -17615,7 +20013,8 @@
     "name": "Merry Xmas Everybody",
     "tier": "superRare",
     "aliases": [
-     "merry xmas everybody"
+     "merry xmas everybody",
+     "merry christmas everybody"
     ]
    },
    {
@@ -17647,7 +20046,7 @@
    {
     "id": "grown-up-christmas-list",
     "name": "Grown-Up Christmas List",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "grown up christmas list"
     ]
@@ -17655,7 +20054,7 @@
    {
     "id": "believe-polar-express",
     "name": "Believe (Polar Express)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "believe polar express",
      "believe"
@@ -17705,7 +20104,7 @@
    {
     "id": "dominick-the-donkey",
     "name": "Dominick the Donkey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "dominick the donkey"
     ]
@@ -17721,7 +20120,7 @@
    {
     "id": "marshmallow-world",
     "name": "A Marshmallow World",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "marshmallow world"
     ]
@@ -17745,7 +20144,7 @@
    {
     "id": "we-need-a-little-christmas",
     "name": "We Need a Little Christmas",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "we need a little christmas"
     ]
@@ -17840,7 +20239,9 @@
     "tier": "rare",
     "aliases": [
      "i want a hippopotamus for christmas",
-     "hippopotamus for christmas"
+     "hippopotamus for christmas",
+     "i want a hippopotamus",
+     "hippo song"
     ]
    },
    {
@@ -17978,7 +20379,7 @@
    {
     "id": "somewhere-in-my-memory",
     "name": "Somewhere in My Memory",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "somewhere in my memory"
     ]
@@ -18073,10 +20474,210 @@
    {
     "id": "jingle-bells-batman-smells",
     "name": "Jingle Bells (Batman Smells)",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jingle bells batman smells",
      "batman smells"
+    ]
+   },
+   {
+    "id": "hot-chocolate-polar-express",
+    "name": "Hot Chocolate (Polar Express)",
+    "tier": "superRare",
+    "aliases": [
+     "hot chocolate polar express",
+     "hot chocolate"
+    ]
+   },
+   {
+    "id": "christmas-island",
+    "name": "Christmas Island",
+    "tier": "superRare",
+    "aliases": [
+     "christmas island"
+    ]
+   },
+   {
+    "id": "snoopy-s-christmas",
+    "name": "Snoopy's Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "snoopy s christmas",
+     "snoopys christmas",
+     "snoopy vs the red baron christmas"
+    ]
+   },
+   {
+    "id": "santa-bring-my-baby-back-to-me",
+    "name": "Santa Bring My Baby Back (to Me)",
+    "tier": "superRare",
+    "aliases": [
+     "santa bring my baby back to me",
+     "santa bring my baby back"
+    ]
+   },
+   {
+    "id": "holly-leaves-and-christmas-trees",
+    "name": "Holly Leaves and Christmas Trees",
+    "tier": "superRare",
+    "aliases": [
+     "holly leaves and christmas trees"
+    ]
+   },
+   {
+    "id": "santa-looked-a-lot-like-daddy",
+    "name": "Santa Looked a Lot Like Daddy",
+    "tier": "superRare",
+    "aliases": [
+     "santa looked a lot like daddy"
+    ]
+   },
+   {
+    "id": "river-joni-mitchell",
+    "name": "River (Joni Mitchell)",
+    "tier": "superRare",
+    "aliases": [
+     "river joni mitchell",
+     "river"
+    ]
+   },
+   {
+    "id": "christmas-saves-the-year",
+    "name": "Christmas Saves the Year",
+    "tier": "superRare",
+    "aliases": [
+     "christmas saves the year"
+    ]
+   },
+   {
+    "id": "my-favorite-things",
+    "name": "My Favorite Things",
+    "tier": "rare",
+    "aliases": [
+     "my favorite things"
+    ]
+   },
+   {
+    "id": "i-believe-in-father-christmas",
+    "name": "I Believe in Father Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "i believe in father christmas"
+    ]
+   },
+   {
+    "id": "twelve-pains-of-christmas",
+    "name": "The Twelve Pains of Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "twelve pains of christmas",
+     "12 pains of christmas"
+    ]
+   },
+   {
+    "id": "grandma-s-killer-fruitcake",
+    "name": "Grandma's Killer Fruitcake",
+    "tier": "superRare",
+    "aliases": [
+     "grandma s killer fruitcake"
+    ]
+   },
+   {
+    "id": "christmas-at-ground-zero",
+    "name": "Christmas at Ground Zero",
+    "tier": "superRare",
+    "aliases": [
+     "christmas at ground zero"
+    ]
+   },
+   {
+    "id": "zat-you-santa-claus",
+    "name": "Zat You, Santa Claus?",
+    "tier": "superRare",
+    "aliases": [
+     "zat you santa claus"
+    ]
+   },
+   {
+    "id": "santa-claus-got-stuck-in-my-chimney",
+    "name": "Santa Claus Got Stuck in My Chimney",
+    "tier": "superRare",
+    "aliases": [
+     "santa claus got stuck in my chimney"
+    ]
+   },
+   {
+    "id": "i-yust-go-nuts-at-christmas",
+    "name": "I Yust Go Nuts at Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "i yust go nuts at christmas"
+    ]
+   },
+   {
+    "id": "christmas-in-killarney",
+    "name": "Christmas in Killarney",
+    "tier": "superRare",
+    "aliases": [
+     "christmas in killarney"
+    ]
+   },
+   {
+    "id": "christmas-time-is-here-again",
+    "name": "Christmas Time Is Here Again",
+    "tier": "superRare",
+    "aliases": [
+     "christmas time is here again"
+    ]
+   },
+   {
+    "id": "text-me-merry-christmas",
+    "name": "Text Me Merry Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "text me merry christmas"
+    ]
+   },
+   {
+    "id": "christmas-is-coming-vince-guaraldi",
+    "name": "Christmas Is Coming (Vince Guaraldi)",
+    "tier": "superRare",
+    "aliases": [
+     "christmas is coming vince guaraldi",
+     "christmas is coming"
+    ]
+   },
+   {
+    "id": "merry-christmas-from-the-family",
+    "name": "Merry Christmas from the Family",
+    "tier": "superRare",
+    "aliases": [
+     "merry christmas from the family"
+    ]
+   },
+   {
+    "id": "shake-up-christmas",
+    "name": "Shake Up Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "shake up christmas"
+    ]
+   },
+   {
+    "id": "cold-december-night",
+    "name": "Cold December Night",
+    "tier": "superRare",
+    "aliases": [
+     "cold december night"
+    ]
+   },
+   {
+    "id": "skating-vince-guaraldi",
+    "name": "Skating (Vince Guaraldi)",
+    "tier": "superRare",
+    "aliases": [
+     "skating vince guaraldi",
+     "skating"
     ]
    }
   ],
@@ -18084,7 +20685,16 @@
    "silent night",
    "joy to the world",
    "o holy night",
-   "away in a manger"
+   "away in a manger",
+   "let it go",
+   "auld lang syne",
+   "the little drummer boy",
+   "do you hear what i hear",
+   "mary did you know",
+   "we three kings",
+   "hark the herald angels sing",
+   "o come all ye faithful",
+   "the first noel"
   ]
  },
  {
@@ -18670,6 +21280,105 @@
     "aliases": [
      "light of the stable"
     ]
+   },
+   {
+    "id": "there-s-a-song-in-the-air",
+    "name": "There's a Song in the Air",
+    "tier": "superRare",
+    "aliases": [
+     "there s a song in the air",
+     "theres a song in the air"
+    ]
+   },
+   {
+    "id": "welcome-to-our-world",
+    "name": "Welcome to Our World",
+    "tier": "superRare",
+    "aliases": [
+     "welcome to our world"
+    ]
+   },
+   {
+    "id": "night-of-silence",
+    "name": "Night of Silence",
+    "tier": "superRare",
+    "aliases": [
+     "night of silence"
+    ]
+   },
+   {
+    "id": "rose-of-bethlehem",
+    "name": "Rose of Bethlehem",
+    "tier": "superRare",
+    "aliases": [
+     "rose of bethlehem"
+    ]
+   },
+   {
+    "id": "born-is-the-king",
+    "name": "Born Is the King",
+    "tier": "superRare",
+    "aliases": [
+     "born is the king"
+    ]
+   },
+   {
+    "id": "glory-in-the-highest",
+    "name": "Glory in the Highest",
+    "tier": "superRare",
+    "aliases": [
+     "glory in the highest"
+    ]
+   },
+   {
+    "id": "emmanuel-hallowed-manger-ground",
+    "name": "Emmanuel (Hallowed Manger Ground)",
+    "tier": "superRare",
+    "aliases": [
+     "emmanuel hallowed manger ground",
+     "emmanuel",
+     "hallowed manger ground"
+    ]
+   },
+   {
+    "id": "beautiful-star-of-bethlehem",
+    "name": "Beautiful Star of Bethlehem",
+    "tier": "superRare",
+    "aliases": [
+     "beautiful star of bethlehem"
+    ]
+   },
+   {
+    "id": "one-small-child",
+    "name": "One Small Child",
+    "tier": "superRare",
+    "aliases": [
+     "one small child"
+    ]
+   },
+   {
+    "id": "labor-of-love",
+    "name": "Labor of Love",
+    "tier": "superRare",
+    "aliases": [
+     "labor of love"
+    ]
+   },
+   {
+    "id": "christmas-offering",
+    "name": "Christmas Offering",
+    "tier": "superRare",
+    "aliases": [
+     "christmas offering"
+    ]
+   },
+   {
+    "id": "unto-us-is-born-a-son",
+    "name": "Unto Us Is Born a Son",
+    "tier": "superRare",
+    "aliases": [
+     "unto us is born a son"
+    ]
    }
   ],
   "reject": [
@@ -18677,7 +21386,11 @@
    "white christmas",
    "rudolph",
    "jingle bell rock",
-   "silver bells"
+   "silver bells",
+   "frosty the snowman",
+   "deck the halls",
+   "we wish you a merry christmas",
+   "o christmas tree"
   ]
  },
  {
@@ -18811,7 +21524,7 @@
    {
     "id": "miser-brothers-song",
     "name": "The Miser Brothers' Song",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "miser brothers song",
      "heat miser",
@@ -18874,7 +21587,7 @@
    {
     "id": "this-is-halloween",
     "name": "This Is Halloween",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "this is halloween"
     ]
@@ -19068,7 +21781,7 @@
    {
     "id": "somewhere-in-my-memory",
     "name": "Somewhere in My Memory",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "somewhere in my memory"
     ]
@@ -19291,7 +22004,7 @@
    {
     "id": "all-i-want-for-christmas-is-you",
     "name": "All I Want for Christmas Is You",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "all i want for christmas is you",
      "all i want for christmas"
@@ -19476,6 +22189,137 @@
     "aliases": [
      "christmas is"
     ]
+   },
+   {
+    "id": "santa-claus-is-back-in-town",
+    "name": "Santa Claus Is Back in Town",
+    "tier": "superRare",
+    "aliases": [
+     "santa claus is back in town"
+    ]
+   },
+   {
+    "id": "jump-for-my-love",
+    "name": "Jump (for My Love)",
+    "tier": "superRare",
+    "aliases": [
+     "jump for my love",
+     "jump"
+    ]
+   },
+   {
+    "id": "christmas-star",
+    "name": "Christmas Star",
+    "tier": "superRare",
+    "aliases": [
+     "christmas star"
+    ]
+   },
+   {
+    "id": "jack-s-obsession",
+    "name": "Jack's Obsession",
+    "tier": "superRare",
+    "aliases": [
+     "jack s obsession"
+    ]
+   },
+   {
+    "id": "skating",
+    "name": "Skating",
+    "tier": "superRare",
+    "aliases": [
+     "skating"
+    ]
+   },
+   {
+    "id": "blue-skies",
+    "name": "Blue Skies",
+    "tier": "superRare",
+    "aliases": [
+     "blue skies"
+    ]
+   },
+   {
+    "id": "easter-parade",
+    "name": "Easter Parade",
+    "tier": "superRare",
+    "aliases": [
+     "easter parade"
+    ]
+   },
+   {
+    "id": "meet-me-in-st-louis-louis",
+    "name": "Meet Me in St. Louis, Louis",
+    "tier": "superRare",
+    "aliases": [
+     "meet me in st louis louis",
+     "meet me in st louis"
+    ]
+   },
+   {
+    "id": "ring-in-the-season",
+    "name": "Ring in the Season",
+    "tier": "superRare",
+    "aliases": [
+     "ring in the season"
+    ]
+   },
+   {
+    "id": "unredeemable",
+    "name": "Unredeemable",
+    "tier": "superRare",
+    "aliases": [
+     "unredeemable"
+    ]
+   },
+   {
+    "id": "square-root-of-possible",
+    "name": "Square Root of Possible",
+    "tier": "superRare",
+    "aliases": [
+     "square root of possible"
+    ]
+   },
+   {
+    "id": "even-a-miracle-needs-a-hand",
+    "name": "Even a Miracle Needs a Hand",
+    "tier": "superRare",
+    "aliases": [
+     "even a miracle needs a hand"
+    ]
+   },
+   {
+    "id": "be-prepared-to-pay",
+    "name": "Be Prepared to Pay",
+    "tier": "superRare",
+    "aliases": [
+     "be prepared to pay"
+    ]
+   },
+   {
+    "id": "christmas-scat",
+    "name": "Christmas Scat",
+    "tier": "superRare",
+    "aliases": [
+     "christmas scat"
+    ]
+   },
+   {
+    "id": "scrooge-muppet-song",
+    "name": "Scrooge (Muppet song)",
+    "tier": "superRare",
+    "aliases": [
+     "scrooge muppet song",
+     "scrooge"
+    ]
+   },
+   {
+    "id": "i-hate-people",
+    "name": "I Hate People",
+    "tier": "superRare",
+    "aliases": [
+     "i hate people"
+    ]
    }
   ],
   "reject": []
@@ -19515,7 +22359,7 @@
    {
     "id": "bedford-falls",
     "name": "Bedford Falls",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "bedford falls"
     ]
@@ -19620,7 +22464,7 @@
    {
     "id": "plaza-hotel",
     "name": "The Plaza Hotel",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "plaza hotel",
      "plaza"
@@ -19674,7 +22518,8 @@
     "name": "Macy's",
     "tier": "okay",
     "aliases": [
-     "macys"
+     "macys",
+     "macys thanksgiving day parade"
     ]
    },
    {
@@ -19819,7 +22664,7 @@
    {
     "id": "bethlehem",
     "name": "Bethlehem",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "bethlehem"
     ]
@@ -20087,6 +22932,22 @@
      "bo lings chop suey palace",
      "chop suey palace"
     ]
+   },
+   {
+    "id": "bailey-park",
+    "name": "Bailey Park",
+    "tier": "superRare",
+    "aliases": [
+     "bailey park"
+    ]
+   },
+   {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "tier": "superRare",
+    "aliases": [
+     "jerusalem"
+    ]
    }
   ],
   "reject": [
@@ -20127,7 +22988,7 @@
    {
     "id": "pink-bunny-suit",
     "name": "Pink Bunny Suit",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "pink bunny suit",
      "bunny suit",
@@ -20149,7 +23010,7 @@
    {
     "id": "golden-ticket",
     "name": "Golden Ticket",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "golden ticket",
      "polar express ticket",
@@ -20170,7 +23031,7 @@
    {
     "id": "zuzus-petals",
     "name": "Zuzu's Petals",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "zuzus petals",
      "petals"
@@ -20805,6 +23666,129 @@
      "susans house",
      "dream house"
     ]
+   },
+   {
+    "id": "cheese-pizza",
+    "name": "Cheese Pizza",
+    "tier": "rare",
+    "aliases": [
+     "cheese pizza",
+     "lonely cheese pizza",
+     "pizza",
+     "lousy cheese pizza"
+    ]
+   },
+   {
+    "id": "macaroni-and-cheese-home-alone",
+    "name": "Macaroni and Cheese (Home Alone)",
+    "tier": "superRare",
+    "aliases": [
+     "macaroni and cheese home alone",
+     "macaroni and cheese",
+     "mac and cheese"
+    ]
+   },
+   {
+    "id": "iron",
+    "name": "Iron",
+    "tier": "superRare",
+    "aliases": [
+     "iron"
+    ]
+   },
+   {
+    "id": "mousetraps",
+    "name": "Mousetraps",
+    "tier": "superRare",
+    "aliases": [
+     "mousetraps",
+     "mousetrap"
+    ]
+   },
+   {
+    "id": "doorknob",
+    "name": "Doorknob",
+    "tier": "superRare",
+    "aliases": [
+     "doorknob",
+     "hot doorknob"
+    ]
+   },
+   {
+    "id": "corncob-pipe",
+    "name": "Corncob Pipe",
+    "tier": "superRare",
+    "aliases": [
+     "corncob pipe",
+     "corn cob pipe",
+     "frostys pipe"
+    ]
+   },
+   {
+    "id": "moon-lasso-the-moon",
+    "name": "The Moon (lasso the moon)",
+    "tier": "superRare",
+    "aliases": [
+     "moon lasso the moon",
+     "moon",
+     "lasso the moon"
+    ]
+   },
+   {
+    "id": "uncle-billy-s-8-000",
+    "name": "Uncle Billy's $8,000",
+    "tier": "superRare",
+    "aliases": [
+     "uncle billy s 8 000",
+     "8000",
+     "8000 dollars",
+     "uncle billys money"
+    ]
+   },
+   {
+    "id": "zeppelin",
+    "name": "Zeppelin",
+    "tier": "superRare",
+    "aliases": [
+     "zeppelin"
+    ]
+   },
+   {
+    "id": "swimming-pool",
+    "name": "Swimming Pool",
+    "tier": "superRare",
+    "aliases": [
+     "swimming pool",
+     "pool",
+     "clarks pool"
+    ]
+   },
+   {
+    "id": "christmas-tape",
+    "name": "Christmas Tape",
+    "tier": "superRare",
+    "aliases": [
+     "christmas tape"
+    ]
+   },
+   {
+    "id": "twinkies",
+    "name": "Twinkies",
+    "tier": "superRare",
+    "aliases": [
+     "twinkies",
+     "twinkie"
+    ]
+   },
+   {
+    "id": "snoopy-s-doghouse",
+    "name": "Snoopy's Doghouse",
+    "tier": "rare",
+    "aliases": [
+     "snoopy s doghouse",
+     "snoopys doghouse",
+     "doghouse"
+    ]
    }
   ],
   "reject": []
@@ -20948,7 +23932,7 @@
    {
     "id": "community",
     "name": "Community",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "community"
     ]
@@ -20973,7 +23957,7 @@
    {
     "id": "brooklyn-nine-nine",
     "name": "Brooklyn Nine-Nine",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "brooklyn nine nine",
      "brooklyn 99"
@@ -20999,7 +23983,7 @@
    {
     "id": "new-girl",
     "name": "New Girl",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "new girl"
     ]
@@ -21015,7 +23999,7 @@
    {
     "id": "middle",
     "name": "The Middle",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "middle"
     ]
@@ -21032,7 +24016,7 @@
    {
     "id": "frasier",
     "name": "Frasier",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "frasier"
     ]
@@ -21065,7 +24049,7 @@
    {
     "id": "peppa-pig",
     "name": "Peppa Pig",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "peppa pig"
     ]
@@ -21139,7 +24123,7 @@
    {
     "id": "call-the-midwife",
     "name": "Call the Midwife",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "call the midwife"
     ]
@@ -21147,7 +24131,7 @@
    {
     "id": "ted-lasso",
     "name": "Ted Lasso",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ted lasso"
     ]
@@ -21155,7 +24139,7 @@
    {
     "id": "chosen",
     "name": "The Chosen",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "chosen"
     ]
@@ -21204,7 +24188,7 @@
    {
     "id": "bobs-burgers",
     "name": "Bob's Burgers",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bobs burgers"
     ]
@@ -21473,7 +24457,7 @@
    {
     "id": "scrubs",
     "name": "Scrubs",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "scrubs"
     ]
@@ -21726,6 +24710,73 @@
     "aliases": [
      "nanny"
     ]
+   },
+   {
+    "id": "king-of-queens",
+    "name": "The King of Queens",
+    "tier": "superRare",
+    "aliases": [
+     "king of queens"
+    ]
+   },
+   {
+    "id": "two-and-a-half-men",
+    "name": "Two and a Half Men",
+    "tier": "superRare",
+    "aliases": [
+     "two and a half men"
+    ]
+   },
+   {
+    "id": "american-dad",
+    "name": "American Dad!",
+    "tier": "superRare",
+    "aliases": [
+     "american dad"
+    ]
+   },
+   {
+    "id": "recess",
+    "name": "Recess",
+    "tier": "superRare",
+    "aliases": [
+     "recess"
+    ]
+   },
+   {
+    "id": "mister-rogers-neighborhood",
+    "name": "Mister Rogers' Neighborhood",
+    "tier": "superRare",
+    "aliases": [
+     "mister rogers neighborhood",
+     "mister rogers",
+     "mr rogers neighborhood"
+    ]
+   },
+   {
+    "id": "adventure-time",
+    "name": "Adventure Time",
+    "tier": "superRare",
+    "aliases": [
+     "adventure time"
+    ]
+   },
+   {
+    "id": "ghosts",
+    "name": "Ghosts",
+    "tier": "superRare",
+    "aliases": [
+     "ghosts"
+    ]
+   },
+   {
+    "id": "saturday-night-live",
+    "name": "Saturday Night Live",
+    "tier": "rare",
+    "aliases": [
+     "saturday night live",
+     "snl"
+    ]
    }
   ],
   "reject": []
@@ -21798,7 +24849,8 @@
      "ghost of christmas yet to come",
      "ghost of christmas future",
      "christmas future",
-     "christmas yet to come"
+     "christmas yet to come",
+     "phantom"
     ]
    },
    {
@@ -21904,7 +24956,9 @@
     "name": "Mrs. Dilber",
     "tier": "superRare",
     "aliases": [
-     "mrs dilber"
+     "mrs dilber",
+     "charwoman",
+     "laundress"
     ]
    },
    {
@@ -22173,6 +25227,42 @@
     "tier": "superRare",
     "aliases": [
      "robinson crusoe"
+    ]
+   },
+   {
+    "id": "bean-bunny",
+    "name": "Bean Bunny",
+    "tier": "superRare",
+    "aliases": [
+     "bean bunny"
+    ]
+   },
+   {
+    "id": "bunsen-honeydew",
+    "name": "Bunsen Honeydew",
+    "tier": "superRare",
+    "aliases": [
+     "bunsen honeydew",
+     "bunsen"
+    ]
+   },
+   {
+    "id": "ratty-and-moley",
+    "name": "Ratty and Moley",
+    "tier": "superRare",
+    "aliases": [
+     "ratty and moley",
+     "ratty",
+     "moley"
+    ]
+   },
+   {
+    "id": "caroline-the-debtor-s-wife",
+    "name": "Caroline (the debtor's wife)",
+    "tier": "superRare",
+    "aliases": [
+     "caroline the debtor s wife",
+     "caroline"
     ]
    }
   ],
@@ -22842,6 +25932,189 @@
     "aliases": [
      "parson brown"
     ]
+   },
+   {
+    "id": "misfit-toys",
+    "name": "The Misfit Toys",
+    "tier": "rare",
+    "aliases": [
+     "misfit toys",
+     "misfits"
+    ]
+   },
+   {
+    "id": "whos",
+    "name": "The Whos",
+    "tier": "rare",
+    "aliases": [
+     "whos",
+     "whos of whoville"
+    ]
+   },
+   {
+    "id": "tanta-kringle",
+    "name": "Tanta Kringle",
+    "tier": "superRare",
+    "aliases": [
+     "tanta kringle"
+    ]
+   },
+   {
+    "id": "kringles",
+    "name": "The Kringles",
+    "tier": "superRare",
+    "aliases": [
+     "kringles",
+     "kringle brothers"
+    ]
+   },
+   {
+    "id": "traffic-cop-frosty",
+    "name": "Traffic Cop (Frosty)",
+    "tier": "superRare",
+    "aliases": [
+     "traffic cop frosty",
+     "traffic cop"
+    ]
+   },
+   {
+    "id": "ignatius-thistlewhite",
+    "name": "Ignatius Thistlewhite",
+    "tier": "superRare",
+    "aliases": [
+     "ignatius thistlewhite",
+     "iggy",
+     "ignatius"
+    ]
+   },
+   {
+    "id": "samson-the-camel",
+    "name": "Samson the Camel",
+    "tier": "superRare",
+    "aliases": [
+     "samson the camel",
+     "samson"
+    ]
+   },
+   {
+    "id": "baba-the-lamb",
+    "name": "Baba the Lamb",
+    "tier": "superRare",
+    "aliases": [
+     "baba the lamb",
+     "baba"
+    ]
+   },
+   {
+    "id": "tilly-nestor",
+    "name": "Tilly (Nestor)",
+    "tier": "superRare",
+    "aliases": [
+     "tilly nestor",
+     "tilly"
+    ]
+   },
+   {
+    "id": "albert-the-mouse",
+    "name": "Albert the Mouse",
+    "tier": "superRare",
+    "aliases": [
+     "albert the mouse",
+     "albert"
+    ]
+   },
+   {
+    "id": "kubla-kraus",
+    "name": "Kubla Kraus",
+    "tier": "superRare",
+    "aliases": [
+     "kubla kraus"
+    ]
+   },
+   {
+    "id": "elisa-jack-frost",
+    "name": "Elisa (Jack Frost)",
+    "tier": "superRare",
+    "aliases": [
+     "elisa jack frost",
+     "elisa"
+    ]
+   },
+   {
+    "id": "grandma-garfield",
+    "name": "Grandma (Garfield)",
+    "tier": "superRare",
+    "aliases": [
+     "grandma garfield",
+     "grandma"
+    ]
+   },
+   {
+    "id": "elmo",
+    "name": "Elmo",
+    "tier": "rare",
+    "aliases": [
+     "elmo"
+    ]
+   },
+   {
+    "id": "bert-and-ernie",
+    "name": "Bert and Ernie",
+    "tier": "superRare",
+    "aliases": [
+     "bert and ernie",
+     "bert",
+     "ernie"
+    ]
+   },
+   {
+    "id": "kermit-the-frog",
+    "name": "Kermit the Frog",
+    "tier": "superRare",
+    "aliases": [
+     "kermit the frog",
+     "kermit"
+    ]
+   },
+   {
+    "id": "marcie",
+    "name": "Marcie",
+    "tier": "superRare",
+    "aliases": [
+     "marcie"
+    ]
+   },
+   {
+    "id": "cowboy-who-rides-an-ostrich",
+    "name": "Cowboy Who Rides an Ostrich",
+    "tier": "superRare",
+    "aliases": [
+     "cowboy who rides an ostrich"
+    ]
+   },
+   {
+    "id": "water-pistol-that-shoots-jelly",
+    "name": "Water Pistol That Shoots Jelly",
+    "tier": "superRare",
+    "aliases": [
+     "water pistol that shoots jelly"
+    ]
+   },
+   {
+    "id": "riverbottom-nightmare-band",
+    "name": "Riverbottom Nightmare Band",
+    "tier": "superRare",
+    "aliases": [
+     "riverbottom nightmare band"
+    ]
+   },
+   {
+    "id": "scrooge-mcduck",
+    "name": "Scrooge McDuck",
+    "tier": "rare",
+    "aliases": [
+     "scrooge mcduck"
+    ]
    }
   ],
   "reject": [
@@ -23078,7 +26351,7 @@
    {
     "id": "hugh-laurie",
     "name": "Hugh Laurie",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hugh laurie"
     ]
@@ -23086,7 +26359,7 @@
    {
     "id": "bill-nighy",
     "name": "Bill Nighy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bill nighy"
     ]
@@ -23094,7 +26367,7 @@
    {
     "id": "jim-broadbent",
     "name": "Jim Broadbent",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jim broadbent"
     ]
@@ -23358,7 +26631,7 @@
    {
     "id": "tim-allen",
     "name": "Tim Allen",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "tim allen"
     ]
@@ -23374,7 +26647,7 @@
    {
     "id": "ed-asner",
     "name": "Ed Asner",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ed asner",
      "edward asner"
@@ -23399,7 +26672,7 @@
    {
     "id": "dan-castellaneta",
     "name": "Dan Castellaneta",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "dan castellaneta"
     ]
@@ -23407,7 +26680,7 @@
    {
     "id": "mike-myers",
     "name": "Mike Myers",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mike myers"
     ]
@@ -23415,7 +26688,7 @@
    {
     "id": "eddie-murphy",
     "name": "Eddie Murphy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eddie murphy"
     ]
@@ -23447,7 +26720,7 @@
    {
     "id": "jack-black",
     "name": "Jack Black",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jack black"
     ]
@@ -23537,7 +26810,7 @@
    {
     "id": "kristin-chenoweth",
     "name": "Kristin Chenoweth",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "kristin chenoweth"
     ]
@@ -23561,7 +26834,7 @@
    {
     "id": "mariah-carey",
     "name": "Mariah Carey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mariah carey"
     ]
@@ -23742,6 +27015,38 @@
     "tier": "superRare",
     "aliases": [
      "debbie reynolds"
+    ]
+   },
+   {
+    "id": "ray-romano",
+    "name": "Ray Romano",
+    "tier": "superRare",
+    "aliases": [
+     "ray romano"
+    ]
+   },
+   {
+    "id": "john-leguizamo",
+    "name": "John Leguizamo",
+    "tier": "superRare",
+    "aliases": [
+     "john leguizamo"
+    ]
+   },
+   {
+    "id": "tom-kenny",
+    "name": "Tom Kenny",
+    "tier": "superRare",
+    "aliases": [
+     "tom kenny"
+    ]
+   },
+   {
+    "id": "dave-foley",
+    "name": "Dave Foley",
+    "tier": "superRare",
+    "aliases": [
+     "dave foley"
     ]
    }
   ],

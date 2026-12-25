@@ -83,7 +83,8 @@
      "point robert",
      "point roberts",
      "pt robert",
-     "pt roberts"
+     "pt roberts",
+     "point bob"
     ]
    },
    {
@@ -2070,6 +2071,43 @@
      "fairhaven village green",
      "village green"
     ]
+   },
+   {
+    "id": "little-squalicum-park",
+    "name": "Little Squalicum Park",
+    "tier": "superRare",
+    "aliases": [
+     "little squalicum",
+     "little squalicum park"
+    ]
+   },
+   {
+    "id": "big-rock-garden",
+    "name": "Big Rock Garden",
+    "tier": "superRare",
+    "aliases": [
+     "big rock garden",
+     "big rock garden park"
+    ]
+   },
+   {
+    "id": "artist-point",
+    "name": "Artist Point / Heather Meadows",
+    "tier": "rare",
+    "aliases": [
+     "artist point",
+     "heather meadows"
+    ]
+   },
+   {
+    "id": "north-cascades-national-park",
+    "name": "North Cascades National Park",
+    "tier": "rare",
+    "aliases": [
+     "north cascades national park",
+     "north cascades",
+     "north cascades np"
+    ]
    }
   ],
   "reject": []
@@ -2330,7 +2368,8 @@
     "tier": "superRare",
     "aliases": [
      "mountain view elementary",
-     "mountain view elementary school"
+     "mountain view elementary school",
+     "mountain view"
     ]
    },
    {
@@ -2385,7 +2424,8 @@
     "tier": "superRare",
     "aliases": [
      "shuksan middle",
-     "shuksan middle school"
+     "shuksan middle school",
+     "shuksan"
     ]
    },
    {
@@ -2703,6 +2743,23 @@
     "aliases": [
      "bellingham christian",
      "bellingham christian school"
+    ]
+   },
+   {
+    "id": "ebenezer-christian",
+    "name": "Ebenezer Christian School",
+    "tier": "superRare",
+    "aliases": [
+     "ebenezer christian",
+     "ebenezer"
+    ]
+   },
+   {
+    "id": "explorations-academy",
+    "name": "Explorations Academy",
+    "tier": "superRare",
+    "aliases": [
+     "explorations academy"
     ]
    }
   ],
@@ -3111,9 +3168,21 @@
     "aliases": [
      "nooksack tower"
     ]
+   },
+   {
+    "id": "excelsior-peak",
+    "name": "Excelsior Peak",
+    "tier": "superRare",
+    "aliases": [
+     "excelsior peak",
+     "excelsior"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "mount rainier",
+   "mt rainier"
+  ]
  },
  {
   "id": "ferndale-islands",
@@ -3746,6 +3815,24 @@
      "western washington university",
      "wwu"
     ]
+   },
+   {
+    "id": "mount-baker-neighborhood",
+    "name": "Mount Baker",
+    "tier": "superRare",
+    "aliases": [
+     "mount baker",
+     "mt baker"
+    ]
+   },
+   {
+    "id": "guide-meridian",
+    "name": "Guide Meridian",
+    "tier": "rare",
+    "aliases": [
+     "guide meridian",
+     "guide"
+    ]
    }
   ],
   "reject": []
@@ -3794,7 +3881,6 @@
     "name": "Langley",
     "tier": "common",
     "aliases": [
-     "fort langley",
      "langley"
     ]
    },
@@ -4045,6 +4131,88 @@
     "aliases": [
      "walnut grove"
     ]
+   },
+   {
+    "id": "fort-langley",
+    "name": "Fort Langley",
+    "tier": "rare",
+    "aliases": [
+     "fort langley",
+     "ft langley"
+    ]
+   },
+   {
+    "id": "murrayville",
+    "name": "Murrayville",
+    "tier": "superRare",
+    "aliases": [
+     "murrayville"
+    ]
+   },
+   {
+    "id": "brookswood",
+    "name": "Brookswood",
+    "tier": "superRare",
+    "aliases": [
+     "brookswood"
+    ]
+   },
+   {
+    "id": "lions-bay",
+    "name": "Lions Bay",
+    "tier": "superRare",
+    "aliases": [
+     "lions bay"
+    ]
+   },
+   {
+    "id": "bowen-island",
+    "name": "Bowen Island",
+    "tier": "superRare",
+    "aliases": [
+     "bowen island",
+     "bowen"
+    ]
+   },
+   {
+    "id": "anmore",
+    "name": "Anmore",
+    "tier": "superRare",
+    "aliases": [
+     "anmore"
+    ]
+   },
+   {
+    "id": "belcarra",
+    "name": "Belcarra",
+    "tier": "superRare",
+    "aliases": [
+     "belcarra"
+    ]
+   },
+   {
+    "id": "newton",
+    "name": "Newton (Surrey)",
+    "tier": "superRare",
+    "aliases": [
+     "newton"
+    ]
+   },
+   {
+    "id": "guildford",
+    "name": "Guildford (Surrey)",
+    "tier": "superRare",
+    "aliases": [
+     "guildford"
+    ]
+   },
+   {
+    "id": "fleetwood",
+    "name": "Fleetwood (Surrey)",
+    "tier": "superRare",
+    "aliases": [
+     "fleetwood"
+    ]
    }
   ],
   "reject": [
@@ -4082,8 +4250,7 @@
     "tier": "okay",
     "aliases": [
      "semiahmoo",
-     "semiahmoo bay",
-     "semiahmoo spit"
+     "semiahmoo bay"
     ]
    },
    {
@@ -4421,6 +4588,15 @@
      "taylor dock",
      "taylor street dock"
     ]
+   },
+   {
+    "id": "semiahmoo-spit",
+    "name": "Semiahmoo Spit",
+    "tier": "rare",
+    "aliases": [
+     "semiahmoo spit",
+     "spit"
+    ]
    }
   ],
   "reject": []
@@ -4513,7 +4689,8 @@
     "tier": "okay",
     "aliases": [
      "silver reef",
-     "silver reef casino"
+     "silver reef casino",
+     "casino"
     ]
    },
    {
@@ -4825,6 +5002,24 @@
     "aliases": [
      "nooksack river"
     ]
+   },
+   {
+    "id": "village-books",
+    "name": "Village Books",
+    "tier": "superRare",
+    "aliases": [
+     "village books"
+    ]
+   },
+   {
+    "id": "bellingham-bells",
+    "name": "Bellingham Bells (baseball)",
+    "tier": "superRare",
+    "aliases": [
+     "bellingham bells",
+     "bells",
+     "joe martin field"
+    ]
    }
   ],
   "reject": []
@@ -5091,7 +5286,9 @@
     "aliases": [
      "canada geese",
      "canada goose",
-     "canadian goose"
+     "canadian goose",
+     "geese",
+     "goose"
     ]
    },
    {
@@ -5508,6 +5705,214 @@
      "minke",
      "minke whale"
     ]
+   },
+   {
+    "id": "sparrow",
+    "name": "Sparrow",
+    "tier": "superRare",
+    "aliases": [
+     "sparrow",
+     "sparrows",
+     "song sparrow"
+    ]
+   },
+   {
+    "id": "swallow",
+    "name": "Swallow",
+    "tier": "superRare",
+    "aliases": [
+     "swallow",
+     "swallows",
+     "barn swallow"
+    ]
+   },
+   {
+    "id": "starling",
+    "name": "Starling",
+    "tier": "superRare",
+    "aliases": [
+     "starling",
+     "starlings"
+    ]
+   },
+   {
+    "id": "pigeon",
+    "name": "Pigeon",
+    "tier": "superRare",
+    "aliases": [
+     "pigeon",
+     "pigeons",
+     "rock dove",
+     "band tailed pigeon"
+    ]
+   },
+   {
+    "id": "red-winged-blackbird",
+    "name": "Red-winged Blackbird",
+    "tier": "rare",
+    "aliases": [
+     "red winged blackbird",
+     "blackbird",
+     "blackbirds"
+    ]
+   },
+   {
+    "id": "junco",
+    "name": "Dark-eyed Junco",
+    "tier": "superRare",
+    "aliases": [
+     "junco",
+     "dark eyed junco"
+    ]
+   },
+   {
+    "id": "finch",
+    "name": "Finch",
+    "tier": "superRare",
+    "aliases": [
+     "finch",
+     "house finch",
+     "goldfinch",
+     "american goldfinch"
+    ]
+   },
+   {
+    "id": "pheasant",
+    "name": "Pheasant",
+    "tier": "superRare",
+    "aliases": [
+     "pheasant",
+     "ring necked pheasant"
+    ]
+   },
+   {
+    "id": "grouse",
+    "name": "Grouse",
+    "tier": "superRare",
+    "aliases": [
+     "grouse",
+     "ruffed grouse",
+     "sooty grouse"
+    ]
+   },
+   {
+    "id": "muskrat",
+    "name": "Muskrat",
+    "tier": "superRare",
+    "aliases": [
+     "muskrat"
+    ]
+   },
+   {
+    "id": "rat",
+    "name": "Rat",
+    "tier": "superRare",
+    "aliases": [
+     "rat",
+     "rats",
+     "norway rat"
+    ]
+   },
+   {
+    "id": "marten",
+    "name": "Pine Marten",
+    "tier": "superRare",
+    "aliases": [
+     "marten",
+     "pine marten",
+     "american marten"
+    ]
+   },
+   {
+    "id": "cormorant",
+    "name": "Cormorant",
+    "tier": "superRare",
+    "aliases": [
+     "cormorant",
+     "cormorants"
+    ]
+   },
+   {
+    "id": "loon",
+    "name": "Loon",
+    "tier": "superRare",
+    "aliases": [
+     "loon",
+     "common loon",
+     "pacific loon"
+    ]
+   },
+   {
+    "id": "killdeer",
+    "name": "Killdeer",
+    "tier": "superRare",
+    "aliases": [
+     "killdeer"
+    ]
+   },
+   {
+    "id": "sandpiper",
+    "name": "Sandpiper",
+    "tier": "superRare",
+    "aliases": [
+     "sandpiper",
+     "dunlin",
+     "western sandpiper"
+    ]
+   },
+   {
+    "id": "dalls-porpoise",
+    "name": "Dall's Porpoise",
+    "tier": "superRare",
+    "aliases": [
+     "dalls porpoise",
+     "dall s porpoise"
+    ]
+   },
+   {
+    "id": "herring",
+    "name": "Herring",
+    "tier": "superRare",
+    "aliases": [
+     "herring",
+     "pacific herring"
+    ]
+   },
+   {
+    "id": "lingcod",
+    "name": "Lingcod",
+    "tier": "superRare",
+    "aliases": [
+     "lingcod",
+     "ling cod"
+    ]
+   },
+   {
+    "id": "oyster",
+    "name": "Oyster",
+    "tier": "superRare",
+    "aliases": [
+     "oyster",
+     "oysters"
+    ]
+   },
+   {
+    "id": "mussel",
+    "name": "Mussel",
+    "tier": "superRare",
+    "aliases": [
+     "mussel",
+     "mussels"
+    ]
+   },
+   {
+    "id": "barnacle",
+    "name": "Barnacle",
+    "tier": "superRare",
+    "aliases": [
+     "barnacle",
+     "barnacles"
+    ]
    }
   ],
   "reject": [
@@ -5920,7 +6325,8 @@
      "hwy 542",
      "mount baker highway",
      "mt baker hwy",
-     "sr 542"
+     "sr 542",
+     "mt baker highway"
     ]
    },
    {
@@ -6031,7 +6437,9 @@
      "grandview road",
      "highway 548",
      "hwy 548",
-     "sr 548"
+     "sr 548",
+     "548",
+     "state route 548"
     ]
    },
    {
@@ -6464,7 +6872,9 @@
     "tier": "rare",
     "aliases": [
      "winchester lookout",
-     "winchester mountain"
+     "winchester mountain",
+     "winchester",
+     "winchester mountain lookout"
     ]
    },
    {
@@ -6535,7 +6945,8 @@
     "tier": "superRare",
     "aliases": [
      "sehome arboretum",
-     "sehome hill arboretum"
+     "sehome hill arboretum",
+     "sehome hill"
     ]
    },
    {
@@ -6694,6 +7105,24 @@
     "tier": "superRare",
     "aliases": [
      "racehorse falls"
+    ]
+   },
+   {
+    "id": "lookout-mountain",
+    "name": "Lookout Mountain Forest Preserve",
+    "tier": "superRare",
+    "aliases": [
+     "lookout mountain",
+     "lookout mountain forest preserve"
+    ]
+   },
+   {
+    "id": "canyon-lake",
+    "name": "Canyon Lake Community Forest",
+    "tier": "superRare",
+    "aliases": [
+     "canyon lake",
+     "canyon lake community forest"
     ]
    }
   ],

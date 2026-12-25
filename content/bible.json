@@ -231,7 +231,8 @@
      "2 esdras",
      "second esdras",
      "ii esdras",
-     "book of nehemiah"
+     "book of nehemiah",
+     "nehemia"
     ]
    },
    {
@@ -264,7 +265,8 @@
      "ps",
      "pss",
      "psalmes",
-     "book of psalms"
+     "book of psalms",
+     "pslams"
     ]
    },
    {
@@ -291,7 +293,9 @@
      "eccles",
      "qohelet",
      "preacher",
-     "book of ecclesiastes"
+     "book of ecclesiastes",
+     "ecclesiasties",
+     "ecclesiates"
     ]
    },
    {
@@ -359,7 +363,8 @@
      "ezekiel",
      "ezechiel",
      "ezek",
-     "book of ezekiel"
+     "book of ezekiel",
+     "ezekial"
     ]
    },
    {
@@ -454,7 +459,8 @@
      "habbakuk",
      "habakuk",
      "hab",
-     "book of habakkuk"
+     "book of habakkuk",
+     "habbakkuk"
     ]
    },
    {
@@ -465,7 +471,8 @@
      "zephaniah",
      "sophonias",
      "zeph",
-     "book of zephaniah"
+     "book of zephaniah",
+     "zephania"
     ]
    },
    {
@@ -489,7 +496,8 @@
      "zacharias",
      "zachariah",
      "zech",
-     "book of zechariah"
+     "book of zechariah",
+     "zecharia"
     ]
    },
    {
@@ -516,7 +524,8 @@
      "book of matthew",
      "gospel according to matthew",
      "st matthew",
-     "saint matthew"
+     "saint matthew",
+     "mathew"
     ]
    },
    {
@@ -626,7 +635,7 @@
    {
     "id": "ephesians",
     "name": "Ephesians",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ephesians",
      "eph",
@@ -641,7 +650,8 @@
      "philippians",
      "phillipians",
      "phil",
-     "book of philippians"
+     "book of philippians",
+     "philipians"
     ]
    },
    {
@@ -657,7 +667,7 @@
    {
     "id": "1-thessalonians",
     "name": "1 Thessalonians",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "1 thessalonians",
      "first thessalonians",
@@ -705,7 +715,7 @@
    {
     "id": "2-timothy",
     "name": "2 Timothy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "2 timothy",
      "second timothy",
@@ -741,7 +751,7 @@
    {
     "id": "hebrews",
     "name": "Hebrews",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hebrews",
      "heb",
@@ -751,7 +761,7 @@
    {
     "id": "james",
     "name": "James",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "james",
      "jas",
@@ -777,7 +787,7 @@
    {
     "id": "2-peter",
     "name": "2 Peter",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "2 peter",
      "second peter",
@@ -792,7 +802,7 @@
    {
     "id": "1-john",
     "name": "1 John",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "1 john",
      "first john",
@@ -834,7 +844,7 @@
    {
     "id": "jude",
     "name": "Jude",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jude",
      "judas",
@@ -852,7 +862,10 @@
      "book of revelation",
      "revelation of john",
      "rev",
-     "revelation of jesus christ"
+     "revelation of jesus christ",
+     "revelations of jesus christ",
+     "book of revelations",
+     "revelations to john"
     ]
    }
   ],
@@ -953,7 +966,10 @@
      "rebekah",
      "rebecca",
      "rebeca",
-     "rebekka"
+     "rebekka",
+     "rebeka",
+     "rebekkah",
+     "rebecka"
     ]
    },
    {
@@ -1000,7 +1016,8 @@
     "tier": "okay",
     "aliases": [
      "delilah",
-     "dalila"
+     "dalila",
+     "delila"
     ]
    },
    {
@@ -1010,7 +1027,8 @@
     "aliases": [
      "jezebel",
      "jezebel of thyatira",
-     "jezabel"
+     "jezabel",
+     "queen jezebel"
     ]
    },
    {
@@ -1040,7 +1058,9 @@
      "bathsheba",
      "bethsabee",
      "bathshua",
-     "bathsheeba"
+     "bathsheeba",
+     "bethsheba",
+     "bathseba"
     ]
    },
    {
@@ -1139,7 +1159,9 @@
     "tier": "rare",
     "aliases": [
      "jochebed",
-     "jokebed"
+     "jokebed",
+     "moses mother",
+     "mother of moses"
     ]
    },
    {
@@ -1244,7 +1266,9 @@
     "name": "Orpah",
     "tier": "rare",
     "aliases": [
-     "orpah"
+     "orpah",
+     "oprah",
+     "orpha"
     ]
    },
    {
@@ -1253,7 +1277,8 @@
     "tier": "rare",
     "aliases": [
      "mary of bethany",
-     "mary sister of martha"
+     "mary sister of martha",
+     "mary sister of lazarus"
     ]
    },
    {
@@ -2168,7 +2193,7 @@
    {
     "id": "woman-with-the-issue-of-blood",
     "name": "Woman with the Issue of Blood",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "woman with the issue of blood",
      "bleeding woman",
@@ -2201,7 +2226,7 @@
    {
     "id": "woman-caught-in-adultery",
     "name": "Woman Caught in Adultery",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "woman caught in adultery",
      "adulterous woman"
@@ -2230,12 +2255,126 @@
    {
     "id": "proverbs-31-woman",
     "name": "Proverbs 31 Woman",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "proverbs 31 woman",
      "virtuous woman",
      "wife of noble character",
      "excellent wife"
+    ]
+   },
+   {
+    "id": "abi-mother-of-hezekiah",
+    "name": "Abi (mother of Hezekiah)",
+    "tier": "superRare",
+    "aliases": [
+     "abi mother of hezekiah",
+     "abi",
+     "abijah mother of hezekiah"
+    ]
+   },
+   {
+    "id": "zebidah",
+    "name": "Zebidah",
+    "tier": "superRare",
+    "aliases": [
+     "zebidah",
+     "zebudah"
+    ]
+   },
+   {
+    "id": "jehoaddan",
+    "name": "Jehoaddan",
+    "tier": "superRare",
+    "aliases": [
+     "jehoaddan",
+     "jehoaddin"
+    ]
+   },
+   {
+    "id": "taphath",
+    "name": "Taphath",
+    "tier": "superRare",
+    "aliases": [
+     "taphath"
+    ]
+   },
+   {
+    "id": "ephah-caleb-s-concubine",
+    "name": "Ephah (Caleb's concubine)",
+    "tier": "superRare",
+    "aliases": [
+     "ephah caleb s concubine",
+     "ephah"
+    ]
+   },
+   {
+    "id": "jerioth",
+    "name": "Jerioth",
+    "tier": "superRare",
+    "aliases": [
+     "jerioth"
+    ]
+   },
+   {
+    "id": "mother-of-zebedee-s-sons",
+    "name": "Mother of Zebedee's sons",
+    "tier": "superRare",
+    "aliases": [
+     "mother of zebedee s sons",
+     "mother of james and john",
+     "zebedees wife",
+     "wife of zebedee",
+     "mother of zebedees children"
+    ]
+   },
+   {
+    "id": "jairus-daughter",
+    "name": "Jairus' daughter",
+    "tier": "superRare",
+    "aliases": [
+     "jairus daughter",
+     "jairuss daughter",
+     "daughter of jairus"
+    ]
+   },
+   {
+    "id": "herodias-daughter",
+    "name": "Herodias' daughter",
+    "tier": "superRare",
+    "aliases": [
+     "herodias daughter",
+     "daughter of herodias"
+    ]
+   },
+   {
+    "id": "philippian-slave-girl",
+    "name": "Philippian slave girl",
+    "tier": "superRare",
+    "aliases": [
+     "philippian slave girl",
+     "slave girl",
+     "fortune teller",
+     "fortune telling slave girl"
+    ]
+   },
+   {
+    "id": "rufus-mother",
+    "name": "Rufus' mother",
+    "tier": "superRare",
+    "aliases": [
+     "rufus mother",
+     "mother of rufus"
+    ]
+   },
+   {
+    "id": "elect-lady",
+    "name": "Elect lady",
+    "tier": "superRare",
+    "aliases": [
+     "elect lady",
+     "chosen lady",
+     "elect lady of 2 john"
     ]
    }
   ],
@@ -2504,7 +2643,7 @@
    {
     "id": "eagle",
     "name": "Eagle",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "eagle",
      "eagles"
@@ -2540,7 +2679,7 @@
    {
     "id": "bee",
     "name": "Bee",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bee",
      "bees",
@@ -3271,6 +3410,80 @@
      "elephant",
      "elephants"
     ]
+   },
+   {
+    "id": "satyr",
+    "name": "Satyr",
+    "tier": "superRare",
+    "aliases": [
+     "satyr",
+     "satyrs",
+     "goat demon",
+     "wild goat demon"
+    ]
+   },
+   {
+    "id": "osprey",
+    "name": "Osprey",
+    "tier": "superRare",
+    "aliases": [
+     "osprey",
+     "ospray"
+    ]
+   },
+   {
+    "id": "gull",
+    "name": "Gull",
+    "tier": "superRare",
+    "aliases": [
+     "gull",
+     "seagull",
+     "sea gull"
+    ]
+   },
+   {
+    "id": "ibis",
+    "name": "Ibis",
+    "tier": "superRare",
+    "aliases": [
+     "ibis"
+    ]
+   },
+   {
+    "id": "bittern",
+    "name": "Bittern",
+    "tier": "superRare",
+    "aliases": [
+     "bittern"
+    ]
+   },
+   {
+    "id": "nighthawk",
+    "name": "Nighthawk",
+    "tier": "superRare",
+    "aliases": [
+     "nighthawk",
+     "night hawk",
+     "night owl"
+    ]
+   },
+   {
+    "id": "bald-locust",
+    "name": "Bald locust",
+    "tier": "superRare",
+    "aliases": [
+     "bald locust",
+     "bald locusts"
+    ]
+   },
+   {
+    "id": "hedgehog",
+    "name": "Hedgehog",
+    "tier": "superRare",
+    "aliases": [
+     "hedgehog",
+     "hedgehogs"
+    ]
    }
   ],
   "reject": [
@@ -3338,7 +3551,9 @@
      "rooster",
      "cock",
      "cockerel",
-     "cock crow"
+     "cock crow",
+     "roosters",
+     "rooster crowed"
     ]
    },
    {
@@ -3759,6 +3974,14 @@
     "aliases": [
      "eagle owl"
     ]
+   },
+   {
+    "id": "black-vulture",
+    "name": "Black vulture",
+    "tier": "superRare",
+    "aliases": [
+     "black vulture"
+    ]
    }
   ],
   "reject": [
@@ -4093,7 +4316,8 @@
     "aliases": [
      "jeroboam ii",
      "jeroboam 2",
-     "jeroboam the second"
+     "jeroboam the second",
+     "second jeroboam"
     ]
    },
    {
@@ -4167,7 +4391,9 @@
    "jesus",
    "nebuchadnezzar",
    "pharaoh",
-   "samuel"
+   "samuel",
+   "absalom",
+   "adonijah"
   ]
  },
  {
@@ -4195,7 +4421,11 @@
      "nebuchadrezzar",
      "nabuchodonosor",
      "king nebuchadnezzar",
-     "nebuchadnezer"
+     "nebuchadnezer",
+     "nebuchadnezar",
+     "nebuchadnezzer",
+     "nebakanezer",
+     "nebuchadnezzar ii"
     ]
    },
    {
@@ -4215,7 +4445,8 @@
     "aliases": [
      "pontius pilate",
      "pilate",
-     "pontius"
+     "pontius",
+     "pontus pilate"
     ]
    },
    {
@@ -4344,7 +4575,9 @@
     "aliases": [
      "hiram",
      "huram",
-     "hiram king of tyre"
+     "hiram king of tyre",
+     "king hiram",
+     "hiram of tyre"
     ]
    },
    {
@@ -4546,7 +4779,9 @@
     "aliases": [
      "shishak",
      "shishaq",
-     "sheshonq"
+     "sheshonq",
+     "shoshenq",
+     "sheshonk"
     ]
    },
    {
@@ -4981,6 +5216,36 @@
      "esther",
      "queen esther"
     ]
+   },
+   {
+    "id": "nimrod",
+    "name": "Nimrod",
+    "tier": "rare",
+    "aliases": [
+     "nimrod",
+     "king nimrod"
+    ]
+   },
+   {
+    "id": "ashurbanipal",
+    "name": "Ashurbanipal",
+    "tier": "superRare",
+    "aliases": [
+     "ashurbanipal",
+     "osnappar",
+     "asnapper",
+     "asnappar",
+     "ashurbanapal"
+    ]
+   },
+   {
+    "id": "gedaliah",
+    "name": "Gedaliah",
+    "tier": "superRare",
+    "aliases": [
+     "gedaliah",
+     "governor gedaliah"
+    ]
    }
   ],
   "reject": [
@@ -5019,7 +5284,10 @@
     "aliases": [
      "bethlehem",
      "bethlehem ephrathah",
-     "bethlehem of judea"
+     "bethlehem of judea",
+     "bethelem",
+     "bethleham",
+     "city of david bethlehem"
     ]
    },
    {
@@ -5061,7 +5329,8 @@
     "aliases": [
      "gomorrah",
      "gomorrha",
-     "gomorra"
+     "gomorra",
+     "gomorah"
     ]
    },
    {
@@ -5089,7 +5358,9 @@
     "aliases": [
      "capernaum",
      "capharnaum",
-     "capernum"
+     "capernum",
+     "capurnaum",
+     "capernaam"
     ]
    },
    {
@@ -5132,7 +5403,8 @@
      "antioch",
      "antioch of syria",
      "pisidian antioch",
-     "antioch of pisidia"
+     "antioch of pisidia",
+     "syrian antioch"
     ]
    },
    {
@@ -5149,7 +5421,8 @@
     "tier": "rare",
     "aliases": [
      "thessalonica",
-     "thessaloniki"
+     "thessaloniki",
+     "thessalonika"
     ]
    },
    {
@@ -5209,7 +5482,7 @@
    {
     "id": "cana",
     "name": "Cana",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cana",
      "cana of galilee"
@@ -5282,7 +5555,8 @@
     "tier": "rare",
     "aliases": [
      "caesarea",
-     "caesarea maritima"
+     "caesarea maritima",
+     "cesarea"
     ]
    },
    {
@@ -6383,6 +6657,242 @@
     "aliases": [
      "geba"
     ]
+   },
+   {
+    "id": "tiberias",
+    "name": "Tiberias",
+    "tier": "superRare",
+    "aliases": [
+     "tiberias"
+    ]
+   },
+   {
+    "id": "dothan",
+    "name": "Dothan",
+    "tier": "superRare",
+    "aliases": [
+     "dothan"
+    ]
+   },
+   {
+    "id": "gerar",
+    "name": "Gerar",
+    "tier": "superRare",
+    "aliases": [
+     "gerar"
+    ]
+   },
+   {
+    "id": "ophrah",
+    "name": "Ophrah",
+    "tier": "superRare",
+    "aliases": [
+     "ophrah"
+    ]
+   },
+   {
+    "id": "libnah",
+    "name": "Libnah",
+    "tier": "superRare",
+    "aliases": [
+     "libnah"
+    ]
+   },
+   {
+    "id": "cuthah",
+    "name": "Cuthah",
+    "tier": "superRare",
+    "aliases": [
+     "cuthah",
+     "cuth"
+    ]
+   },
+   {
+    "id": "riblah",
+    "name": "Riblah",
+    "tier": "superRare",
+    "aliases": [
+     "riblah"
+    ]
+   },
+   {
+    "id": "tadmor",
+    "name": "Tadmor",
+    "tier": "superRare",
+    "aliases": [
+     "tadmor",
+     "palmyra"
+    ]
+   },
+   {
+    "id": "ezion-geber",
+    "name": "Ezion-geber",
+    "tier": "superRare",
+    "aliases": [
+     "ezion geber",
+     "eziongeber"
+    ]
+   },
+   {
+    "id": "elath",
+    "name": "Elath",
+    "tier": "superRare",
+    "aliases": [
+     "elath",
+     "eloth",
+     "eilat"
+    ]
+   },
+   {
+    "id": "sela",
+    "name": "Sela",
+    "tier": "superRare",
+    "aliases": [
+     "sela"
+    ]
+   },
+   {
+    "id": "bozrah",
+    "name": "Bozrah",
+    "tier": "superRare",
+    "aliases": [
+     "bozrah"
+    ]
+   },
+   {
+    "id": "medeba",
+    "name": "Medeba",
+    "tier": "superRare",
+    "aliases": [
+     "medeba"
+    ]
+   },
+   {
+    "id": "kir-hareseth",
+    "name": "Kir-hareseth",
+    "tier": "superRare",
+    "aliases": [
+     "kir hareseth",
+     "kir haraseth",
+     "kir heres"
+    ]
+   },
+   {
+    "id": "beth-shan",
+    "name": "Beth-shan",
+    "tier": "superRare",
+    "aliases": [
+     "beth shan",
+     "bethshan",
+     "beth shean",
+     "scythopolis"
+    ]
+   },
+   {
+    "id": "aphek",
+    "name": "Aphek",
+    "tier": "superRare",
+    "aliases": [
+     "aphek"
+    ]
+   },
+   {
+    "id": "hormah",
+    "name": "Hormah",
+    "tier": "superRare",
+    "aliases": [
+     "hormah"
+    ]
+   },
+   {
+    "id": "arad",
+    "name": "Arad",
+    "tier": "superRare",
+    "aliases": [
+     "arad"
+    ]
+   },
+   {
+    "id": "timnath-serah",
+    "name": "Timnath-serah",
+    "tier": "superRare",
+    "aliases": [
+     "timnath serah",
+     "timnath heres"
+    ]
+   },
+   {
+    "id": "dalmanutha",
+    "name": "Dalmanutha",
+    "tier": "superRare",
+    "aliases": [
+     "dalmanutha"
+    ]
+   },
+   {
+    "id": "salim",
+    "name": "Salim",
+    "tier": "superRare",
+    "aliases": [
+     "salim"
+    ]
+   },
+   {
+    "id": "cnidus",
+    "name": "Cnidus",
+    "tier": "superRare",
+    "aliases": [
+     "cnidus"
+    ]
+   },
+   {
+    "id": "lasea",
+    "name": "Lasea",
+    "tier": "superRare",
+    "aliases": [
+     "lasea"
+    ]
+   },
+   {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "tier": "superRare",
+    "aliases": [
+     "phoenix",
+     "phenice"
+    ]
+   },
+   {
+    "id": "rhodes",
+    "name": "Rhodes",
+    "tier": "superRare",
+    "aliases": [
+     "rhodes"
+    ]
+   },
+   {
+    "id": "ashtaroth",
+    "name": "Ashtaroth",
+    "tier": "superRare",
+    "aliases": [
+     "ashtaroth"
+    ]
+   },
+   {
+    "id": "beth-aven",
+    "name": "Beth-aven",
+    "tier": "superRare",
+    "aliases": [
+     "beth aven"
+    ]
+   },
+   {
+    "id": "gibbethon",
+    "name": "Gibbethon",
+    "tier": "superRare",
+    "aliases": [
+     "gibbethon"
+    ]
    }
   ],
   "reject": [
@@ -6433,7 +6943,9 @@
     "tier": "okay",
     "aliases": [
      "garden of eden",
-     "eden"
+     "eden",
+     "paradise",
+     "garden of god"
     ]
    },
    {
@@ -6534,7 +7046,8 @@
     "tier": "rare",
     "aliases": [
      "philistia",
-     "land of the philistines"
+     "land of the philistines",
+     "palestine"
     ]
    },
    {
@@ -6684,13 +7197,14 @@
      "wilderness of sinai",
      "sinai",
      "sinai desert",
-     "sinai peninsula"
+     "sinai peninsula",
+     "desert of sinai"
     ]
    },
    {
     "id": "rome",
     "name": "Rome",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rome",
      "roman empire"
@@ -7072,7 +7586,8 @@
     "tier": "superRare",
     "aliases": [
      "kittim",
-     "chittim"
+     "chittim",
+     "cyprus kittim"
     ]
    },
    {
@@ -7195,6 +7710,96 @@
     "aliases": [
      "land of moriah"
     ]
+   },
+   {
+    "id": "lud",
+    "name": "Lud",
+    "tier": "superRare",
+    "aliases": [
+     "lud"
+    ]
+   },
+   {
+    "id": "tubal",
+    "name": "Tubal",
+    "tier": "superRare",
+    "aliases": [
+     "tubal"
+    ]
+   },
+   {
+    "id": "meshech",
+    "name": "Meshech",
+    "tier": "superRare",
+    "aliases": [
+     "meshech",
+     "mesech"
+    ]
+   },
+   {
+    "id": "togarmah",
+    "name": "Togarmah",
+    "tier": "superRare",
+    "aliases": [
+     "togarmah",
+     "beth togarmah"
+    ]
+   },
+   {
+    "id": "aram-zobah",
+    "name": "Aram-zobah",
+    "tier": "superRare",
+    "aliases": [
+     "aram zobah",
+     "zobah",
+     "zoba"
+    ]
+   },
+   {
+    "id": "geshur",
+    "name": "Geshur",
+    "tier": "superRare",
+    "aliases": [
+     "geshur"
+    ]
+   },
+   {
+    "id": "gennesaret",
+    "name": "Gennesaret",
+    "tier": "superRare",
+    "aliases": [
+     "gennesaret",
+     "land of gennesaret"
+    ]
+   },
+   {
+    "id": "caphtor",
+    "name": "Caphtor",
+    "tier": "superRare",
+    "aliases": [
+     "caphtor"
+    ]
+   },
+   {
+    "id": "samothrace",
+    "name": "Samothrace",
+    "tier": "superRare",
+    "aliases": [
+     "samothrace",
+     "samothracia"
+    ]
+   },
+   {
+    "id": "region-of-the-gadarenes",
+    "name": "Region of the Gadarenes",
+    "tier": "superRare",
+    "aliases": [
+     "region of the gadarenes",
+     "country of the gadarenes",
+     "gerasenes",
+     "region of the gerasenes",
+     "gadarenes"
+    ]
    }
   ],
   "reject": [
@@ -7214,7 +7819,9 @@
     "aliases": [
      "jordan river",
      "jordan",
-     "river jordan"
+     "river jordan",
+     "jordon river",
+     "jordan river valley"
     ]
    },
    {
@@ -7273,7 +7880,8 @@
      "euphrates",
      "euphrates river",
      "river euphrates",
-     "great river"
+     "great river",
+     "perath"
     ]
    },
    {
@@ -7283,7 +7891,8 @@
     "aliases": [
      "tigris",
      "hiddekel",
-     "tigris river"
+     "tigris river",
+     "river tigris"
     ]
    },
    {
@@ -7301,14 +7910,17 @@
    {
     "id": "pool-of-siloam",
     "name": "Pool of Siloam",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "pool of siloam",
      "siloam",
      "siloam pool",
      "pool of siloah",
      "pool of shelah",
-     "siloe"
+     "siloe",
+     "shiloah",
+     "waters of shiloah",
+     "siloah"
     ]
    },
    {
@@ -7321,7 +7933,8 @@
      "bethzatha",
      "sheep pool",
      "probatica",
-     "bethsaida pool"
+     "bethsaida pool",
+     "beth zatha"
     ]
    },
    {
@@ -7331,7 +7944,9 @@
     "aliases": [
      "jacob s well",
      "jacobs well",
-     "well of jacob"
+     "well of jacob",
+     "well at sychar",
+     "sychar well"
     ]
    },
    {
@@ -7399,7 +8014,10 @@
     "aliases": [
      "chebar",
      "kebar",
-     "river chebar"
+     "river chebar",
+     "kebar river",
+     "chebar canal",
+     "kebar canal"
     ]
    },
    {
@@ -7727,6 +8345,78 @@
     "aliases": [
      "sea of jazer"
     ]
+   },
+   {
+    "id": "shihor",
+    "name": "Shihor",
+    "tier": "superRare",
+    "aliases": [
+     "shihor",
+     "sihor",
+     "shihor of egypt"
+    ]
+   },
+   {
+    "id": "beer-the-well",
+    "name": "Beer (the well)",
+    "tier": "superRare",
+    "aliases": [
+     "beer the well",
+     "well of beer",
+     "beer well",
+     "well at beer"
+    ]
+   },
+   {
+    "id": "shibah",
+    "name": "Shibah",
+    "tier": "superRare",
+    "aliases": [
+     "shibah",
+     "shebah",
+     "well of shibah"
+    ]
+   },
+   {
+    "id": "dragon-well",
+    "name": "Dragon Well",
+    "tier": "superRare",
+    "aliases": [
+     "dragon well",
+     "dragons well",
+     "jackal well",
+     "serpent well",
+     "dragon spring"
+    ]
+   },
+   {
+    "id": "sea-of-cilicia",
+    "name": "Sea of Cilicia",
+    "tier": "superRare",
+    "aliases": [
+     "sea of cilicia",
+     "sea of cilicia and pamphylia"
+    ]
+   },
+   {
+    "id": "waters-of-dimon",
+    "name": "Waters of Dimon",
+    "tier": "superRare",
+    "aliases": [
+     "waters of dimon",
+     "dimon"
+    ]
+   },
+   {
+    "id": "fountain-of-jezreel",
+    "name": "Fountain of Jezreel",
+    "tier": "superRare",
+    "aliases": [
+     "fountain of jezreel",
+     "spring of jezreel",
+     "spring in jezreel",
+     "well of jezreel"
+    ]
    }
   ],
   "reject": [
@@ -7747,7 +8437,8 @@
     "aliases": [
      "mount sinai",
      "mt sinai",
-     "sinai"
+     "sinai",
+     "mount sinia"
     ]
    },
    {
@@ -7773,7 +8464,8 @@
      "olivet",
      "mount olivet",
      "mt olivet",
-     "olives"
+     "olives",
+     "mount of olive"
     ]
    },
    {
@@ -7802,7 +8494,7 @@
    {
     "id": "calvary",
     "name": "Calvary",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "calvary",
      "golgotha",
@@ -8216,6 +8908,36 @@
      "ophel",
      "hill of ophel"
     ]
+   },
+   {
+    "id": "mount-peor",
+    "name": "Mount Peor",
+    "tier": "superRare",
+    "aliases": [
+     "mount peor",
+     "peor",
+     "top of peor"
+    ]
+   },
+   {
+    "id": "hill-of-god",
+    "name": "Hill of God",
+    "tier": "superRare",
+    "aliases": [
+     "hill of god",
+     "gibeah of god",
+     "gibeath elohim"
+    ]
+   },
+   {
+    "id": "mount-zaphon",
+    "name": "Mount Zaphon",
+    "tier": "superRare",
+    "aliases": [
+     "mount zaphon",
+     "zaphon",
+     "heights of zaphon"
+    ]
    }
   ],
   "reject": [
@@ -8239,7 +8961,8 @@
     "aliases": [
      "elijah",
      "elias",
-     "eliyahu"
+     "eliyahu",
+     "elija"
     ]
    },
    {
@@ -8278,7 +9001,8 @@
     "tier": "common",
     "aliases": [
      "jonah",
-     "jonas"
+     "jonas",
+     "jona"
     ]
    },
    {
@@ -8296,7 +9020,8 @@
     "aliases": [
      "elisha",
      "eliseus",
-     "elisaeus"
+     "elisaeus",
+     "elisah"
     ]
    },
    {
@@ -8305,7 +9030,8 @@
     "tier": "okay",
     "aliases": [
      "ezekiel",
-     "ezechiel"
+     "ezechiel",
+     "ezekial"
     ]
    },
    {
@@ -8313,13 +9039,14 @@
     "name": "Samuel",
     "tier": "okay",
     "aliases": [
-     "samuel"
+     "samuel",
+     "samual"
     ]
    },
    {
     "id": "john-the-baptist",
     "name": "John the Baptist",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "john the baptist",
      "john baptist",
@@ -8457,7 +9184,7 @@
    {
     "id": "nahum",
     "name": "Nahum",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "nahum"
     ]
@@ -8465,7 +9192,7 @@
    {
     "id": "zephaniah",
     "name": "Zephaniah",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "zephaniah",
      "sophonias"
@@ -8474,7 +9201,7 @@
    {
     "id": "haggai",
     "name": "Haggai",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "haggai",
      "aggeus",
@@ -8820,6 +9547,56 @@
      "philips daughters",
      "four daughters of philip"
     ]
+   },
+   {
+    "id": "isaiah-s-wife",
+    "name": "Isaiah's wife",
+    "tier": "superRare",
+    "aliases": [
+     "isaiah s wife",
+     "isaiahs wife",
+     "prophetess",
+     "wife of isaiah"
+    ]
+   },
+   {
+    "id": "old-prophet-of-bethel",
+    "name": "Old prophet of Bethel",
+    "tier": "superRare",
+    "aliases": [
+     "old prophet of bethel",
+     "old prophet",
+     "old prophet from bethel",
+     "prophet of bethel"
+    ]
+   },
+   {
+    "id": "man-of-god-from-judah",
+    "name": "Man of God from Judah",
+    "tier": "superRare",
+    "aliases": [
+     "man of god from judah",
+     "man of god",
+     "young prophet",
+     "prophet from judah",
+     "man of god out of judah"
+    ]
+   },
+   {
+    "id": "ahab-son-of-kolaiah",
+    "name": "Ahab son of Kolaiah",
+    "tier": "superRare",
+    "aliases": [
+     "ahab son of kolaiah"
+    ]
+   },
+   {
+    "id": "zedekiah-son-of-maaseiah",
+    "name": "Zedekiah son of Maaseiah",
+    "tier": "superRare",
+    "aliases": [
+     "zedekiah son of maaseiah"
+    ]
    }
   ],
   "reject": [
@@ -8855,7 +9632,8 @@
      "cephas",
      "apostle peter",
      "saint peter",
-     "st peter"
+     "st peter",
+     "simon"
     ]
    },
    {
@@ -8864,7 +9642,9 @@
     "tier": "okay",
     "aliases": [
      "stephen",
-     "saint stephen"
+     "saint stephen",
+     "st stephen",
+     "steven"
     ]
    },
    {
@@ -8882,7 +9662,9 @@
     "tier": "okay",
     "aliases": [
      "timothy",
-     "timotheus"
+     "timotheus",
+     "timothey",
+     "timithy"
     ]
    },
    {
@@ -9003,7 +9785,7 @@
    {
     "id": "john-mark",
     "name": "John Mark",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "john mark",
      "mark",
@@ -9248,7 +10030,8 @@
     "aliases": [
      "elymas",
      "bar jesus",
-     "barjesus"
+     "barjesus",
+     "elymas the sorcerer"
     ]
    },
    {
@@ -10084,6 +10867,64 @@
     "aliases": [
      "mary of rome"
     ]
+   },
+   {
+    "id": "fortunatus",
+    "name": "Fortunatus",
+    "tier": "superRare",
+    "aliases": [
+     "fortunatus"
+    ]
+   },
+   {
+    "id": "achaicus",
+    "name": "Achaicus",
+    "tier": "superRare",
+    "aliases": [
+     "achaicus"
+    ]
+   },
+   {
+    "id": "titius-justus",
+    "name": "Titius Justus",
+    "tier": "superRare",
+    "aliases": [
+     "titius justus",
+     "titus justus",
+     "justus of corinth"
+    ]
+   },
+   {
+    "id": "judas-of-damascus",
+    "name": "Judas of Damascus",
+    "tier": "superRare",
+    "aliases": [
+     "judas of damascus",
+     "judas on straight street",
+     "judas of straight street"
+    ]
+   },
+   {
+    "id": "philippian-jailer",
+    "name": "Philippian jailer",
+    "tier": "rare",
+    "aliases": [
+     "philippian jailer",
+     "jailer",
+     "jailor",
+     "philippian jailor"
+    ]
+   },
+   {
+    "id": "philippian-slave-girl",
+    "name": "Philippian slave girl",
+    "tier": "superRare",
+    "aliases": [
+     "philippian slave girl",
+     "slave girl",
+     "fortune teller girl",
+     "fortune telling slave girl"
+    ]
    }
   ],
   "reject": [
@@ -10135,7 +10976,8 @@
      "peter",
      "simon peter",
      "cephas",
-     "saint peter"
+     "saint peter",
+     "simon"
     ]
    },
    {
@@ -10175,7 +11017,8 @@
     "aliases": [
      "mary magdalene",
      "magdalene",
-     "mary of magdala"
+     "mary of magdala",
+     "mary magdalen"
     ]
    },
    {
@@ -10227,7 +11070,9 @@
      "zaccheus",
      "zacheus",
      "zachaeus",
-     "zakeus"
+     "zakeus",
+     "zaccheaus",
+     "zacchaus"
     ]
    },
    {
@@ -10280,7 +11125,7 @@
    {
     "id": "barabbas",
     "name": "Barabbas",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "barabbas",
      "barabas"
@@ -10426,7 +11271,7 @@
    {
     "id": "gabriel",
     "name": "Gabriel",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gabriel",
      "angel gabriel"
@@ -10893,6 +11738,162 @@
      "jesse",
      "isai"
     ]
+   },
+   {
+    "id": "magi",
+    "name": "Magi",
+    "tier": "rare",
+    "aliases": [
+     "magi",
+     "wise men",
+     "three wise men",
+     "magus",
+     "three kings",
+     "wisemen"
+    ]
+   },
+   {
+    "id": "rich-young-ruler",
+    "name": "Rich young ruler",
+    "tier": "superRare",
+    "aliases": [
+     "rich young ruler",
+     "rich young man",
+     "rich ruler",
+     "young rich ruler"
+    ]
+   },
+   {
+    "id": "samaritan-woman",
+    "name": "Samaritan woman",
+    "tier": "rare",
+    "aliases": [
+     "samaritan woman",
+     "woman at the well",
+     "samaritan woman at the well",
+     "woman of samaria"
+    ]
+   },
+   {
+    "id": "centurion",
+    "name": "Centurion",
+    "tier": "superRare",
+    "aliases": [
+     "centurion",
+     "roman centurion",
+     "centurion at the cross"
+    ]
+   },
+   {
+    "id": "thief-on-the-cross",
+    "name": "Thief on the cross",
+    "tier": "superRare",
+    "aliases": [
+     "thief on the cross",
+     "good thief",
+     "penitent thief",
+     "repentant thief",
+     "thieves on the cross",
+     "criminal on the cross"
+    ]
+   },
+   {
+    "id": "phanuel",
+    "name": "Phanuel",
+    "tier": "superRare",
+    "aliases": [
+     "phanuel"
+    ]
+   },
+   {
+    "id": "abiathar",
+    "name": "Abiathar",
+    "tier": "superRare",
+    "aliases": [
+     "abiathar"
+    ]
+   },
+   {
+    "id": "queen-of-the-south",
+    "name": "Queen of the South",
+    "tier": "superRare",
+    "aliases": [
+     "queen of the south",
+     "queen of sheba"
+    ]
+   },
+   {
+    "id": "rachel",
+    "name": "Rachel",
+    "tier": "superRare",
+    "aliases": [
+     "rachel"
+    ]
+   },
+   {
+    "id": "jeremiah",
+    "name": "Jeremiah",
+    "tier": "superRare",
+    "aliases": [
+     "jeremiah",
+     "jeremias",
+     "jeremy"
+    ]
+   },
+   {
+    "id": "ruth",
+    "name": "Ruth",
+    "tier": "superRare",
+    "aliases": [
+     "ruth"
+    ]
+   },
+   {
+    "id": "rahab",
+    "name": "Rahab",
+    "tier": "superRare",
+    "aliases": [
+     "rahab",
+     "rachab"
+    ]
+   },
+   {
+    "id": "tamar",
+    "name": "Tamar",
+    "tier": "superRare",
+    "aliases": [
+     "tamar",
+     "thamar"
+    ]
+   },
+   {
+    "id": "boaz",
+    "name": "Boaz",
+    "tier": "superRare",
+    "aliases": [
+     "boaz",
+     "booz"
+    ]
+   },
+   {
+    "id": "bathsheba",
+    "name": "Bathsheba",
+    "tier": "superRare",
+    "aliases": [
+     "bathsheba",
+     "wife of uriah",
+     "uriahs wife"
+    ]
+   },
+   {
+    "id": "woman-caught-in-adultery",
+    "name": "Woman caught in adultery",
+    "tier": "superRare",
+    "aliases": [
+     "woman caught in adultery",
+     "adulterous woman",
+     "woman taken in adultery"
+    ]
    }
   ],
   "reject": [
@@ -10941,7 +11942,8 @@
     "tier": "common",
     "aliases": [
      "abraham",
-     "abram"
+     "abram",
+     "father abraham"
     ]
    },
    {
@@ -11006,7 +12008,9 @@
      "rebekah",
      "rebecca",
      "rebeca",
-     "rebekka"
+     "rebekka",
+     "rebeka",
+     "rebekkah"
     ]
    },
    {
@@ -11065,12 +12069,14 @@
    {
     "id": "methuselah",
     "name": "Methuselah",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "methuselah",
      "methusaleh",
      "mathusala",
-     "methusala"
+     "methusala",
+     "methusalah",
+     "methuselah the oldest"
     ]
    },
    {
@@ -11085,7 +12091,7 @@
    {
     "id": "ishmael",
     "name": "Ishmael",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ishmael",
      "ismael"
@@ -11103,7 +12109,7 @@
    {
     "id": "benjamin",
     "name": "Benjamin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "benjamin",
      "benjamen"
@@ -11794,7 +12800,7 @@
    {
     "id": "lots-wife",
     "name": "Lot's wife",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "lot s wife",
      "lots wife",
@@ -12499,6 +13505,485 @@
     "aliases": [
      "hushim"
     ]
+   },
+   {
+    "id": "moab",
+    "name": "Moab",
+    "tier": "superRare",
+    "aliases": [
+     "moab"
+    ]
+   },
+   {
+    "id": "ben-ammi",
+    "name": "Ben-ammi",
+    "tier": "superRare",
+    "aliases": [
+     "ben ammi",
+     "benammi"
+    ]
+   },
+   {
+    "id": "ahuzzath",
+    "name": "Ahuzzath",
+    "tier": "superRare",
+    "aliases": [
+     "ahuzzath"
+    ]
+   },
+   {
+    "id": "iscah",
+    "name": "Iscah",
+    "tier": "superRare",
+    "aliases": [
+     "iscah"
+    ]
+   },
+   {
+    "id": "chesed",
+    "name": "Chesed",
+    "tier": "superRare",
+    "aliases": [
+     "chesed"
+    ]
+   },
+   {
+    "id": "hazo",
+    "name": "Hazo",
+    "tier": "superRare",
+    "aliases": [
+     "hazo"
+    ]
+   },
+   {
+    "id": "pildash",
+    "name": "Pildash",
+    "tier": "superRare",
+    "aliases": [
+     "pildash"
+    ]
+   },
+   {
+    "id": "jidlaph",
+    "name": "Jidlaph",
+    "tier": "superRare",
+    "aliases": [
+     "jidlaph"
+    ]
+   },
+   {
+    "id": "tebah",
+    "name": "Tebah",
+    "tier": "superRare",
+    "aliases": [
+     "tebah"
+    ]
+   },
+   {
+    "id": "gaham",
+    "name": "Gaham",
+    "tier": "superRare",
+    "aliases": [
+     "gaham"
+    ]
+   },
+   {
+    "id": "tahash",
+    "name": "Tahash",
+    "tier": "superRare",
+    "aliases": [
+     "tahash"
+    ]
+   },
+   {
+    "id": "ephah",
+    "name": "Ephah",
+    "tier": "superRare",
+    "aliases": [
+     "ephah"
+    ]
+   },
+   {
+    "id": "epher",
+    "name": "Epher",
+    "tier": "superRare",
+    "aliases": [
+     "epher"
+    ]
+   },
+   {
+    "id": "abida",
+    "name": "Abida",
+    "tier": "superRare",
+    "aliases": [
+     "abida"
+    ]
+   },
+   {
+    "id": "eldaah",
+    "name": "Eldaah",
+    "tier": "superRare",
+    "aliases": [
+     "eldaah"
+    ]
+   },
+   {
+    "id": "teman",
+    "name": "Teman",
+    "tier": "superRare",
+    "aliases": [
+     "teman"
+    ]
+   },
+   {
+    "id": "omar",
+    "name": "Omar",
+    "tier": "superRare",
+    "aliases": [
+     "omar"
+    ]
+   },
+   {
+    "id": "zepho",
+    "name": "Zepho",
+    "tier": "superRare",
+    "aliases": [
+     "zepho"
+    ]
+   },
+   {
+    "id": "gatam",
+    "name": "Gatam",
+    "tier": "superRare",
+    "aliases": [
+     "gatam"
+    ]
+   },
+   {
+    "id": "kenaz",
+    "name": "Kenaz",
+    "tier": "superRare",
+    "aliases": [
+     "kenaz"
+    ]
+   },
+   {
+    "id": "nahath",
+    "name": "Nahath",
+    "tier": "superRare",
+    "aliases": [
+     "nahath"
+    ]
+   },
+   {
+    "id": "mizzah",
+    "name": "Mizzah",
+    "tier": "superRare",
+    "aliases": [
+     "mizzah"
+    ]
+   },
+   {
+    "id": "shammah",
+    "name": "Shammah",
+    "tier": "superRare",
+    "aliases": [
+     "shammah"
+    ]
+   },
+   {
+    "id": "jeush",
+    "name": "Jeush",
+    "tier": "superRare",
+    "aliases": [
+     "jeush"
+    ]
+   },
+   {
+    "id": "jalam",
+    "name": "Jalam",
+    "tier": "superRare",
+    "aliases": [
+     "jalam"
+    ]
+   },
+   {
+    "id": "baal-hanan",
+    "name": "Baal-hanan",
+    "tier": "superRare",
+    "aliases": [
+     "baal hanan"
+    ]
+   },
+   {
+    "id": "matred",
+    "name": "Matred",
+    "tier": "superRare",
+    "aliases": [
+     "matred"
+    ]
+   },
+   {
+    "id": "mezahab",
+    "name": "Mezahab",
+    "tier": "superRare",
+    "aliases": [
+     "mezahab"
+    ]
+   },
+   {
+    "id": "ashbel",
+    "name": "Ashbel",
+    "tier": "superRare",
+    "aliases": [
+     "ashbel"
+    ]
+   },
+   {
+    "id": "ehi",
+    "name": "Ehi",
+    "tier": "superRare",
+    "aliases": [
+     "ehi",
+     "ahiram"
+    ]
+   },
+   {
+    "id": "rosh",
+    "name": "Rosh",
+    "tier": "superRare",
+    "aliases": [
+     "rosh"
+    ]
+   },
+   {
+    "id": "muppim",
+    "name": "Muppim",
+    "tier": "superRare",
+    "aliases": [
+     "muppim"
+    ]
+   },
+   {
+    "id": "huppim",
+    "name": "Huppim",
+    "tier": "superRare",
+    "aliases": [
+     "huppim"
+    ]
+   },
+   {
+    "id": "ard",
+    "name": "Ard",
+    "tier": "superRare",
+    "aliases": [
+     "ard"
+    ]
+   },
+   {
+    "id": "sered",
+    "name": "Sered",
+    "tier": "superRare",
+    "aliases": [
+     "sered"
+    ]
+   },
+   {
+    "id": "elon",
+    "name": "Elon",
+    "tier": "superRare",
+    "aliases": [
+     "elon"
+    ]
+   },
+   {
+    "id": "jahleel",
+    "name": "Jahleel",
+    "tier": "superRare",
+    "aliases": [
+     "jahleel"
+    ]
+   },
+   {
+    "id": "puvah",
+    "name": "Puvah",
+    "tier": "superRare",
+    "aliases": [
+     "puvah",
+     "puah",
+     "phuvah"
+    ]
+   },
+   {
+    "id": "shimron",
+    "name": "Shimron",
+    "tier": "superRare",
+    "aliases": [
+     "shimron"
+    ]
+   },
+   {
+    "id": "ziphion",
+    "name": "Ziphion",
+    "tier": "superRare",
+    "aliases": [
+     "ziphion"
+    ]
+   },
+   {
+    "id": "haggi",
+    "name": "Haggi",
+    "tier": "superRare",
+    "aliases": [
+     "haggi"
+    ]
+   },
+   {
+    "id": "shuni",
+    "name": "Shuni",
+    "tier": "superRare",
+    "aliases": [
+     "shuni"
+    ]
+   },
+   {
+    "id": "ezbon",
+    "name": "Ezbon",
+    "tier": "superRare",
+    "aliases": [
+     "ezbon"
+    ]
+   },
+   {
+    "id": "eri",
+    "name": "Eri",
+    "tier": "superRare",
+    "aliases": [
+     "eri"
+    ]
+   },
+   {
+    "id": "arodi",
+    "name": "Arodi",
+    "tier": "superRare",
+    "aliases": [
+     "arodi"
+    ]
+   },
+   {
+    "id": "areli",
+    "name": "Areli",
+    "tier": "superRare",
+    "aliases": [
+     "areli"
+    ]
+   },
+   {
+    "id": "imnah",
+    "name": "Imnah",
+    "tier": "superRare",
+    "aliases": [
+     "imnah"
+    ]
+   },
+   {
+    "id": "ishvah",
+    "name": "Ishvah",
+    "tier": "superRare",
+    "aliases": [
+     "ishvah"
+    ]
+   },
+   {
+    "id": "ishvi",
+    "name": "Ishvi",
+    "tier": "superRare",
+    "aliases": [
+     "ishvi"
+    ]
+   },
+   {
+    "id": "malchiel",
+    "name": "Malchiel",
+    "tier": "superRare",
+    "aliases": [
+     "malchiel"
+    ]
+   },
+   {
+    "id": "jahzeel",
+    "name": "Jahzeel",
+    "tier": "superRare",
+    "aliases": [
+     "jahzeel"
+    ]
+   },
+   {
+    "id": "guni",
+    "name": "Guni",
+    "tier": "superRare",
+    "aliases": [
+     "guni"
+    ]
+   },
+   {
+    "id": "jezer",
+    "name": "Jezer",
+    "tier": "superRare",
+    "aliases": [
+     "jezer"
+    ]
+   },
+   {
+    "id": "shillem",
+    "name": "Shillem",
+    "tier": "superRare",
+    "aliases": [
+     "shillem"
+    ]
+   },
+   {
+    "id": "shaul",
+    "name": "Shaul",
+    "tier": "superRare",
+    "aliases": [
+     "shaul"
+    ]
+   },
+   {
+    "id": "lot-s-daughters",
+    "name": "Lot's daughters",
+    "tier": "superRare",
+    "aliases": [
+     "lot s daughters",
+     "lots daughters",
+     "daughters of lot"
+    ]
+   },
+   {
+    "id": "pharaoh-s-cupbearer",
+    "name": "Pharaoh's cupbearer",
+    "tier": "superRare",
+    "aliases": [
+     "pharaoh s cupbearer",
+     "cupbearer",
+     "butler",
+     "chief cupbearer",
+     "chief butler",
+     "pharaohs butler",
+     "pharaohs cupbearer"
+    ]
+   },
+   {
+    "id": "pharaoh-s-baker",
+    "name": "Pharaoh's baker",
+    "tier": "superRare",
+    "aliases": [
+     "pharaoh s baker",
+     "baker",
+     "chief baker",
+     "pharaohs baker"
+    ]
    }
   ],
   "reject": [
@@ -12536,7 +14021,9 @@
     "tier": "common",
     "aliases": [
      "pharaoh",
-     "pharoah"
+     "pharoah",
+     "pharoh",
+     "pharao"
     ]
    },
    {
@@ -12557,7 +14044,8 @@
      "hoshea",
      "oshea",
      "joshua son of nun",
-     "josue"
+     "josue",
+     "hoshea son of nun"
     ]
    },
    {
@@ -12577,13 +14065,14 @@
     "tier": "rare",
     "aliases": [
      "zipporah",
-     "sephora"
+     "sephora",
+     "ziporah"
     ]
    },
    {
     "id": "caleb",
     "name": "Caleb",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "caleb",
      "kaleb"
@@ -12602,7 +14091,7 @@
    {
     "id": "balaam",
     "name": "Balaam",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "balaam"
     ]
@@ -12636,7 +14125,7 @@
    {
     "id": "nadab",
     "name": "Nadab",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "nadab"
     ]
@@ -12644,7 +14133,7 @@
    {
     "id": "abihu",
     "name": "Abihu",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "abihu",
      "abiu"
@@ -13298,12 +14787,182 @@
     "aliases": [
      "assir"
     ]
+   },
+   {
+    "id": "shedeur",
+    "name": "Shedeur",
+    "tier": "superRare",
+    "aliases": [
+     "shedeur"
+    ]
+   },
+   {
+    "id": "zurishaddai",
+    "name": "Zurishaddai",
+    "tier": "superRare",
+    "aliases": [
+     "zurishaddai"
+    ]
+   },
+   {
+    "id": "zuar",
+    "name": "Zuar",
+    "tier": "superRare",
+    "aliases": [
+     "zuar"
+    ]
+   },
+   {
+    "id": "helon",
+    "name": "Helon",
+    "tier": "superRare",
+    "aliases": [
+     "helon"
+    ]
+   },
+   {
+    "id": "deuel",
+    "name": "Deuel",
+    "tier": "superRare",
+    "aliases": [
+     "deuel"
+    ]
+   },
+   {
+    "id": "ammihud",
+    "name": "Ammihud",
+    "tier": "superRare",
+    "aliases": [
+     "ammihud"
+    ]
+   },
+   {
+    "id": "pedahzur",
+    "name": "Pedahzur",
+    "tier": "superRare",
+    "aliases": [
+     "pedahzur"
+    ]
+   },
+   {
+    "id": "gideoni",
+    "name": "Gideoni",
+    "tier": "superRare",
+    "aliases": [
+     "gideoni"
+    ]
+   },
+   {
+    "id": "ammishaddai",
+    "name": "Ammishaddai",
+    "tier": "superRare",
+    "aliases": [
+     "ammishaddai"
+    ]
+   },
+   {
+    "id": "ochran",
+    "name": "Ochran",
+    "tier": "superRare",
+    "aliases": [
+     "ochran"
+    ]
+   },
+   {
+    "id": "enan",
+    "name": "Enan",
+    "tier": "superRare",
+    "aliases": [
+     "enan"
+    ]
+   },
+   {
+    "id": "shimei",
+    "name": "Shimei",
+    "tier": "superRare",
+    "aliases": [
+     "shimei"
+    ]
+   },
+   {
+    "id": "hebron",
+    "name": "Hebron",
+    "tier": "superRare",
+    "aliases": [
+     "hebron"
+    ]
+   },
+   {
+    "id": "nepheg",
+    "name": "Nepheg",
+    "tier": "superRare",
+    "aliases": [
+     "nepheg"
+    ]
+   },
+   {
+    "id": "zichri",
+    "name": "Zichri",
+    "tier": "superRare",
+    "aliases": [
+     "zichri"
+    ]
+   },
+   {
+    "id": "sithri",
+    "name": "Sithri",
+    "tier": "superRare",
+    "aliases": [
+     "sithri"
+    ]
+   },
+   {
+    "id": "elkanah",
+    "name": "Elkanah",
+    "tier": "superRare",
+    "aliases": [
+     "elkanah"
+    ]
+   },
+   {
+    "id": "jair",
+    "name": "Jair",
+    "tier": "superRare",
+    "aliases": [
+     "jair"
+    ]
+   },
+   {
+    "id": "nobah",
+    "name": "Nobah",
+    "tier": "superRare",
+    "aliases": [
+     "nobah"
+    ]
+   },
+   {
+    "id": "machir",
+    "name": "Machir",
+    "tier": "superRare",
+    "aliases": [
+     "machir"
+    ]
+   },
+   {
+    "id": "gilead",
+    "name": "Gilead",
+    "tier": "superRare",
+    "aliases": [
+     "gilead"
+    ]
    }
   ],
   "reject": [
    "david",
    "goliath",
-   "noah"
+   "noah",
+   "ramses",
+   "rameses"
   ]
  },
  {
@@ -13325,7 +14984,8 @@
     "tier": "common",
     "aliases": [
      "delilah",
-     "dalila"
+     "dalila",
+     "delila"
     ]
    },
    {
@@ -13336,7 +14996,8 @@
      "gideon",
      "jerubbaal",
      "jerub baal",
-     "gedeon"
+     "gedeon",
+     "jerubbesheth"
     ]
    },
    {
@@ -13391,7 +15052,9 @@
     "tier": "rare",
     "aliases": [
      "jael",
-     "jahel"
+     "jahel",
+     "jail",
+     "yael"
     ]
    },
    {
@@ -13407,7 +15070,9 @@
     "name": "Orpah",
     "tier": "rare",
     "aliases": [
-     "orpah"
+     "orpah",
+     "oprah",
+     "orpha"
     ]
    },
    {
@@ -13891,6 +15556,95 @@
      "eleazar",
      "eleazer"
     ]
+   },
+   {
+    "id": "levite-s-concubine",
+    "name": "Levite's concubine",
+    "tier": "superRare",
+    "aliases": [
+     "levite s concubine",
+     "levites concubine",
+     "concubine of gibeah"
+    ]
+   },
+   {
+    "id": "samson-s-mother",
+    "name": "Samson's mother",
+    "tier": "superRare",
+    "aliases": [
+     "samson s mother",
+     "manoahs wife",
+     "samsons mother",
+     "wife of manoah"
+    ]
+   },
+   {
+    "id": "sisera-s-mother",
+    "name": "Sisera's mother",
+    "tier": "superRare",
+    "aliases": [
+     "sisera s mother",
+     "siseras mother",
+     "mother of sisera"
+    ]
+   },
+   {
+    "id": "micah-s-mother",
+    "name": "Micah's mother",
+    "tier": "superRare",
+    "aliases": [
+     "micah s mother",
+     "micahs mother"
+    ]
+   },
+   {
+    "id": "puah",
+    "name": "Puah",
+    "tier": "superRare",
+    "aliases": [
+     "puah"
+    ]
+   },
+   {
+    "id": "dodo",
+    "name": "Dodo",
+    "tier": "superRare",
+    "aliases": [
+     "dodo"
+    ]
+   },
+   {
+    "id": "hillel",
+    "name": "Hillel",
+    "tier": "superRare",
+    "aliases": [
+     "hillel"
+    ]
+   },
+   {
+    "id": "samson-s-wife",
+    "name": "Samson's wife",
+    "tier": "superRare",
+    "aliases": [
+     "samson s wife",
+     "samsons wife",
+     "woman of timnah",
+     "timnite woman",
+     "timnite"
+    ]
+   },
+   {
+    "id": "closer-kinsman",
+    "name": "Closer kinsman",
+    "tier": "superRare",
+    "aliases": [
+     "closer kinsman",
+     "nearer kinsman",
+     "kinsman redeemer",
+     "other kinsman",
+     "so and so",
+     "mr so and so"
+    ]
    }
   ],
   "reject": [
@@ -13927,7 +15681,9 @@
     "name": "Goliath",
     "tier": "common",
     "aliases": [
-     "goliath"
+     "goliath",
+     "goliath of gath",
+     "goliah"
     ]
    },
    {
@@ -13953,7 +15709,9 @@
     "aliases": [
      "bathsheba",
      "bethsabee",
-     "bathsheeba"
+     "bathsheeba",
+     "bathshua",
+     "bethsheba"
     ]
    },
    {
@@ -13994,7 +15752,7 @@
    {
     "id": "uriah",
     "name": "Uriah",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "uriah",
      "uriah the hittite",
@@ -14084,7 +15842,9 @@
     "tier": "rare",
     "aliases": [
      "witch of endor",
-     "medium of endor"
+     "medium of endor",
+     "medium at endor",
+     "witch at endor"
     ]
    },
    {
@@ -14713,6 +16473,175 @@
     "aliases": [
      "baanah"
     ]
+   },
+   {
+    "id": "chileab",
+    "name": "Chileab",
+    "tier": "superRare",
+    "aliases": [
+     "chileab"
+    ]
+   },
+   {
+    "id": "shephatiah",
+    "name": "Shephatiah",
+    "tier": "superRare",
+    "aliases": [
+     "shephatiah"
+    ]
+   },
+   {
+    "id": "ithream",
+    "name": "Ithream",
+    "tier": "superRare",
+    "aliases": [
+     "ithream"
+    ]
+   },
+   {
+    "id": "shammua",
+    "name": "Shammua",
+    "tier": "superRare",
+    "aliases": [
+     "shammua"
+    ]
+   },
+   {
+    "id": "shobab",
+    "name": "Shobab",
+    "tier": "superRare",
+    "aliases": [
+     "shobab"
+    ]
+   },
+   {
+    "id": "ibhar",
+    "name": "Ibhar",
+    "tier": "superRare",
+    "aliases": [
+     "ibhar"
+    ]
+   },
+   {
+    "id": "elishua",
+    "name": "Elishua",
+    "tier": "superRare",
+    "aliases": [
+     "elishua"
+    ]
+   },
+   {
+    "id": "japhia",
+    "name": "Japhia",
+    "tier": "superRare",
+    "aliases": [
+     "japhia"
+    ]
+   },
+   {
+    "id": "elishama",
+    "name": "Elishama",
+    "tier": "superRare",
+    "aliases": [
+     "elishama"
+    ]
+   },
+   {
+    "id": "eliada",
+    "name": "Eliada",
+    "tier": "superRare",
+    "aliases": [
+     "eliada"
+    ]
+   },
+   {
+    "id": "eliphelet",
+    "name": "Eliphelet",
+    "tier": "superRare",
+    "aliases": [
+     "eliphelet"
+    ]
+   },
+   {
+    "id": "seraiah",
+    "name": "Seraiah",
+    "tier": "superRare",
+    "aliases": [
+     "seraiah"
+    ]
+   },
+   {
+    "id": "jehoshaphat-son-of-ahilud",
+    "name": "Jehoshaphat son of Ahilud",
+    "tier": "superRare",
+    "aliases": [
+     "jehoshaphat son of ahilud",
+     "jehoshaphat"
+    ]
+   },
+   {
+    "id": "ira-the-jairite",
+    "name": "Ira the Jairite",
+    "tier": "superRare",
+    "aliases": [
+     "ira the jairite"
+    ]
+   },
+   {
+    "id": "adoram",
+    "name": "Adoram",
+    "tier": "superRare",
+    "aliases": [
+     "adoram"
+    ]
+   },
+   {
+    "id": "armoni",
+    "name": "Armoni",
+    "tier": "superRare",
+    "aliases": [
+     "armoni"
+    ]
+   },
+   {
+    "id": "zeror",
+    "name": "Zeror",
+    "tier": "superRare",
+    "aliases": [
+     "zeror"
+    ]
+   },
+   {
+    "id": "jeroham",
+    "name": "Jeroham",
+    "tier": "superRare",
+    "aliases": [
+     "jeroham"
+    ]
+   },
+   {
+    "id": "zuph",
+    "name": "Zuph",
+    "tier": "superRare",
+    "aliases": [
+     "zuph"
+    ]
+   },
+   {
+    "id": "jonathan-son-of-abiathar",
+    "name": "Jonathan son of Abiathar",
+    "tier": "superRare",
+    "aliases": [
+     "jonathan son of abiathar"
+    ]
+   },
+   {
+    "id": "nepheg",
+    "name": "Nepheg",
+    "tier": "superRare",
+    "aliases": [
+     "nepheg"
+    ]
    }
   ],
   "reject": [
@@ -14754,7 +16683,12 @@
      "nebuchadrezzar",
      "king nebuchadnezzar",
      "nabuchodonosor",
-     "nebuchadnezer"
+     "nebuchadnezer",
+     "nebuchadnezar",
+     "nebakanezer",
+     "nebuchadnezzer",
+     "nebakenezer",
+     "nebuchanezzar"
     ]
    },
    {
@@ -14763,26 +16697,36 @@
     "tier": "common",
     "aliases": [
      "shadrach",
-     "hananiah"
+     "hananiah",
+     "shadrack",
+     "shadrak",
+     "shadrac"
     ]
    },
    {
     "id": "meshach",
     "name": "Meshach",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "meshach",
-     "mishael"
+     "mishael",
+     "meshak",
+     "meshack",
+     "meeshak"
     ]
    },
    {
     "id": "abednego",
     "name": "Abednego",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "abednego",
      "azariah",
-     "abed nego"
+     "abed nego",
+     "abendego",
+     "abednigo",
+     "abed nigo",
+     "abindigo"
     ]
    },
    {
@@ -14812,7 +16756,8 @@
     "aliases": [
      "xerxes",
      "ahasuerus",
-     "king xerxes"
+     "king xerxes",
+     "king ahasuerus"
     ]
    },
    {
@@ -15445,6 +17390,97 @@
     "aliases": [
      "jaddua"
     ]
+   },
+   {
+    "id": "shealtiel",
+    "name": "Shealtiel",
+    "tier": "superRare",
+    "aliases": [
+     "shealtiel",
+     "salathiel"
+    ]
+   },
+   {
+    "id": "jozadak",
+    "name": "Jozadak",
+    "tier": "superRare",
+    "aliases": [
+     "jozadak",
+     "jehozadak"
+    ]
+   },
+   {
+    "id": "tabeel",
+    "name": "Tabeel",
+    "tier": "superRare",
+    "aliases": [
+     "tabeel"
+    ]
+   },
+   {
+    "id": "bishlam",
+    "name": "Bishlam",
+    "tier": "superRare",
+    "aliases": [
+     "bishlam"
+    ]
+   },
+   {
+    "id": "iddo",
+    "name": "Iddo",
+    "tier": "superRare",
+    "aliases": [
+     "iddo"
+    ]
+   },
+   {
+    "id": "meremoth",
+    "name": "Meremoth",
+    "tier": "superRare",
+    "aliases": [
+     "meremoth"
+    ]
+   },
+   {
+    "id": "malchijah",
+    "name": "Malchijah",
+    "tier": "superRare",
+    "aliases": [
+     "malchijah"
+    ]
+   },
+   {
+    "id": "baruch",
+    "name": "Baruch",
+    "tier": "superRare",
+    "aliases": [
+     "baruch"
+    ]
+   },
+   {
+    "id": "uzziel",
+    "name": "Uzziel",
+    "tier": "superRare",
+    "aliases": [
+     "uzziel"
+    ]
+   },
+   {
+    "id": "prince-of-persia",
+    "name": "Prince of Persia",
+    "tier": "superRare",
+    "aliases": [
+     "prince of persia",
+     "prince of the kingdom of persia"
+    ]
+   },
+   {
+    "id": "darius-the-persian",
+    "name": "Darius the Persian",
+    "tier": "superRare",
+    "aliases": [
+     "darius the persian"
+    ]
    }
   ],
   "reject": [
@@ -15471,7 +17507,9 @@
      "parable of the prodigal son",
      "parable of prodigal son",
      "parable of the prodigal",
-     "prodigal sun"
+     "prodigal sun",
+     "two sons and a father",
+     "forgiving father"
     ]
    },
    {
@@ -15509,7 +17547,9 @@
      "four soils",
      "seed and the soils",
      "farmer sowing seed",
-     "parable of sower"
+     "parable of sower",
+     "seeds",
+     "seed and the soil"
     ]
    },
    {
@@ -15531,7 +17571,8 @@
      "talents",
      "parable of the talents",
      "bags of gold",
-     "parable of talents"
+     "parable of talents",
+     "three servants"
     ]
    },
    {
@@ -15549,7 +17590,8 @@
      "parable of ten virgins",
      "parable of the ten bridesmaids",
      "five wise virgins",
-     "foolish virgins"
+     "foolish virgins",
+     "wise and foolish bridesmaids"
     ]
    },
    {
@@ -15579,7 +17621,9 @@
      "two builders",
      "wise and foolish builder",
      "parable of the wise and foolish builders",
-     "parable of wise and foolish builders"
+     "parable of wise and foolish builders",
+     "house on the sand",
+     "foolish builder"
     ]
    },
    {
@@ -15741,7 +17785,8 @@
      "yeast",
      "leaven in the dough",
      "parable of the leaven",
-     "parable of leaven"
+     "parable of leaven",
+     "parable of the yeast"
     ]
    },
    {
@@ -15757,7 +17802,8 @@
      "hidden lamp",
      "parable of the lamp under a bushel",
      "parable of lamp under a bushel",
-     "light under a basket"
+     "light under a basket",
+     "lamp under a bowl"
     ]
    },
    {
@@ -16110,6 +18156,39 @@
      "parable of the blind leading the blind",
      "parable of blind leading the blind"
     ]
+   },
+   {
+    "id": "return-of-the-unclean-spirit",
+    "name": "Return of the Unclean Spirit",
+    "tier": "superRare",
+    "aliases": [
+     "return of the unclean spirit",
+     "unclean spirit",
+     "empty house",
+     "evil spirit returning",
+     "seven spirits"
+    ]
+   },
+   {
+    "id": "house-divided",
+    "name": "House Divided",
+    "tier": "superRare",
+    "aliases": [
+     "house divided",
+     "kingdom divided",
+     "house divided against itself"
+    ]
+   },
+   {
+    "id": "narrow-door",
+    "name": "Narrow Door",
+    "tier": "superRare",
+    "aliases": [
+     "narrow door",
+     "closed door",
+     "shut door",
+     "narrow gate"
+    ]
    }
   ],
   "reject": [
@@ -16118,7 +18197,10 @@
    "jonah and the whale",
    "loaves and fishes",
    "noahs ark",
-   "walking on water"
+   "walking on water",
+   "ten lepers",
+   "water into wine",
+   "feeding the 5000"
   ]
  },
  {
@@ -16197,12 +18279,13 @@
    {
     "id": "mustard",
     "name": "Mustard",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mustard",
      "mustard seed",
      "mustard tree",
-     "mustard plant"
+     "mustard plant",
+     "mustard seeds"
     ]
    },
    {
@@ -16213,7 +18296,8 @@
      "cedar",
      "cedars",
      "cedar of lebanon",
-     "cedars of lebanon"
+     "cedars of lebanon",
+     "cedar tree"
     ]
    },
    {
@@ -16240,7 +18324,7 @@
    {
     "id": "lily",
     "name": "Lily",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "lily",
      "lilies",
@@ -16261,7 +18345,7 @@
    {
     "id": "thorns",
     "name": "Thorns",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "thorns",
      "thorn",
@@ -16283,7 +18367,7 @@
    {
     "id": "burning-bush",
     "name": "Burning bush",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "burning bush",
      "bush"
@@ -16313,7 +18397,7 @@
    {
     "id": "sycamore",
     "name": "Sycamore",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sycamore",
      "sycamore tree",
@@ -16333,7 +18417,7 @@
    {
     "id": "myrrh",
     "name": "Myrrh",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "myrrh"
     ]
@@ -16341,7 +18425,7 @@
    {
     "id": "frankincense",
     "name": "Frankincense",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "frankincense"
     ]
@@ -16638,7 +18722,10 @@
      "leafy plant",
      "castor plant",
      "jonahs plant",
-     "vine of jonah"
+     "vine of jonah",
+     "jonahs vine",
+     "castor oil plant",
+     "castor bean"
     ]
    },
    {
@@ -16748,7 +18835,8 @@
      "tares",
      "darnel",
      "weeds",
-     "tare"
+     "tare",
+     "zizania"
     ]
    },
    {
@@ -16958,7 +19046,8 @@
      "mallow",
      "mallows",
      "salt herbs",
-     "saltwort"
+     "saltwort",
+     "salt herb"
     ]
    },
    {
@@ -17037,6 +19126,28 @@
      "ears of grain",
      "heads of grain"
     ]
+   },
+   {
+    "id": "citron-wood",
+    "name": "Citron wood",
+    "tier": "superRare",
+    "aliases": [
+     "citron wood",
+     "thyine wood",
+     "thyine",
+     "citron",
+     "scented wood"
+    ]
+   },
+   {
+    "id": "black-cumin",
+    "name": "Black cumin",
+    "tier": "superRare",
+    "aliases": [
+     "black cumin",
+     "caraway",
+     "nigella"
+    ]
    }
   ],
   "reject": [
@@ -17071,7 +19182,8 @@
      "loaf",
      "loaves of bread",
      "loaves and fishes",
-     "five loaves"
+     "five loaves",
+     "daily bread"
     ]
    },
    {
@@ -17082,7 +19194,8 @@
      "fish",
      "fishes",
      "broiled fish",
-     "fried fish"
+     "fried fish",
+     "fish and loaves"
     ]
    },
    {
@@ -17091,7 +19204,8 @@
     "tier": "common",
     "aliases": [
      "wine",
-     "new wine"
+     "new wine",
+     "fruit of the vine"
     ]
    },
    {
@@ -17101,7 +19215,8 @@
     "aliases": [
      "lamb",
      "passover lamb",
-     "roast lamb"
+     "roast lamb",
+     "roasted lamb"
     ]
    },
    {
@@ -17111,7 +19226,8 @@
     "aliases": [
      "honey",
      "wild honey",
-     "honeycomb"
+     "honeycomb",
+     "honey comb"
     ]
    },
    {
@@ -17131,7 +19247,8 @@
      "figs",
      "fig",
      "cake of figs",
-     "sycamore figs"
+     "sycamore figs",
+     "fig cakes"
     ]
    },
    {
@@ -17164,7 +19281,8 @@
     "aliases": [
      "locusts",
      "locust",
-     "grasshoppers"
+     "grasshoppers",
+     "locusts and wild honey"
     ]
    },
    {
@@ -17200,7 +19318,8 @@
      "matzah",
      "matzo",
      "matza",
-     "bread without yeast"
+     "bread without yeast",
+     "flatbread"
     ]
    },
    {
@@ -17239,7 +19358,8 @@
      "raisins",
      "raisin",
      "raisin cakes",
-     "cakes of raisins"
+     "cakes of raisins",
+     "raisin cake"
     ]
    },
    {
@@ -17368,7 +19488,7 @@
    {
     "id": "water",
     "name": "Water",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "water"
     ]
@@ -17661,6 +19781,51 @@
      "gall",
      "wine mixed with gall"
     ]
+   },
+   {
+    "id": "carob-pods",
+    "name": "Carob pods",
+    "tier": "superRare",
+    "aliases": [
+     "carob pods",
+     "pods",
+     "husks",
+     "carob",
+     "swine pods",
+     "pig food"
+    ]
+   },
+   {
+    "id": "pork",
+    "name": "Pork",
+    "tier": "superRare",
+    "aliases": [
+     "pork",
+     "swine",
+     "swines flesh",
+     "pig",
+     "pigs",
+     "swine flesh",
+     "pork meat"
+    ]
+   },
+   {
+    "id": "yeast",
+    "name": "Yeast",
+    "tier": "superRare",
+    "aliases": [
+     "yeast",
+     "leaven",
+     "leavened bread"
+    ]
+   },
+   {
+    "id": "broth",
+    "name": "Broth",
+    "tier": "superRare",
+    "aliases": [
+     "broth"
+    ]
    }
   ],
   "reject": [
@@ -17715,13 +19880,16 @@
     "aliases": [
      "tax collector",
      "publican",
-     "tax collectors"
+     "tax collectors",
+     "tax gatherer",
+     "taxman",
+     "toll collector"
     ]
    },
    {
     "id": "king",
     "name": "King",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "king",
      "kings",
@@ -17763,7 +19931,8 @@
      "farmer",
      "farmers",
      "husbandman",
-     "tiller of the ground"
+     "tiller of the ground",
+     "tiller"
     ]
    },
    {
@@ -17810,7 +19979,7 @@
    {
     "id": "physician",
     "name": "Physician",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "physician",
      "doctor",
@@ -17886,7 +20055,8 @@
      "seller of purple",
      "purple seller",
      "dealer in purple cloth",
-     "cloth merchant"
+     "cloth merchant",
+     "purple dealer"
     ]
    },
    {
@@ -17967,7 +20137,10 @@
      "vine dresser",
      "vinedressers",
      "vineyard keeper",
-     "vintner"
+     "vintner",
+     "vineyard worker",
+     "winemaker",
+     "vine grower"
     ]
    },
    {
@@ -17978,7 +20151,8 @@
      "merchant",
      "merchants",
      "trader",
-     "tradesman"
+     "tradesman",
+     "seller"
     ]
    },
    {
@@ -17992,7 +20166,8 @@
      "mariners",
      "seaman",
      "shipmaster",
-     "captain"
+     "captain",
+     "shipmen"
     ]
    },
    {
@@ -18051,7 +20226,8 @@
     "aliases": [
      "fuller",
      "launderer",
-     "washerman"
+     "washerman",
+     "washer"
     ]
    },
    {
@@ -18622,11 +20798,71 @@
      "chief captain",
      "commander"
     ]
+   },
+   {
+    "id": "pilot",
+    "name": "Pilot",
+    "tier": "superRare",
+    "aliases": [
+     "pilot",
+     "ship pilot",
+     "helmsman",
+     "steersman"
+    ]
+   },
+   {
+    "id": "rower",
+    "name": "Rower",
+    "tier": "superRare",
+    "aliases": [
+     "rower",
+     "oarsman",
+     "oarsmen",
+     "rowers"
+    ]
+   },
+   {
+    "id": "caulker",
+    "name": "Caulker",
+    "tier": "superRare",
+    "aliases": [
+     "caulker",
+     "caulkers"
+    ]
+   },
+   {
+    "id": "trumpeter",
+    "name": "Trumpeter",
+    "tier": "superRare",
+    "aliases": [
+     "trumpeter"
+    ]
+   },
+   {
+    "id": "laborer",
+    "name": "Laborer",
+    "tier": "superRare",
+    "aliases": [
+     "laborer",
+     "hired hand",
+     "day laborer",
+     "worker",
+     "hired worker",
+     "labourer",
+     "hired servant"
+    ]
+   },
+   {
+    "id": "sower",
+    "name": "Sower",
+    "tier": "superRare",
+    "aliases": [
+     "sower"
+    ]
    }
   ],
   "reject": [
    "astronaut",
-   "pilot",
    "police officer"
   ]
  },
@@ -18697,7 +20933,7 @@
    {
     "id": "pharisees",
     "name": "Pharisees",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "pharisees",
      "pharisee"
@@ -18797,7 +21033,8 @@
     "aliases": [
      "edomites",
      "edomite",
-     "edom"
+     "edom",
+     "idumeans"
     ]
    },
    {
@@ -19558,6 +21795,54 @@
     "aliases": [
      "cappadocians"
     ]
+   },
+   {
+    "id": "syrophoenicians",
+    "name": "Syrophoenicians",
+    "tier": "superRare",
+    "aliases": [
+     "syrophoenicians",
+     "syrophoenician",
+     "phoenicians",
+     "phoenician",
+     "syro phoenicians"
+    ]
+   },
+   {
+    "id": "athenians",
+    "name": "Athenians",
+    "tier": "superRare",
+    "aliases": [
+     "athenians",
+     "athenian"
+    ]
+   },
+   {
+    "id": "macedonians",
+    "name": "Macedonians",
+    "tier": "superRare",
+    "aliases": [
+     "macedonians",
+     "macedonian"
+    ]
+   },
+   {
+    "id": "gileadites",
+    "name": "Gileadites",
+    "tier": "superRare",
+    "aliases": [
+     "gileadites",
+     "gileadite"
+    ]
+   },
+   {
+    "id": "zamzummim",
+    "name": "Zamzummim",
+    "tier": "superRare",
+    "aliases": [
+     "zamzummim",
+     "zamzummites"
+    ]
    }
   ],
   "reject": [
@@ -19638,7 +21923,8 @@
      "only begotten son",
      "beloved son",
      "my beloved son",
-     "only son"
+     "only son",
+     "son of the living god"
     ]
    },
    {
@@ -19709,7 +21995,8 @@
      "i am",
      "i am that i am",
      "i am who i am",
-     "ehyeh"
+     "ehyeh",
+     "great i am"
     ]
    },
    {
@@ -19775,7 +22062,7 @@
    {
     "id": "wonderful-counselor",
     "name": "Wonderful Counselor",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wonderful counselor",
      "wonderful",
@@ -19813,7 +22100,7 @@
    {
     "id": "bread-of-life",
     "name": "Bread of Life",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bread of life",
      "bread of heaven",
@@ -19853,7 +22140,7 @@
    {
     "id": "almighty",
     "name": "Almighty",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "almighty"
     ]
@@ -19867,7 +22154,8 @@
      "yahweh yireh",
      "lord will provide",
      "jireh",
-     "jehovah jirah"
+     "jehovah jirah",
+     "provider"
     ]
    },
    {
@@ -19878,7 +22166,8 @@
      "most high",
      "el elyon",
      "god most high",
-     "elyon"
+     "elyon",
+     "most high god"
     ]
    },
    {
@@ -19915,7 +22204,8 @@
      "chief cornerstone",
      "corner stone",
      "capstone",
-     "chief corner stone"
+     "chief corner stone",
+     "stone the builders rejected"
     ]
    },
    {
@@ -19938,7 +22228,8 @@
      "word",
      "logos",
      "word of god",
-     "word of life"
+     "word of life",
+     "word made flesh"
     ]
    },
    {
@@ -19982,7 +22273,8 @@
      "lord of armies",
      "yahweh sabaoth",
      "jehovah sabaoth",
-     "lord sabaoth"
+     "lord sabaoth",
+     "lord of sabaoth"
     ]
    },
    {
@@ -19997,7 +22289,7 @@
    {
     "id": "creator",
     "name": "Creator",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "creator",
      "maker"
@@ -20040,7 +22332,8 @@
      "lord who heals",
      "yahweh rapha",
      "jehovah rophe",
-     "rapha"
+     "rapha",
+     "healer"
     ]
    },
    {
@@ -20051,7 +22344,8 @@
      "jehovah nissi",
      "lord is my banner",
      "yahweh nissi",
-     "nissi"
+     "nissi",
+     "banner"
     ]
    },
    {
@@ -20136,7 +22430,8 @@
      "bright morning star",
      "morning star",
      "day star",
-     "daystar"
+     "daystar",
+     "bright and morning star"
     ]
    },
    {
@@ -20554,6 +22849,125 @@
      "holy and righteous one",
      "just one"
     ]
+   },
+   {
+    "id": "rose-of-sharon",
+    "name": "Rose of Sharon",
+    "tier": "superRare",
+    "aliases": [
+     "rose of sharon"
+    ]
+   },
+   {
+    "id": "shepherd-and-overseer-of-souls",
+    "name": "Shepherd and Overseer of Souls",
+    "tier": "superRare",
+    "aliases": [
+     "shepherd and overseer of souls",
+     "bishop of souls",
+     "overseer of souls"
+    ]
+   },
+   {
+    "id": "lord-of-all",
+    "name": "Lord of All",
+    "tier": "superRare",
+    "aliases": [
+     "lord of all"
+    ]
+   },
+   {
+    "id": "living-stone",
+    "name": "Living Stone",
+    "tier": "superRare",
+    "aliases": [
+     "living stone"
+    ]
+   },
+   {
+    "id": "firstfruits",
+    "name": "Firstfruits",
+    "tier": "superRare",
+    "aliases": [
+     "firstfruits",
+     "first fruits"
+    ]
+   },
+   {
+    "id": "heir-of-all-things",
+    "name": "Heir of All Things",
+    "tier": "superRare",
+    "aliases": [
+     "heir of all things"
+    ]
+   },
+   {
+    "id": "friend-of-sinners",
+    "name": "Friend of Sinners",
+    "tier": "superRare",
+    "aliases": [
+     "friend of sinners"
+    ]
+   },
+   {
+    "id": "man-of-sorrows",
+    "name": "Man of Sorrows",
+    "tier": "superRare",
+    "aliases": [
+     "man of sorrows"
+    ]
+   },
+   {
+    "id": "desire-of-all-nations",
+    "name": "Desire of All Nations",
+    "tier": "superRare",
+    "aliases": [
+     "desire of all nations",
+     "desire of nations"
+    ]
+   },
+   {
+    "id": "father-of-lights",
+    "name": "Father of Lights",
+    "tier": "superRare",
+    "aliases": [
+     "father of lights"
+    ]
+   },
+   {
+    "id": "father-of-mercies",
+    "name": "Father of Mercies",
+    "tier": "superRare",
+    "aliases": [
+     "father of mercies"
+    ]
+   },
+   {
+    "id": "god-of-all-comfort",
+    "name": "God of All Comfort",
+    "tier": "superRare",
+    "aliases": [
+     "god of all comfort"
+    ]
+   },
+   {
+    "id": "pioneer-of-salvation",
+    "name": "Pioneer of Salvation",
+    "tier": "superRare",
+    "aliases": [
+     "pioneer of salvation"
+    ]
+   },
+   {
+    "id": "our-passover",
+    "name": "Our Passover",
+    "tier": "superRare",
+    "aliases": [
+     "our passover",
+     "christ our passover",
+     "passover lamb",
+     "paschal lamb"
+    ]
    }
   ],
   "reject": [
@@ -20574,7 +22988,9 @@
     "tier": "common",
     "aliases": [
      "gold",
-     "gold of ophir"
+     "gold of ophir",
+     "fine gold",
+     "pure gold"
     ]
    },
    {
@@ -20613,11 +23029,12 @@
    {
     "id": "pearl",
     "name": "Pearl",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "pearl",
      "pearls",
-     "pearly gates"
+     "pearly gates",
+     "pearl of great price"
     ]
    },
    {
@@ -20626,7 +23043,8 @@
     "tier": "okay",
     "aliases": [
      "diamond",
-     "diamonds"
+     "diamonds",
+     "adamant"
     ]
    },
    {
@@ -21010,6 +23428,22 @@
     "aliases": [
      "steel"
     ]
+   },
+   {
+    "id": "peridot",
+    "name": "Peridot",
+    "tier": "superRare",
+    "aliases": [
+     "peridot"
+    ]
+   },
+   {
+    "id": "moonstone",
+    "name": "Moonstone",
+    "tier": "superRare",
+    "aliases": [
+     "moonstone"
+    ]
    }
   ],
   "reject": [
@@ -21045,7 +23479,8 @@
     "tier": "common",
     "aliases": [
      "sandals",
-     "sandal"
+     "sandal",
+     "sandles"
     ]
    },
    {
@@ -21060,7 +23495,9 @@
      "coat of many colours",
      "ornate robe",
      "richly ornamented robe",
-     "long robe with sleeves"
+     "long robe with sleeves",
+     "joseph coat",
+     "josephs coat"
     ]
    },
    {
@@ -21078,7 +23515,9 @@
     "tier": "okay",
     "aliases": [
      "sackcloth",
-     "sackcloth and ashes"
+     "sackcloth and ashes",
+     "sack cloth",
+     "haircloth"
     ]
    },
    {
@@ -21136,7 +23575,8 @@
      "swaddling clothes",
      "swaddling cloths",
      "swaddling bands",
-     "strips of cloth"
+     "strips of cloth",
+     "swaddling"
     ]
    },
    {
@@ -21239,7 +23679,8 @@
      "camel hair clothing",
      "camels hair",
      "camel hair",
-     "garment of camels hair"
+     "garment of camels hair",
+     "camel skin"
     ]
    },
    {
@@ -21302,7 +23743,10 @@
      "grave clothes",
      "graveclothes",
      "linen cloths",
-     "shroud"
+     "shroud",
+     "linen wrappings",
+     "burial shroud",
+     "strips of linen"
     ]
    },
    {
@@ -21439,7 +23883,8 @@
      "armor of god",
      "full armor of god",
      "coat of mail",
-     "scale armor"
+     "scale armor",
+     "whole armor of god"
     ]
    },
    {
@@ -21645,6 +24090,38 @@
      "priestly robes",
      "robe of the ephod"
     ]
+   },
+   {
+    "id": "boots",
+    "name": "Boots",
+    "tier": "superRare",
+    "aliases": [
+     "boots",
+     "warrior boots",
+     "boot"
+    ]
+   },
+   {
+    "id": "cape",
+    "name": "Cape",
+    "tier": "superRare",
+    "aliases": [
+     "cape",
+     "capes",
+     "wimple",
+     "wimples"
+    ]
+   },
+   {
+    "id": "handbag",
+    "name": "Handbag",
+    "tier": "superRare",
+    "aliases": [
+     "handbag",
+     "purse",
+     "handbags",
+     "purses"
+    ]
    }
   ],
   "reject": [
@@ -21669,7 +24146,9 @@
      "ark",
      "ark of the testimony",
      "ark of god",
-     "covenant box"
+     "covenant box",
+     "ark of the lord",
+     "arc of the covenant"
     ]
    },
    {
@@ -21717,7 +24196,8 @@
      "veil",
      "curtain",
      "temple curtain",
-     "veil of the temple"
+     "veil of the temple",
+     "temple veil"
     ]
    },
    {
@@ -21727,7 +24207,9 @@
     "aliases": [
      "mercy seat",
      "atonement cover",
-     "propitiatory"
+     "propitiatory",
+     "propitiation",
+     "mercy seat lid"
     ]
    },
    {
@@ -21810,7 +24292,8 @@
      "rod of aaron",
      "aarons budding rod",
      "budding rod",
-     "staff"
+     "staff",
+     "aaron staff"
     ]
    },
    {
@@ -21828,7 +24311,7 @@
    {
     "id": "incense",
     "name": "Incense",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "incense"
     ]
@@ -21863,7 +24346,10 @@
      "pot of manna",
      "golden pot",
      "golden jar",
-     "jar"
+     "jar",
+     "golden pot of manna",
+     "golden jar of manna",
+     "manna jar"
     ]
    },
    {
@@ -22274,6 +24760,85 @@
     "aliases": [
      "loops"
     ]
+   },
+   {
+    "id": "court-of-the-priests",
+    "name": "Court of the Priests",
+    "tier": "superRare",
+    "aliases": [
+     "court of the priests",
+     "priests court",
+     "inner court"
+    ]
+   },
+   {
+    "id": "grating",
+    "name": "Grating",
+    "tier": "superRare",
+    "aliases": [
+     "grating",
+     "bronze grating",
+     "grate"
+    ]
+   },
+   {
+    "id": "dishes",
+    "name": "Dishes",
+    "tier": "superRare",
+    "aliases": [
+     "dishes",
+     "plates",
+     "dish",
+     "spoons",
+     "ladles",
+     "pitchers",
+     "jars",
+     "flagons"
+    ]
+   },
+   {
+    "id": "screen",
+    "name": "Screen",
+    "tier": "superRare",
+    "aliases": [
+     "screen",
+     "entrance screen",
+     "door curtain",
+     "hanging"
+    ]
+   },
+   {
+    "id": "gold-plate",
+    "name": "Gold plate",
+    "tier": "superRare",
+    "aliases": [
+     "gold plate",
+     "holy crown",
+     "holy to the lord",
+     "golden plate",
+     "plate of pure gold"
+    ]
+   },
+   {
+    "id": "book-of-the-law",
+    "name": "Book of the Law",
+    "tier": "superRare",
+    "aliases": [
+     "book of the law",
+     "book of the covenant",
+     "scroll of the law",
+     "torah scroll"
+    ]
+   },
+   {
+    "id": "side-chambers",
+    "name": "Side chambers",
+    "tier": "superRare",
+    "aliases": [
+     "side chambers",
+     "side rooms",
+     "storerooms"
+    ]
    }
   ],
   "reject": [
@@ -22388,7 +24953,7 @@
    {
     "id": "ruth",
     "name": "Ruth",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ruth"
     ]
@@ -22399,7 +24964,8 @@
     "tier": "rare",
     "aliases": [
      "jesse",
-     "isai"
+     "isai",
+     "jessie"
     ]
    },
    {
@@ -22636,7 +25202,8 @@
      "jeconiah",
      "jechonias",
      "jehoiachin",
-     "joachin"
+     "joachin",
+     "jechoniah"
     ]
    },
    {
@@ -23133,6 +25700,16 @@
     "aliases": [
      "arni"
     ]
+   },
+   {
+    "id": "god",
+    "name": "God",
+    "tier": "superRare",
+    "aliases": [
+     "god",
+     "son of god",
+     "adam son of god"
+    ]
    }
   ],
   "reject": [
@@ -23154,7 +25731,8 @@
     "tier": "common",
     "aliases": [
      "jesus",
-     "jesus christ"
+     "jesus christ",
+     "yeshua"
     ]
    },
    {
@@ -23197,7 +25775,8 @@
     "name": "Jacob",
     "tier": "common",
     "aliases": [
-     "jacob"
+     "jacob",
+     "jacob son of isaac"
     ]
    },
    {
@@ -23233,7 +25812,8 @@
     "aliases": [
      "judas",
      "judas iscariot",
-     "judas barsabbas"
+     "judas barsabbas",
+     "judas thaddaeus"
     ]
    },
    {
@@ -23252,7 +25832,8 @@
     "tier": "okay",
     "aliases": [
      "jezebel",
-     "jezabel"
+     "jezabel",
+     "queen jezebel"
     ]
    },
    {
@@ -23989,6 +26570,118 @@
     "aliases": [
      "jakeh"
     ]
+   },
+   {
+    "id": "jehudi",
+    "name": "Jehudi",
+    "tier": "superRare",
+    "aliases": [
+     "jehudi"
+    ]
+   },
+   {
+    "id": "jedaiah",
+    "name": "Jedaiah",
+    "tier": "superRare",
+    "aliases": [
+     "jedaiah"
+    ]
+   },
+   {
+    "id": "jeshaiah",
+    "name": "Jeshaiah",
+    "tier": "superRare",
+    "aliases": [
+     "jeshaiah"
+    ]
+   },
+   {
+    "id": "jidlaph",
+    "name": "Jidlaph",
+    "tier": "superRare",
+    "aliases": [
+     "jidlaph"
+    ]
+   },
+   {
+    "id": "jahleel",
+    "name": "Jahleel",
+    "tier": "superRare",
+    "aliases": [
+     "jahleel"
+    ]
+   },
+   {
+    "id": "jahzeel",
+    "name": "Jahzeel",
+    "tier": "superRare",
+    "aliases": [
+     "jahzeel"
+    ]
+   },
+   {
+    "id": "jalam",
+    "name": "Jalam",
+    "tier": "superRare",
+    "aliases": [
+     "jalam"
+    ]
+   },
+   {
+    "id": "jetheth",
+    "name": "Jetheth",
+    "tier": "superRare",
+    "aliases": [
+     "jetheth"
+    ]
+   },
+   {
+    "id": "japhia",
+    "name": "Japhia",
+    "tier": "superRare",
+    "aliases": [
+     "japhia"
+    ]
+   },
+   {
+    "id": "jannai",
+    "name": "Jannai",
+    "tier": "superRare",
+    "aliases": [
+     "jannai"
+    ]
+   },
+   {
+    "id": "joda",
+    "name": "Joda",
+    "tier": "superRare",
+    "aliases": [
+     "joda"
+    ]
+   },
+   {
+    "id": "joanan",
+    "name": "Joanan",
+    "tier": "superRare",
+    "aliases": [
+     "joanan"
+    ]
+   },
+   {
+    "id": "jeremoth",
+    "name": "Jeremoth",
+    "tier": "superRare",
+    "aliases": [
+     "jeremoth"
+    ]
+   },
+   {
+    "id": "jeriah",
+    "name": "Jeriah",
+    "tier": "superRare",
+    "aliases": [
+     "jeriah"
+    ]
    }
   ],
   "reject": [
@@ -24031,7 +26724,8 @@
      "zechariah father of john the baptist",
      "zechariah",
      "zacharias",
-     "zachariah"
+     "zachariah",
+     "zachary"
     ]
    },
    {
@@ -24041,7 +26735,9 @@
     "aliases": [
      "caiaphas",
      "joseph caiaphas",
-     "caiphas"
+     "caiphas",
+     "caiaphas the high priest",
+     "kaiaphas"
     ]
    },
    {
@@ -24052,7 +26748,8 @@
      "melchizedek",
      "melchisedec",
      "melchisedek",
-     "melchisedech"
+     "melchisedech",
+     "melchizedec"
     ]
    },
    {
@@ -24228,7 +26925,8 @@
     "aliases": [
      "joshua the high priest",
      "jeshua",
-     "joshua son of jehozadak"
+     "joshua son of jehozadak",
+     "joshua"
     ]
    },
    {
@@ -24609,6 +27307,22 @@
     "tier": "superRare",
     "aliases": [
      "alexander"
+    ]
+   },
+   {
+    "id": "joiakim",
+    "name": "Joiakim",
+    "tier": "superRare",
+    "aliases": [
+     "joiakim"
+    ]
+   },
+   {
+    "id": "elishama",
+    "name": "Elishama",
+    "tier": "superRare",
+    "aliases": [
+     "elishama"
     ]
    }
   ],

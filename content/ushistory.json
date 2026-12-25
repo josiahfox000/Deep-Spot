@@ -879,7 +879,7 @@
    {
     "id": "henry-knox",
     "name": "Henry Knox",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "henry knox",
      "knox"
@@ -888,7 +888,7 @@
    {
     "id": "john-marshall",
     "name": "John Marshall",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "john marshall",
      "marshall"
@@ -916,10 +916,137 @@
    {
     "id": "paul-revere",
     "name": "Paul Revere",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "paul revere",
      "revere"
+    ]
+   },
+   {
+    "id": "william-jackson",
+    "name": "William Jackson",
+    "tier": "superRare",
+    "aliases": [
+     "william jackson"
+    ]
+   },
+   {
+    "id": "luther-martin",
+    "name": "Luther Martin",
+    "tier": "superRare",
+    "aliases": [
+     "luther martin",
+     "martin"
+    ]
+   },
+   {
+    "id": "oliver-ellsworth",
+    "name": "Oliver Ellsworth",
+    "tier": "superRare",
+    "aliases": [
+     "ellsworth",
+     "oliver ellsworth"
+    ]
+   },
+   {
+    "id": "haym-salomon",
+    "name": "Haym Salomon",
+    "tier": "superRare",
+    "aliases": [
+     "haym salomon",
+     "haym solomon",
+     "hyam salomon",
+     "salomon"
+    ]
+   },
+   {
+    "id": "silas-deane",
+    "name": "Silas Deane",
+    "tier": "superRare",
+    "aliases": [
+     "deane",
+     "silas deane"
+    ]
+   },
+   {
+    "id": "joseph-warren",
+    "name": "Joseph Warren",
+    "tier": "superRare",
+    "aliases": [
+     "dr joseph warren",
+     "joseph warren"
+    ]
+   },
+   {
+    "id": "james-otis",
+    "name": "James Otis",
+    "tier": "superRare",
+    "aliases": [
+     "james otis",
+     "james otis jr",
+     "otis"
+    ]
+   },
+   {
+    "id": "christopher-gadsden",
+    "name": "Christopher Gadsden",
+    "tier": "superRare",
+    "aliases": [
+     "christopher gadsden",
+     "gadsden"
+    ]
+   },
+   {
+    "id": "henry-laurens",
+    "name": "Henry Laurens",
+    "tier": "superRare",
+    "aliases": [
+     "henry laurens",
+     "laurens"
+    ]
+   },
+   {
+    "id": "john-hanson",
+    "name": "John Hanson",
+    "tier": "superRare",
+    "aliases": [
+     "hanson",
+     "john hanson"
+    ]
+   },
+   {
+    "id": "elias-boudinot",
+    "name": "Elias Boudinot",
+    "tier": "superRare",
+    "aliases": [
+     "boudinot",
+     "elias boudinot"
+    ]
+   },
+   {
+    "id": "john-lansing",
+    "name": "John Lansing",
+    "tier": "superRare",
+    "aliases": [
+     "john lansing",
+     "lansing"
+    ]
+   },
+   {
+    "id": "robert-yates",
+    "name": "Robert Yates",
+    "tier": "superRare",
+    "aliases": [
+     "robert yates",
+     "yates"
+    ]
+   },
+   {
+    "id": "mercy-otis-warren",
+    "name": "Mercy Otis Warren",
+    "tier": "superRare",
+    "aliases": [
+     "mercy otis warren"
     ]
    }
   ],
@@ -1236,7 +1363,7 @@
    {
     "id": "caesar-rodney",
     "name": "Caesar Rodney",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "caesar rodney",
      "cesar rodney",
@@ -1292,7 +1419,7 @@
    {
     "id": "charles-carroll",
     "name": "Charles Carroll",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "carroll",
      "charles carroll",
@@ -1423,7 +1550,7 @@
    {
     "id": "button-gwinnett",
     "name": "Button Gwinnett",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "button gwinnet",
      "button gwinnett",
@@ -1525,8 +1652,10 @@
      "battle of first trenton",
      "battle of trenton",
      "crossing the delaware",
+     "delaware crossing",
      "first trenton",
-     "trenton"
+     "trenton",
+     "washington crossing the delaware"
     ]
    },
    {
@@ -1541,7 +1670,7 @@
    {
     "id": "brandywine",
     "name": "Brandywine",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of brandywine",
      "battle of brandywine creek",
@@ -1552,7 +1681,7 @@
    {
     "id": "long-island",
     "name": "Long Island",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of brooklyn",
      "battle of long island",
@@ -1576,7 +1705,7 @@
    {
     "id": "cowpens",
     "name": "Cowpens",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of cowpens",
      "cowpens"
@@ -1585,7 +1714,7 @@
    {
     "id": "monmouth",
     "name": "Monmouth",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of monmouth",
      "battle of monmouth court house",
@@ -1598,7 +1727,7 @@
    {
     "id": "germantown",
     "name": "Germantown",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of germantown",
      "germantown"
@@ -1607,7 +1736,7 @@
    {
     "id": "siege-of-boston",
     "name": "Siege of Boston",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of boston",
      "battle of dorchester heights",
@@ -2167,14 +2296,140 @@
      "battle of bound brook",
      "bound brook"
     ]
+   },
+   {
+    "id": "siege-of-pensacola",
+    "name": "Siege of Pensacola",
+    "tier": "superRare",
+    "aliases": [
+     "battle of pensacola",
+     "pensacola",
+     "siege of pensacola"
+    ]
+   },
+   {
+    "id": "battle-of-short-hills",
+    "name": "Battle of Short Hills",
+    "tier": "superRare",
+    "aliases": [
+     "battle of short hills",
+     "short hills"
+    ]
+   },
+   {
+    "id": "battle-of-barren-hill",
+    "name": "Battle of Barren Hill",
+    "tier": "superRare",
+    "aliases": [
+     "barren hill",
+     "battle of barren hill"
+    ]
+   },
+   {
+    "id": "battle-of-forts-clinton-and-montgomery",
+    "name": "Battle of Forts Clinton and Montgomery",
+    "tier": "superRare",
+    "aliases": [
+     "battle of forts clinton and montgomery",
+     "fort clinton",
+     "fort montgomery",
+     "forts clinton and montgomery"
+    ]
+   },
+   {
+    "id": "battle-of-ramsour-s-mill",
+    "name": "Battle of Ramsour's Mill",
+    "tier": "superRare",
+    "aliases": [
+     "battle of ramsour s mill",
+     "ramseurs mill",
+     "ramsours mill"
+    ]
+   },
+   {
+    "id": "battle-of-cowan-s-ford",
+    "name": "Battle of Cowan's Ford",
+    "tier": "superRare",
+    "aliases": [
+     "battle of cowan s ford",
+     "cowans ford"
+    ]
+   },
+   {
+    "id": "siege-of-augusta",
+    "name": "Siege of Augusta",
+    "tier": "superRare",
+    "aliases": [
+     "augusta",
+     "battle of augusta",
+     "siege of augusta"
+    ]
+   },
+   {
+    "id": "battle-of-ridgefield",
+    "name": "Battle of Ridgefield",
+    "tier": "superRare",
+    "aliases": [
+     "battle of ridgefield",
+     "ridgefield"
+    ]
+   },
+   {
+    "id": "battle-of-newtown",
+    "name": "Battle of Newtown",
+    "tier": "superRare",
+    "aliases": [
+     "battle of newtown",
+     "newtown",
+     "sullivan expedition"
+    ]
+   },
+   {
+    "id": "battle-of-fort-lee",
+    "name": "Battle of Fort Lee",
+    "tier": "superRare",
+    "aliases": [
+     "battle of fort lee",
+     "fort lee"
+    ]
+   },
+   {
+    "id": "battle-of-huck-s-defeat",
+    "name": "Battle of Huck's Defeat",
+    "tier": "superRare",
+    "aliases": [
+     "battle of huck s defeat",
+     "hucks defeat",
+     "williamsons plantation"
+    ]
+   },
+   {
+    "id": "battle-of-lenud-s-ferry",
+    "name": "Battle of Lenud's Ferry",
+    "tier": "superRare",
+    "aliases": [
+     "battle of lenud s ferry",
+     "lenuds ferry"
+    ]
+   },
+   {
+    "id": "battle-of-fishing-creek",
+    "name": "Battle of Fishing Creek",
+    "tier": "superRare",
+    "aliases": [
+     "battle of fishing creek",
+     "fishing creek"
+    ]
    }
   ],
   "reject": [
-   "valley forge",
+   "antietam",
+   "battle of new orleans",
    "boston massacre",
    "boston tea party",
    "gettysburg",
-   "antietam"
+   "lake erie",
+   "valley forge"
   ]
  },
  {
@@ -2228,7 +2483,7 @@
    {
     "id": "paul-revere",
     "name": "Paul Revere",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "paul revere",
      "revere"
@@ -2801,7 +3056,7 @@
    {
     "id": "james-monroe",
     "name": "James Monroe",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "james monroe",
      "monroe"
@@ -2810,7 +3065,7 @@
    {
     "id": "aaron-burr",
     "name": "Aaron Burr",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "aaron burr",
      "burr"
@@ -2870,6 +3125,205 @@
     "aliases": [
      "william washington"
     ]
+   },
+   {
+    "id": "john-laurens",
+    "name": "John Laurens",
+    "tier": "rare",
+    "aliases": [
+     "john laurens",
+     "laurens"
+    ]
+   },
+   {
+    "id": "hercules-mulligan",
+    "name": "Hercules Mulligan",
+    "tier": "rare",
+    "aliases": [
+     "hercules mulligan",
+     "mulligan"
+    ]
+   },
+   {
+    "id": "john-graves-simcoe",
+    "name": "John Graves Simcoe",
+    "tier": "superRare",
+    "aliases": [
+     "john graves simcoe",
+     "simcoe"
+    ]
+   },
+   {
+    "id": "abraham-woodhull",
+    "name": "Abraham Woodhull",
+    "tier": "superRare",
+    "aliases": [
+     "abraham woodhull",
+     "woodhull"
+    ]
+   },
+   {
+    "id": "robert-townsend",
+    "name": "Robert Townsend",
+    "tier": "superRare",
+    "aliases": [
+     "robert townsend",
+     "townsend"
+    ]
+   },
+   {
+    "id": "henry-hamilton",
+    "name": "Henry Hamilton",
+    "tier": "superRare",
+    "aliases": [
+     "hair buyer",
+     "henry hamilton"
+    ]
+   },
+   {
+    "id": "thomas-graves",
+    "name": "Thomas Graves",
+    "tier": "superRare",
+    "aliases": [
+     "admiral graves",
+     "thomas graves"
+    ]
+   },
+   {
+    "id": "samuel-graves",
+    "name": "Samuel Graves",
+    "tier": "superRare",
+    "aliases": [
+     "samuel graves"
+    ]
+   },
+   {
+    "id": "barry-st-leger",
+    "name": "Barry St. Leger",
+    "tier": "superRare",
+    "aliases": [
+     "barry st leger",
+     "saint leger",
+     "st leger"
+    ]
+   },
+   {
+    "id": "william-tryon",
+    "name": "William Tryon",
+    "tier": "superRare",
+    "aliases": [
+     "tryon",
+     "william tryon"
+    ]
+   },
+   {
+    "id": "charles-grey",
+    "name": "Charles Grey",
+    "tier": "superRare",
+    "aliases": [
+     "charles grey",
+     "grey",
+     "no flint grey"
+    ]
+   },
+   {
+    "id": "alexander-mcdougall",
+    "name": "Alexander McDougall",
+    "tier": "superRare",
+    "aliases": [
+     "alexander mcdougall",
+     "mcdougall"
+    ]
+   },
+   {
+    "id": "william-heath",
+    "name": "William Heath",
+    "tier": "superRare",
+    "aliases": [
+     "heath",
+     "william heath"
+    ]
+   },
+   {
+    "id": "thomas-mifflin",
+    "name": "Thomas Mifflin",
+    "tier": "superRare",
+    "aliases": [
+     "mifflin",
+     "thomas mifflin"
+    ]
+   },
+   {
+    "id": "lachlan-mcintosh",
+    "name": "Lachlan McIntosh",
+    "tier": "superRare",
+    "aliases": [
+     "lachlan mcintosh",
+     "mcintosh"
+    ]
+   },
+   {
+    "id": "elijah-clarke",
+    "name": "Elijah Clarke",
+    "tier": "superRare",
+    "aliases": [
+     "clarke",
+     "elijah clarke"
+    ]
+   },
+   {
+    "id": "isaac-shelby",
+    "name": "Isaac Shelby",
+    "tier": "superRare",
+    "aliases": [
+     "isaac shelby",
+     "shelby"
+    ]
+   },
+   {
+    "id": "john-sevier",
+    "name": "John Sevier",
+    "tier": "superRare",
+    "aliases": [
+     "john sevier",
+     "sevier"
+    ]
+   },
+   {
+    "id": "william-campbell",
+    "name": "William Campbell",
+    "tier": "superRare",
+    "aliases": [
+     "campbell",
+     "william campbell"
+    ]
+   },
+   {
+    "id": "james-wilkinson",
+    "name": "James Wilkinson",
+    "tier": "superRare",
+    "aliases": [
+     "james wilkinson",
+     "wilkinson"
+    ]
+   },
+   {
+    "id": "daniel-shays",
+    "name": "Daniel Shays",
+    "tier": "superRare",
+    "aliases": [
+     "daniel shays",
+     "shays"
+    ]
+   },
+   {
+    "id": "thomas-knowlton",
+    "name": "Thomas Knowlton",
+    "tier": "superRare",
+    "aliases": [
+     "knowlton",
+     "thomas knowlton"
+    ]
    }
   ],
   "reject": [
@@ -2888,7 +3342,11 @@
     "tier": "common",
     "aliases": [
      "battle of gettysburg",
-     "gettysburg"
+     "battle of little round top",
+     "gettysburg",
+     "little round top",
+     "pickett s charge",
+     "picketts charge"
     ]
    },
    {
@@ -2998,6 +3456,7 @@
      "battle of atlanta campaign",
      "battle of fall of atlanta",
      "battle of siege of atlanta",
+     "burning of atlanta",
      "fall of atlanta",
      "siege of atlanta"
     ]
@@ -3035,7 +3494,7 @@
    {
     "id": "second-bull-run",
     "name": "Second Bull Run",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "2nd bull run",
      "2nd manassas",
@@ -3052,7 +3511,7 @@
    {
     "id": "spotsylvania-court-house",
     "name": "Spotsylvania Court House",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of spotsylvania",
      "battle of spotsylvania court house",
@@ -3074,7 +3533,7 @@
    {
     "id": "sherman-s-march-to-the-sea",
     "name": "Sherman's March to the Sea",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "battle of march to the sea",
      "battle of savannah campaign",
@@ -3173,6 +3632,7 @@
      "battle of damn the torpedoes",
      "battle of mobile bay",
      "damn the torpedoes",
+     "fort morgan",
      "mobile bay"
     ]
    },
@@ -3518,7 +3978,7 @@
    {
     "id": "harpers-ferry",
     "name": "Harpers Ferry",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "battle of harper s ferry",
      "battle of harpers ferry",
@@ -3761,6 +4221,303 @@
      "battle of allatoona",
      "battle of allatoona pass"
     ]
+   },
+   {
+    "id": "battle-of-palmito-ranch",
+    "name": "Battle of Palmito Ranch",
+    "tier": "superRare",
+    "aliases": [
+     "battle of palmito ranch",
+     "palmetto ranch",
+     "palmito ranch"
+    ]
+   },
+   {
+    "id": "battle-of-mansfield",
+    "name": "Battle of Mansfield",
+    "tier": "superRare",
+    "aliases": [
+     "battle of mansfield",
+     "mansfield",
+     "sabine crossroads"
+    ]
+   },
+   {
+    "id": "battle-of-pleasant-hill",
+    "name": "Battle of Pleasant Hill",
+    "tier": "superRare",
+    "aliases": [
+     "battle of pleasant hill",
+     "pleasant hill"
+    ]
+   },
+   {
+    "id": "red-river-campaign",
+    "name": "Red River Campaign",
+    "tier": "superRare",
+    "aliases": [
+     "red river",
+     "red river campaign"
+    ]
+   },
+   {
+    "id": "lawrence-massacre",
+    "name": "Lawrence Massacre",
+    "tier": "superRare",
+    "aliases": [
+     "battle of lawrence",
+     "lawrence kansas",
+     "lawrence massacre",
+     "quantrills raid"
+    ]
+   },
+   {
+    "id": "battle-of-fort-stevens",
+    "name": "Battle of Fort Stevens",
+    "tier": "superRare",
+    "aliases": [
+     "battle of fort stevens",
+     "fort stevens"
+    ]
+   },
+   {
+    "id": "battle-of-roanoke-island",
+    "name": "Battle of Roanoke Island",
+    "tier": "superRare",
+    "aliases": [
+     "battle of roanoke island",
+     "roanoke island"
+    ]
+   },
+   {
+    "id": "battle-of-new-bern",
+    "name": "Battle of New Bern",
+    "tier": "superRare",
+    "aliases": [
+     "battle of new bern",
+     "new bern"
+    ]
+   },
+   {
+    "id": "battle-of-port-royal",
+    "name": "Battle of Port Royal",
+    "tier": "superRare",
+    "aliases": [
+     "battle of port royal",
+     "port royal"
+    ]
+   },
+   {
+    "id": "battle-of-memphis",
+    "name": "Battle of Memphis",
+    "tier": "superRare",
+    "aliases": [
+     "battle of memphis",
+     "memphis"
+    ]
+   },
+   {
+    "id": "battle-of-fort-blakeley",
+    "name": "Battle of Fort Blakeley",
+    "tier": "superRare",
+    "aliases": [
+     "battle of fort blakeley",
+     "fort blakeley",
+     "fort blakely"
+    ]
+   },
+   {
+    "id": "battle-of-spanish-fort",
+    "name": "Battle of Spanish Fort",
+    "tier": "superRare",
+    "aliases": [
+     "battle of spanish fort",
+     "spanish fort"
+    ]
+   },
+   {
+    "id": "battle-of-belmont",
+    "name": "Battle of Belmont",
+    "tier": "superRare",
+    "aliases": [
+     "battle of belmont",
+     "belmont"
+    ]
+   },
+   {
+    "id": "battle-of-big-bethel",
+    "name": "Battle of Big Bethel",
+    "tier": "superRare",
+    "aliases": [
+     "battle of big bethel",
+     "big bethel"
+    ]
+   },
+   {
+    "id": "battle-of-rich-mountain",
+    "name": "Battle of Rich Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "battle of rich mountain",
+     "rich mountain"
+    ]
+   },
+   {
+    "id": "battle-of-philippi",
+    "name": "Battle of Philippi",
+    "tier": "superRare",
+    "aliases": [
+     "battle of philippi",
+     "philippi"
+    ]
+   },
+   {
+    "id": "battle-of-kernstown",
+    "name": "Battle of Kernstown",
+    "tier": "superRare",
+    "aliases": [
+     "battle of kernstown",
+     "first kernstown",
+     "kernstown"
+    ]
+   },
+   {
+    "id": "battle-of-front-royal",
+    "name": "Battle of Front Royal",
+    "tier": "superRare",
+    "aliases": [
+     "battle of front royal",
+     "front royal"
+    ]
+   },
+   {
+    "id": "battle-of-port-republic",
+    "name": "Battle of Port Republic",
+    "tier": "superRare",
+    "aliases": [
+     "battle of port republic",
+     "port republic"
+    ]
+   },
+   {
+    "id": "battle-of-cross-keys",
+    "name": "Battle of Cross Keys",
+    "tier": "superRare",
+    "aliases": [
+     "battle of cross keys",
+     "cross keys"
+    ]
+   },
+   {
+    "id": "battle-of-cherbourg",
+    "name": "Battle of Cherbourg",
+    "tier": "superRare",
+    "aliases": [
+     "battle of cherbourg",
+     "cherbourg",
+     "kearsarge and alabama"
+    ]
+   },
+   {
+    "id": "morgan-s-raid",
+    "name": "Morgan's Raid",
+    "tier": "superRare",
+    "aliases": [
+     "buffington island",
+     "morgan s raid",
+     "morgans raid"
+    ]
+   },
+   {
+    "id": "grierson-s-raid",
+    "name": "Grierson's Raid",
+    "tier": "superRare",
+    "aliases": [
+     "grierson s raid",
+     "griersons raid"
+    ]
+   },
+   {
+    "id": "battle-of-pickett-s-mill",
+    "name": "Battle of Pickett's Mill",
+    "tier": "superRare",
+    "aliases": [
+     "battle of pickett s mill",
+     "picketts mill"
+    ]
+   },
+   {
+    "id": "battle-of-new-hope-church",
+    "name": "Battle of New Hope Church",
+    "tier": "superRare",
+    "aliases": [
+     "battle of new hope church",
+     "new hope church"
+    ]
+   },
+   {
+    "id": "battle-of-averasborough",
+    "name": "Battle of Averasborough",
+    "tier": "superRare",
+    "aliases": [
+     "averasboro",
+     "averasborough",
+     "battle of averasborough"
+    ]
+   },
+   {
+    "id": "battle-of-selma",
+    "name": "Battle of Selma",
+    "tier": "superRare",
+    "aliases": [
+     "battle of selma",
+     "selma"
+    ]
+   },
+   {
+    "id": "battle-of-carthage",
+    "name": "Battle of Carthage",
+    "tier": "superRare",
+    "aliases": [
+     "battle of carthage",
+     "carthage"
+    ]
+   },
+   {
+    "id": "battle-of-tupelo",
+    "name": "Battle of Tupelo",
+    "tier": "superRare",
+    "aliases": [
+     "battle of tupelo",
+     "tupelo"
+    ]
+   },
+   {
+    "id": "battle-of-baton-rouge",
+    "name": "Battle of Baton Rouge",
+    "tier": "superRare",
+    "aliases": [
+     "baton rouge",
+     "battle of baton rouge"
+    ]
+   },
+   {
+    "id": "battle-of-ringgold-gap",
+    "name": "Battle of Ringgold Gap",
+    "tier": "superRare",
+    "aliases": [
+     "battle of ringgold gap",
+     "ringgold gap"
+    ]
+   },
+   {
+    "id": "battle-of-plymouth",
+    "name": "Battle of Plymouth",
+    "tier": "superRare",
+    "aliases": [
+     "battle of plymouth",
+     "plymouth"
+    ]
    }
   ],
   "reject": [
@@ -3884,7 +4641,7 @@
    {
     "id": "joseph-hooker",
     "name": "Joseph Hooker",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fighting joe hooker",
      "hooker",
@@ -4469,19 +5226,246 @@
      "couch",
      "darius couch"
     ]
+   },
+   {
+    "id": "isaac-stevens",
+    "name": "Isaac Stevens",
+    "tier": "superRare",
+    "aliases": [
+     "isaac i stevens",
+     "isaac stevens",
+     "stevens"
+    ]
+   },
+   {
+    "id": "philip-kearny",
+    "name": "Philip Kearny",
+    "tier": "superRare",
+    "aliases": [
+     "kearney",
+     "kearny",
+     "phil kearny",
+     "philip kearny"
+    ]
+   },
+   {
+    "id": "joseph-wheeler",
+    "name": "Joseph Wheeler",
+    "tier": "superRare",
+    "aliases": [
+     "fighting joe wheeler",
+     "joe wheeler",
+     "joseph wheeler",
+     "wheeler"
+    ]
+   },
+   {
+    "id": "turner-ashby",
+    "name": "Turner Ashby",
+    "tier": "superRare",
+    "aliases": [
+     "ashby",
+     "turner ashby"
+    ]
+   },
+   {
+    "id": "john-b-gordon",
+    "name": "John B. Gordon",
+    "tier": "superRare",
+    "aliases": [
+     "gordon",
+     "john b gordon",
+     "john gordon"
+    ]
+   },
+   {
+    "id": "henry-slocum",
+    "name": "Henry Slocum",
+    "tier": "superRare",
+    "aliases": [
+     "henry slocum",
+     "slocum"
+    ]
+   },
+   {
+    "id": "montgomery-meigs",
+    "name": "Montgomery Meigs",
+    "tier": "superRare",
+    "aliases": [
+     "meigs",
+     "montgomery meigs"
+    ]
+   },
+   {
+    "id": "benjamin-grierson",
+    "name": "Benjamin Grierson",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin grierson",
+     "grierson"
+    ]
+   },
+   {
+    "id": "edward-canby",
+    "name": "Edward Canby",
+    "tier": "superRare",
+    "aliases": [
+     "canby",
+     "edward canby"
+    ]
+   },
+   {
+    "id": "gordon-granger",
+    "name": "Gordon Granger",
+    "tier": "superRare",
+    "aliases": [
+     "gordon granger",
+     "granger"
+    ]
+   },
+   {
+    "id": "strong-vincent",
+    "name": "Strong Vincent",
+    "tier": "superRare",
+    "aliases": [
+     "strong vincent",
+     "vincent"
+    ]
+   },
+   {
+    "id": "lafayette-mclaws",
+    "name": "Lafayette McLaws",
+    "tier": "superRare",
+    "aliases": [
+     "lafayette mclaws",
+     "mclaws"
+    ]
+   },
+   {
+    "id": "john-b-magruder",
+    "name": "John B. Magruder",
+    "tier": "superRare",
+    "aliases": [
+     "john b magruder",
+     "magruder",
+     "prince john magruder"
+    ]
+   },
+   {
+    "id": "j-johnston-pettigrew",
+    "name": "J. Johnston Pettigrew",
+    "tier": "superRare",
+    "aliases": [
+     "j johnston pettigrew",
+     "johnston pettigrew",
+     "pettigrew"
+    ]
+   },
+   {
+    "id": "isaac-trimble",
+    "name": "Isaac Trimble",
+    "tier": "superRare",
+    "aliases": [
+     "isaac trimble",
+     "trimble"
+    ]
+   },
+   {
+    "id": "william-mahone",
+    "name": "William Mahone",
+    "tier": "superRare",
+    "aliases": [
+     "mahone",
+     "william mahone"
+    ]
+   },
+   {
+    "id": "albert-pike",
+    "name": "Albert Pike",
+    "tier": "superRare",
+    "aliases": [
+     "albert pike",
+     "pike"
+    ]
+   },
+   {
+    "id": "ben-mcculloch",
+    "name": "Ben McCulloch",
+    "tier": "superRare",
+    "aliases": [
+     "ben mcculloch",
+     "mcculloch"
+    ]
+   },
+   {
+    "id": "francis-barlow",
+    "name": "Francis Barlow",
+    "tier": "superRare",
+    "aliases": [
+     "barlow",
+     "francis barlow"
+    ]
+   },
+   {
+    "id": "james-wadsworth",
+    "name": "James Wadsworth",
+    "tier": "superRare",
+    "aliases": [
+     "james wadsworth",
+     "wadsworth"
+    ]
+   },
+   {
+    "id": "jefferson-c-davis",
+    "name": "Jefferson C. Davis",
+    "tier": "superRare",
+    "aliases": [
+     "jeff c davis",
+     "jefferson c davis",
+     "jefferson columbus davis"
+    ]
+   },
+   {
+    "id": "robert-rodes",
+    "name": "Robert Rodes",
+    "tier": "superRare",
+    "aliases": [
+     "robert rodes",
+     "rodes"
+    ]
+   },
+   {
+    "id": "richard-h-anderson",
+    "name": "Richard H. Anderson",
+    "tier": "superRare",
+    "aliases": [
+     "richard h anderson"
+    ]
+   },
+   {
+    "id": "joseph-mower",
+    "name": "Joseph Mower",
+    "tier": "superRare",
+    "aliases": [
+     "joseph mower",
+     "mower"
+    ]
    }
   ],
   "reject": [
    "abraham lincoln",
-   "jefferson davis",
+   "george patton",
    "george washington",
-   "george patton"
+   "jefferson davis",
+   "john mosby",
+   "robert gould shaw",
+   "william quantrill"
   ]
  },
  {
   "id": "ush-first-ladies",
   "prompt": "Name a First Lady of the United States",
-  "note": "Any era",
+  "note": "Any era; official White House hostesses who served in the role count too",
   "answers": [
    {
     "id": "martha-washington",
@@ -4605,7 +5589,7 @@
    {
     "id": "jill-biden",
     "name": "Jill Biden",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "biden",
      "jill biden"
@@ -4881,10 +5865,78 @@
      "harriet lane",
      "lane"
     ]
+   },
+   {
+    "id": "martha-jefferson-randolph",
+    "name": "Martha Jefferson Randolph",
+    "tier": "superRare",
+    "aliases": [
+     "martha jefferson randolph",
+     "martha randolph",
+     "patsy jefferson",
+     "patsy randolph",
+     "randolph"
+    ]
+   },
+   {
+    "id": "emily-donelson",
+    "name": "Emily Donelson",
+    "tier": "superRare",
+    "aliases": [
+     "donelson",
+     "emily donelson"
+    ]
+   },
+   {
+    "id": "angelica-van-buren",
+    "name": "Angelica Van Buren",
+    "tier": "superRare",
+    "aliases": [
+     "angelica van buren"
+    ]
+   },
+   {
+    "id": "priscilla-tyler",
+    "name": "Priscilla Tyler",
+    "tier": "superRare",
+    "aliases": [
+     "priscilla tyler"
+    ]
+   },
+   {
+    "id": "mary-arthur-mcelroy",
+    "name": "Mary Arthur McElroy",
+    "tier": "superRare",
+    "aliases": [
+     "mary arthur mcelroy",
+     "mary mcelroy",
+     "mcelroy"
+    ]
+   },
+   {
+    "id": "rose-cleveland",
+    "name": "Rose Cleveland",
+    "tier": "superRare",
+    "aliases": [
+     "rose cleveland"
+    ]
+   },
+   {
+    "id": "mary-harrison-mckee",
+    "name": "Mary Harrison McKee",
+    "tier": "superRare",
+    "aliases": [
+     "mary harrison mckee",
+     "mary mckee",
+     "mckee"
+    ]
    }
   ],
   "reject": [
+   "hannah van buren",
    "hillary duff",
+   "martha jefferson",
+   "rachel jackson",
    "rosa parks"
   ]
  },
@@ -5054,7 +6106,7 @@
    {
     "id": "thomas-jefferson",
     "name": "Thomas Jefferson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jefferson",
      "thomas jefferson"
@@ -5081,7 +6133,7 @@
    {
     "id": "theodore-roosevelt",
     "name": "Theodore Roosevelt",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "roosevelt",
      "teddy roosevelt",
@@ -5222,7 +6274,7 @@
    {
     "id": "john-c-breckinridge",
     "name": "John C. Breckinridge",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "breckinridge",
      "john breckinridge",
@@ -5232,7 +6284,7 @@
    {
     "id": "hannibal-hamlin",
     "name": "Hannibal Hamlin",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hamlin",
      "hannibal hamlin"
@@ -5378,12 +6430,15 @@
    }
   ],
   "reject": [
-   "george w bush",
    "bill clinton",
-   "tim walz",
-   "sarah palin",
+   "george w bush",
+   "geraldine ferraro",
+   "joe lieberman",
+   "john kerry",
    "paul ryan",
-   "john kerry"
+   "sarah palin",
+   "tim kaine",
+   "tim walz"
   ]
  },
  {
@@ -5542,7 +6597,7 @@
    {
     "id": "war-on-terror",
     "name": "War on Terror",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "global war on terror",
      "war on terror",
@@ -5695,7 +6750,8 @@
     "aliases": [
      "dakota war",
      "dakota war of 1862",
-     "sioux uprising"
+     "sioux uprising",
+     "us dakota war"
     ]
    },
    {
@@ -5727,7 +6783,7 @@
    {
     "id": "philippine-american-war",
     "name": "Philippine-American War",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "philippine american war",
      "philippine insurrection"
@@ -5736,7 +6792,7 @@
    {
     "id": "boxer-rebellion",
     "name": "Boxer Rebellion",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "boxer rebellion"
     ]
@@ -5772,7 +6828,7 @@
    {
     "id": "invasion-of-grenada",
     "name": "Invasion of Grenada",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "grenada",
      "invasion of grenada",
@@ -5782,7 +6838,7 @@
    {
     "id": "invasion-of-panama",
     "name": "Invasion of Panama",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "invasion of panama",
      "operation just cause",
@@ -5792,7 +6848,7 @@
    {
     "id": "bosnian-war",
     "name": "Bosnian War",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bosnia",
      "bosnian war"
@@ -5801,7 +6857,7 @@
    {
     "id": "kosovo-war",
     "name": "Kosovo War",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "kosovo",
      "kosovo war"
@@ -5810,7 +6866,7 @@
    {
     "id": "somalia-intervention",
     "name": "Somalia intervention",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "battle of mogadishu",
      "black hawk down",
@@ -5855,6 +6911,166 @@
     "aliases": [
      "lebanon",
      "lebanon intervention"
+    ]
+   },
+   {
+    "id": "pig-war",
+    "name": "Pig War",
+    "tier": "superRare",
+    "aliases": [
+     "pig war",
+     "san juan islands"
+    ]
+   },
+   {
+    "id": "yakima-war",
+    "name": "Yakima War",
+    "tier": "superRare",
+    "aliases": [
+     "yakama war",
+     "yakima war"
+    ]
+   },
+   {
+    "id": "cayuse-war",
+    "name": "Cayuse War",
+    "tier": "superRare",
+    "aliases": [
+     "cayuse war"
+    ]
+   },
+   {
+    "id": "rogue-river-wars",
+    "name": "Rogue River Wars",
+    "tier": "superRare",
+    "aliases": [
+     "rogue river war",
+     "rogue river wars"
+    ]
+   },
+   {
+    "id": "modoc-war",
+    "name": "Modoc War",
+    "tier": "superRare",
+    "aliases": [
+     "modoc war"
+    ]
+   },
+   {
+    "id": "comanche-wars",
+    "name": "Comanche Wars",
+    "tier": "superRare",
+    "aliases": [
+     "comanche war",
+     "comanche wars"
+    ]
+   },
+   {
+    "id": "bannock-war",
+    "name": "Bannock War",
+    "tier": "superRare",
+    "aliases": [
+     "bannock war"
+    ]
+   },
+   {
+    "id": "red-river-war",
+    "name": "Red River War",
+    "tier": "superRare",
+    "aliases": [
+     "red river war"
+    ]
+   },
+   {
+    "id": "puget-sound-war",
+    "name": "Puget Sound War",
+    "tier": "superRare",
+    "aliases": [
+     "puget sound war"
+    ]
+   },
+   {
+    "id": "lord-dunmore-s-war",
+    "name": "Lord Dunmore's War",
+    "tier": "superRare",
+    "aliases": [
+     "dunmores war",
+     "lord dunmore s war"
+    ]
+   },
+   {
+    "id": "pontiac-s-war",
+    "name": "Pontiac's War",
+    "tier": "superRare",
+    "aliases": [
+     "pontiac s war",
+     "pontiacs rebellion",
+     "pontiacs war"
+    ]
+   },
+   {
+    "id": "tuscarora-war",
+    "name": "Tuscarora War",
+    "tier": "superRare",
+    "aliases": [
+     "tuscarora war"
+    ]
+   },
+   {
+    "id": "yamasee-war",
+    "name": "Yamasee War",
+    "tier": "superRare",
+    "aliases": [
+     "yamasee war"
+    ]
+   },
+   {
+    "id": "anglo-powhatan-wars",
+    "name": "Anglo-Powhatan Wars",
+    "tier": "superRare",
+    "aliases": [
+     "anglo powhatan wars",
+     "powhatan war",
+     "powhatan wars"
+    ]
+   },
+   {
+    "id": "dominican-republic-intervention",
+    "name": "Dominican Republic intervention",
+    "tier": "superRare",
+    "aliases": [
+     "dominican civil war",
+     "dominican republic intervention",
+     "operation power pack"
+    ]
+   },
+   {
+    "id": "haiti-intervention",
+    "name": "Haiti intervention",
+    "tier": "superRare",
+    "aliases": [
+     "haiti intervention",
+     "occupation of haiti",
+     "operation uphold democracy"
+    ]
+   },
+   {
+    "id": "nicaragua-occupation",
+    "name": "Nicaragua occupation",
+    "tier": "superRare",
+    "aliases": [
+     "nicaragua occupation",
+     "occupation of nicaragua"
+    ]
+   },
+   {
+    "id": "allied-intervention-in-siberia",
+    "name": "Allied intervention in Siberia",
+    "tier": "superRare",
+    "aliases": [
+     "allied intervention in siberia",
+     "american expeditionary force siberia",
+     "siberian intervention"
     ]
    }
   ],
@@ -5938,6 +7154,8 @@
     "tier": "okay",
     "aliases": [
      "federalist",
+     "federalist 10",
+     "federalist no 10",
      "federalist papers"
     ]
    },
@@ -5960,7 +7178,7 @@
    {
     "id": "louisiana-purchase",
     "name": "Louisiana Purchase",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "louisiana purchase",
      "louisiana purchase treaty"
@@ -6019,7 +7237,7 @@
    {
     "id": "civil-rights-act",
     "name": "Civil Rights Act",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "civil rights act",
      "civil rights act of 1964"
@@ -6039,7 +7257,8 @@
     "name": "Northwest Ordinance",
     "tier": "superRare",
     "aliases": [
-     "northwest ordinance"
+     "northwest ordinance",
+     "ordinance of 1787"
     ]
    },
    {
@@ -6121,7 +7340,7 @@
    {
     "id": "marshall-plan",
     "name": "Marshall Plan",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "marshall plan"
     ]
@@ -6137,7 +7356,7 @@
    {
     "id": "patriot-act",
     "name": "Patriot Act",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "patriot act",
      "usa patriot act"
@@ -6146,7 +7365,7 @@
    {
     "id": "social-security-act",
     "name": "Social Security Act",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "social security act"
     ]
@@ -6154,7 +7373,7 @@
    {
     "id": "gi-bill",
     "name": "GI Bill",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "g i bill",
      "gi bill"
@@ -6219,15 +7438,6 @@
     "aliases": [
      "14 points",
      "fourteen points"
-    ]
-   },
-   {
-    "id": "zimmermann-telegram",
-    "name": "Zimmermann Telegram",
-    "tier": "superRare",
-    "aliases": [
-     "zimmerman telegram",
-     "zimmermann telegram"
     ]
    },
    {
@@ -6317,7 +7527,7 @@
    {
     "id": "title-ix",
     "name": "Title IX",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "title 9",
      "title ix",
@@ -6389,7 +7599,7 @@
    {
     "id": "pledge-of-allegiance",
     "name": "Pledge of Allegiance",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "pledge of allegiance"
     ]
@@ -6397,7 +7607,7 @@
    {
     "id": "first-amendment",
     "name": "First Amendment",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "1st amendment",
      "amendment 1",
@@ -6407,7 +7617,7 @@
    {
     "id": "second-amendment",
     "name": "Second Amendment",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "2nd amendment",
      "amendment 2",
@@ -6427,7 +7637,7 @@
    {
     "id": "fourteenth-amendment",
     "name": "Fourteenth Amendment",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "14th amendment",
      "amendment 14",
@@ -6463,6 +7673,478 @@
      "amendment 18",
      "eighteenth amendment",
      "prohibition"
+    ]
+   },
+   {
+    "id": "fourth-amendment",
+    "name": "Fourth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "4th amendment",
+     "fourth amendment"
+    ]
+   },
+   {
+    "id": "fifth-amendment",
+    "name": "Fifth Amendment",
+    "tier": "rare",
+    "aliases": [
+     "5th amendment",
+     "fifth",
+     "fifth amendment",
+     "plead the fifth"
+    ]
+   },
+   {
+    "id": "sixth-amendment",
+    "name": "Sixth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "6th amendment",
+     "sixth amendment"
+    ]
+   },
+   {
+    "id": "eighth-amendment",
+    "name": "Eighth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "8th amendment",
+     "eighth amendment"
+    ]
+   },
+   {
+    "id": "tenth-amendment",
+    "name": "Tenth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "10th amendment",
+     "tenth amendment"
+    ]
+   },
+   {
+    "id": "twelfth-amendment",
+    "name": "Twelfth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "12th amendment",
+     "twelfth amendment"
+    ]
+   },
+   {
+    "id": "sixteenth-amendment",
+    "name": "Sixteenth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "16th amendment",
+     "sixteenth amendment"
+    ]
+   },
+   {
+    "id": "seventeenth-amendment",
+    "name": "Seventeenth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "17th amendment",
+     "seventeenth amendment"
+    ]
+   },
+   {
+    "id": "twenty-first-amendment",
+    "name": "Twenty-first Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "21st amendment",
+     "twenty first amendment"
+    ]
+   },
+   {
+    "id": "twenty-second-amendment",
+    "name": "Twenty-second Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "22nd amendment",
+     "twenty second amendment"
+    ]
+   },
+   {
+    "id": "twenty-fifth-amendment",
+    "name": "Twenty-fifth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "25th amendment",
+     "twenty fifth amendment"
+    ]
+   },
+   {
+    "id": "twenty-sixth-amendment",
+    "name": "Twenty-sixth Amendment",
+    "tier": "superRare",
+    "aliases": [
+     "26th amendment",
+     "twenty sixth amendment"
+    ]
+   },
+   {
+    "id": "proclamation-of-1763",
+    "name": "Proclamation of 1763",
+    "tier": "superRare",
+    "aliases": [
+     "proclamation line",
+     "proclamation of 1763",
+     "royal proclamation of 1763"
+    ]
+   },
+   {
+    "id": "quartering-act",
+    "name": "Quartering Act",
+    "tier": "superRare",
+    "aliases": [
+     "quartering act"
+    ]
+   },
+   {
+    "id": "declaratory-act",
+    "name": "Declaratory Act",
+    "tier": "superRare",
+    "aliases": [
+     "declaratory act"
+    ]
+   },
+   {
+    "id": "navigation-acts",
+    "name": "Navigation Acts",
+    "tier": "superRare",
+    "aliases": [
+     "navigation act",
+     "navigation acts"
+    ]
+   },
+   {
+    "id": "great-compromise",
+    "name": "Great Compromise",
+    "tier": "superRare",
+    "aliases": [
+     "connecticut compromise",
+     "great compromise"
+    ]
+   },
+   {
+    "id": "three-fifths-compromise",
+    "name": "Three-Fifths Compromise",
+    "tier": "superRare",
+    "aliases": [
+     "3 5 compromise",
+     "three fifths compromise"
+    ]
+   },
+   {
+    "id": "compromise-of-1877",
+    "name": "Compromise of 1877",
+    "tier": "superRare",
+    "aliases": [
+     "compromise of 1877"
+    ]
+   },
+   {
+    "id": "morrill-act",
+    "name": "Morrill Act",
+    "tier": "superRare",
+    "aliases": [
+     "morrill act"
+    ]
+   },
+   {
+    "id": "pacific-railway-act",
+    "name": "Pacific Railway Act",
+    "tier": "superRare",
+    "aliases": [
+     "pacific railway act"
+    ]
+   },
+   {
+    "id": "espionage-act",
+    "name": "Espionage Act",
+    "tier": "superRare",
+    "aliases": [
+     "espionage act"
+    ]
+   },
+   {
+    "id": "sedition-act-of-1918",
+    "name": "Sedition Act of 1918",
+    "tier": "superRare",
+    "aliases": [
+     "sedition act of 1918"
+    ]
+   },
+   {
+    "id": "volstead-act",
+    "name": "Volstead Act",
+    "tier": "superRare",
+    "aliases": [
+     "volstead act"
+    ]
+   },
+   {
+    "id": "national-labor-relations-act",
+    "name": "National Labor Relations Act",
+    "tier": "superRare",
+    "aliases": [
+     "national labor relations act",
+     "wagner act"
+    ]
+   },
+   {
+    "id": "glass-steagall-act",
+    "name": "Glass-Steagall Act",
+    "tier": "superRare",
+    "aliases": [
+     "glass steagall",
+     "glass steagall act"
+    ]
+   },
+   {
+    "id": "interstate-commerce-act",
+    "name": "Interstate Commerce Act",
+    "tier": "superRare",
+    "aliases": [
+     "interstate commerce act"
+    ]
+   },
+   {
+    "id": "clayton-antitrust-act",
+    "name": "Clayton Antitrust Act",
+    "tier": "superRare",
+    "aliases": [
+     "clayton act",
+     "clayton antitrust act"
+    ]
+   },
+   {
+    "id": "immigration-act-of-1924",
+    "name": "Immigration Act of 1924",
+    "tier": "superRare",
+    "aliases": [
+     "immigration act of 1924",
+     "johnson reed act"
+    ]
+   },
+   {
+    "id": "indian-citizenship-act",
+    "name": "Indian Citizenship Act",
+    "tier": "superRare",
+    "aliases": [
+     "indian citizenship act"
+    ]
+   },
+   {
+    "id": "civil-rights-act-of-1866",
+    "name": "Civil Rights Act of 1866",
+    "tier": "superRare",
+    "aliases": [
+     "civil rights act of 1866"
+    ]
+   },
+   {
+    "id": "fair-housing-act",
+    "name": "Fair Housing Act",
+    "tier": "superRare",
+    "aliases": [
+     "civil rights act of 1968",
+     "fair housing act"
+    ]
+   },
+   {
+    "id": "clean-air-act",
+    "name": "Clean Air Act",
+    "tier": "superRare",
+    "aliases": [
+     "clean air act"
+    ]
+   },
+   {
+    "id": "clean-water-act",
+    "name": "Clean Water Act",
+    "tier": "superRare",
+    "aliases": [
+     "clean water act"
+    ]
+   },
+   {
+    "id": "endangered-species-act",
+    "name": "Endangered Species Act",
+    "tier": "superRare",
+    "aliases": [
+     "endangered species act"
+    ]
+   },
+   {
+    "id": "freedom-of-information-act",
+    "name": "Freedom of Information Act",
+    "tier": "superRare",
+    "aliases": [
+     "foia",
+     "freedom of information act"
+    ]
+   },
+   {
+    "id": "no-child-left-behind",
+    "name": "No Child Left Behind",
+    "tier": "superRare",
+    "aliases": [
+     "no child left behind",
+     "no child left behind act"
+    ]
+   },
+   {
+    "id": "nafta",
+    "name": "NAFTA",
+    "tier": "superRare",
+    "aliases": [
+     "nafta",
+     "north american free trade agreement"
+    ]
+   },
+   {
+    "id": "treaty-of-fort-laramie",
+    "name": "Treaty of Fort Laramie",
+    "tier": "superRare",
+    "aliases": [
+     "fort laramie treaty",
+     "treaty of fort laramie"
+    ]
+   },
+   {
+    "id": "treaty-of-greenville",
+    "name": "Treaty of Greenville",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of greenville"
+    ]
+   },
+   {
+    "id": "oregon-treaty",
+    "name": "Oregon Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "oregon treaty"
+    ]
+   },
+   {
+    "id": "alaska-purchase",
+    "name": "Alaska Purchase",
+    "tier": "rare",
+    "aliases": [
+     "alaska purchase",
+     "sewards folly",
+     "sewards icebox",
+     "treaty of cession"
+    ]
+   },
+   {
+    "id": "treaty-of-point-elliott",
+    "name": "Treaty of Point Elliott",
+    "tier": "superRare",
+    "aliases": [
+     "point elliott treaty",
+     "treaty of point elliott"
+    ]
+   },
+   {
+    "id": "medicine-creek-treaty",
+    "name": "Medicine Creek Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "medicine creek treaty",
+     "treaty of medicine creek"
+    ]
+   },
+   {
+    "id": "treaty-of-new-echota",
+    "name": "Treaty of New Echota",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of new echota"
+    ]
+   },
+   {
+    "id": "webster-ashburton-treaty",
+    "name": "Webster-Ashburton Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "webster ashburton treaty"
+    ]
+   },
+   {
+    "id": "rush-bagot-agreement",
+    "name": "Rush-Bagot Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "rush bagot agreement",
+     "rush bagot treaty"
+    ]
+   },
+   {
+    "id": "tariff-of-abominations",
+    "name": "Tariff of Abominations",
+    "tier": "superRare",
+    "aliases": [
+     "tariff of 1828",
+     "tariff of abominations"
+    ]
+   },
+   {
+    "id": "smoot-hawley-tariff",
+    "name": "Smoot-Hawley Tariff",
+    "tier": "superRare",
+    "aliases": [
+     "smoot hawley",
+     "smoot hawley tariff"
+    ]
+   },
+   {
+    "id": "war-powers-resolution",
+    "name": "War Powers Resolution",
+    "tier": "superRare",
+    "aliases": [
+     "war powers act",
+     "war powers resolution"
+    ]
+   },
+   {
+    "id": "gulf-of-tonkin-resolution",
+    "name": "Gulf of Tonkin Resolution",
+    "tier": "superRare",
+    "aliases": [
+     "gulf of tonkin resolution",
+     "tonkin gulf resolution"
+    ]
+   },
+   {
+    "id": "atlantic-charter",
+    "name": "Atlantic Charter",
+    "tier": "superRare",
+    "aliases": [
+     "atlantic charter"
+    ]
+   },
+   {
+    "id": "washington-s-farewell-address",
+    "name": "Washington's Farewell Address",
+    "tier": "superRare",
+    "aliases": [
+     "farewell address",
+     "washington s farewell address"
+    ]
+   },
+   {
+    "id": "star-spangled-banner",
+    "name": "Star-Spangled Banner",
+    "tier": "rare",
+    "aliases": [
+     "national anthem",
+     "star spangled banner"
     ]
    }
   ],
@@ -6728,6 +8410,7 @@
     "tier": "superRare",
     "aliases": [
      "eisenhower farewell address",
+     "eisenhowers farewell address",
      "military industrial complex",
      "military industrial complex speech"
     ]
@@ -6763,7 +8446,6 @@
     "name": "Old Soldiers Never Die",
     "tier": "superRare",
     "aliases": [
-     "duty honor country",
      "macarthur farewell",
      "old soldiers never die"
     ]
@@ -6958,6 +8640,215 @@
     "tier": "superRare",
     "aliases": [
      "solitude of self"
+    ]
+   },
+   {
+    "id": "duty-honor-country",
+    "name": "Duty, Honor, Country",
+    "tier": "superRare",
+    "aliases": [
+     "duty honor country",
+     "macarthur west point speech"
+    ]
+   },
+   {
+    "id": "rendezvous-with-destiny",
+    "name": "Rendezvous with Destiny",
+    "tier": "superRare",
+    "aliases": [
+     "rendezvous with destiny"
+    ]
+   },
+   {
+    "id": "silent-majority",
+    "name": "Silent Majority",
+    "tier": "superRare",
+    "aliases": [
+     "silent majority",
+     "silent majority speech"
+    ]
+   },
+   {
+    "id": "our-long-national-nightmare-is-over",
+    "name": "Our Long National Nightmare Is Over",
+    "tier": "superRare",
+    "aliases": [
+     "ford pardon speech",
+     "long national nightmare",
+     "our long national nightmare is over"
+    ]
+   },
+   {
+    "id": "truman-doctrine-speech",
+    "name": "Truman Doctrine Speech",
+    "tier": "superRare",
+    "aliases": [
+     "truman doctrine",
+     "truman doctrine speech"
+    ]
+   },
+   {
+    "id": "city-upon-a-hill",
+    "name": "City upon a Hill",
+    "tier": "superRare",
+    "aliases": [
+     "city on a hill",
+     "city upon a hill",
+     "model of christian charity",
+     "shining city on a hill"
+    ]
+   },
+   {
+    "id": "sinners-in-the-hands-of-an-angry-god",
+    "name": "Sinners in the Hands of an Angry God",
+    "tier": "superRare",
+    "aliases": [
+     "angry god sermon",
+     "sinners in the hands of an angry god"
+    ]
+   },
+   {
+    "id": "chief-seattle-s-speech",
+    "name": "Chief Seattle's Speech",
+    "tier": "superRare",
+    "aliases": [
+     "chief seattle s speech",
+     "chief seattle speech",
+     "chief seattles speech"
+    ]
+   },
+   {
+    "id": "lyceum-address",
+    "name": "Lyceum Address",
+    "tier": "superRare",
+    "aliases": [
+     "lincoln lyceum address",
+     "lyceum address"
+    ]
+   },
+   {
+    "id": "don-t-give-up-don-t-ever-give-up",
+    "name": "Don't Give Up, Don't Ever Give Up",
+    "tier": "superRare",
+    "aliases": [
+     "don t give up don t ever give up",
+     "dont give up dont ever give up",
+     "jimmy v speech",
+     "valvano speech"
+    ]
+   },
+   {
+    "id": "2004-dnc-keynote",
+    "name": "2004 DNC Keynote",
+    "tier": "superRare",
+    "aliases": [
+     "2004 dnc keynote",
+     "audacity of hope speech",
+     "obama 2004 keynote",
+     "obama dnc speech"
+    ]
+   },
+   {
+    "id": "great-crusade",
+    "name": "Great Crusade",
+    "tier": "superRare",
+    "aliases": [
+     "d day order of the day",
+     "eisenhower d day message",
+     "great crusade"
+    ]
+   },
+   {
+    "id": "patton-s-speech-to-the-third-army",
+    "name": "Patton's Speech to the Third Army",
+    "tier": "superRare",
+    "aliases": [
+     "patton s speech to the third army",
+     "patton speech",
+     "pattons speech"
+    ]
+   },
+   {
+    "id": "great-society",
+    "name": "Great Society",
+    "tier": "superRare",
+    "aliases": [
+     "great society",
+     "great society speech"
+    ]
+   },
+   {
+    "id": "new-frontier",
+    "name": "New Frontier",
+    "tier": "superRare",
+    "aliases": [
+     "new frontier",
+     "new frontier speech"
+    ]
+   },
+   {
+    "id": "drum-major-instinct",
+    "name": "Drum Major Instinct",
+    "tier": "superRare",
+    "aliases": [
+     "drum major instinct"
+    ]
+   },
+   {
+    "id": "beyond-vietnam",
+    "name": "Beyond Vietnam",
+    "tier": "superRare",
+    "aliases": [
+     "beyond vietnam",
+     "time to break silence"
+    ]
+   },
+   {
+    "id": "on-women-s-right-to-vote",
+    "name": "On Women's Right to Vote",
+    "tier": "superRare",
+    "aliases": [
+     "on women s right to vote",
+     "susan b anthony speech"
+    ]
+   },
+   {
+    "id": "ripple-of-hope",
+    "name": "Ripple of Hope",
+    "tier": "superRare",
+    "aliases": [
+     "day of affirmation",
+     "ripple of hope",
+     "ripple of hope speech"
+    ]
+   },
+   {
+    "id": "lincoln-s-first-inaugural-address",
+    "name": "Lincoln's First Inaugural Address",
+    "tier": "superRare",
+    "aliases": [
+     "better angels of our nature",
+     "lincoln first inaugural",
+     "lincoln s first inaugural address"
+    ]
+   },
+   {
+    "id": "kennedy-s-address-on-the-cuban-missile-c",
+    "name": "Kennedy's Address on the Cuban Missile Crisis",
+    "tier": "superRare",
+    "aliases": [
+     "cuban missile crisis speech",
+     "kennedy s address on the cuban missile crisis"
+    ]
+   },
+   {
+    "id": "bush-9-11-address-to-the-nation",
+    "name": "Bush 9/11 Address to the Nation",
+    "tier": "superRare",
+    "aliases": [
+     "address to joint session of congress 2001",
+     "bush 9 11 address to the nation",
+     "bush 911 address"
     ]
    }
   ],
@@ -7647,6 +9538,293 @@
      "igor sikorsky",
      "sikorsky"
     ]
+   },
+   {
+    "id": "bill-gates",
+    "name": "Bill Gates",
+    "tier": "okay",
+    "aliases": [
+     "bill gates",
+     "gates"
+    ]
+   },
+   {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "tier": "okay",
+    "aliases": [
+     "elon musk",
+     "musk"
+    ]
+   },
+   {
+    "id": "mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "tier": "rare",
+    "aliases": [
+     "mark zuckerberg",
+     "zuckerberg"
+    ]
+   },
+   {
+    "id": "douglas-engelbart",
+    "name": "Douglas Engelbart",
+    "tier": "superRare",
+    "aliases": [
+     "doug engelbart",
+     "douglas engelbart",
+     "engelbart"
+    ]
+   },
+   {
+    "id": "martin-cooper",
+    "name": "Martin Cooper",
+    "tier": "superRare",
+    "aliases": [
+     "cooper",
+     "martin cooper"
+    ]
+   },
+   {
+    "id": "steven-sasson",
+    "name": "Steven Sasson",
+    "tier": "superRare",
+    "aliases": [
+     "sasson",
+     "steve sasson",
+     "steven sasson"
+    ]
+   },
+   {
+    "id": "seymour-cray",
+    "name": "Seymour Cray",
+    "tier": "superRare",
+    "aliases": [
+     "cray",
+     "seymour cray"
+    ]
+   },
+   {
+    "id": "earl-tupper",
+    "name": "Earl Tupper",
+    "tier": "superRare",
+    "aliases": [
+     "earl tupper",
+     "tupper"
+    ]
+   },
+   {
+    "id": "john-pemberton",
+    "name": "John Pemberton",
+    "tier": "superRare",
+    "aliases": [
+     "john pemberton",
+     "pemberton"
+    ]
+   },
+   {
+    "id": "ruth-handler",
+    "name": "Ruth Handler",
+    "tier": "superRare",
+    "aliases": [
+     "handler",
+     "ruth handler"
+    ]
+   },
+   {
+    "id": "sylvan-goldman",
+    "name": "Sylvan Goldman",
+    "tier": "superRare",
+    "aliases": [
+     "goldman",
+     "sylvan goldman"
+    ]
+   },
+   {
+    "id": "arthur-wynne",
+    "name": "Arthur Wynne",
+    "tier": "superRare",
+    "aliases": [
+     "arthur wynne",
+     "wynne"
+    ]
+   },
+   {
+    "id": "james-naismith",
+    "name": "James Naismith",
+    "tier": "rare",
+    "aliases": [
+     "james naismith",
+     "naismith"
+    ]
+   },
+   {
+    "id": "frederick-mckinley-jones",
+    "name": "Frederick McKinley Jones",
+    "tier": "superRare",
+    "aliases": [
+     "frederick jones",
+     "frederick mckinley jones",
+     "jones"
+    ]
+   },
+   {
+    "id": "patricia-bath",
+    "name": "Patricia Bath",
+    "tier": "superRare",
+    "aliases": [
+     "bath",
+     "patricia bath"
+    ]
+   },
+   {
+    "id": "marie-van-brittan-brown",
+    "name": "Marie Van Brittan Brown",
+    "tier": "superRare",
+    "aliases": [
+     "marie van brittan brown"
+    ]
+   },
+   {
+    "id": "robert-moog",
+    "name": "Robert Moog",
+    "tier": "superRare",
+    "aliases": [
+     "bob moog",
+     "moog",
+     "robert moog"
+    ]
+   },
+   {
+    "id": "jonas-salk",
+    "name": "Jonas Salk",
+    "tier": "superRare",
+    "aliases": [
+     "jonas salk",
+     "salk"
+    ]
+   },
+   {
+    "id": "elisha-gray",
+    "name": "Elisha Gray",
+    "tier": "superRare",
+    "aliases": [
+     "elisha gray"
+    ]
+   },
+   {
+    "id": "christopher-latham-sholes",
+    "name": "Christopher Latham Sholes",
+    "tier": "superRare",
+    "aliases": [
+     "christopher latham sholes",
+     "christopher sholes",
+     "sholes"
+    ]
+   },
+   {
+    "id": "john-browning",
+    "name": "John Browning",
+    "tier": "superRare",
+    "aliases": [
+     "browning",
+     "john browning",
+     "john moses browning"
+    ]
+   },
+   {
+    "id": "richard-gatling",
+    "name": "Richard Gatling",
+    "tier": "superRare",
+    "aliases": [
+     "gatling",
+     "richard gatling"
+    ]
+   },
+   {
+    "id": "chester-greenwood",
+    "name": "Chester Greenwood",
+    "tier": "superRare",
+    "aliases": [
+     "chester greenwood",
+     "greenwood"
+    ]
+   },
+   {
+    "id": "earle-dickson",
+    "name": "Earle Dickson",
+    "tier": "superRare",
+    "aliases": [
+     "dickson",
+     "earle dickson"
+    ]
+   },
+   {
+    "id": "john-harvey-kellogg",
+    "name": "John Harvey Kellogg",
+    "tier": "superRare",
+    "aliases": [
+     "dr kellogg",
+     "john harvey kellogg",
+     "kellogg"
+    ]
+   },
+   {
+    "id": "abraham-lincoln",
+    "name": "Abraham Lincoln",
+    "tier": "superRare",
+    "aliases": [
+     "abe lincoln",
+     "abraham lincoln",
+     "lincoln"
+    ]
+   },
+   {
+    "id": "mark-twain",
+    "name": "Mark Twain",
+    "tier": "superRare",
+    "aliases": [
+     "mark twain",
+     "samuel clemens",
+     "twain"
+    ]
+   },
+   {
+    "id": "walter-frederick-morrison",
+    "name": "Walter Frederick Morrison",
+    "tier": "superRare",
+    "aliases": [
+     "morrison",
+     "walter frederick morrison",
+     "walter morrison"
+    ]
+   },
+   {
+    "id": "charles-strite",
+    "name": "Charles Strite",
+    "tier": "superRare",
+    "aliases": [
+     "charles strite",
+     "strite"
+    ]
+   },
+   {
+    "id": "bette-nesmith-graham",
+    "name": "Bette Nesmith Graham",
+    "tier": "superRare",
+    "aliases": [
+     "bette graham",
+     "bette nesmith graham"
+    ]
+   },
+   {
+    "id": "thomas-midgley",
+    "name": "Thomas Midgley",
+    "tier": "superRare",
+    "aliases": [
+     "midgley",
+     "thomas midgley"
+    ]
    }
   ],
   "reject": [
@@ -7703,7 +9881,7 @@
    {
     "id": "harriet-tubman",
     "name": "Harriet Tubman",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "harriet tubman",
      "tubman"
@@ -7750,7 +9928,7 @@
    {
     "id": "medgar-evers",
     "name": "Medgar Evers",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "evers",
      "medgar evers"
@@ -8170,7 +10348,7 @@
    {
     "id": "al-sharpton",
     "name": "Al Sharpton",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "al sharpton",
      "sharpton"
@@ -8251,11 +10429,221 @@
      "mary terrell",
      "terrell"
     ]
+   },
+   {
+    "id": "harvey-milk",
+    "name": "Harvey Milk",
+    "tier": "superRare",
+    "aliases": [
+     "harvey milk",
+     "milk"
+    ]
+   },
+   {
+    "id": "james-chaney",
+    "name": "James Chaney",
+    "tier": "superRare",
+    "aliases": [
+     "chaney",
+     "james chaney"
+    ]
+   },
+   {
+    "id": "andrew-goodman",
+    "name": "Andrew Goodman",
+    "tier": "superRare",
+    "aliases": [
+     "andrew goodman",
+     "goodman"
+    ]
+   },
+   {
+    "id": "michael-schwerner",
+    "name": "Michael Schwerner",
+    "tier": "superRare",
+    "aliases": [
+     "michael schwerner",
+     "schwerner"
+    ]
+   },
+   {
+    "id": "jo-ann-robinson",
+    "name": "Jo Ann Robinson",
+    "tier": "superRare",
+    "aliases": [
+     "jo ann robinson"
+    ]
+   },
+   {
+    "id": "e-d-nixon",
+    "name": "E.D. Nixon",
+    "tier": "superRare",
+    "aliases": [
+     "e d nixon",
+     "ed nixon"
+    ]
+   },
+   {
+    "id": "james-lawson",
+    "name": "James Lawson",
+    "tier": "superRare",
+    "aliases": [
+     "james lawson",
+     "lawson"
+    ]
+   },
+   {
+    "id": "amelia-boynton-robinson",
+    "name": "Amelia Boynton Robinson",
+    "tier": "superRare",
+    "aliases": [
+     "amelia boynton",
+     "amelia boynton robinson"
+    ]
+   },
+   {
+    "id": "tommie-smith",
+    "name": "Tommie Smith",
+    "tier": "superRare",
+    "aliases": [
+     "tommie smith"
+    ]
+   },
+   {
+    "id": "john-carlos",
+    "name": "John Carlos",
+    "tier": "superRare",
+    "aliases": [
+     "carlos",
+     "john carlos"
+    ]
+   },
+   {
+    "id": "mildred-loving",
+    "name": "Mildred Loving",
+    "tier": "superRare",
+    "aliases": [
+     "loving",
+     "mildred loving"
+    ]
+   },
+   {
+    "id": "linda-brown",
+    "name": "Linda Brown",
+    "tier": "superRare",
+    "aliases": [
+     "linda brown"
+    ]
+   },
+   {
+    "id": "pauli-murray",
+    "name": "Pauli Murray",
+    "tier": "superRare",
+    "aliases": [
+     "murray",
+     "pauli murray"
+    ]
+   },
+   {
+    "id": "marian-wright-edelman",
+    "name": "Marian Wright Edelman",
+    "tier": "superRare",
+    "aliases": [
+     "edelman",
+     "marian wright edelman"
+    ]
+   },
+   {
+    "id": "myrlie-evers",
+    "name": "Myrlie Evers",
+    "tier": "superRare",
+    "aliases": [
+     "myrlie evers",
+     "myrlie evers williams"
+    ]
+   },
+   {
+    "id": "james-weldon-johnson",
+    "name": "James Weldon Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "james weldon johnson"
+    ]
+   },
+   {
+    "id": "walter-white",
+    "name": "Walter White",
+    "tier": "superRare",
+    "aliases": [
+     "walter white"
+    ]
+   },
+   {
+    "id": "ernest-green",
+    "name": "Ernest Green",
+    "tier": "superRare",
+    "aliases": [
+     "ernest green"
+    ]
+   },
+   {
+    "id": "larry-itliong",
+    "name": "Larry Itliong",
+    "tier": "superRare",
+    "aliases": [
+     "itliong",
+     "larry itliong"
+    ]
+   },
+   {
+    "id": "yuri-kochiyama",
+    "name": "Yuri Kochiyama",
+    "tier": "superRare",
+    "aliases": [
+     "kochiyama",
+     "yuri kochiyama"
+    ]
+   },
+   {
+    "id": "gordon-hirabayashi",
+    "name": "Gordon Hirabayashi",
+    "tier": "superRare",
+    "aliases": [
+     "gordon hirabayashi",
+     "hirabayashi"
+    ]
+   },
+   {
+    "id": "minoru-yasui",
+    "name": "Minoru Yasui",
+    "tier": "superRare",
+    "aliases": [
+     "minoru yasui",
+     "yasui"
+    ]
+   },
+   {
+    "id": "gloria-richardson",
+    "name": "Gloria Richardson",
+    "tier": "superRare",
+    "aliases": [
+     "gloria richardson",
+     "richardson"
+    ]
+   },
+   {
+    "id": "muhammad-ali",
+    "name": "Muhammad Ali",
+    "tier": "superRare",
+    "aliases": [
+     "muhammad ali"
+    ]
    }
   ],
   "reject": [
-   "martin luther",
-   "emmet till"
+   "emmet till",
+   "emmett till",
+   "martin luther"
   ]
  },
  {
@@ -8764,11 +11152,173 @@
      "henry thoreau",
      "thoreau"
     ]
+   },
+   {
+    "id": "benjamin-rush",
+    "name": "Benjamin Rush",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin rush",
+     "rush"
+    ]
+   },
+   {
+    "id": "john-jay",
+    "name": "John Jay",
+    "tier": "superRare",
+    "aliases": [
+     "john jay"
+    ]
+   },
+   {
+    "id": "alexander-hamilton",
+    "name": "Alexander Hamilton",
+    "tier": "superRare",
+    "aliases": [
+     "alexander hamilton",
+     "hamilton"
+    ]
+   },
+   {
+    "id": "jermain-wesley-loguen",
+    "name": "Jermain Wesley Loguen",
+    "tier": "superRare",
+    "aliases": [
+     "jermain loguen",
+     "jermain wesley loguen",
+     "loguen"
+    ]
+   },
+   {
+    "id": "charles-lenox-remond",
+    "name": "Charles Lenox Remond",
+    "tier": "superRare",
+    "aliases": [
+     "charles lenox remond",
+     "charles remond"
+    ]
+   },
+   {
+    "id": "sarah-parker-remond",
+    "name": "Sarah Parker Remond",
+    "tier": "superRare",
+    "aliases": [
+     "sarah parker remond",
+     "sarah remond"
+    ]
+   },
+   {
+    "id": "maria-w-stewart",
+    "name": "Maria W. Stewart",
+    "tier": "superRare",
+    "aliases": [
+     "maria stewart",
+     "maria w stewart",
+     "stewart"
+    ]
+   },
+   {
+    "id": "samuel-sewall",
+    "name": "Samuel Sewall",
+    "tier": "superRare",
+    "aliases": [
+     "samuel sewall",
+     "sewall"
+    ]
+   },
+   {
+    "id": "calvin-fairbank",
+    "name": "Calvin Fairbank",
+    "tier": "superRare",
+    "aliases": [
+     "calvin fairbank",
+     "fairbank"
+    ]
+   },
+   {
+    "id": "charles-torrey",
+    "name": "Charles Torrey",
+    "tier": "superRare",
+    "aliases": [
+     "charles torrey",
+     "torrey"
+    ]
+   },
+   {
+    "id": "ellen-craft",
+    "name": "Ellen Craft",
+    "tier": "superRare",
+    "aliases": [
+     "ellen craft"
+    ]
+   },
+   {
+    "id": "william-craft",
+    "name": "William Craft",
+    "tier": "superRare",
+    "aliases": [
+     "william craft"
+    ]
+   },
+   {
+    "id": "john-parker",
+    "name": "John Parker",
+    "tier": "superRare",
+    "aliases": [
+     "john parker"
+    ]
+   },
+   {
+    "id": "theodore-parker",
+    "name": "Theodore Parker",
+    "tier": "superRare",
+    "aliases": [
+     "theodore parker"
+    ]
+   },
+   {
+    "id": "samuel-gridley-howe",
+    "name": "Samuel Gridley Howe",
+    "tier": "superRare",
+    "aliases": [
+     "howe",
+     "samuel gridley howe"
+    ]
+   },
+   {
+    "id": "franklin-sanborn",
+    "name": "Franklin Sanborn",
+    "tier": "superRare",
+    "aliases": [
+     "franklin sanborn",
+     "sanborn"
+    ]
+   },
+   {
+    "id": "george-luther-stearns",
+    "name": "George Luther Stearns",
+    "tier": "superRare",
+    "aliases": [
+     "george luther stearns",
+     "george stearns",
+     "stearns"
+    ]
+   },
+   {
+    "id": "ralph-waldo-emerson",
+    "name": "Ralph Waldo Emerson",
+    "tier": "superRare",
+    "aliases": [
+     "emerson",
+     "ralph waldo emerson"
+    ]
    }
   ],
   "reject": [
    "abraham lincoln",
-   "john browne"
+   "john browne",
+   "nat turner",
+   "william wilberforce"
   ]
  },
  {
@@ -8990,7 +11540,7 @@
    {
     "id": "hernan-cortes",
     "name": "Hernan Cortes",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cortes",
      "cortez",
@@ -9030,7 +11580,7 @@
    {
     "id": "john-smith",
     "name": "John Smith",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "captain john smith",
      "john smith"
@@ -9106,7 +11656,7 @@
    {
     "id": "james-cook",
     "name": "James Cook",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "captain cook",
      "cook",
@@ -9379,12 +11929,335 @@
      "sebastian vizcaino",
      "vizcaino"
     ]
+   },
+   {
+    "id": "robert-gray",
+    "name": "Robert Gray",
+    "tier": "superRare",
+    "aliases": [
+     "captain robert gray",
+     "robert gray"
+    ]
+   },
+   {
+    "id": "juan-de-fuca",
+    "name": "Juan de Fuca",
+    "tier": "superRare",
+    "aliases": [
+     "de fuca",
+     "juan de fuca"
+    ]
+   },
+   {
+    "id": "bruno-de-heceta",
+    "name": "Bruno de Heceta",
+    "tier": "superRare",
+    "aliases": [
+     "bruno de heceta",
+     "bruno de hezeta",
+     "heceta"
+    ]
+   },
+   {
+    "id": "juan-perez",
+    "name": "Juan Perez",
+    "tier": "superRare",
+    "aliases": [
+     "juan josef perez",
+     "juan perez",
+     "perez"
+    ]
+   },
+   {
+    "id": "peter-puget",
+    "name": "Peter Puget",
+    "tier": "superRare",
+    "aliases": [
+     "peter puget",
+     "puget"
+    ]
+   },
+   {
+    "id": "william-broughton",
+    "name": "William Broughton",
+    "tier": "superRare",
+    "aliases": [
+     "broughton",
+     "william broughton"
+    ]
+   },
+   {
+    "id": "charles-wilkes",
+    "name": "Charles Wilkes",
+    "tier": "superRare",
+    "aliases": [
+     "charles wilkes",
+     "wilkes",
+     "wilkes expedition"
+    ]
+   },
+   {
+    "id": "david-douglas",
+    "name": "David Douglas",
+    "tier": "superRare",
+    "aliases": [
+     "david douglas",
+     "douglas"
+    ]
+   },
+   {
+    "id": "robert-stuart",
+    "name": "Robert Stuart",
+    "tier": "superRare",
+    "aliases": [
+     "robert stuart",
+     "stuart"
+    ]
+   },
+   {
+    "id": "wilson-price-hunt",
+    "name": "Wilson Price Hunt",
+    "tier": "superRare",
+    "aliases": [
+     "hunt",
+     "wilson price hunt"
+    ]
+   },
+   {
+    "id": "jim-beckwourth",
+    "name": "Jim Beckwourth",
+    "tier": "superRare",
+    "aliases": [
+     "beckwourth",
+     "jim beckwith",
+     "jim beckwourth"
+    ]
+   },
+   {
+    "id": "hugh-glass",
+    "name": "Hugh Glass",
+    "tier": "superRare",
+    "aliases": [
+     "hugh glass"
+    ]
+   },
+   {
+    "id": "manuel-lisa",
+    "name": "Manuel Lisa",
+    "tier": "superRare",
+    "aliases": [
+     "lisa",
+     "manuel lisa"
+    ]
+   },
+   {
+    "id": "peter-skene-ogden",
+    "name": "Peter Skene Ogden",
+    "tier": "superRare",
+    "aliases": [
+     "ogden",
+     "peter ogden",
+     "peter skene ogden"
+    ]
+   },
+   {
+    "id": "sebastian-cabot",
+    "name": "Sebastian Cabot",
+    "tier": "superRare",
+    "aliases": [
+     "sebastian cabot"
+    ]
+   },
+   {
+    "id": "panfilo-de-narvaez",
+    "name": "Panfilo de Narvaez",
+    "tier": "superRare",
+    "aliases": [
+     "narvaez",
+     "panfilo de narvaez"
+    ]
+   },
+   {
+    "id": "garcia-lopez-de-cardenas",
+    "name": "Garcia Lopez de Cardenas",
+    "tier": "superRare",
+    "aliases": [
+     "cardenas",
+     "garcia lopez de cardenas"
+    ]
+   },
+   {
+    "id": "marcos-de-niza",
+    "name": "Marcos de Niza",
+    "tier": "superRare",
+    "aliases": [
+     "fray marcos",
+     "marcos de niza"
+    ]
+   },
+   {
+    "id": "pierre-le-moyne-d-iberville",
+    "name": "Pierre Le Moyne d'Iberville",
+    "tier": "superRare",
+    "aliases": [
+     "d iberville",
+     "iberville",
+     "pierre le moyne d iberville"
+    ]
+   },
+   {
+    "id": "jean-baptiste-le-moyne-de-bienville",
+    "name": "Jean-Baptiste Le Moyne de Bienville",
+    "tier": "superRare",
+    "aliases": [
+     "bienville",
+     "jean baptiste le moyne de bienville"
+    ]
+   },
+   {
+    "id": "antoine-de-la-mothe-cadillac",
+    "name": "Antoine de la Mothe Cadillac",
+    "tier": "superRare",
+    "aliases": [
+     "antoine cadillac",
+     "antoine de la mothe cadillac",
+     "cadillac"
+    ]
+   },
+   {
+    "id": "pierre-gaultier-de-la-verendrye",
+    "name": "Pierre Gaultier de La Verendrye",
+    "tier": "superRare",
+    "aliases": [
+     "la verendrye",
+     "pierre gaultier de la verendrye",
+     "verendrye"
+    ]
+   },
+   {
+    "id": "jean-nicolet",
+    "name": "Jean Nicolet",
+    "tier": "superRare",
+    "aliases": [
+     "jean nicolet",
+     "nicolet"
+    ]
+   },
+   {
+    "id": "samuel-hearne",
+    "name": "Samuel Hearne",
+    "tier": "superRare",
+    "aliases": [
+     "hearne",
+     "samuel hearne"
+    ]
+   },
+   {
+    "id": "henry-kelsey",
+    "name": "Henry Kelsey",
+    "tier": "superRare",
+    "aliases": [
+     "henry kelsey",
+     "kelsey"
+    ]
+   },
+   {
+    "id": "bartholomew-gosnold",
+    "name": "Bartholomew Gosnold",
+    "tier": "superRare",
+    "aliases": [
+     "bartholomew gosnold",
+     "gosnold"
+    ]
+   },
+   {
+    "id": "john-white",
+    "name": "John White",
+    "tier": "superRare",
+    "aliases": [
+     "john white"
+    ]
+   },
+   {
+    "id": "humphrey-gilbert",
+    "name": "Humphrey Gilbert",
+    "tier": "superRare",
+    "aliases": [
+     "gilbert",
+     "humphrey gilbert",
+     "sir humphrey gilbert"
+    ]
+   },
+   {
+    "id": "erik-the-red",
+    "name": "Erik the Red",
+    "tier": "rare",
+    "aliases": [
+     "eric the red",
+     "erik the red"
+    ]
+   },
+   {
+    "id": "bjarni-herjolfsson",
+    "name": "Bjarni Herjolfsson",
+    "tier": "superRare",
+    "aliases": [
+     "bjarni",
+     "bjarni herjolfsson",
+     "herjolfsson"
+    ]
+   },
+   {
+    "id": "thorfinn-karlsefni",
+    "name": "Thorfinn Karlsefni",
+    "tier": "superRare",
+    "aliases": [
+     "karlsefni",
+     "thorfinn karlsefni"
+    ]
+   },
+   {
+    "id": "william-baffin",
+    "name": "William Baffin",
+    "tier": "superRare",
+    "aliases": [
+     "baffin",
+     "william baffin"
+    ]
+   },
+   {
+    "id": "john-davis",
+    "name": "John Davis",
+    "tier": "superRare",
+    "aliases": [
+     "davis",
+     "john davis"
+    ]
+   },
+   {
+    "id": "pedro-de-alvarado",
+    "name": "Pedro de Alvarado",
+    "tier": "superRare",
+    "aliases": [
+     "alvarado",
+     "pedro de alvarado"
+    ]
+   },
+   {
+    "id": "alejandro-malaspina",
+    "name": "Alejandro Malaspina",
+    "tier": "superRare",
+    "aliases": [
+     "alejandro malaspina",
+     "malaspina"
+    ]
    }
   ],
   "reject": [
+   "captain hook",
+   "davey crockett",
    "marco polo",
-   "vasco da gama",
-   "captain hook"
+   "vasco da gama"
   ]
  },
  {
@@ -9438,7 +12311,7 @@
    {
     "id": "amy-coney-barrett",
     "name": "Amy Coney Barrett",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "amy barrett",
      "amy coney barrett",
@@ -9527,7 +12400,7 @@
    {
     "id": "anthony-kennedy",
     "name": "Anthony Kennedy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "anthony kennedy",
      "kennedy"
@@ -9536,7 +12409,7 @@
    {
     "id": "stephen-breyer",
     "name": "Stephen Breyer",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "breyer",
      "stephen breyer",
@@ -10046,6 +12919,409 @@
      "cushing",
      "william cushing"
     ]
+   },
+   {
+    "id": "harold-burton",
+    "name": "Harold Burton",
+    "tier": "superRare",
+    "aliases": [
+     "burton",
+     "harold burton"
+    ]
+   },
+   {
+    "id": "john-marshall-harlan-ii",
+    "name": "John Marshall Harlan II",
+    "tier": "superRare",
+    "aliases": [
+     "harlan ii",
+     "john harlan ii",
+     "john marshall harlan ii"
+    ]
+   },
+   {
+    "id": "henry-billings-brown",
+    "name": "Henry Billings Brown",
+    "tier": "superRare",
+    "aliases": [
+     "henry billings brown",
+     "henry brown"
+    ]
+   },
+   {
+    "id": "benjamin-curtis",
+    "name": "Benjamin Curtis",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin curtis",
+     "benjamin r curtis",
+     "curtis"
+    ]
+   },
+   {
+    "id": "john-mclean",
+    "name": "John McLean",
+    "tier": "superRare",
+    "aliases": [
+     "john mclean",
+     "mclean"
+    ]
+   },
+   {
+    "id": "james-iredell",
+    "name": "James Iredell",
+    "tier": "superRare",
+    "aliases": [
+     "iredell",
+     "james iredell"
+    ]
+   },
+   {
+    "id": "rufus-peckham",
+    "name": "Rufus Peckham",
+    "tier": "superRare",
+    "aliases": [
+     "peckham",
+     "rufus peckham"
+    ]
+   },
+   {
+    "id": "david-brewer",
+    "name": "David Brewer",
+    "tier": "superRare",
+    "aliases": [
+     "brewer",
+     "david brewer"
+    ]
+   },
+   {
+    "id": "horace-gray",
+    "name": "Horace Gray",
+    "tier": "superRare",
+    "aliases": [
+     "horace gray"
+    ]
+   },
+   {
+    "id": "mahlon-pitney",
+    "name": "Mahlon Pitney",
+    "tier": "superRare",
+    "aliases": [
+     "mahlon pitney",
+     "pitney"
+    ]
+   },
+   {
+    "id": "john-hessin-clarke",
+    "name": "John Hessin Clarke",
+    "tier": "superRare",
+    "aliases": [
+     "clarke",
+     "john h clarke",
+     "john hessin clarke"
+    ]
+   },
+   {
+    "id": "edward-sanford",
+    "name": "Edward Sanford",
+    "tier": "superRare",
+    "aliases": [
+     "edward sanford",
+     "sanford"
+    ]
+   },
+   {
+    "id": "philip-barbour",
+    "name": "Philip Barbour",
+    "tier": "superRare",
+    "aliases": [
+     "barbour",
+     "philip barbour"
+    ]
+   },
+   {
+    "id": "peter-vivian-daniel",
+    "name": "Peter Vivian Daniel",
+    "tier": "superRare",
+    "aliases": [
+     "daniel",
+     "peter daniel",
+     "peter vivian daniel"
+    ]
+   },
+   {
+    "id": "robert-trimble",
+    "name": "Robert Trimble",
+    "tier": "superRare",
+    "aliases": [
+     "robert trimble",
+     "trimble"
+    ]
+   },
+   {
+    "id": "john-mckinley",
+    "name": "John McKinley",
+    "tier": "superRare",
+    "aliases": [
+     "john mckinley",
+     "mckinley"
+    ]
+   },
+   {
+    "id": "nathan-clifford",
+    "name": "Nathan Clifford",
+    "tier": "superRare",
+    "aliases": [
+     "clifford",
+     "nathan clifford"
+    ]
+   },
+   {
+    "id": "william-strong",
+    "name": "William Strong",
+    "tier": "superRare",
+    "aliases": [
+     "strong",
+     "william strong"
+    ]
+   },
+   {
+    "id": "ward-hunt",
+    "name": "Ward Hunt",
+    "tier": "superRare",
+    "aliases": [
+     "hunt",
+     "ward hunt"
+    ]
+   },
+   {
+    "id": "stanley-matthews",
+    "name": "Stanley Matthews",
+    "tier": "superRare",
+    "aliases": [
+     "matthews",
+     "stanley matthews"
+    ]
+   },
+   {
+    "id": "samuel-blatchford",
+    "name": "Samuel Blatchford",
+    "tier": "superRare",
+    "aliases": [
+     "blatchford",
+     "samuel blatchford"
+    ]
+   },
+   {
+    "id": "lucius-q-c-lamar",
+    "name": "Lucius Q.C. Lamar",
+    "tier": "superRare",
+    "aliases": [
+     "lucius lamar",
+     "lucius q c lamar"
+    ]
+   },
+   {
+    "id": "howell-edmunds-jackson",
+    "name": "Howell Edmunds Jackson",
+    "tier": "superRare",
+    "aliases": [
+     "howell edmunds jackson",
+     "howell jackson"
+    ]
+   },
+   {
+    "id": "george-shiras-jr",
+    "name": "George Shiras Jr.",
+    "tier": "superRare",
+    "aliases": [
+     "george shiras",
+     "george shiras jr",
+     "shiras"
+    ]
+   },
+   {
+    "id": "william-r-day",
+    "name": "William R. Day",
+    "tier": "superRare",
+    "aliases": [
+     "william day",
+     "william r day"
+    ]
+   },
+   {
+    "id": "horace-lurton",
+    "name": "Horace Lurton",
+    "tier": "superRare",
+    "aliases": [
+     "horace lurton",
+     "lurton"
+    ]
+   },
+   {
+    "id": "joseph-rucker-lamar",
+    "name": "Joseph Rucker Lamar",
+    "tier": "superRare",
+    "aliases": [
+     "joseph lamar",
+     "joseph rucker lamar"
+    ]
+   },
+   {
+    "id": "john-archibald-campbell",
+    "name": "John Archibald Campbell",
+    "tier": "superRare",
+    "aliases": [
+     "campbell",
+     "john archibald campbell",
+     "john campbell"
+    ]
+   },
+   {
+    "id": "henry-baldwin",
+    "name": "Henry Baldwin",
+    "tier": "superRare",
+    "aliases": [
+     "baldwin",
+     "henry baldwin"
+    ]
+   },
+   {
+    "id": "james-moore-wayne",
+    "name": "James Moore Wayne",
+    "tier": "superRare",
+    "aliases": [
+     "james moore wayne",
+     "james wayne",
+     "wayne"
+    ]
+   },
+   {
+    "id": "thomas-todd",
+    "name": "Thomas Todd",
+    "tier": "superRare",
+    "aliases": [
+     "thomas todd",
+     "todd"
+    ]
+   },
+   {
+    "id": "gabriel-duvall",
+    "name": "Gabriel Duvall",
+    "tier": "superRare",
+    "aliases": [
+     "duvall",
+     "gabriel duvall"
+    ]
+   },
+   {
+    "id": "brockholst-livingston",
+    "name": "Brockholst Livingston",
+    "tier": "superRare",
+    "aliases": [
+     "brockholst livingston",
+     "henry brockholst livingston",
+     "livingston"
+    ]
+   },
+   {
+    "id": "smith-thompson",
+    "name": "Smith Thompson",
+    "tier": "superRare",
+    "aliases": [
+     "smith thompson",
+     "thompson"
+    ]
+   },
+   {
+    "id": "william-johnson",
+    "name": "William Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "william johnson"
+    ]
+   },
+   {
+    "id": "alfred-moore",
+    "name": "Alfred Moore",
+    "tier": "superRare",
+    "aliases": [
+     "alfred moore",
+     "moore"
+    ]
+   },
+   {
+    "id": "thomas-johnson",
+    "name": "Thomas Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "thomas johnson"
+    ]
+   },
+   {
+    "id": "william-paterson",
+    "name": "William Paterson",
+    "tier": "superRare",
+    "aliases": [
+     "paterson",
+     "william paterson",
+     "william patterson"
+    ]
+   },
+   {
+    "id": "john-blair",
+    "name": "John Blair",
+    "tier": "superRare",
+    "aliases": [
+     "blair",
+     "john blair",
+     "john blair jr"
+    ]
+   },
+   {
+    "id": "robert-grier",
+    "name": "Robert Grier",
+    "tier": "superRare",
+    "aliases": [
+     "grier",
+     "robert grier"
+    ]
+   },
+   {
+    "id": "john-catron",
+    "name": "John Catron",
+    "tier": "superRare",
+    "aliases": [
+     "catron",
+     "john catron"
+    ]
+   },
+   {
+    "id": "levi-woodbury",
+    "name": "Levi Woodbury",
+    "tier": "superRare",
+    "aliases": [
+     "levi woodbury",
+     "woodbury"
+    ]
+   },
+   {
+    "id": "noah-swayne",
+    "name": "Noah Swayne",
+    "tier": "superRare",
+    "aliases": [
+     "noah swayne",
+     "swayne"
+    ]
+   },
+   {
+    "id": "samuel-nelson",
+    "name": "Samuel Nelson",
+    "tier": "superRare",
+    "aliases": [
+     "nelson",
+     "samuel nelson"
+    ]
    }
   ],
   "reject": [
@@ -10128,7 +13404,7 @@
    {
     "id": "miranda-v-arizona",
     "name": "Miranda v. Arizona",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "miranda",
      "miranda v arizona",
@@ -10248,7 +13524,7 @@
    {
     "id": "engel-v-vitale",
     "name": "Engel v. Vitale",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "engel",
      "engel v vitale",
@@ -10295,7 +13571,7 @@
    {
     "id": "dobbs-v-jackson-women-s-health",
     "name": "Dobbs v. Jackson Women's Health",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dobbs",
      "dobbs v jackson",
@@ -10716,6 +13992,329 @@
      "gonzales versus raich",
      "gonzales vs raich"
     ]
+   },
+   {
+    "id": "west-virginia-v-barnette",
+    "name": "West Virginia v. Barnette",
+    "tier": "superRare",
+    "aliases": [
+     "barnette",
+     "west virginia board of education v barnette",
+     "west virginia v barnette"
+    ]
+   },
+   {
+    "id": "abington-school-district-v-schempp",
+    "name": "Abington School District v. Schempp",
+    "tier": "superRare",
+    "aliases": [
+     "abington school district v schempp",
+     "abington v schempp",
+     "schempp"
+    ]
+   },
+   {
+    "id": "everson-v-board-of-education",
+    "name": "Everson v. Board of Education",
+    "tier": "superRare",
+    "aliases": [
+     "everson",
+     "everson v board of education"
+    ]
+   },
+   {
+    "id": "ex-parte-milligan",
+    "name": "Ex parte Milligan",
+    "tier": "superRare",
+    "aliases": [
+     "ex parte milligan",
+     "milligan"
+    ]
+   },
+   {
+    "id": "slaughter-house-cases",
+    "name": "Slaughter-House Cases",
+    "tier": "superRare",
+    "aliases": [
+     "slaughter house cases",
+     "slaughterhouse cases"
+    ]
+   },
+   {
+    "id": "civil-rights-cases",
+    "name": "Civil Rights Cases",
+    "tier": "superRare",
+    "aliases": [
+     "civil rights cases"
+    ]
+   },
+   {
+    "id": "united-states-v-wong-kim-ark",
+    "name": "United States v. Wong Kim Ark",
+    "tier": "superRare",
+    "aliases": [
+     "united states v wong kim ark",
+     "wong kim ark"
+    ]
+   },
+   {
+    "id": "schechter-poultry-v-united-states",
+    "name": "Schechter Poultry v. United States",
+    "tier": "superRare",
+    "aliases": [
+     "schechter poultry",
+     "schechter poultry v united states",
+     "sick chicken case"
+    ]
+   },
+   {
+    "id": "near-v-minnesota",
+    "name": "Near v. Minnesota",
+    "tier": "superRare",
+    "aliases": [
+     "near v minnesota"
+    ]
+   },
+   {
+    "id": "new-york-times-co-v-united-states",
+    "name": "New York Times Co. v. United States",
+    "tier": "superRare",
+    "aliases": [
+     "new york times co v united states",
+     "pentagon papers",
+     "pentagon papers case"
+    ]
+   },
+   {
+    "id": "clinton-v-jones",
+    "name": "Clinton v. Jones",
+    "tier": "superRare",
+    "aliases": [
+     "clinton v jones"
+    ]
+   },
+   {
+    "id": "loper-bright-enterprises-v-raimondo",
+    "name": "Loper Bright Enterprises v. Raimondo",
+    "tier": "superRare",
+    "aliases": [
+     "loper bright",
+     "loper bright enterprises v raimondo"
+    ]
+   },
+   {
+    "id": "chevron-v-nrdc",
+    "name": "Chevron v. NRDC",
+    "tier": "superRare",
+    "aliases": [
+     "chevron",
+     "chevron deference",
+     "chevron v nrdc"
+    ]
+   },
+   {
+    "id": "new-york-state-rifle-and-pistol-associat",
+    "name": "New York State Rifle & Pistol Association v. Bruen",
+    "tier": "superRare",
+    "aliases": [
+     "bruen",
+     "new york state rifle and pistol association v bruen",
+     "nysrpa v bruen"
+    ]
+   },
+   {
+    "id": "mcdonald-v-chicago",
+    "name": "McDonald v. Chicago",
+    "tier": "superRare",
+    "aliases": [
+     "mcdonald v chicago"
+    ]
+   },
+   {
+    "id": "batson-v-kentucky",
+    "name": "Batson v. Kentucky",
+    "tier": "superRare",
+    "aliases": [
+     "batson",
+     "batson v kentucky"
+    ]
+   },
+   {
+    "id": "atkins-v-virginia",
+    "name": "Atkins v. Virginia",
+    "tier": "superRare",
+    "aliases": [
+     "atkins v virginia"
+    ]
+   },
+   {
+    "id": "roper-v-simmons",
+    "name": "Roper v. Simmons",
+    "tier": "superRare",
+    "aliases": [
+     "roper v simmons"
+    ]
+   },
+   {
+    "id": "buck-v-bell",
+    "name": "Buck v. Bell",
+    "tier": "superRare",
+    "aliases": [
+     "buck v bell"
+    ]
+   },
+   {
+    "id": "sweatt-v-painter",
+    "name": "Sweatt v. Painter",
+    "tier": "superRare",
+    "aliases": [
+     "sweatt v painter"
+    ]
+   },
+   {
+    "id": "jacobson-v-massachusetts",
+    "name": "Jacobson v. Massachusetts",
+    "tier": "superRare",
+    "aliases": [
+     "jacobson v massachusetts"
+    ]
+   },
+   {
+    "id": "prigg-v-pennsylvania",
+    "name": "Prigg v. Pennsylvania",
+    "tier": "superRare",
+    "aliases": [
+     "prigg v pennsylvania"
+    ]
+   },
+   {
+    "id": "washington-v-glucksberg",
+    "name": "Washington v. Glucksberg",
+    "tier": "superRare",
+    "aliases": [
+     "glucksberg",
+     "washington v glucksberg"
+    ]
+   },
+   {
+    "id": "trump-v-hawaii",
+    "name": "Trump v. Hawaii",
+    "tier": "superRare",
+    "aliases": [
+     "travel ban case",
+     "trump v hawaii"
+    ]
+   },
+   {
+    "id": "trump-v-anderson",
+    "name": "Trump v. Anderson",
+    "tier": "superRare",
+    "aliases": [
+     "trump v anderson"
+    ]
+   },
+   {
+    "id": "hustler-magazine-v-falwell",
+    "name": "Hustler Magazine v. Falwell",
+    "tier": "superRare",
+    "aliases": [
+     "hustler magazine v falwell",
+     "hustler v falwell"
+    ]
+   },
+   {
+    "id": "burwell-v-hobby-lobby",
+    "name": "Burwell v. Hobby Lobby",
+    "tier": "rare",
+    "aliases": [
+     "burwell v hobby lobby",
+     "hobby lobby",
+     "hobby lobby case"
+    ]
+   },
+   {
+    "id": "masterpiece-cakeshop-v-colorado-civil-ri",
+    "name": "Masterpiece Cakeshop v. Colorado Civil Rights Commission",
+    "tier": "rare",
+    "aliases": [
+     "cake shop case",
+     "masterpiece cakeshop",
+     "masterpiece cakeshop v colorado",
+     "masterpiece cakeshop v colorado civil rights commission"
+    ]
+   },
+   {
+    "id": "303-creative-v-elenis",
+    "name": "303 Creative v. Elenis",
+    "tier": "superRare",
+    "aliases": [
+     "303 creative",
+     "303 creative v elenis"
+    ]
+   },
+   {
+    "id": "hirabayashi-v-united-states",
+    "name": "Hirabayashi v. United States",
+    "tier": "superRare",
+    "aliases": [
+     "hirabayashi",
+     "hirabayashi v united states"
+    ]
+   },
+   {
+    "id": "kennedy-v-bremerton-school-district",
+    "name": "Kennedy v. Bremerton School District",
+    "tier": "superRare",
+    "aliases": [
+     "bremerton coach case",
+     "kennedy v bremerton",
+     "kennedy v bremerton school district",
+     "praying coach case"
+    ]
+   },
+   {
+    "id": "morse-v-frederick",
+    "name": "Morse v. Frederick",
+    "tier": "superRare",
+    "aliases": [
+     "bong hits 4 jesus",
+     "morse v frederick"
+    ]
+   },
+   {
+    "id": "bethel-school-district-v-fraser",
+    "name": "Bethel School District v. Fraser",
+    "tier": "superRare",
+    "aliases": [
+     "bethel school district v fraser",
+     "bethel v fraser"
+    ]
+   },
+   {
+    "id": "vernonia-school-district-v-acton",
+    "name": "Vernonia School District v. Acton",
+    "tier": "superRare",
+    "aliases": [
+     "vernonia school district v acton",
+     "vernonia v acton"
+    ]
+   },
+   {
+    "id": "edwards-v-aguillard",
+    "name": "Edwards v. Aguillard",
+    "tier": "superRare",
+    "aliases": [
+     "edwards v aguillard"
+    ]
+   },
+   {
+    "id": "heart-of-atlanta-motel-v-united-states",
+    "name": "Heart of Atlanta Motel v. United States",
+    "tier": "superRare",
+    "aliases": [
+     "heart of atlanta motel",
+     "heart of atlanta motel v united states"
+    ]
    }
   ],
   "reject": [
@@ -10757,7 +14356,7 @@
    {
     "id": "titanic",
     "name": "Titanic",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "rms titanic",
      "titanic"
@@ -10805,7 +14404,7 @@
    {
     "id": "nina",
     "name": "Nina",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "nina"
     ]
@@ -10813,7 +14412,7 @@
    {
     "id": "pinta",
     "name": "Pinta",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "pinta"
     ]
@@ -10831,7 +14430,7 @@
    {
     "id": "uss-enterprise",
     "name": "USS Enterprise",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "enterprise",
      "uss enterprise"
@@ -11289,6 +14888,165 @@
      "housatonic",
      "uss housatonic"
     ]
+   },
+   {
+    "id": "ss-central-america",
+    "name": "SS Central America",
+    "tier": "superRare",
+    "aliases": [
+     "ship of gold",
+     "ss central america"
+    ]
+   },
+   {
+    "id": "brother-jonathan",
+    "name": "Brother Jonathan",
+    "tier": "superRare",
+    "aliases": [
+     "brother jonathan",
+     "ss brother jonathan"
+    ]
+   },
+   {
+    "id": "ss-pacific",
+    "name": "SS Pacific",
+    "tier": "superRare",
+    "aliases": [
+     "ss pacific"
+    ]
+   },
+   {
+    "id": "uss-constellation",
+    "name": "USS Constellation",
+    "tier": "superRare",
+    "aliases": [
+     "constellation",
+     "uss constellation"
+    ]
+   },
+   {
+    "id": "uss-united-states",
+    "name": "USS United States",
+    "tier": "superRare",
+    "aliases": [
+     "uss united states"
+    ]
+   },
+   {
+    "id": "mary-celeste",
+    "name": "Mary Celeste",
+    "tier": "superRare",
+    "aliases": [
+     "mary celeste"
+    ]
+   },
+   {
+    "id": "arbella",
+    "name": "Arbella",
+    "tier": "superRare",
+    "aliases": [
+     "arabella",
+     "arbella"
+    ]
+   },
+   {
+    "id": "columbia-rediviva",
+    "name": "Columbia Rediviva",
+    "tier": "superRare",
+    "aliases": [
+     "columbia rediviva"
+    ]
+   },
+   {
+    "id": "tonquin",
+    "name": "Tonquin",
+    "tier": "superRare",
+    "aliases": [
+     "tonquin"
+    ]
+   },
+   {
+    "id": "lady-washington",
+    "name": "Lady Washington",
+    "tier": "superRare",
+    "aliases": [
+     "lady washington"
+    ]
+   },
+   {
+    "id": "uss-texas",
+    "name": "USS Texas",
+    "tier": "superRare",
+    "aliases": [
+     "uss texas"
+    ]
+   },
+   {
+    "id": "uss-nimitz",
+    "name": "USS Nimitz",
+    "tier": "superRare",
+    "aliases": [
+     "nimitz",
+     "uss nimitz"
+    ]
+   },
+   {
+    "id": "uss-abraham-lincoln",
+    "name": "USS Abraham Lincoln",
+    "tier": "superRare",
+    "aliases": [
+     "uss abraham lincoln"
+    ]
+   },
+   {
+    "id": "pt-109",
+    "name": "PT-109",
+    "tier": "rare",
+    "aliases": [
+     "pt 109",
+     "pt109"
+    ]
+   },
+   {
+    "id": "uss-ward",
+    "name": "USS Ward",
+    "tier": "superRare",
+    "aliases": [
+     "uss ward"
+    ]
+   },
+   {
+    "id": "uss-panay",
+    "name": "USS Panay",
+    "tier": "superRare",
+    "aliases": [
+     "panay",
+     "uss panay"
+    ]
+   },
+   {
+    "id": "kalakala",
+    "name": "Kalakala",
+    "tier": "superRare",
+    "aliases": [
+     "kalakala"
+    ]
+   },
+   {
+    "id": "uss-wasp",
+    "name": "USS Wasp",
+    "tier": "superRare",
+    "aliases": [
+     "uss wasp"
+    ]
+   },
+   {
+    "id": "uss-saratoga",
+    "name": "USS Saratoga",
+    "tier": "superRare",
+    "aliases": [
+     "uss saratoga"
+    ]
    }
   ],
   "reject": [
@@ -11396,7 +15154,7 @@
    {
     "id": "sequoyah",
     "name": "Sequoyah",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sequoia",
      "sequoyah"
@@ -11792,7 +15550,7 @@
    {
     "id": "chief-seattle",
     "name": "Chief Seattle",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "chief seattle",
      "sealth",
@@ -11888,11 +15646,181 @@
     "aliases": [
      "two moons"
     ]
+   },
+   {
+    "id": "leschi",
+    "name": "Leschi",
+    "tier": "superRare",
+    "aliases": [
+     "chief leschi",
+     "leschi"
+    ]
+   },
+   {
+    "id": "kamiakin",
+    "name": "Kamiakin",
+    "tier": "superRare",
+    "aliases": [
+     "chief kamiakin",
+     "kamiakin"
+    ]
+   },
+   {
+    "id": "princess-angeline",
+    "name": "Princess Angeline",
+    "tier": "superRare",
+    "aliases": [
+     "kikisoblu",
+     "princess angeline"
+    ]
+   },
+   {
+    "id": "ishi",
+    "name": "Ishi",
+    "tier": "superRare",
+    "aliases": [
+     "ishi"
+    ]
+   },
+   {
+    "id": "chester-nez",
+    "name": "Chester Nez",
+    "tier": "superRare",
+    "aliases": [
+     "chester nez"
+    ]
+   },
+   {
+    "id": "billy-mills",
+    "name": "Billy Mills",
+    "tier": "superRare",
+    "aliases": [
+     "billy mills"
+    ]
+   },
+   {
+    "id": "charles-curtis",
+    "name": "Charles Curtis",
+    "tier": "superRare",
+    "aliases": [
+     "charles curtis"
+    ]
+   },
+   {
+    "id": "spotted-elk",
+    "name": "Spotted Elk",
+    "tier": "superRare",
+    "aliases": [
+     "big foot",
+     "chief big foot",
+     "spotted elk"
+    ]
+   },
+   {
+    "id": "kicking-bird",
+    "name": "Kicking Bird",
+    "tier": "superRare",
+    "aliases": [
+     "kicking bird"
+    ]
+   },
+   {
+    "id": "lone-wolf",
+    "name": "Lone Wolf",
+    "tier": "superRare",
+    "aliases": [
+     "lone wolf"
+    ]
+   },
+   {
+    "id": "ten-bears",
+    "name": "Ten Bears",
+    "tier": "superRare",
+    "aliases": [
+     "ten bears"
+    ]
+   },
+   {
+    "id": "alexander-mcgillivray",
+    "name": "Alexander McGillivray",
+    "tier": "superRare",
+    "aliases": [
+     "alexander mcgillivray"
+    ]
+   },
+   {
+    "id": "william-mcintosh",
+    "name": "William McIntosh",
+    "tier": "superRare",
+    "aliases": [
+     "william mcintosh"
+    ]
+   },
+   {
+    "id": "menawa",
+    "name": "Menawa",
+    "tier": "superRare",
+    "aliases": [
+     "menawa",
+     "menewa"
+    ]
+   },
+   {
+    "id": "zitkala-sa",
+    "name": "Zitkala-Sa",
+    "tier": "superRare",
+    "aliases": [
+     "gertrude bonnin",
+     "zitkala sa"
+    ]
+   },
+   {
+    "id": "n-scott-momaday",
+    "name": "N. Scott Momaday",
+    "tier": "superRare",
+    "aliases": [
+     "n scott momaday",
+     "scott momaday"
+    ]
+   },
+   {
+    "id": "annie-dodge-wauneka",
+    "name": "Annie Dodge Wauneka",
+    "tier": "superRare",
+    "aliases": [
+     "annie dodge wauneka",
+     "annie wauneka"
+    ]
+   },
+   {
+    "id": "smohalla",
+    "name": "Smohalla",
+    "tier": "superRare",
+    "aliases": [
+     "smohalla"
+    ]
+   },
+   {
+    "id": "russell-means",
+    "name": "Russell Means",
+    "tier": "superRare",
+    "aliases": [
+     "russell means"
+    ]
+   },
+   {
+    "id": "dennis-banks",
+    "name": "Dennis Banks",
+    "tier": "superRare",
+    "aliases": [
+     "dennis banks"
+    ]
    }
   ],
   "reject": [
-   "tonto",
-   "pocohantas smith"
+   "bigfoot",
+   "pocohantas smith",
+   "tonto"
   ]
  },
  {
@@ -11927,7 +15855,7 @@
    {
     "id": "route-66",
     "name": "Route 66",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "highway 66",
      "route 66",
@@ -11981,7 +15909,7 @@
    {
     "id": "transcontinental-railroad",
     "name": "Transcontinental Railroad",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "first transcontinental railroad",
      "pacific railroad",
@@ -12052,7 +15980,7 @@
    {
     "id": "panama-canal",
     "name": "Panama Canal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "panama canal"
     ]
@@ -12060,7 +15988,7 @@
    {
     "id": "appalachian-trail",
     "name": "Appalachian Trail",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "appalachian trail"
     ]
@@ -12339,6 +16267,136 @@
      "interstate highway system",
      "interstate system"
     ]
+   },
+   {
+    "id": "barlow-road",
+    "name": "Barlow Road",
+    "tier": "superRare",
+    "aliases": [
+     "barlow road"
+    ]
+   },
+   {
+    "id": "naches-pass-trail",
+    "name": "Naches Pass Trail",
+    "tier": "superRare",
+    "aliases": [
+     "naches pass trail",
+     "naches trail"
+    ]
+   },
+   {
+    "id": "historic-columbia-river-highway",
+    "name": "Historic Columbia River Highway",
+    "tier": "superRare",
+    "aliases": [
+     "columbia river highway",
+     "historic columbia river highway"
+    ]
+   },
+   {
+    "id": "great-northern-railway",
+    "name": "Great Northern Railway",
+    "tier": "superRare",
+    "aliases": [
+     "great northern",
+     "great northern railway"
+    ]
+   },
+   {
+    "id": "milwaukee-road",
+    "name": "Milwaukee Road",
+    "tier": "superRare",
+    "aliases": [
+     "milwaukee road"
+    ]
+   },
+   {
+    "id": "southern-pacific-railroad",
+    "name": "Southern Pacific Railroad",
+    "tier": "superRare",
+    "aliases": [
+     "southern pacific",
+     "southern pacific railroad"
+    ]
+   },
+   {
+    "id": "chilkoot-trail",
+    "name": "Chilkoot Trail",
+    "tier": "superRare",
+    "aliases": [
+     "chilkoot pass",
+     "chilkoot trail"
+    ]
+   },
+   {
+    "id": "white-pass-and-yukon-route",
+    "name": "White Pass and Yukon Route",
+    "tier": "superRare",
+    "aliases": [
+     "white pass",
+     "white pass and yukon route"
+    ]
+   },
+   {
+    "id": "pacific-coast-highway",
+    "name": "Pacific Coast Highway",
+    "tier": "superRare",
+    "aliases": [
+     "highway 1",
+     "pacific coast highway",
+     "pch"
+    ]
+   },
+   {
+    "id": "dixie-highway",
+    "name": "Dixie Highway",
+    "tier": "superRare",
+    "aliases": [
+     "dixie highway"
+    ]
+   },
+   {
+    "id": "illinois-and-michigan-canal",
+    "name": "Illinois and Michigan Canal",
+    "tier": "superRare",
+    "aliases": [
+     "i and m canal",
+     "illinois and michigan canal"
+    ]
+   },
+   {
+    "id": "ohio-and-erie-canal",
+    "name": "Ohio and Erie Canal",
+    "tier": "superRare",
+    "aliases": [
+     "ohio and erie canal"
+    ]
+   },
+   {
+    "id": "soo-locks",
+    "name": "Soo Locks",
+    "tier": "superRare",
+    "aliases": [
+     "sault ste marie canal",
+     "soo locks"
+    ]
+   },
+   {
+    "id": "john-muir-trail",
+    "name": "John Muir Trail",
+    "tier": "superRare",
+    "aliases": [
+     "john muir trail"
+    ]
+   },
+   {
+    "id": "continental-divide-trail",
+    "name": "Continental Divide Trail",
+    "tier": "superRare",
+    "aliases": [
+     "continental divide trail"
+    ]
    }
   ],
   "reject": [
@@ -12369,13 +16427,17 @@
      "battle of utah beach",
      "d day",
      "dday",
+     "gold beach",
      "invasion of normandy",
+     "juno beach",
      "normandy",
      "normandy invasion",
      "normandy landings",
      "omaha beach",
      "operation overlord",
      "overlord",
+     "pointe du hoc",
+     "sword beach",
      "utah beach"
     ]
    },
@@ -12459,8 +16521,11 @@
     "tier": "okay",
     "aliases": [
      "battle of leyte gulf",
+     "battle off samar",
      "leyte",
-     "leyte gulf"
+     "leyte gulf",
+     "samar",
+     "surigao strait"
     ]
    },
    {
@@ -12477,7 +16542,7 @@
    {
     "id": "atomic-bombings-of-hiroshima-and-nagasak",
     "name": "Atomic bombings of Hiroshima and Nagasaki",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "atomic bomb",
      "atomic bombing",
@@ -12533,6 +16598,7 @@
     "name": "Operation Market Garden",
     "tier": "rare",
     "aliases": [
+     "arnhem",
      "battle of bridge too far",
      "battle of market garden",
      "battle of operation market garden",
@@ -12948,8 +17014,10 @@
      "battle of operation meetinghouse",
      "battle of tokyo firebombing",
      "bombing of tokyo",
+     "firebombing of tokyo",
      "operation meetinghouse",
-     "tokyo firebombing"
+     "tokyo firebombing",
+     "tokyo raid"
     ]
    },
    {
@@ -13005,6 +17073,182 @@
     "aliases": [
      "battle of mindanao",
      "mindanao"
+    ]
+   },
+   {
+    "id": "liberation-of-paris",
+    "name": "Liberation of Paris",
+    "tier": "superRare",
+    "aliases": [
+     "battle for paris",
+     "liberation of paris",
+     "paris"
+    ]
+   },
+   {
+    "id": "battle-of-brest",
+    "name": "Battle of Brest",
+    "tier": "superRare",
+    "aliases": [
+     "battle of brest",
+     "brest"
+    ]
+   },
+   {
+    "id": "ruhr-pocket",
+    "name": "Ruhr Pocket",
+    "tier": "superRare",
+    "aliases": [
+     "battle of the ruhr pocket",
+     "ruhr",
+     "ruhr pocket"
+    ]
+   },
+   {
+    "id": "lingayen-gulf",
+    "name": "Lingayen Gulf",
+    "tier": "superRare",
+    "aliases": [
+     "invasion of lingayen gulf",
+     "lingayen gulf"
+    ]
+   },
+   {
+    "id": "operation-cartwheel",
+    "name": "Operation Cartwheel",
+    "tier": "superRare",
+    "aliases": [
+     "operation cartwheel"
+    ]
+   },
+   {
+    "id": "battle-of-cape-esperance",
+    "name": "Battle of Cape Esperance",
+    "tier": "superRare",
+    "aliases": [
+     "battle of cape esperance",
+     "cape esperance"
+    ]
+   },
+   {
+    "id": "naval-battle-of-guadalcanal",
+    "name": "Naval Battle of Guadalcanal",
+    "tier": "superRare",
+    "aliases": [
+     "naval battle of guadalcanal"
+    ]
+   },
+   {
+    "id": "battle-of-tassafaronga",
+    "name": "Battle of Tassafaronga",
+    "tier": "superRare",
+    "aliases": [
+     "battle of tassafaronga",
+     "tassafaronga"
+    ]
+   },
+   {
+    "id": "battle-of-empress-augusta-bay",
+    "name": "Battle of Empress Augusta Bay",
+    "tier": "superRare",
+    "aliases": [
+     "battle of empress augusta bay",
+     "empress augusta bay"
+    ]
+   },
+   {
+    "id": "battle-of-makin",
+    "name": "Battle of Makin",
+    "tier": "superRare",
+    "aliases": [
+     "battle of makin",
+     "makin",
+     "makin island",
+     "makin raid"
+    ]
+   },
+   {
+    "id": "battle-of-the-komandorski-islands",
+    "name": "Battle of the Komandorski Islands",
+    "tier": "superRare",
+    "aliases": [
+     "battle of the komandorski islands",
+     "komandorski islands"
+    ]
+   },
+   {
+    "id": "operation-ten-go",
+    "name": "Operation Ten-Go",
+    "tier": "superRare",
+    "aliases": [
+     "operation ten go",
+     "sinking of yamato",
+     "ten go"
+    ]
+   },
+   {
+    "id": "battle-of-elsenborn-ridge",
+    "name": "Battle of Elsenborn Ridge",
+    "tier": "superRare",
+    "aliases": [
+     "battle of elsenborn ridge",
+     "elsenborn ridge"
+    ]
+   },
+   {
+    "id": "battle-of-st-vith",
+    "name": "Battle of St. Vith",
+    "tier": "superRare",
+    "aliases": [
+     "battle of st vith",
+     "saint vith",
+     "st vith"
+    ]
+   },
+   {
+    "id": "battle-of-sunda-strait",
+    "name": "Battle of Sunda Strait",
+    "tier": "superRare",
+    "aliases": [
+     "battle of sunda strait",
+     "sunda strait"
+    ]
+   },
+   {
+    "id": "battle-of-kolombangara",
+    "name": "Battle of Kolombangara",
+    "tier": "superRare",
+    "aliases": [
+     "battle of kolombangara",
+     "kolombangara"
+    ]
+   },
+   {
+    "id": "battle-of-vella-gulf",
+    "name": "Battle of Vella Gulf",
+    "tier": "superRare",
+    "aliases": [
+     "battle of vella gulf",
+     "vella gulf"
+    ]
+   },
+   {
+    "id": "battle-of-the-bismarck-sea",
+    "name": "Battle of the Bismarck Sea",
+    "tier": "superRare",
+    "aliases": [
+     "battle of the bismarck sea",
+     "bismarck sea"
+    ]
+   },
+   {
+    "id": "philippines-campaign",
+    "name": "Philippines Campaign",
+    "tier": "superRare",
+    "aliases": [
+     "liberation of the philippines",
+     "philippines",
+     "philippines campaign"
     ]
    }
   ],
@@ -13346,7 +17590,7 @@
    {
     "id": "anthony-mcauliffe",
     "name": "Anthony McAuliffe",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "anthony mcauliffe",
      "mcauliffe"
@@ -13418,7 +17662,7 @@
    {
     "id": "chesty-puller",
     "name": "Chesty Puller",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "chesty puller",
      "lewis puller",
@@ -13671,6 +17915,456 @@
      "bill slim",
      "slim",
      "william slim"
+    ]
+   },
+   {
+    "id": "albert-kesselring",
+    "name": "Albert Kesselring",
+    "tier": "superRare",
+    "aliases": [
+     "albert kesselring",
+     "kesselring"
+    ]
+   },
+   {
+    "id": "walter-model",
+    "name": "Walter Model",
+    "tier": "superRare",
+    "aliases": [
+     "model",
+     "walter model"
+    ]
+   },
+   {
+    "id": "wilhelm-canaris",
+    "name": "Wilhelm Canaris",
+    "tier": "superRare",
+    "aliases": [
+     "canaris",
+     "wilhelm canaris"
+    ]
+   },
+   {
+    "id": "reinhard-heydrich",
+    "name": "Reinhard Heydrich",
+    "tier": "superRare",
+    "aliases": [
+     "heydrich",
+     "reinhard heydrich"
+    ]
+   },
+   {
+    "id": "rudolf-hess",
+    "name": "Rudolf Hess",
+    "tier": "superRare",
+    "aliases": [
+     "hess",
+     "rudolf hess"
+    ]
+   },
+   {
+    "id": "martin-bormann",
+    "name": "Martin Bormann",
+    "tier": "superRare",
+    "aliases": [
+     "bormann",
+     "martin bormann"
+    ]
+   },
+   {
+    "id": "albert-speer",
+    "name": "Albert Speer",
+    "tier": "superRare",
+    "aliases": [
+     "albert speer",
+     "speer"
+    ]
+   },
+   {
+    "id": "joachim-von-ribbentrop",
+    "name": "Joachim von Ribbentrop",
+    "tier": "superRare",
+    "aliases": [
+     "joachim von ribbentrop",
+     "ribbentrop",
+     "von ribbentrop"
+    ]
+   },
+   {
+    "id": "galeazzo-ciano",
+    "name": "Galeazzo Ciano",
+    "tier": "superRare",
+    "aliases": [
+     "ciano",
+     "galeazzo ciano"
+    ]
+   },
+   {
+    "id": "pietro-badoglio",
+    "name": "Pietro Badoglio",
+    "tier": "superRare",
+    "aliases": [
+     "badoglio",
+     "pietro badoglio"
+    ]
+   },
+   {
+    "id": "miklos-horthy",
+    "name": "Miklos Horthy",
+    "tier": "superRare",
+    "aliases": [
+     "horthy",
+     "miklos horthy"
+    ]
+   },
+   {
+    "id": "ion-antonescu",
+    "name": "Ion Antonescu",
+    "tier": "superRare",
+    "aliases": [
+     "antonescu",
+     "ion antonescu"
+    ]
+   },
+   {
+    "id": "carl-gustaf-mannerheim",
+    "name": "Carl Gustaf Mannerheim",
+    "tier": "superRare",
+    "aliases": [
+     "carl gustaf mannerheim",
+     "mannerheim"
+    ]
+   },
+   {
+    "id": "jan-smuts",
+    "name": "Jan Smuts",
+    "tier": "superRare",
+    "aliases": [
+     "jan smuts",
+     "smuts"
+    ]
+   },
+   {
+    "id": "archibald-wavell",
+    "name": "Archibald Wavell",
+    "tier": "superRare",
+    "aliases": [
+     "archibald wavell",
+     "wavell"
+    ]
+   },
+   {
+    "id": "claude-auchinleck",
+    "name": "Claude Auchinleck",
+    "tier": "superRare",
+    "aliases": [
+     "auchinleck",
+     "claude auchinleck"
+    ]
+   },
+   {
+    "id": "alan-brooke",
+    "name": "Alan Brooke",
+    "tier": "superRare",
+    "aliases": [
+     "alan brooke",
+     "alanbrooke",
+     "brooke",
+     "lord alanbrooke"
+    ]
+   },
+   {
+    "id": "hugh-dowding",
+    "name": "Hugh Dowding",
+    "tier": "superRare",
+    "aliases": [
+     "dowding",
+     "hugh dowding"
+    ]
+   },
+   {
+    "id": "andrew-cunningham",
+    "name": "Andrew Cunningham",
+    "tier": "superRare",
+    "aliases": [
+     "andrew cunningham",
+     "cunningham"
+    ]
+   },
+   {
+    "id": "arthur-tedder",
+    "name": "Arthur Tedder",
+    "tier": "superRare",
+    "aliases": [
+     "arthur tedder",
+     "tedder"
+    ]
+   },
+   {
+    "id": "harry-crerar",
+    "name": "Harry Crerar",
+    "tier": "superRare",
+    "aliases": [
+     "crerar",
+     "harry crerar"
+    ]
+   },
+   {
+    "id": "thomas-blamey",
+    "name": "Thomas Blamey",
+    "tier": "superRare",
+    "aliases": [
+     "blamey",
+     "thomas blamey"
+    ]
+   },
+   {
+    "id": "robert-eichelberger",
+    "name": "Robert Eichelberger",
+    "tier": "superRare",
+    "aliases": [
+     "eichelberger",
+     "robert eichelberger"
+    ]
+   },
+   {
+    "id": "walter-krueger",
+    "name": "Walter Krueger",
+    "tier": "superRare",
+    "aliases": [
+     "krueger",
+     "walter krueger"
+    ]
+   },
+   {
+    "id": "alexander-patch",
+    "name": "Alexander Patch",
+    "tier": "superRare",
+    "aliases": [
+     "alexander patch",
+     "patch"
+    ]
+   },
+   {
+    "id": "jacob-devers",
+    "name": "Jacob Devers",
+    "tier": "superRare",
+    "aliases": [
+     "devers",
+     "jacob devers"
+    ]
+   },
+   {
+    "id": "william-hood-simpson",
+    "name": "William Hood Simpson",
+    "tier": "superRare",
+    "aliases": [
+     "simpson",
+     "william hood simpson",
+     "william simpson"
+    ]
+   },
+   {
+    "id": "leslie-groves",
+    "name": "Leslie Groves",
+    "tier": "superRare",
+    "aliases": [
+     "groves",
+     "leslie groves"
+    ]
+   },
+   {
+    "id": "carl-spaatz",
+    "name": "Carl Spaatz",
+    "tier": "superRare",
+    "aliases": [
+     "carl spaatz",
+     "spaatz",
+     "tooey spaatz"
+    ]
+   },
+   {
+    "id": "ira-eaker",
+    "name": "Ira Eaker",
+    "tier": "superRare",
+    "aliases": [
+     "eaker",
+     "ira eaker"
+    ]
+   },
+   {
+    "id": "frank-jack-fletcher",
+    "name": "Frank Jack Fletcher",
+    "tier": "superRare",
+    "aliases": [
+     "fletcher",
+     "frank fletcher",
+     "frank jack fletcher"
+    ]
+   },
+   {
+    "id": "thomas-kinkaid",
+    "name": "Thomas Kinkaid",
+    "tier": "superRare",
+    "aliases": [
+     "kinkaid",
+     "thomas kinkaid"
+    ]
+   },
+   {
+    "id": "husband-kimmel",
+    "name": "Husband Kimmel",
+    "tier": "superRare",
+    "aliases": [
+     "husband kimmel",
+     "kimmel"
+    ]
+   },
+   {
+    "id": "walter-short",
+    "name": "Walter Short",
+    "tier": "superRare",
+    "aliases": [
+     "walter short"
+    ]
+   },
+   {
+    "id": "marc-mitscher",
+    "name": "Marc Mitscher",
+    "tier": "superRare",
+    "aliases": [
+     "marc mitscher",
+     "mitscher"
+    ]
+   },
+   {
+    "id": "richmond-kelly-turner",
+    "name": "Richmond Kelly Turner",
+    "tier": "superRare",
+    "aliases": [
+     "kelly turner",
+     "richmond kelly turner",
+     "turner"
+    ]
+   },
+   {
+    "id": "james-gavin",
+    "name": "James Gavin",
+    "tier": "superRare",
+    "aliases": [
+     "gavin",
+     "james gavin",
+     "jumping jim gavin"
+    ]
+   },
+   {
+    "id": "maxwell-taylor",
+    "name": "Maxwell Taylor",
+    "tier": "superRare",
+    "aliases": [
+     "maxwell taylor",
+     "taylor"
+    ]
+   },
+   {
+    "id": "dick-winters",
+    "name": "Dick Winters",
+    "tier": "rare",
+    "aliases": [
+     "dick winters",
+     "major winters",
+     "richard winters",
+     "winters"
+    ]
+   },
+   {
+    "id": "vasily-chuikov",
+    "name": "Vasily Chuikov",
+    "tier": "superRare",
+    "aliases": [
+     "chuikov",
+     "vasily chuikov"
+    ]
+   },
+   {
+    "id": "semyon-timoshenko",
+    "name": "Semyon Timoshenko",
+    "tier": "superRare",
+    "aliases": [
+     "semyon timoshenko",
+     "timoshenko"
+    ]
+   },
+   {
+    "id": "aleksandr-vasilevsky",
+    "name": "Aleksandr Vasilevsky",
+    "tier": "superRare",
+    "aliases": [
+     "aleksandr vasilevsky",
+     "vasilevsky"
+    ]
+   },
+   {
+    "id": "lavrentiy-beria",
+    "name": "Lavrentiy Beria",
+    "tier": "superRare",
+    "aliases": [
+     "beria",
+     "lavrentiy beria"
+    ]
+   },
+   {
+    "id": "tadamichi-kuribayashi",
+    "name": "Tadamichi Kuribayashi",
+    "tier": "superRare",
+    "aliases": [
+     "kuribayashi",
+     "tadamichi kuribayashi"
+    ]
+   },
+   {
+    "id": "mitsuo-fuchida",
+    "name": "Mitsuo Fuchida",
+    "tier": "superRare",
+    "aliases": [
+     "fuchida",
+     "mitsuo fuchida"
+    ]
+   },
+   {
+    "id": "takeo-kurita",
+    "name": "Takeo Kurita",
+    "tier": "superRare",
+    "aliases": [
+     "kurita",
+     "takeo kurita"
+    ]
+   },
+   {
+    "id": "masaharu-homma",
+    "name": "Masaharu Homma",
+    "tier": "superRare",
+    "aliases": [
+     "homma",
+     "masaharu homma"
+    ]
+   },
+   {
+    "id": "wladyslaw-sikorski",
+    "name": "Wladyslaw Sikorski",
+    "tier": "superRare",
+    "aliases": [
+     "sikorski",
+     "wladyslaw sikorski"
+    ]
+   },
+   {
+    "id": "king-george-vi",
+    "name": "King George VI",
+    "tier": "superRare",
+    "aliases": [
+     "george vi",
+     "king george vi"
     ]
    }
   ],
@@ -14027,7 +18721,7 @@
    {
     "id": "sunita-williams",
     "name": "Sunita Williams",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "suni williams",
      "sunita williams",
@@ -14291,7 +18985,7 @@
    {
     "id": "butch-wilmore",
     "name": "Butch Wilmore",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "barry wilmore",
      "butch wilmore",
@@ -14479,13 +19173,341 @@
      "paul weitz",
      "weitz"
     ]
+   },
+   {
+    "id": "ron-evans",
+    "name": "Ron Evans",
+    "tier": "superRare",
+    "aliases": [
+     "evans",
+     "ron evans",
+     "ronald evans"
+    ]
+   },
+   {
+    "id": "gerald-carr",
+    "name": "Gerald Carr",
+    "tier": "superRare",
+    "aliases": [
+     "carr",
+     "gerald carr"
+    ]
+   },
+   {
+    "id": "edward-gibson",
+    "name": "Edward Gibson",
+    "tier": "superRare",
+    "aliases": [
+     "ed gibson",
+     "edward gibson",
+     "gibson"
+    ]
+   },
+   {
+    "id": "william-pogue",
+    "name": "William Pogue",
+    "tier": "superRare",
+    "aliases": [
+     "bill pogue",
+     "pogue",
+     "william pogue"
+    ]
+   },
+   {
+    "id": "robert-crippen",
+    "name": "Robert Crippen",
+    "tier": "superRare",
+    "aliases": [
+     "bob crippen",
+     "crippen",
+     "robert crippen"
+    ]
+   },
+   {
+    "id": "charles-bolden",
+    "name": "Charles Bolden",
+    "tier": "superRare",
+    "aliases": [
+     "bolden",
+     "charles bolden",
+     "charlie bolden"
+    ]
+   },
+   {
+    "id": "fred-gregory",
+    "name": "Fred Gregory",
+    "tier": "superRare",
+    "aliases": [
+     "fred gregory",
+     "frederick gregory",
+     "gregory"
+    ]
+   },
+   {
+    "id": "bernard-harris",
+    "name": "Bernard Harris",
+    "tier": "superRare",
+    "aliases": [
+     "bernard harris",
+     "harris"
+    ]
+   },
+   {
+    "id": "joe-acaba",
+    "name": "Joe Acaba",
+    "tier": "superRare",
+    "aliases": [
+     "acaba",
+     "joe acaba",
+     "joseph acaba"
+    ]
+   },
+   {
+    "id": "karen-nyberg",
+    "name": "Karen Nyberg",
+    "tier": "superRare",
+    "aliases": [
+     "karen nyberg",
+     "nyberg"
+    ]
+   },
+   {
+    "id": "tracy-caldwell-dyson",
+    "name": "Tracy Caldwell Dyson",
+    "tier": "superRare",
+    "aliases": [
+     "dyson",
+     "tracy caldwell dyson",
+     "tracy dyson"
+    ]
+   },
+   {
+    "id": "kjell-lindgren",
+    "name": "Kjell Lindgren",
+    "tier": "superRare",
+    "aliases": [
+     "kjell lindgren",
+     "lindgren"
+    ]
+   },
+   {
+    "id": "kate-rubins",
+    "name": "Kate Rubins",
+    "tier": "superRare",
+    "aliases": [
+     "kate rubins",
+     "kathleen rubins",
+     "rubins"
+    ]
+   },
+   {
+    "id": "chris-cassidy",
+    "name": "Chris Cassidy",
+    "tier": "superRare",
+    "aliases": [
+     "cassidy",
+     "chris cassidy",
+     "christopher cassidy"
+    ]
+   },
+   {
+    "id": "randy-bresnik",
+    "name": "Randy Bresnik",
+    "tier": "superRare",
+    "aliases": [
+     "bresnik",
+     "randy bresnik"
+    ]
+   },
+   {
+    "id": "terry-virts",
+    "name": "Terry Virts",
+    "tier": "superRare",
+    "aliases": [
+     "terry virts",
+     "virts"
+    ]
+   },
+   {
+    "id": "megan-mcarthur",
+    "name": "Megan McArthur",
+    "tier": "superRare",
+    "aliases": [
+     "mcarthur",
+     "megan mcarthur"
+    ]
+   },
+   {
+    "id": "shane-kimbrough",
+    "name": "Shane Kimbrough",
+    "tier": "superRare",
+    "aliases": [
+     "kimbrough",
+     "shane kimbrough"
+    ]
+   },
+   {
+    "id": "raja-chari",
+    "name": "Raja Chari",
+    "tier": "superRare",
+    "aliases": [
+     "chari",
+     "raja chari"
+    ]
+   },
+   {
+    "id": "kayla-barron",
+    "name": "Kayla Barron",
+    "tier": "superRare",
+    "aliases": [
+     "barron",
+     "kayla barron"
+    ]
+   },
+   {
+    "id": "jasmin-moghbeli",
+    "name": "Jasmin Moghbeli",
+    "tier": "superRare",
+    "aliases": [
+     "jasmin moghbeli",
+     "moghbeli"
+    ]
+   },
+   {
+    "id": "loral-o-hara",
+    "name": "Loral O'Hara",
+    "tier": "superRare",
+    "aliases": [
+     "loral o hara"
+    ]
+   },
+   {
+    "id": "jeanette-epps",
+    "name": "Jeanette Epps",
+    "tier": "superRare",
+    "aliases": [
+     "epps",
+     "jeanette epps"
+    ]
+   },
+   {
+    "id": "nicole-mann",
+    "name": "Nicole Mann",
+    "tier": "superRare",
+    "aliases": [
+     "mann",
+     "nicole aunapu mann",
+     "nicole mann"
+    ]
+   },
+   {
+    "id": "michael-fincke",
+    "name": "Michael Fincke",
+    "tier": "superRare",
+    "aliases": [
+     "fincke",
+     "michael fincke",
+     "mike fincke"
+    ]
+   },
+   {
+    "id": "garrett-reisman",
+    "name": "Garrett Reisman",
+    "tier": "superRare",
+    "aliases": [
+     "garrett reisman",
+     "reisman"
+    ]
+   },
+   {
+    "id": "clayton-anderson",
+    "name": "Clayton Anderson",
+    "tier": "superRare",
+    "aliases": [
+     "clay anderson",
+     "clayton anderson"
+    ]
+   },
+   {
+    "id": "rhea-seddon",
+    "name": "Rhea Seddon",
+    "tier": "superRare",
+    "aliases": [
+     "rhea seddon",
+     "seddon"
+    ]
+   },
+   {
+    "id": "anna-fisher",
+    "name": "Anna Fisher",
+    "tier": "superRare",
+    "aliases": [
+     "anna fisher"
+    ]
+   },
+   {
+    "id": "dennis-tito",
+    "name": "Dennis Tito",
+    "tier": "superRare",
+    "aliases": [
+     "dennis tito",
+     "tito"
+    ]
+   },
+   {
+    "id": "hayley-arceneaux",
+    "name": "Hayley Arceneaux",
+    "tier": "superRare",
+    "aliases": [
+     "arceneaux",
+     "hayley arceneaux"
+    ]
+   },
+   {
+    "id": "sian-proctor",
+    "name": "Sian Proctor",
+    "tier": "superRare",
+    "aliases": [
+     "proctor",
+     "sian proctor"
+    ]
+   },
+   {
+    "id": "matthew-dominick",
+    "name": "Matthew Dominick",
+    "tier": "superRare",
+    "aliases": [
+     "dominick",
+     "matthew dominick"
+    ]
+   },
+   {
+    "id": "mike-hopkins",
+    "name": "Mike Hopkins",
+    "tier": "superRare",
+    "aliases": [
+     "hopkins",
+     "michael hopkins",
+     "mike hopkins"
+    ]
+   },
+   {
+    "id": "dick-truly",
+    "name": "Dick Truly",
+    "tier": "superRare",
+    "aliases": [
+     "dick truly",
+     "richard truly",
+     "truly"
+    ]
    }
   ],
   "reject": [
-   "yuri gagarin",
-   "valentina tereshkova",
    "chris hadfield",
-   "neil armstong"
+   "gene kranz",
+   "neil armstong",
+   "valentina tereshkova",
+   "yuri gagarin"
   ]
  },
  {
@@ -14624,7 +19646,7 @@
    {
     "id": "discovery",
     "name": "Discovery",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "discovery",
      "space shuttle discovery"
@@ -15130,6 +20152,177 @@
      "apollo 17",
      "apollo seventeen"
     ]
+   },
+   {
+    "id": "mars-reconnaissance-orbiter",
+    "name": "Mars Reconnaissance Orbiter",
+    "tier": "superRare",
+    "aliases": [
+     "mars reconnaissance orbiter",
+     "mro"
+    ]
+   },
+   {
+    "id": "maven",
+    "name": "MAVEN",
+    "tier": "superRare",
+    "aliases": [
+     "maven"
+    ]
+   },
+   {
+    "id": "mars-odyssey",
+    "name": "Mars Odyssey",
+    "tier": "superRare",
+    "aliases": [
+     "2001 mars odyssey",
+     "mars odyssey"
+    ]
+   },
+   {
+    "id": "mars-global-surveyor",
+    "name": "Mars Global Surveyor",
+    "tier": "superRare",
+    "aliases": [
+     "mars global surveyor"
+    ]
+   },
+   {
+    "id": "mars-climate-orbiter",
+    "name": "Mars Climate Orbiter",
+    "tier": "superRare",
+    "aliases": [
+     "mars climate orbiter"
+    ]
+   },
+   {
+    "id": "psyche",
+    "name": "Psyche",
+    "tier": "superRare",
+    "aliases": [
+     "psyche"
+    ]
+   },
+   {
+    "id": "lucy",
+    "name": "Lucy",
+    "tier": "superRare",
+    "aliases": [
+     "lucy"
+    ]
+   },
+   {
+    "id": "tess",
+    "name": "TESS",
+    "tier": "superRare",
+    "aliases": [
+     "tess",
+     "transiting exoplanet survey satellite"
+    ]
+   },
+   {
+    "id": "landsat",
+    "name": "Landsat",
+    "tier": "superRare",
+    "aliases": [
+     "landsat"
+    ]
+   },
+   {
+    "id": "genesis",
+    "name": "Genesis",
+    "tier": "superRare",
+    "aliases": [
+     "genesis"
+    ]
+   },
+   {
+    "id": "gravity-probe-b",
+    "name": "Gravity Probe B",
+    "tier": "superRare",
+    "aliases": [
+     "gravity probe b"
+    ]
+   },
+   {
+    "id": "commercial-crew-program",
+    "name": "Commercial Crew Program",
+    "tier": "superRare",
+    "aliases": [
+     "commercial crew",
+     "commercial crew program"
+    ]
+   },
+   {
+    "id": "boeing-starliner",
+    "name": "Boeing Starliner",
+    "tier": "superRare",
+    "aliases": [
+     "boeing starliner",
+     "starliner"
+    ]
+   },
+   {
+    "id": "x-15",
+    "name": "X-15",
+    "tier": "superRare",
+    "aliases": [
+     "x 15",
+     "x15"
+    ]
+   },
+   {
+    "id": "compton-gamma-ray-observatory",
+    "name": "Compton Gamma Ray Observatory",
+    "tier": "superRare",
+    "aliases": [
+     "compton",
+     "compton gamma ray observatory"
+    ]
+   },
+   {
+    "id": "fermi-gamma-ray-space-telescope",
+    "name": "Fermi Gamma-ray Space Telescope",
+    "tier": "superRare",
+    "aliases": [
+     "fermi",
+     "fermi gamma ray space telescope"
+    ]
+   },
+   {
+    "id": "cobe",
+    "name": "COBE",
+    "tier": "superRare",
+    "aliases": [
+     "cobe"
+    ]
+   },
+   {
+    "id": "wmap",
+    "name": "WMAP",
+    "tier": "superRare",
+    "aliases": [
+     "wmap"
+    ]
+   },
+   {
+    "id": "gemini-4",
+    "name": "Gemini 4",
+    "tier": "superRare",
+    "aliases": [
+     "gemini 4",
+     "gemini iv"
+    ]
+   },
+   {
+    "id": "mercury-seven",
+    "name": "Mercury Seven",
+    "tier": "rare",
+    "aliases": [
+     "mercury 7",
+     "mercury seven",
+     "original seven"
+    ]
    }
   ],
   "reject": [
@@ -15184,7 +20377,7 @@
    {
     "id": "fdr",
     "name": "FDR",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "fdr"
     ]
@@ -15417,6 +20610,7 @@
     "name": "Tippecanoe",
     "tier": "superRare",
     "aliases": [
+     "old tip",
      "old tippecanoe",
      "tippecanoe"
     ]
@@ -15566,10 +20760,138 @@
     "aliases": [
      "barry"
     ]
+   },
+   {
+    "id": "donald",
+    "name": "The Donald",
+    "tier": "rare",
+    "aliases": [
+     "donald"
+    ]
+   },
+   {
+    "id": "landslide-lyndon",
+    "name": "Landslide Lyndon",
+    "tier": "superRare",
+    "aliases": [
+     "landslide lyndon"
+    ]
+   },
+   {
+    "id": "bull-moose",
+    "name": "Bull Moose",
+    "tier": "rare",
+    "aliases": [
+     "bull moose"
+    ]
+   },
+   {
+    "id": "big-bill",
+    "name": "Big Bill",
+    "tier": "superRare",
+    "aliases": [
+     "big bill",
+     "big lub"
+    ]
+   },
+   {
+    "id": "little-jemmy",
+    "name": "Little Jemmy",
+    "tier": "superRare",
+    "aliases": [
+     "jemmy",
+     "little jemmy"
+    ]
+   },
+   {
+    "id": "grover-the-good",
+    "name": "Grover the Good",
+    "tier": "superRare",
+    "aliases": [
+     "grover the good"
+    ]
+   },
+   {
+    "id": "hangman-of-buffalo",
+    "name": "Hangman of Buffalo",
+    "tier": "superRare",
+    "aliases": [
+     "hangman of buffalo"
+    ]
+   },
+   {
+    "id": "peanut-farmer",
+    "name": "Peanut Farmer",
+    "tier": "rare",
+    "aliases": [
+     "mr peanut",
+     "peanut farmer",
+     "peanut man"
+    ]
+   },
+   {
+    "id": "long-tom",
+    "name": "Long Tom",
+    "tier": "superRare",
+    "aliases": [
+     "long tom"
+    ]
+   },
+   {
+    "id": "american-fabius",
+    "name": "American Fabius",
+    "tier": "superRare",
+    "aliases": [
+     "american fabius"
+    ]
+   },
+   {
+    "id": "jerry",
+    "name": "Jerry",
+    "tier": "superRare",
+    "aliases": [
+     "jerry"
+    ]
+   },
+   {
+    "id": "amtrak-joe",
+    "name": "Amtrak Joe",
+    "tier": "superRare",
+    "aliases": [
+     "amtrak joe"
+    ]
+   },
+   {
+    "id": "scranton-joe",
+    "name": "Scranton Joe",
+    "tier": "superRare",
+    "aliases": [
+     "scranton joe"
+    ]
+   },
+   {
+    "id": "old-abe",
+    "name": "Old Abe",
+    "tier": "superRare",
+    "aliases": [
+     "old abe"
+    ]
+   },
+   {
+    "id": "dark-horse",
+    "name": "Dark Horse",
+    "tier": "superRare",
+    "aliases": [
+     "dark horse",
+     "first dark horse"
+    ]
    }
   ],
   "reject": [
-   "honest abraham"
+   "great compromiser",
+   "honest abraham",
+   "lucky lindy",
+   "old fuss and feathers"
   ]
  },
  {
@@ -15722,7 +21044,7 @@
    {
     "id": "davy-crockett",
     "name": "Davy Crockett",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "crockett",
      "davy crockett"
@@ -15731,7 +21053,7 @@
    {
     "id": "daniel-boone",
     "name": "Daniel Boone",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "boone",
      "daniel boone"
@@ -16186,7 +21508,7 @@
    {
     "id": "geronimo",
     "name": "Geronimo",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "geronimo"
     ]
@@ -16194,7 +21516,7 @@
    {
     "id": "sitting-bull",
     "name": "Sitting Bull",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bull",
      "sitting bull"
@@ -16203,7 +21525,7 @@
    {
     "id": "george-armstrong-custer",
     "name": "George Armstrong Custer",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "custer",
      "general custer",
@@ -16228,6 +21550,237 @@
      "jeremiah johnson",
      "johnson",
      "liver eating johnson"
+    ]
+   },
+   {
+    "id": "sam-houston",
+    "name": "Sam Houston",
+    "tier": "rare",
+    "aliases": [
+     "houston",
+     "sam houston"
+    ]
+   },
+   {
+    "id": "black-jack-ketchum",
+    "name": "Black Jack Ketchum",
+    "tier": "superRare",
+    "aliases": [
+     "black jack ketchum",
+     "ketchum",
+     "tom ketchum"
+    ]
+   },
+   {
+    "id": "james-earp",
+    "name": "James Earp",
+    "tier": "superRare",
+    "aliases": [
+     "james earp"
+    ]
+   },
+   {
+    "id": "warren-earp",
+    "name": "Warren Earp",
+    "tier": "superRare",
+    "aliases": [
+     "warren earp"
+    ]
+   },
+   {
+    "id": "josephine-earp",
+    "name": "Josephine Earp",
+    "tier": "superRare",
+    "aliases": [
+     "josephine earp",
+     "josephine marcus",
+     "josie earp"
+    ]
+   },
+   {
+    "id": "johnny-behan",
+    "name": "Johnny Behan",
+    "tier": "superRare",
+    "aliases": [
+     "behan",
+     "johnny behan"
+    ]
+   },
+   {
+    "id": "commodore-perry-owens",
+    "name": "Commodore Perry Owens",
+    "tier": "superRare",
+    "aliases": [
+     "commodore perry owens",
+     "owens",
+     "perry owens"
+    ]
+   },
+   {
+    "id": "john-chisum",
+    "name": "John Chisum",
+    "tier": "superRare",
+    "aliases": [
+     "chisum",
+     "john chisum"
+    ]
+   },
+   {
+    "id": "dave-rudabaugh",
+    "name": "Dave Rudabaugh",
+    "tier": "superRare",
+    "aliases": [
+     "dave rudabaugh",
+     "dirty dave rudabaugh",
+     "rudabaugh"
+    ]
+   },
+   {
+    "id": "ben-kilpatrick",
+    "name": "Ben Kilpatrick",
+    "tier": "superRare",
+    "aliases": [
+     "ben kilpatrick",
+     "kilpatrick"
+    ]
+   },
+   {
+    "id": "etta-place",
+    "name": "Etta Place",
+    "tier": "superRare",
+    "aliases": [
+     "etta place"
+    ]
+   },
+   {
+    "id": "bloody-bill-anderson",
+    "name": "Bloody Bill Anderson",
+    "tier": "superRare",
+    "aliases": [
+     "anderson",
+     "bloody bill anderson",
+     "william anderson"
+    ]
+   },
+   {
+    "id": "william-quantrill",
+    "name": "William Quantrill",
+    "tier": "rare",
+    "aliases": [
+     "quantrill",
+     "william clarke quantrill",
+     "william quantrill"
+    ]
+   },
+   {
+    "id": "jim-younger",
+    "name": "Jim Younger",
+    "tier": "superRare",
+    "aliases": [
+     "jim younger"
+    ]
+   },
+   {
+    "id": "bob-younger",
+    "name": "Bob Younger",
+    "tier": "superRare",
+    "aliases": [
+     "bob younger"
+    ]
+   },
+   {
+    "id": "grat-dalton",
+    "name": "Grat Dalton",
+    "tier": "superRare",
+    "aliases": [
+     "grat dalton"
+    ]
+   },
+   {
+    "id": "bill-dalton",
+    "name": "Bill Dalton",
+    "tier": "superRare",
+    "aliases": [
+     "bill dalton"
+    ]
+   },
+   {
+    "id": "cherokee-bill",
+    "name": "Cherokee Bill",
+    "tier": "superRare",
+    "aliases": [
+     "cherokee bill"
+    ]
+   },
+   {
+    "id": "mysterious-dave-mather",
+    "name": "Mysterious Dave Mather",
+    "tier": "superRare",
+    "aliases": [
+     "dave mather",
+     "mather",
+     "mysterious dave mather"
+    ]
+   },
+   {
+    "id": "bill-longley",
+    "name": "Bill Longley",
+    "tier": "superRare",
+    "aliases": [
+     "bill longley",
+     "longley"
+    ]
+   },
+   {
+    "id": "king-fisher",
+    "name": "King Fisher",
+    "tier": "superRare",
+    "aliases": [
+     "king fisher"
+    ]
+   },
+   {
+    "id": "jack-slade",
+    "name": "Jack Slade",
+    "tier": "superRare",
+    "aliases": [
+     "jack slade",
+     "joseph slade",
+     "slade"
+    ]
+   },
+   {
+    "id": "henry-plummer",
+    "name": "Henry Plummer",
+    "tier": "superRare",
+    "aliases": [
+     "henry plummer",
+     "plummer"
+    ]
+   },
+   {
+    "id": "soapy-smith",
+    "name": "Soapy Smith",
+    "tier": "superRare",
+    "aliases": [
+     "soapy smith"
+    ]
+   },
+   {
+    "id": "hugh-glass",
+    "name": "Hugh Glass",
+    "tier": "superRare",
+    "aliases": [
+     "hugh glass"
+    ]
+   },
+   {
+    "id": "jim-beckwourth",
+    "name": "Jim Beckwourth",
+    "tier": "superRare",
+    "aliases": [
+     "beckwourth",
+     "jim beckwourth"
     ]
    }
   ],
@@ -16974,15 +22527,343 @@
      "nancy reagan",
      "reagan"
     ]
+   },
+   {
+    "id": "marilyn-monroe",
+    "name": "Marilyn Monroe",
+    "tier": "rare",
+    "aliases": [
+     "marilyn",
+     "marilyn monroe",
+     "monroe"
+    ]
+   },
+   {
+    "id": "hillary-clinton",
+    "name": "Hillary Clinton",
+    "tier": "rare",
+    "aliases": [
+     "clinton",
+     "hillary",
+     "hillary clinton",
+     "hillary rodham clinton"
+    ]
+   },
+   {
+    "id": "michelle-obama",
+    "name": "Michelle Obama",
+    "tier": "rare",
+    "aliases": [
+     "michelle obama",
+     "obama"
+    ]
+   },
+   {
+    "id": "kamala-harris",
+    "name": "Kamala Harris",
+    "tier": "rare",
+    "aliases": [
+     "harris",
+     "kamala",
+     "kamala harris"
+    ]
+   },
+   {
+    "id": "lucille-ball",
+    "name": "Lucille Ball",
+    "tier": "superRare",
+    "aliases": [
+     "ball",
+     "lucille ball"
+    ]
+   },
+   {
+    "id": "shirley-temple",
+    "name": "Shirley Temple",
+    "tier": "superRare",
+    "aliases": [
+     "shirley temple",
+     "shirley temple black",
+     "temple"
+    ]
+   },
+   {
+    "id": "aretha-franklin",
+    "name": "Aretha Franklin",
+    "tier": "superRare",
+    "aliases": [
+     "aretha franklin",
+     "franklin"
+    ]
+   },
+   {
+    "id": "billie-holiday",
+    "name": "Billie Holiday",
+    "tier": "superRare",
+    "aliases": [
+     "billie holiday",
+     "holiday"
+    ]
+   },
+   {
+    "id": "elizabeth-ann-seton",
+    "name": "Elizabeth Ann Seton",
+    "tier": "superRare",
+    "aliases": [
+     "elizabeth ann seton",
+     "elizabeth seton",
+     "mother seton",
+     "saint elizabeth ann seton",
+     "seton"
+    ]
+   },
+   {
+    "id": "fanny-crosby",
+    "name": "Fanny Crosby",
+    "tier": "superRare",
+    "aliases": [
+     "crosby",
+     "fanny crosby",
+     "frances crosby"
+    ]
+   },
+   {
+    "id": "elisabeth-elliot",
+    "name": "Elisabeth Elliot",
+    "tier": "superRare",
+    "aliases": [
+     "elisabeth elliot",
+     "elizabeth elliot",
+     "elliot"
+    ]
+   },
+   {
+    "id": "aimee-semple-mcpherson",
+    "name": "Aimee Semple McPherson",
+    "tier": "superRare",
+    "aliases": [
+     "aimee mcpherson",
+     "aimee semple mcpherson",
+     "mcpherson"
+    ]
+   },
+   {
+    "id": "lottie-moon",
+    "name": "Lottie Moon",
+    "tier": "superRare",
+    "aliases": [
+     "lottie moon"
+    ]
+   },
+   {
+    "id": "margaret-sanger",
+    "name": "Margaret Sanger",
+    "tier": "superRare",
+    "aliases": [
+     "margaret sanger",
+     "sanger"
+    ]
+   },
+   {
+    "id": "harriet-quimby",
+    "name": "Harriet Quimby",
+    "tier": "superRare",
+    "aliases": [
+     "harriet quimby",
+     "quimby"
+    ]
+   },
+   {
+    "id": "jacqueline-cochran",
+    "name": "Jacqueline Cochran",
+    "tier": "superRare",
+    "aliases": [
+     "cochran",
+     "jackie cochran",
+     "jacqueline cochran"
+    ]
+   },
+   {
+    "id": "nancy-ward",
+    "name": "Nancy Ward",
+    "tier": "superRare",
+    "aliases": [
+     "nancy ward"
+    ]
+   },
+   {
+    "id": "wilma-mankiller",
+    "name": "Wilma Mankiller",
+    "tier": "superRare",
+    "aliases": [
+     "mankiller",
+     "wilma mankiller"
+    ]
+   },
+   {
+    "id": "dorothy-day",
+    "name": "Dorothy Day",
+    "tier": "superRare",
+    "aliases": [
+     "dorothy day"
+    ]
+   },
+   {
+    "id": "nellie-tayloe-ross",
+    "name": "Nellie Tayloe Ross",
+    "tier": "superRare",
+    "aliases": [
+     "nellie ross",
+     "nellie tayloe ross"
+    ]
+   },
+   {
+    "id": "edith-wharton",
+    "name": "Edith Wharton",
+    "tier": "superRare",
+    "aliases": [
+     "edith wharton",
+     "wharton"
+    ]
+   },
+   {
+    "id": "zora-neale-hurston",
+    "name": "Zora Neale Hurston",
+    "tier": "superRare",
+    "aliases": [
+     "hurston",
+     "zora hurston",
+     "zora neale hurston"
+    ]
+   },
+   {
+    "id": "toni-morrison",
+    "name": "Toni Morrison",
+    "tier": "superRare",
+    "aliases": [
+     "morrison",
+     "toni morrison"
+    ]
+   },
+   {
+    "id": "gertrude-ederle",
+    "name": "Gertrude Ederle",
+    "tier": "superRare",
+    "aliases": [
+     "ederle",
+     "gertrude ederle"
+    ]
+   },
+   {
+    "id": "althea-gibson",
+    "name": "Althea Gibson",
+    "tier": "superRare",
+    "aliases": [
+     "althea gibson",
+     "gibson"
+    ]
+   },
+   {
+    "id": "amelia-bloomer",
+    "name": "Amelia Bloomer",
+    "tier": "superRare",
+    "aliases": [
+     "amelia bloomer",
+     "bloomer"
+    ]
+   },
+   {
+    "id": "dorothea-lange",
+    "name": "Dorothea Lange",
+    "tier": "superRare",
+    "aliases": [
+     "dorothea lange",
+     "lange"
+    ]
+   },
+   {
+    "id": "margaret-bourke-white",
+    "name": "Margaret Bourke-White",
+    "tier": "superRare",
+    "aliases": [
+     "margaret bourke white"
+    ]
+   },
+   {
+    "id": "maria-mitchell",
+    "name": "Maria Mitchell",
+    "tier": "superRare",
+    "aliases": [
+     "maria mitchell",
+     "mitchell"
+    ]
+   },
+   {
+    "id": "annie-jump-cannon",
+    "name": "Annie Jump Cannon",
+    "tier": "superRare",
+    "aliases": [
+     "annie jump cannon",
+     "cannon"
+    ]
+   },
+   {
+    "id": "henrietta-leavitt",
+    "name": "Henrietta Leavitt",
+    "tier": "superRare",
+    "aliases": [
+     "henrietta leavitt",
+     "leavitt"
+    ]
+   },
+   {
+    "id": "henrietta-lacks",
+    "name": "Henrietta Lacks",
+    "tier": "superRare",
+    "aliases": [
+     "henrietta lacks",
+     "lacks"
+    ]
+   },
+   {
+    "id": "patsy-mink",
+    "name": "Patsy Mink",
+    "tier": "superRare",
+    "aliases": [
+     "mink",
+     "patsy mink"
+    ]
+   },
+   {
+    "id": "mary-dyer",
+    "name": "Mary Dyer",
+    "tier": "superRare",
+    "aliases": [
+     "dyer",
+     "mary dyer"
+    ]
+   },
+   {
+    "id": "katharine-lee-bates",
+    "name": "Katharine Lee Bates",
+    "tier": "superRare",
+    "aliases": [
+     "bates",
+     "katharine lee bates"
+    ]
    }
   ],
   "reject": [
+   "ada lovelace",
+   "anne frank",
+   "corrie ten boom",
    "florence nightingale",
-   "marie curie",
+   "jane goodall",
    "joan of arc",
+   "marie curie",
+   "mother teresa",
    "princess diana",
-   "queen elizabeth",
-   "mother teresa"
+   "queen elizabeth"
   ]
  },
  {
@@ -17130,7 +23011,7 @@
    {
     "id": "golden-gate-bridge",
     "name": "Golden Gate Bridge",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "golden gate",
      "golden gate bridge"
@@ -17480,7 +23361,7 @@
    {
     "id": "alcatraz",
     "name": "Alcatraz",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "alcatraz"
     ]
@@ -17496,7 +23377,7 @@
    {
     "id": "space-needle",
     "name": "Space Needle",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "space needle"
     ]
@@ -17622,7 +23503,7 @@
    {
     "id": "yellowstone",
     "name": "Yellowstone",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "yellowstone"
     ]
@@ -17630,9 +23511,227 @@
    {
     "id": "grand-canyon",
     "name": "Grand Canyon",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "grand canyon"
+    ]
+   },
+   {
+    "id": "roanoke-colony",
+    "name": "Roanoke Colony",
+    "tier": "superRare",
+    "aliases": [
+     "lost colony",
+     "roanoke",
+     "roanoke colony"
+    ]
+   },
+   {
+    "id": "fort-clatsop",
+    "name": "Fort Clatsop",
+    "tier": "superRare",
+    "aliases": [
+     "fort clatsop"
+    ]
+   },
+   {
+    "id": "whitman-mission",
+    "name": "Whitman Mission",
+    "tier": "superRare",
+    "aliases": [
+     "whitman mission"
+    ]
+   },
+   {
+    "id": "fort-vancouver",
+    "name": "Fort Vancouver",
+    "tier": "superRare",
+    "aliases": [
+     "fort vancouver"
+    ]
+   },
+   {
+    "id": "mount-st-helens-national-volcanic-monume",
+    "name": "Mount St. Helens National Volcanic Monument",
+    "tier": "superRare",
+    "aliases": [
+     "mount st helens",
+     "mount st helens national volcanic monument",
+     "mt st helens"
+    ]
+   },
+   {
+    "id": "pike-place-market",
+    "name": "Pike Place Market",
+    "tier": "superRare",
+    "aliases": [
+     "pike place",
+     "pike place market"
+    ]
+   },
+   {
+    "id": "grand-coulee-dam",
+    "name": "Grand Coulee Dam",
+    "tier": "superRare",
+    "aliases": [
+     "grand coulee",
+     "grand coulee dam"
+    ]
+   },
+   {
+    "id": "kennedy-space-center",
+    "name": "Kennedy Space Center",
+    "tier": "superRare",
+    "aliases": [
+     "cape canaveral",
+     "kennedy space center"
+    ]
+   },
+   {
+    "id": "us-holocaust-memorial-museum",
+    "name": "US Holocaust Memorial Museum",
+    "tier": "superRare",
+    "aliases": [
+     "holocaust memorial",
+     "holocaust museum",
+     "us holocaust memorial museum"
+    ]
+   },
+   {
+    "id": "little-rock-central-high-school",
+    "name": "Little Rock Central High School",
+    "tier": "superRare",
+    "aliases": [
+     "little rock central high",
+     "little rock central high school"
+    ]
+   },
+   {
+    "id": "wounded-knee",
+    "name": "Wounded Knee",
+    "tier": "superRare",
+    "aliases": [
+     "wounded knee",
+     "wounded knee massacre site"
+    ]
+   },
+   {
+    "id": "manzanar",
+    "name": "Manzanar",
+    "tier": "superRare",
+    "aliases": [
+     "manzanar"
+    ]
+   },
+   {
+    "id": "minidoka",
+    "name": "Minidoka",
+    "tier": "superRare",
+    "aliases": [
+     "minidoka"
+    ]
+   },
+   {
+    "id": "sutter-s-mill",
+    "name": "Sutter's Mill",
+    "tier": "superRare",
+    "aliases": [
+     "sutter s mill",
+     "sutters mill"
+    ]
+   },
+   {
+    "id": "fort-knox",
+    "name": "Fort Knox",
+    "tier": "superRare",
+    "aliases": [
+     "fort knox"
+    ]
+   },
+   {
+    "id": "concord-bridge",
+    "name": "Concord Bridge",
+    "tier": "superRare",
+    "aliases": [
+     "concord bridge",
+     "north bridge",
+     "old north bridge"
+    ]
+   },
+   {
+    "id": "washington-national-cathedral",
+    "name": "Washington National Cathedral",
+    "tier": "superRare",
+    "aliases": [
+     "national cathedral",
+     "washington national cathedral"
+    ]
+   },
+   {
+    "id": "lincoln-s-tomb",
+    "name": "Lincoln's Tomb",
+    "tier": "superRare",
+    "aliases": [
+     "lincoln s tomb",
+     "lincoln tomb"
+    ]
+   },
+   {
+    "id": "grant-s-tomb",
+    "name": "Grant's Tomb",
+    "tier": "superRare",
+    "aliases": [
+     "grant s tomb",
+     "grants tomb"
+    ]
+   },
+   {
+    "id": "federal-hall",
+    "name": "Federal Hall",
+    "tier": "superRare",
+    "aliases": [
+     "federal hall"
+    ]
+   },
+   {
+    "id": "betsy-ross-house",
+    "name": "Betsy Ross House",
+    "tier": "superRare",
+    "aliases": [
+     "betsy ross house"
+    ]
+   },
+   {
+    "id": "antietam-national-battlefield",
+    "name": "Antietam National Battlefield",
+    "tier": "superRare",
+    "aliases": [
+     "antietam",
+     "antietam national battlefield"
+    ]
+   },
+   {
+    "id": "san-antonio-missions",
+    "name": "San Antonio Missions",
+    "tier": "superRare",
+    "aliases": [
+     "san antonio missions"
+    ]
+   },
+   {
+    "id": "independence-rock",
+    "name": "Independence Rock",
+    "tier": "superRare",
+    "aliases": [
+     "independence rock"
+    ]
+   },
+   {
+    "id": "chimney-rock",
+    "name": "Chimney Rock",
+    "tier": "superRare",
+    "aliases": [
+     "chimney rock"
     ]
    }
   ],
@@ -17710,7 +23809,7 @@
    {
     "id": "andrew-mellon",
     "name": "Andrew Mellon",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "andrew mellon",
      "mellon"
@@ -17719,7 +23818,7 @@
    {
     "id": "thomas-edison",
     "name": "Thomas Edison",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "edison",
      "thomas edison"
@@ -18218,6 +24317,275 @@
      "diamond brady",
      "diamond jim brady"
     ]
+   },
+   {
+    "id": "henry-wells",
+    "name": "Henry Wells",
+    "tier": "superRare",
+    "aliases": [
+     "henry wells"
+    ]
+   },
+   {
+    "id": "william-fargo",
+    "name": "William Fargo",
+    "tier": "superRare",
+    "aliases": [
+     "fargo",
+     "wells fargo",
+     "william fargo"
+    ]
+   },
+   {
+    "id": "henry-e-huntington",
+    "name": "Henry E. Huntington",
+    "tier": "superRare",
+    "aliases": [
+     "henry e huntington",
+     "henry huntington"
+    ]
+   },
+   {
+    "id": "charles-yerkes",
+    "name": "Charles Yerkes",
+    "tier": "superRare",
+    "aliases": [
+     "charles tyson yerkes",
+     "charles yerkes",
+     "yerkes"
+    ]
+   },
+   {
+    "id": "august-belmont",
+    "name": "August Belmont",
+    "tier": "superRare",
+    "aliases": [
+     "august belmont",
+     "belmont"
+    ]
+   },
+   {
+    "id": "joseph-seligman",
+    "name": "Joseph Seligman",
+    "tier": "superRare",
+    "aliases": [
+     "joseph seligman",
+     "seligman"
+    ]
+   },
+   {
+    "id": "jacob-schiff",
+    "name": "Jacob Schiff",
+    "tier": "superRare",
+    "aliases": [
+     "jacob schiff",
+     "schiff"
+    ]
+   },
+   {
+    "id": "daniel-guggenheim",
+    "name": "Daniel Guggenheim",
+    "tier": "superRare",
+    "aliases": [
+     "daniel guggenheim"
+    ]
+   },
+   {
+    "id": "marcus-daly",
+    "name": "Marcus Daly",
+    "tier": "superRare",
+    "aliases": [
+     "daly",
+     "marcus daly"
+    ]
+   },
+   {
+    "id": "william-a-clark",
+    "name": "William A. Clark",
+    "tier": "superRare",
+    "aliases": [
+     "william a clark",
+     "william andrews clark"
+    ]
+   },
+   {
+    "id": "horace-tabor",
+    "name": "Horace Tabor",
+    "tier": "superRare",
+    "aliases": [
+     "horace tabor",
+     "tabor"
+    ]
+   },
+   {
+    "id": "potter-palmer",
+    "name": "Potter Palmer",
+    "tier": "superRare",
+    "aliases": [
+     "palmer",
+     "potter palmer"
+    ]
+   },
+   {
+    "id": "aaron-montgomery-ward",
+    "name": "Aaron Montgomery Ward",
+    "tier": "superRare",
+    "aliases": [
+     "aaron montgomery ward",
+     "montgomery ward"
+    ]
+   },
+   {
+    "id": "sebastian-kresge",
+    "name": "Sebastian Kresge",
+    "tier": "superRare",
+    "aliases": [
+     "kresge",
+     "sebastian kresge"
+    ]
+   },
+   {
+    "id": "james-cash-penney",
+    "name": "James Cash Penney",
+    "tier": "superRare",
+    "aliases": [
+     "j c penney",
+     "james cash penney",
+     "jc penney",
+     "penney"
+    ]
+   },
+   {
+    "id": "gail-borden",
+    "name": "Gail Borden",
+    "tier": "superRare",
+    "aliases": [
+     "borden",
+     "gail borden"
+    ]
+   },
+   {
+    "id": "frederick-pabst",
+    "name": "Frederick Pabst",
+    "tier": "superRare",
+    "aliases": [
+     "frederick pabst",
+     "pabst"
+    ]
+   },
+   {
+    "id": "joseph-schlitz",
+    "name": "Joseph Schlitz",
+    "tier": "superRare",
+    "aliases": [
+     "joseph schlitz",
+     "schlitz"
+    ]
+   },
+   {
+    "id": "eberhard-anheuser",
+    "name": "Eberhard Anheuser",
+    "tier": "superRare",
+    "aliases": [
+     "anheuser",
+     "eberhard anheuser"
+    ]
+   },
+   {
+    "id": "henry-villard",
+    "name": "Henry Villard",
+    "tier": "superRare",
+    "aliases": [
+     "henry villard",
+     "villard"
+    ]
+   },
+   {
+    "id": "ben-holladay",
+    "name": "Ben Holladay",
+    "tier": "superRare",
+    "aliases": [
+     "ben holladay",
+     "holladay"
+    ]
+   },
+   {
+    "id": "henry-yesler",
+    "name": "Henry Yesler",
+    "tier": "superRare",
+    "aliases": [
+     "henry yesler",
+     "yesler"
+    ]
+   },
+   {
+    "id": "madam-c-j-walker",
+    "name": "Madam C.J. Walker",
+    "tier": "superRare",
+    "aliases": [
+     "madam c j walker",
+     "madam cj walker",
+     "madame cj walker",
+     "sarah breedlove"
+    ]
+   },
+   {
+    "id": "clement-studebaker",
+    "name": "Clement Studebaker",
+    "tier": "superRare",
+    "aliases": [
+     "clement studebaker",
+     "studebaker"
+    ]
+   },
+   {
+    "id": "ransom-olds",
+    "name": "Ransom Olds",
+    "tier": "superRare",
+    "aliases": [
+     "olds",
+     "ransom e olds",
+     "ransom olds"
+    ]
+   },
+   {
+    "id": "william-durant",
+    "name": "William Durant",
+    "tier": "superRare",
+    "aliases": [
+     "billy durant",
+     "durant",
+     "william durant"
+    ]
+   },
+   {
+    "id": "john-dodge",
+    "name": "John Dodge",
+    "tier": "superRare",
+    "aliases": [
+     "dodge",
+     "dodge brothers",
+     "john dodge"
+    ]
+   },
+   {
+    "id": "theodore-vail",
+    "name": "Theodore Vail",
+    "tier": "superRare",
+    "aliases": [
+     "theodore vail",
+     "vail"
+    ]
+   },
+   {
+    "id": "john-jacob-astor-iv",
+    "name": "John Jacob Astor IV",
+    "tier": "superRare",
+    "aliases": [
+     "astor iv",
+     "jj astor iv",
+     "john jacob astor iv"
+    ]
    }
   ],
   "reject": [
@@ -18340,7 +24708,7 @@
    {
     "id": "moon-landing",
     "name": "Moon Landing",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "apollo 11",
      "moon landing"
@@ -18378,6 +24746,7 @@
     "name": "Iran-Contra Affair",
     "tier": "rare",
     "aliases": [
+     "contras",
      "iran contra",
      "iran contra affair"
     ]
@@ -18424,6 +24793,7 @@
     "aliases": [
      "sdi",
      "star wars",
+     "star wars program",
      "strategic defense initiative"
     ]
    },
@@ -18784,6 +25154,241 @@
     "tier": "superRare",
     "aliases": [
      "hollywood ten"
+    ]
+   },
+   {
+    "id": "cuban-revolution",
+    "name": "Cuban Revolution",
+    "tier": "superRare",
+    "aliases": [
+     "cuban revolution"
+    ]
+   },
+   {
+    "id": "1953-iranian-coup",
+    "name": "1953 Iranian coup",
+    "tier": "superRare",
+    "aliases": [
+     "1953 iranian coup",
+     "iranian coup",
+     "operation ajax"
+    ]
+   },
+   {
+    "id": "1954-guatemalan-coup",
+    "name": "1954 Guatemalan coup",
+    "tier": "superRare",
+    "aliases": [
+     "1954 guatemalan coup",
+     "guatemalan coup",
+     "operation pbsuccess"
+    ]
+   },
+   {
+    "id": "fall-of-china",
+    "name": "Fall of China",
+    "tier": "superRare",
+    "aliases": [
+     "chinese civil war",
+     "chinese communist revolution",
+     "fall of china"
+    ]
+   },
+   {
+    "id": "taiwan-strait-crisis",
+    "name": "Taiwan Strait Crisis",
+    "tier": "superRare",
+    "aliases": [
+     "taiwan strait crises",
+     "taiwan strait crisis"
+    ]
+   },
+   {
+    "id": "berlin-crisis-of-1961",
+    "name": "Berlin Crisis of 1961",
+    "tier": "superRare",
+    "aliases": [
+     "berlin crisis",
+     "berlin crisis of 1961"
+    ]
+   },
+   {
+    "id": "evil-empire-speech",
+    "name": "Evil Empire Speech",
+    "tier": "superRare",
+    "aliases": [
+     "evil empire",
+     "evil empire speech"
+    ]
+   },
+   {
+    "id": "tear-down-this-wall",
+    "name": "Tear Down This Wall",
+    "tier": "rare",
+    "aliases": [
+     "mr gorbachev tear down this wall",
+     "tear down this wall",
+     "tear down this wall speech"
+    ]
+   },
+   {
+    "id": "velvet-revolution",
+    "name": "Velvet Revolution",
+    "tier": "superRare",
+    "aliases": [
+     "velvet revolution"
+    ]
+   },
+   {
+    "id": "revolutions-of-1989",
+    "name": "Revolutions of 1989",
+    "tier": "superRare",
+    "aliases": [
+     "fall of communism",
+     "revolutions of 1989"
+    ]
+   },
+   {
+    "id": "angolan-civil-war",
+    "name": "Angolan Civil War",
+    "tier": "superRare",
+    "aliases": [
+     "angolan civil war"
+    ]
+   },
+   {
+    "id": "1973-chilean-coup",
+    "name": "1973 Chilean coup",
+    "tier": "superRare",
+    "aliases": [
+     "1973 chilean coup",
+     "chilean coup"
+    ]
+   },
+   {
+    "id": "nsc-68",
+    "name": "NSC-68",
+    "tier": "superRare",
+    "aliases": [
+     "nsc 68"
+    ]
+   },
+   {
+    "id": "ping-pong-diplomacy",
+    "name": "Ping-Pong Diplomacy",
+    "tier": "superRare",
+    "aliases": [
+     "ping pong diplomacy"
+    ]
+   },
+   {
+    "id": "abm-treaty",
+    "name": "ABM Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "abm treaty",
+     "anti ballistic missile treaty"
+    ]
+   },
+   {
+    "id": "nuclear-non-proliferation-treaty",
+    "name": "Nuclear Non-Proliferation Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "non proliferation treaty",
+     "npt",
+     "nuclear non proliferation treaty"
+    ]
+   },
+   {
+    "id": "helsinki-accords",
+    "name": "Helsinki Accords",
+    "tier": "superRare",
+    "aliases": [
+     "helsinki accords"
+    ]
+   },
+   {
+    "id": "brezhnev-doctrine",
+    "name": "Brezhnev Doctrine",
+    "tier": "superRare",
+    "aliases": [
+     "brezhnev doctrine"
+    ]
+   },
+   {
+    "id": "reagan-doctrine",
+    "name": "Reagan Doctrine",
+    "tier": "superRare",
+    "aliases": [
+     "reagan doctrine"
+    ]
+   },
+   {
+    "id": "nixon-doctrine",
+    "name": "Nixon Doctrine",
+    "tier": "superRare",
+    "aliases": [
+     "nixon doctrine"
+    ]
+   },
+   {
+    "id": "missile-gap",
+    "name": "Missile Gap",
+    "tier": "superRare",
+    "aliases": [
+     "missile gap"
+    ]
+   },
+   {
+    "id": "fall-of-saigon",
+    "name": "Fall of Saigon",
+    "tier": "rare",
+    "aliases": [
+     "fall of saigon"
+    ]
+   },
+   {
+    "id": "khrushchev-shoe-banging",
+    "name": "Khrushchev Shoe-Banging",
+    "tier": "superRare",
+    "aliases": [
+     "khrushchev shoe",
+     "khrushchev shoe banging",
+     "shoe banging incident"
+    ]
+   },
+   {
+    "id": "ich-bin-ein-berliner",
+    "name": "Ich bin ein Berliner",
+    "tier": "superRare",
+    "aliases": [
+     "ich bin ein berliner"
+    ]
+   },
+   {
+    "id": "pentagon-papers",
+    "name": "Pentagon Papers",
+    "tier": "superRare",
+    "aliases": [
+     "pentagon papers"
+    ]
+   },
+   {
+    "id": "cuban-embargo",
+    "name": "Cuban Embargo",
+    "tier": "superRare",
+    "aliases": [
+     "cuba embargo",
+     "cuban embargo"
+    ]
+   },
+   {
+    "id": "sino-soviet-split",
+    "name": "Sino-Soviet Split",
+    "tier": "superRare",
+    "aliases": [
+     "sino soviet split"
     ]
    }
   ],

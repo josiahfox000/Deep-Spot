@@ -138,7 +138,8 @@
     "tier": "okay",
     "aliases": [
      "aluminium",
-     "aluminum"
+     "aluminum",
+     "aluminim"
     ]
    },
    {
@@ -1169,7 +1170,17 @@
      "dr of congo",
      "dr of the congo",
      "drcongo",
-     "congo drc"
+     "congo drc",
+     "the drc",
+     "democratic republic congo"
+    ]
+   },
+   {
+    "id": "liberia",
+    "name": "Liberia",
+    "tier": "okay",
+    "aliases": [
+     "liberia"
     ]
    },
    {
@@ -1212,15 +1223,8 @@
     "aliases": [
      "cote d ivoire",
      "cote divoire",
-     "ivory coast"
-    ]
-   },
-   {
-    "id": "liberia",
-    "name": "Liberia",
-    "tier": "rare",
-    "aliases": [
-     "liberia"
+     "ivory coast",
+     "the ivory coast"
     ]
    },
    {
@@ -1263,7 +1267,9 @@
      "congo",
      "congo brazzaville",
      "republic of congo",
-     "republic of the congo"
+     "republic of the congo",
+     "the congo",
+     "congo republic"
     ]
    },
    {
@@ -1288,15 +1294,40 @@
     "tier": "rare",
     "aliases": [
      "gambia",
-     "the gambia"
+     "the gambia",
+     "gambia the"
     ]
    },
    {
     "id": "eritrea",
     "name": "Eritrea",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eritrea"
+    ]
+   },
+   {
+    "id": "mauritius",
+    "name": "Mauritius",
+    "tier": "rare",
+    "aliases": [
+     "mauritius"
+    ]
+   },
+   {
+    "id": "seychelles",
+    "name": "Seychelles",
+    "tier": "rare",
+    "aliases": [
+     "seychelles"
+    ]
+   },
+   {
+    "id": "djibouti",
+    "name": "Djibouti",
+    "tier": "rare",
+    "aliases": [
+     "djibouti"
     ]
    },
    {
@@ -1354,23 +1385,8 @@
     "aliases": [
      "eswatini",
      "swaziland",
-     "kingdom of eswatini"
-    ]
-   },
-   {
-    "id": "mauritius",
-    "name": "Mauritius",
-    "tier": "superRare",
-    "aliases": [
-     "mauritius"
-    ]
-   },
-   {
-    "id": "seychelles",
-    "name": "Seychelles",
-    "tier": "superRare",
-    "aliases": [
-     "seychelles"
+     "kingdom of eswatini",
+     "swaziland kingdom"
     ]
    },
    {
@@ -1389,14 +1405,6 @@
     "tier": "superRare",
     "aliases": [
      "burundi"
-    ]
-   },
-   {
-    "id": "djibouti",
-    "name": "Djibouti",
-    "tier": "superRare",
-    "aliases": [
-     "djibouti"
     ]
    },
    {
@@ -1424,7 +1432,8 @@
      "car",
      "central african republic",
      "central africa republic",
-     "c a r"
+     "c a r",
+     "central african rep"
     ]
    },
    {
@@ -1515,7 +1524,8 @@
      "united kingdom of great britain and northern ireland",
      "gb",
      "the uk",
-     "u k"
+     "u k",
+     "united kindom"
     ]
    },
    {
@@ -1577,7 +1587,9 @@
      "holland",
      "netherlands",
      "the netherlands",
-     "nederland"
+     "nederland",
+     "the netherland",
+     "holand"
     ]
    },
    {
@@ -1677,7 +1689,8 @@
     "aliases": [
      "czech republic",
      "czechia",
-     "czech"
+     "czech",
+     "czech rep"
     ]
    },
    {
@@ -1830,7 +1843,8 @@
      "vatican",
      "vatican city",
      "the vatican",
-     "vatican state"
+     "vatican state",
+     "vatican city state"
     ]
    },
    {
@@ -1839,6 +1853,33 @@
     "tier": "rare",
     "aliases": [
      "cyprus"
+    ]
+   },
+   {
+    "id": "georgia",
+    "name": "Georgia",
+    "tier": "rare",
+    "aliases": [
+     "georgia"
+    ]
+   },
+   {
+    "id": "belarus",
+    "name": "Belarus",
+    "tier": "rare",
+    "aliases": [
+     "belarus",
+     "byelorussia",
+     "belorussia",
+     "white russia"
+    ]
+   },
+   {
+    "id": "kosovo",
+    "name": "Kosovo",
+    "tier": "rare",
+    "aliases": [
+     "kosovo"
     ]
    },
    {
@@ -1865,14 +1906,6 @@
     "tier": "superRare",
     "aliases": [
      "montenegro"
-    ]
-   },
-   {
-    "id": "georgia",
-    "name": "Georgia",
-    "tier": "superRare",
-    "aliases": [
-     "georgia"
     ]
    },
    {
@@ -1923,25 +1956,6 @@
      "liechtenstein",
      "lichtenstein",
      "leichtenstein"
-    ]
-   },
-   {
-    "id": "belarus",
-    "name": "Belarus",
-    "tier": "superRare",
-    "aliases": [
-     "belarus",
-     "byelorussia",
-     "belorussia",
-     "white russia"
-    ]
-   },
-   {
-    "id": "kosovo",
-    "name": "Kosovo",
-    "tier": "superRare",
-    "aliases": [
-     "kosovo"
     ]
    }
   ],
@@ -2009,7 +2023,8 @@
     "aliases": [
      "korea",
      "republic of korea",
-     "south korea"
+     "south korea",
+     "s korea"
     ]
    },
    {
@@ -2046,7 +2061,9 @@
      "the philippines",
      "phillipines",
      "philipines",
-     "phillippines"
+     "phillippines",
+     "phillipenes",
+     "filipines"
     ]
    },
    {
@@ -2064,7 +2081,8 @@
     "aliases": [
      "dprk",
      "north korea",
-     "democratic peoples republic of korea"
+     "democratic peoples republic of korea",
+     "n korea"
     ]
    },
    {
@@ -2263,7 +2281,8 @@
      "uae",
      "united arab emirates",
      "the uae",
-     "u a e"
+     "u a e",
+     "the united arab emirates"
     ]
    },
    {
@@ -2291,6 +2310,14 @@
     "tier": "rare",
     "aliases": [
      "yemen"
+    ]
+   },
+   {
+    "id": "georgia",
+    "name": "Georgia",
+    "tier": "rare",
+    "aliases": [
+     "georgia"
     ]
    },
    {
@@ -2355,7 +2382,8 @@
      "kyrgystan",
      "kirgizstan",
      "kyrgyz republic",
-     "kirghizia"
+     "kirghizia",
+     "kirgistan"
     ]
    },
    {
@@ -2374,14 +2402,6 @@
     "aliases": [
      "turkmenistan",
      "turkmenstan"
-    ]
-   },
-   {
-    "id": "georgia",
-    "name": "Georgia",
-    "tier": "superRare",
-    "aliases": [
-     "georgia"
     ]
    },
    {
@@ -2467,7 +2487,10 @@
      "labrador retriever",
      "black lab",
      "yellow lab",
-     "chocolate lab"
+     "chocolate lab",
+     "lab retriever",
+     "labradors",
+     "labs"
     ]
    },
    {
@@ -2477,7 +2500,9 @@
     "aliases": [
      "golden",
      "golden retreiver",
-     "golden retriever"
+     "golden retriever",
+     "goldie",
+     "goldens"
     ]
    },
    {
@@ -2490,7 +2515,9 @@
      "german shepherd dog",
      "gsd",
      "german shepard",
-     "german shephard"
+     "german shephard",
+     "german sheperd",
+     "german shepherds"
     ]
    },
    {
@@ -2502,7 +2529,8 @@
      "poodle",
      "standard poodle",
      "toy poodle",
-     "poodel"
+     "poodel",
+     "mini poodle"
     ]
    },
    {
@@ -2533,7 +2561,8 @@
      "chihuahua",
      "chiuaua",
      "chihuaua",
-     "chiwawa"
+     "chiwawa",
+     "chihuahwa"
     ]
    },
    {
@@ -2551,7 +2580,9 @@
      "dachsund",
      "doxin",
      "doxen",
-     "wiener"
+     "wiener",
+     "dachshound",
+     "weenie dog"
     ]
    },
    {
@@ -2570,7 +2601,9 @@
      "husky",
      "siberian husky",
      "huskie",
-     "siberian huskie"
+     "siberian huskie",
+     "huskey",
+     "husky dog"
     ]
    },
    {
@@ -2582,7 +2615,8 @@
      "rottweiler",
      "rotweiler",
      "rottweiller",
-     "rotty"
+     "rotty",
+     "rottwieler"
     ]
    },
    {
@@ -2619,7 +2653,8 @@
      "shih tzu",
      "shitzu",
      "shih tsu",
-     "shitsu"
+     "shitsu",
+     "shitz zu"
     ]
    },
    {
@@ -2627,7 +2662,8 @@
     "name": "Border Collie",
     "tier": "okay",
     "aliases": [
-     "border collie"
+     "border collie",
+     "boarder collie"
     ]
    },
    {
@@ -2651,7 +2687,12 @@
     "aliases": [
      "american pit bull terrier",
      "pit bull",
-     "pitbull"
+     "pitbull",
+     "pit",
+     "pittie",
+     "pitty",
+     "pit bull terrier",
+     "pitbull terrier"
     ]
    },
    {
@@ -2660,7 +2701,8 @@
     "tier": "okay",
     "aliases": [
      "dalmatian",
-     "dalmation"
+     "dalmation",
+     "dalmatians"
     ]
    },
    {
@@ -2671,7 +2713,9 @@
      "doberman",
      "doberman pinscher",
      "dobermann",
-     "dobie"
+     "dobie",
+     "doberman pincher",
+     "dobermann pinscher"
     ]
    },
    {
@@ -2689,7 +2733,8 @@
     "tier": "okay",
     "aliases": [
      "pomeranian",
-     "pom"
+     "pom",
+     "pomeranean"
     ]
    },
    {
@@ -2726,7 +2771,9 @@
     "tier": "okay",
     "aliases": [
      "aussie",
-     "australian shepherd"
+     "australian shepherd",
+     "aussie shepherd",
+     "australian shepard"
     ]
    },
    {
@@ -2780,7 +2827,8 @@
     "aliases": [
      "bichon",
      "bichon frise",
-     "bichon frize"
+     "bichon frize",
+     "bijon"
     ]
    },
    {
@@ -2789,7 +2837,9 @@
     "tier": "okay",
     "aliases": [
      "basset",
-     "basset hound"
+     "basset hound",
+     "bassett hound",
+     "bassett"
     ]
    },
    {
@@ -2814,11 +2864,45 @@
     ]
    },
    {
+    "id": "mastiff",
+    "name": "Mastiff",
+    "tier": "okay",
+    "aliases": [
+     "english mastiff",
+     "mastiff"
+    ]
+   },
+   {
+    "id": "schnauzer",
+    "name": "Schnauzer",
+    "tier": "okay",
+    "aliases": [
+     "giant schnauzer",
+     "miniature schnauzer",
+     "schnauzer",
+     "standard schnauzer",
+     "schnauser",
+     "snauzer",
+     "mini schnauzer"
+    ]
+   },
+   {
+    "id": "boston-terrier",
+    "name": "Boston Terrier",
+    "tier": "okay",
+    "aliases": [
+     "boston terrier"
+    ]
+   },
+   {
     "id": "akita",
     "name": "Akita",
     "tier": "rare",
     "aliases": [
-     "akita"
+     "akita",
+     "akita inu",
+     "japanese akita",
+     "american akita"
     ]
    },
    {
@@ -2845,15 +2929,6 @@
     "aliases": [
      "newfie",
      "newfoundland"
-    ]
-   },
-   {
-    "id": "mastiff",
-    "name": "Mastiff",
-    "tier": "rare",
-    "aliases": [
-     "english mastiff",
-     "mastiff"
     ]
    },
    {
@@ -2899,19 +2974,6 @@
      "cavalier",
      "cavalier king charles spaniel",
      "king charles spaniel"
-    ]
-   },
-   {
-    "id": "schnauzer",
-    "name": "Schnauzer",
-    "tier": "rare",
-    "aliases": [
-     "giant schnauzer",
-     "miniature schnauzer",
-     "schnauzer",
-     "standard schnauzer",
-     "schnauser",
-     "snauzer"
     ]
    },
    {
@@ -2964,14 +3026,6 @@
     "aliases": [
      "lhasa apso",
      "lasa apso"
-    ]
-   },
-   {
-    "id": "boston-terrier",
-    "name": "Boston Terrier",
-    "tier": "rare",
-    "aliases": [
-     "boston terrier"
     ]
    },
    {
@@ -3137,11 +3191,191 @@
    {
     "id": "xoloitzcuintli",
     "name": "Xoloitzcuintli",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mexican hairless dog",
      "xolo",
      "xoloitzcuintli"
+    ]
+   },
+   {
+    "id": "borzoi",
+    "name": "Borzoi",
+    "tier": "rare",
+    "aliases": [
+     "borzoi"
+    ]
+   },
+   {
+    "id": "chinese-crested",
+    "name": "Chinese Crested",
+    "tier": "rare",
+    "aliases": [
+     "chinese crested"
+    ]
+   },
+   {
+    "id": "portuguese-water-dog",
+    "name": "Portuguese Water Dog",
+    "tier": "rare",
+    "aliases": [
+     "portuguese water dog"
+    ]
+   },
+   {
+    "id": "chesapeake-bay-retriever",
+    "name": "Chesapeake Bay Retriever",
+    "tier": "rare",
+    "aliases": [
+     "chesapeake bay retriever",
+     "chessie"
+    ]
+   },
+   {
+    "id": "english-pointer",
+    "name": "English Pointer",
+    "tier": "rare",
+    "aliases": [
+     "english pointer",
+     "pointer"
+    ]
+   },
+   {
+    "id": "wire-fox-terrier",
+    "name": "Wire Fox Terrier",
+    "tier": "rare",
+    "aliases": [
+     "wire fox terrier",
+     "fox terrier",
+     "smooth fox terrier",
+     "wire haired fox terrier"
+    ]
+   },
+   {
+    "id": "rat-terrier",
+    "name": "Rat Terrier",
+    "tier": "rare",
+    "aliases": [
+     "rat terrier"
+    ]
+   },
+   {
+    "id": "miniature-pinscher",
+    "name": "Miniature Pinscher",
+    "tier": "rare",
+    "aliases": [
+     "miniature pinscher",
+     "min pin",
+     "minpin",
+     "mini pinscher"
+    ]
+   },
+   {
+    "id": "italian-greyhound",
+    "name": "Italian Greyhound",
+    "tier": "rare",
+    "aliases": [
+     "italian greyhound",
+     "iggy"
+    ]
+   },
+   {
+    "id": "australian-cattle-dog",
+    "name": "Australian Cattle Dog",
+    "tier": "rare",
+    "aliases": [
+     "australian cattle dog",
+     "blue heeler",
+     "red heeler",
+     "heeler",
+     "cattle dog",
+     "queensland heeler"
+    ]
+   },
+   {
+    "id": "bluetick-coonhound",
+    "name": "Bluetick Coonhound",
+    "tier": "rare",
+    "aliases": [
+     "bluetick coonhound",
+     "bluetick"
+    ]
+   },
+   {
+    "id": "redbone-coonhound",
+    "name": "Redbone Coonhound",
+    "tier": "rare",
+    "aliases": [
+     "redbone coonhound",
+     "redbone"
+    ]
+   },
+   {
+    "id": "black-and-tan-coonhound",
+    "name": "Black and Tan Coonhound",
+    "tier": "rare",
+    "aliases": [
+     "black and tan coonhound",
+     "coonhound",
+     "black and tan"
+    ]
+   },
+   {
+    "id": "american-foxhound",
+    "name": "American Foxhound",
+    "tier": "rare",
+    "aliases": [
+     "american foxhound",
+     "foxhound"
+    ]
+   },
+   {
+    "id": "american-staffordshire-terrier",
+    "name": "American Staffordshire Terrier",
+    "tier": "rare",
+    "aliases": [
+     "american staffordshire terrier",
+     "amstaff",
+     "american staffordshire",
+     "staffordshire terrier"
+    ]
+   },
+   {
+    "id": "american-bulldog",
+    "name": "American Bulldog",
+    "tier": "rare",
+    "aliases": [
+     "american bulldog"
+    ]
+   },
+   {
+    "id": "american-eskimo-dog",
+    "name": "American Eskimo Dog",
+    "tier": "rare",
+    "aliases": [
+     "american eskimo dog",
+     "american eskimo",
+     "eskie"
+    ]
+   },
+   {
+    "id": "soft-coated-wheaten-terrier",
+    "name": "Soft Coated Wheaten Terrier",
+    "tier": "rare",
+    "aliases": [
+     "soft coated wheaten terrier",
+     "wheaten terrier",
+     "wheaten"
+    ]
+   },
+   {
+    "id": "miniature-american-shepherd",
+    "name": "Miniature American Shepherd",
+    "tier": "rare",
+    "aliases": [
+     "miniature american shepherd",
+     "mini aussie",
+     "miniature australian shepherd"
     ]
    },
    {
@@ -3158,14 +3392,6 @@
     "tier": "superRare",
     "aliases": [
      "puli"
-    ]
-   },
-   {
-    "id": "borzoi",
-    "name": "Borzoi",
-    "tier": "superRare",
-    "aliases": [
-     "borzoi"
     ]
    },
    {
@@ -3307,27 +3533,11 @@
     ]
    },
    {
-    "id": "chinese-crested",
-    "name": "Chinese Crested",
-    "tier": "superRare",
-    "aliases": [
-     "chinese crested"
-    ]
-   },
-   {
     "id": "coton-de-tulear",
     "name": "Coton de Tulear",
     "tier": "superRare",
     "aliases": [
      "coton de tulear"
-    ]
-   },
-   {
-    "id": "portuguese-water-dog",
-    "name": "Portuguese Water Dog",
-    "tier": "superRare",
-    "aliases": [
-     "portuguese water dog"
     ]
    },
    {
@@ -3345,15 +3555,6 @@
     "aliases": [
      "flat coated retriever",
      "flatcoated retriever"
-    ]
-   },
-   {
-    "id": "chesapeake-bay-retriever",
-    "name": "Chesapeake Bay Retriever",
-    "tier": "superRare",
-    "aliases": [
-     "chesapeake bay retriever",
-     "chessie"
     ]
    },
    {
@@ -3496,15 +3697,6 @@
     ]
    },
    {
-    "id": "english-pointer",
-    "name": "English Pointer",
-    "tier": "superRare",
-    "aliases": [
-     "english pointer",
-     "pointer"
-    ]
-   },
-   {
     "id": "english-setter",
     "name": "English Setter",
     "tier": "superRare",
@@ -3526,45 +3718,6 @@
     "tier": "superRare",
     "aliases": [
      "welsh terrier"
-    ]
-   },
-   {
-    "id": "wire-fox-terrier",
-    "name": "Wire Fox Terrier",
-    "tier": "rare",
-    "aliases": [
-     "wire fox terrier",
-     "fox terrier",
-     "smooth fox terrier",
-     "wire haired fox terrier"
-    ]
-   },
-   {
-    "id": "rat-terrier",
-    "name": "Rat Terrier",
-    "tier": "rare",
-    "aliases": [
-     "rat terrier"
-    ]
-   },
-   {
-    "id": "miniature-pinscher",
-    "name": "Miniature Pinscher",
-    "tier": "rare",
-    "aliases": [
-     "miniature pinscher",
-     "min pin",
-     "minpin",
-     "mini pinscher"
-    ]
-   },
-   {
-    "id": "italian-greyhound",
-    "name": "Italian Greyhound",
-    "tier": "rare",
-    "aliases": [
-     "italian greyhound",
-     "iggy"
     ]
    },
    {
@@ -3592,47 +3745,6 @@
     ]
    },
    {
-    "id": "australian-cattle-dog",
-    "name": "Australian Cattle Dog",
-    "tier": "rare",
-    "aliases": [
-     "australian cattle dog",
-     "blue heeler",
-     "red heeler",
-     "heeler",
-     "cattle dog",
-     "queensland heeler"
-    ]
-   },
-   {
-    "id": "bluetick-coonhound",
-    "name": "Bluetick Coonhound",
-    "tier": "rare",
-    "aliases": [
-     "bluetick coonhound",
-     "bluetick"
-    ]
-   },
-   {
-    "id": "redbone-coonhound",
-    "name": "Redbone Coonhound",
-    "tier": "rare",
-    "aliases": [
-     "redbone coonhound",
-     "redbone"
-    ]
-   },
-   {
-    "id": "black-and-tan-coonhound",
-    "name": "Black and Tan Coonhound",
-    "tier": "superRare",
-    "aliases": [
-     "black and tan coonhound",
-     "coonhound",
-     "black and tan"
-    ]
-   },
-   {
     "id": "treeing-walker-coonhound",
     "name": "Treeing Walker Coonhound",
     "tier": "superRare",
@@ -3640,15 +3752,6 @@
      "treeing walker coonhound",
      "treeing walker",
      "walker coonhound"
-    ]
-   },
-   {
-    "id": "american-foxhound",
-    "name": "American Foxhound",
-    "tier": "superRare",
-    "aliases": [
-     "american foxhound",
-     "foxhound"
     ]
    },
    {
@@ -3718,35 +3821,6 @@
     "aliases": [
      "tosa",
      "tosa inu"
-    ]
-   },
-   {
-    "id": "american-staffordshire-terrier",
-    "name": "American Staffordshire Terrier",
-    "tier": "rare",
-    "aliases": [
-     "american staffordshire terrier",
-     "amstaff",
-     "american staffordshire",
-     "staffordshire terrier"
-    ]
-   },
-   {
-    "id": "american-bulldog",
-    "name": "American Bulldog",
-    "tier": "rare",
-    "aliases": [
-     "american bulldog"
-    ]
-   },
-   {
-    "id": "american-eskimo-dog",
-    "name": "American Eskimo Dog",
-    "tier": "rare",
-    "aliases": [
-     "american eskimo dog",
-     "american eskimo",
-     "eskie"
     ]
    },
    {
@@ -3975,31 +4049,11 @@
     ]
    },
    {
-    "id": "soft-coated-wheaten-terrier",
-    "name": "Soft Coated Wheaten Terrier",
-    "tier": "superRare",
-    "aliases": [
-     "soft coated wheaten terrier",
-     "wheaten terrier",
-     "wheaten"
-    ]
-   },
-   {
     "id": "miniature-bull-terrier",
     "name": "Miniature Bull Terrier",
     "tier": "superRare",
     "aliases": [
      "miniature bull terrier"
-    ]
-   },
-   {
-    "id": "miniature-american-shepherd",
-    "name": "Miniature American Shepherd",
-    "tier": "superRare",
-    "aliases": [
-     "miniature american shepherd",
-     "mini aussie",
-     "miniature australian shepherd"
     ]
    },
    {
@@ -4134,6 +4188,328 @@
     "aliases": [
      "spanish water dog"
     ]
+   },
+   {
+    "id": "american-hairless-terrier",
+    "name": "American Hairless Terrier",
+    "tier": "superRare",
+    "aliases": [
+     "american hairless terrier",
+     "hairless terrier"
+    ]
+   },
+   {
+    "id": "glen-of-imaal-terrier",
+    "name": "Glen of Imaal Terrier",
+    "tier": "superRare",
+    "aliases": [
+     "glen of imaal terrier",
+     "glen of imaal"
+    ]
+   },
+   {
+    "id": "cesky-terrier",
+    "name": "Cesky Terrier",
+    "tier": "superRare",
+    "aliases": [
+     "cesky terrier",
+     "cesky"
+    ]
+   },
+   {
+    "id": "black-russian-terrier",
+    "name": "Black Russian Terrier",
+    "tier": "superRare",
+    "aliases": [
+     "black russian terrier"
+    ]
+   },
+   {
+    "id": "russell-terrier",
+    "name": "Russell Terrier",
+    "tier": "superRare",
+    "aliases": [
+     "russell terrier"
+    ]
+   },
+   {
+    "id": "norwegian-lundehund",
+    "name": "Norwegian Lundehund",
+    "tier": "superRare",
+    "aliases": [
+     "norwegian lundehund",
+     "lundehund"
+    ]
+   },
+   {
+    "id": "norwegian-buhund",
+    "name": "Norwegian Buhund",
+    "tier": "superRare",
+    "aliases": [
+     "norwegian buhund",
+     "buhund"
+    ]
+   },
+   {
+    "id": "finnish-lapphund",
+    "name": "Finnish Lapphund",
+    "tier": "superRare",
+    "aliases": [
+     "finnish lapphund",
+     "lapphund"
+    ]
+   },
+   {
+    "id": "cirneco-delletna",
+    "name": "Cirneco dell'Etna",
+    "tier": "superRare",
+    "aliases": [
+     "cirneco delletna",
+     "cirneco dell etna",
+     "cirneco"
+    ]
+   },
+   {
+    "id": "portuguese-podengo",
+    "name": "Portuguese Podengo",
+    "tier": "superRare",
+    "aliases": [
+     "portuguese podengo",
+     "podengo",
+     "portuguese podengo pequeno"
+    ]
+   },
+   {
+    "id": "petit-basset-griffon-vendeen",
+    "name": "Petit Basset Griffon Vendeen",
+    "tier": "superRare",
+    "aliases": [
+     "petit basset griffon vendeen",
+     "pbgv"
+    ]
+   },
+   {
+    "id": "grand-basset-griffon-vendeen",
+    "name": "Grand Basset Griffon Vendeen",
+    "tier": "superRare",
+    "aliases": [
+     "grand basset griffon vendeen",
+     "gbgv"
+    ]
+   },
+   {
+    "id": "american-english-coonhound",
+    "name": "American English Coonhound",
+    "tier": "superRare",
+    "aliases": [
+     "american english coonhound",
+     "english coonhound"
+    ]
+   },
+   {
+    "id": "american-water-spaniel",
+    "name": "American Water Spaniel",
+    "tier": "superRare",
+    "aliases": [
+     "american water spaniel"
+    ]
+   },
+   {
+    "id": "barbet",
+    "name": "Barbet",
+    "tier": "superRare",
+    "aliases": [
+     "barbet",
+     "french water dog"
+    ]
+   },
+   {
+    "id": "belgian-laekenois",
+    "name": "Belgian Laekenois",
+    "tier": "superRare",
+    "aliases": [
+     "belgian laekenois",
+     "laekenois"
+    ]
+   },
+   {
+    "id": "lancashire-heeler",
+    "name": "Lancashire Heeler",
+    "tier": "superRare",
+    "aliases": [
+     "lancashire heeler"
+    ]
+   },
+   {
+    "id": "kangal",
+    "name": "Kangal",
+    "tier": "superRare",
+    "aliases": [
+     "kangal",
+     "kangal shepherd dog"
+    ]
+   },
+   {
+    "id": "caucasian-shepherd",
+    "name": "Caucasian Shepherd",
+    "tier": "superRare",
+    "aliases": [
+     "caucasian shepherd",
+     "caucasian ovcharka",
+     "caucasian shepherd dog"
+    ]
+   },
+   {
+    "id": "hovawart",
+    "name": "Hovawart",
+    "tier": "superRare",
+    "aliases": [
+     "hovawart"
+    ]
+   },
+   {
+    "id": "eurasier",
+    "name": "Eurasier",
+    "tier": "superRare",
+    "aliases": [
+     "eurasier"
+    ]
+   },
+   {
+    "id": "japanese-spitz",
+    "name": "Japanese Spitz",
+    "tier": "superRare",
+    "aliases": [
+     "japanese spitz"
+    ]
+   },
+   {
+    "id": "german-spitz",
+    "name": "German Spitz",
+    "tier": "superRare",
+    "aliases": [
+     "german spitz"
+    ]
+   },
+   {
+    "id": "maremma-sheepdog",
+    "name": "Maremma Sheepdog",
+    "tier": "superRare",
+    "aliases": [
+     "maremma sheepdog",
+     "maremma"
+    ]
+   },
+   {
+    "id": "karelian-bear-dog",
+    "name": "Karelian Bear Dog",
+    "tier": "superRare",
+    "aliases": [
+     "karelian bear dog"
+    ]
+   },
+   {
+    "id": "landseer",
+    "name": "Landseer",
+    "tier": "superRare",
+    "aliases": [
+     "landseer"
+    ]
+   },
+   {
+    "id": "fila-brasileiro",
+    "name": "Fila Brasileiro",
+    "tier": "superRare",
+    "aliases": [
+     "fila brasileiro",
+     "brazilian mastiff"
+    ]
+   },
+   {
+    "id": "galgo-espanol",
+    "name": "Galgo Espanol",
+    "tier": "superRare",
+    "aliases": [
+     "galgo espanol",
+     "galgo",
+     "spanish greyhound"
+    ]
+   },
+   {
+    "id": "spanish-mastiff",
+    "name": "Spanish Mastiff",
+    "tier": "superRare",
+    "aliases": [
+     "spanish mastiff"
+    ]
+   },
+   {
+    "id": "alaskan-klee-kai",
+    "name": "Alaskan Klee Kai",
+    "tier": "superRare",
+    "aliases": [
+     "alaskan klee kai",
+     "klee kai"
+    ]
+   },
+   {
+    "id": "blue-lacy",
+    "name": "Blue Lacy",
+    "tier": "superRare",
+    "aliases": [
+     "blue lacy",
+     "lacy dog"
+    ]
+   },
+   {
+    "id": "mountain-cur",
+    "name": "Mountain Cur",
+    "tier": "superRare",
+    "aliases": [
+     "mountain cur"
+    ]
+   },
+   {
+    "id": "black-mouth-cur",
+    "name": "Black Mouth Cur",
+    "tier": "superRare",
+    "aliases": [
+     "black mouth cur"
+    ]
+   },
+   {
+    "id": "carolina-dog",
+    "name": "Carolina Dog",
+    "tier": "superRare",
+    "aliases": [
+     "carolina dog"
+    ]
+   },
+   {
+    "id": "english-shepherd",
+    "name": "English Shepherd",
+    "tier": "superRare",
+    "aliases": [
+     "english shepherd"
+    ]
+   },
+   {
+    "id": "appenzeller-sennenhund",
+    "name": "Appenzeller Sennenhund",
+    "tier": "superRare",
+    "aliases": [
+     "appenzeller sennenhund",
+     "appenzeller"
+    ]
+   },
+   {
+    "id": "small-munsterlander",
+    "name": "Small Munsterlander",
+    "tier": "superRare",
+    "aliases": [
+     "small munsterlander",
+     "munsterlander"
+    ]
    }
   ],
   "reject": [
@@ -4177,7 +4553,9 @@
     "tier": "common",
     "aliases": [
      "george washington",
-     "washington"
+     "washington",
+     "g washington",
+     "geo washington"
     ]
    },
    {
@@ -4202,7 +4580,8 @@
      "barack obama",
      "obama",
      "barack",
-     "barak obama"
+     "barak obama",
+     "barrack obama"
     ]
    },
    {
@@ -4246,16 +4625,46 @@
     "aliases": [
      "reagan",
      "ronald reagan",
-     "ronnie reagan"
+     "ronnie reagan",
+     "ronald regan",
+     "regan"
     ]
    },
    {
     "id": "thomas-jefferson",
     "name": "Thomas Jefferson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jefferson",
-     "thomas jefferson"
+     "thomas jefferson",
+     "tom jefferson"
+    ]
+   },
+   {
+    "id": "george-w-bush",
+    "name": "George W. Bush",
+    "tier": "common",
+    "aliases": [
+     "bush jr",
+     "dubya",
+     "george bush jr",
+     "george w bush",
+     "george w",
+     "w bush",
+     "gw bush",
+     "bush 43",
+     "dubya bush",
+     "bush",
+     "george bush"
+    ]
+   },
+   {
+    "id": "bill-clinton",
+    "name": "Bill Clinton",
+    "tier": "common",
+    "aliases": [
+     "bill clinton",
+     "clinton"
     ]
    },
    {
@@ -4268,7 +4677,8 @@
      "theodore roosevelt",
      "teddy r",
      "tr",
-     "teddy rosevelt"
+     "teddy rosevelt",
+     "teddy roosvelt"
     ]
    },
    {
@@ -4285,24 +4695,6 @@
     ]
    },
    {
-    "id": "george-w-bush",
-    "name": "George W. Bush",
-    "tier": "okay",
-    "aliases": [
-     "bush jr",
-     "dubya",
-     "george bush jr",
-     "george w bush",
-     "george w",
-     "w bush",
-     "gw bush",
-     "bush 43",
-     "dubya bush",
-     "bush",
-     "george bush"
-    ]
-   },
-   {
     "id": "george-h-w-bush",
     "name": "George H. W. Bush",
     "tier": "okay",
@@ -4315,15 +4707,6 @@
      "bush 41",
      "george herbert walker bush",
      "ghw bush"
-    ]
-   },
-   {
-    "id": "bill-clinton",
-    "name": "Bill Clinton",
-    "tier": "okay",
-    "aliases": [
-     "bill clinton",
-     "clinton"
     ]
    },
    {
@@ -4401,7 +4784,7 @@
    {
     "id": "gerald-ford",
     "name": "Gerald Ford",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ford",
      "gerald ford",
@@ -4411,7 +4794,7 @@
    {
     "id": "lyndon-b-johnson",
     "name": "Lyndon B. Johnson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "lbj",
      "lyndon b johnson",
@@ -4423,7 +4806,7 @@
    {
     "id": "ulysses-s-grant",
     "name": "Ulysses S. Grant",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "grant",
      "ulysses grant",
@@ -4521,7 +4904,7 @@
    {
     "id": "martin-van-buren",
     "name": "Martin Van Buren",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "martin van buren",
      "van buren",
@@ -4532,7 +4915,7 @@
    {
     "id": "william-henry-harrison",
     "name": "William Henry Harrison",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "william henry harrison",
      "w h harrison",
@@ -4540,6 +4923,34 @@
      "william h harrison",
      "tippecanoe",
      "harrison"
+    ]
+   },
+   {
+    "id": "millard-fillmore",
+    "name": "Millard Fillmore",
+    "tier": "rare",
+    "aliases": [
+     "fillmore",
+     "millard fillmore"
+    ]
+   },
+   {
+    "id": "andrew-johnson",
+    "name": "Andrew Johnson",
+    "tier": "rare",
+    "aliases": [
+     "andrew johnson"
+    ]
+   },
+   {
+    "id": "james-a-garfield",
+    "name": "James A. Garfield",
+    "tier": "rare",
+    "aliases": [
+     "garfield",
+     "james a garfield",
+     "james garfield",
+     "james abram garfield"
     ]
    },
    {
@@ -4561,15 +4972,6 @@
     ]
    },
    {
-    "id": "millard-fillmore",
-    "name": "Millard Fillmore",
-    "tier": "superRare",
-    "aliases": [
-     "fillmore",
-     "millard fillmore"
-    ]
-   },
-   {
     "id": "franklin-pierce",
     "name": "Franklin Pierce",
     "tier": "superRare",
@@ -4588,14 +4990,6 @@
     ]
    },
    {
-    "id": "andrew-johnson",
-    "name": "Andrew Johnson",
-    "tier": "superRare",
-    "aliases": [
-     "andrew johnson"
-    ]
-   },
-   {
     "id": "rutherford-b-hayes",
     "name": "Rutherford B. Hayes",
     "tier": "superRare",
@@ -4603,17 +4997,6 @@
      "hayes",
      "rutherford b hayes",
      "rutherford hayes"
-    ]
-   },
-   {
-    "id": "james-a-garfield",
-    "name": "James A. Garfield",
-    "tier": "superRare",
-    "aliases": [
-     "garfield",
-     "james a garfield",
-     "james garfield",
-     "james abram garfield"
     ]
    },
    {
@@ -4694,7 +5077,11 @@
      "sharp cheddar",
      "white cheddar",
      "mild cheddar",
-     "cheddar cheese"
+     "cheddar cheese",
+     "tillamook",
+     "tillamook cheddar",
+     "vermont cheddar",
+     "extra sharp cheddar"
     ]
    },
    {
@@ -4708,7 +5095,10 @@
      "mozz",
      "fresh mozzarella",
      "buffalo mozzarella",
-     "mozzarella di bufala"
+     "mozzarella di bufala",
+     "mozzerella",
+     "mozerella",
+     "mozzerela"
     ]
    },
    {
@@ -4731,7 +5121,9 @@
      "parmigiano",
      "parmigiano reggiano",
      "parm",
-     "parmasean"
+     "parmasean",
+     "parmesian",
+     "parmasan"
     ]
    },
    {
@@ -4743,7 +5135,9 @@
      "american cheese",
      "kraft singles",
      "processed cheese",
-     "american singles"
+     "american singles",
+     "white american",
+     "yellow american"
     ]
    },
    {
@@ -4775,33 +5169,6 @@
     ]
    },
    {
-    "id": "provolone",
-    "name": "Provolone",
-    "tier": "okay",
-    "aliases": [
-     "provolone",
-     "smoked provolone"
-    ]
-   },
-   {
-    "id": "monterey-jack",
-    "name": "Monterey Jack",
-    "tier": "okay",
-    "aliases": [
-     "jack",
-     "monterey jack",
-     "monterey jack cheese"
-    ]
-   },
-   {
-    "id": "colby",
-    "name": "Colby",
-    "tier": "okay",
-    "aliases": [
-     "colby"
-    ]
-   },
-   {
     "id": "blue-cheese",
     "name": "Blue Cheese",
     "tier": "common",
@@ -4812,6 +5179,48 @@
      "blue cheese",
      "danish blue",
      "danablu"
+    ]
+   },
+   {
+    "id": "pepper-jack",
+    "name": "Pepper Jack",
+    "tier": "common",
+    "aliases": [
+     "pepper jack",
+     "pepperjack",
+     "pepper jack cheese"
+    ]
+   },
+   {
+    "id": "provolone",
+    "name": "Provolone",
+    "tier": "okay",
+    "aliases": [
+     "provolone",
+     "smoked provolone",
+     "provalone",
+     "provolon"
+    ]
+   },
+   {
+    "id": "monterey-jack",
+    "name": "Monterey Jack",
+    "tier": "okay",
+    "aliases": [
+     "jack",
+     "monterey jack",
+     "monterey jack cheese",
+     "monterey",
+     "monterrey jack",
+     "monteray jack"
+    ]
+   },
+   {
+    "id": "colby",
+    "name": "Colby",
+    "tier": "okay",
+    "aliases": [
+     "colby"
     ]
    },
    {
@@ -4829,7 +5238,8 @@
     "tier": "okay",
     "aliases": [
      "ricotta",
-     "ricotta cheese"
+     "ricotta cheese",
+     "ricota"
     ]
    },
    {
@@ -4856,14 +5266,6 @@
      "chevre",
      "goat cheese",
      "goats cheese"
-    ]
-   },
-   {
-    "id": "pepper-jack",
-    "name": "Pepper Jack",
-    "tier": "okay",
-    "aliases": [
-     "pepper jack"
     ]
    },
    {
@@ -4967,6 +5369,32 @@
      "pecorino",
      "pecorino romano",
      "romano"
+    ]
+   },
+   {
+    "id": "string-cheese",
+    "name": "String Cheese",
+    "tier": "okay",
+    "aliases": [
+     "string cheese"
+    ]
+   },
+   {
+    "id": "cheese-curds",
+    "name": "Cheese Curds",
+    "tier": "okay",
+    "aliases": [
+     "cheese curds",
+     "curds",
+     "squeaky cheese"
+    ]
+   },
+   {
+    "id": "velveeta",
+    "name": "Velveeta",
+    "tier": "okay",
+    "aliases": [
+     "velveeta"
     ]
    },
    {
@@ -5145,11 +5573,39 @@
     ]
    },
    {
-    "id": "string-cheese",
-    "name": "String Cheese",
+    "id": "farmer-cheese",
+    "name": "Farmer Cheese",
     "tier": "rare",
     "aliases": [
-     "string cheese"
+     "farmer cheese",
+     "farmers cheese",
+     "farmer s cheese"
+    ]
+   },
+   {
+    "id": "boursin",
+    "name": "Boursin",
+    "tier": "rare",
+    "aliases": [
+     "boursin"
+    ]
+   },
+   {
+    "id": "mizithra",
+    "name": "Mizithra",
+    "tier": "rare",
+    "aliases": [
+     "mizithra",
+     "myzithra"
+    ]
+   },
+   {
+    "id": "cougar-gold",
+    "name": "Cougar Gold",
+    "tier": "rare",
+    "aliases": [
+     "cougar gold",
+     "wsu cougar gold"
     ]
    },
    {
@@ -5436,34 +5892,6 @@
     ]
    },
    {
-    "id": "cheese-curds",
-    "name": "Cheese Curds",
-    "tier": "okay",
-    "aliases": [
-     "cheese curds",
-     "curds",
-     "squeaky cheese"
-    ]
-   },
-   {
-    "id": "velveeta",
-    "name": "Velveeta",
-    "tier": "rare",
-    "aliases": [
-     "velveeta"
-    ]
-   },
-   {
-    "id": "farmer-cheese",
-    "name": "Farmer Cheese",
-    "tier": "rare",
-    "aliases": [
-     "farmer cheese",
-     "farmers cheese",
-     "farmer s cheese"
-    ]
-   },
-   {
     "id": "quark",
     "name": "Quark",
     "tier": "superRare",
@@ -5637,14 +6065,6 @@
     ]
    },
    {
-    "id": "boursin",
-    "name": "Boursin",
-    "tier": "rare",
-    "aliases": [
-     "boursin"
-    ]
-   },
-   {
     "id": "derby",
     "name": "Derby",
     "tier": "superRare",
@@ -5683,15 +6103,6 @@
     "tier": "superRare",
     "aliases": [
      "graviera"
-    ]
-   },
-   {
-    "id": "mizithra",
-    "name": "Mizithra",
-    "tier": "superRare",
-    "aliases": [
-     "mizithra",
-     "myzithra"
     ]
    },
    {
@@ -5888,6 +6299,65 @@
      "minas cheese",
      "queijo minas"
     ]
+   },
+   {
+    "id": "bocconcini",
+    "name": "Bocconcini",
+    "tier": "superRare",
+    "aliases": [
+     "bocconcini"
+    ]
+   },
+   {
+    "id": "queso-quesadilla",
+    "name": "Queso Quesadilla",
+    "tier": "superRare",
+    "aliases": [
+     "queso quesadilla",
+     "quesadilla cheese"
+    ]
+   },
+   {
+    "id": "rogue-river-blue",
+    "name": "Rogue River Blue",
+    "tier": "superRare",
+    "aliases": [
+     "rogue river blue"
+    ]
+   },
+   {
+    "id": "pimento-cheese",
+    "name": "Pimento Cheese",
+    "tier": "superRare",
+    "aliases": [
+     "pimento cheese",
+     "pimiento cheese"
+    ]
+   },
+   {
+    "id": "labneh",
+    "name": "Labneh",
+    "tier": "superRare",
+    "aliases": [
+     "labneh",
+     "labne"
+    ]
+   },
+   {
+    "id": "requeson",
+    "name": "Requeson",
+    "tier": "superRare",
+    "aliases": [
+     "requeson"
+    ]
+   },
+   {
+    "id": "single-gloucester",
+    "name": "Single Gloucester",
+    "tier": "superRare",
+    "aliases": [
+     "single gloucester"
+    ]
    }
   ],
   "reject": [
@@ -5917,7 +6387,15 @@
      "apple",
      "green apple",
      "red apple",
-     "granny smith"
+     "granny smith",
+     "fuji",
+     "gala",
+     "honeycrisp",
+     "pink lady",
+     "golden delicious",
+     "red delicious",
+     "apples",
+     "cosmic crisp"
     ]
    },
    {
@@ -5926,7 +6404,9 @@
     "tier": "common",
     "aliases": [
      "banana",
-     "bannana"
+     "bannana",
+     "bananas",
+     "banannas"
     ]
    },
    {
@@ -5934,7 +6414,9 @@
     "name": "Orange",
     "tier": "common",
     "aliases": [
-     "orange"
+     "orange",
+     "oranges",
+     "navel orange"
     ]
    },
    {
@@ -5943,7 +6425,8 @@
     "tier": "common",
     "aliases": [
      "strawberry",
-     "strawberries"
+     "strawberries",
+     "strawbery"
     ]
    },
    {
@@ -5952,7 +6435,12 @@
     "tier": "common",
     "aliases": [
      "grape",
-     "grapes"
+     "grapes",
+     "concord grape",
+     "green grapes",
+     "red grapes",
+     "raisin",
+     "raisins"
     ]
    },
    {
@@ -5960,7 +6448,9 @@
     "name": "Watermelon",
     "tier": "common",
     "aliases": [
-     "watermelon"
+     "watermelon",
+     "water melon",
+     "watermelons"
     ]
    },
    {
@@ -5969,7 +6459,8 @@
     "tier": "common",
     "aliases": [
      "pineapple",
-     "pinapple"
+     "pinapple",
+     "pineapples"
     ]
    },
    {
@@ -5987,7 +6478,8 @@
     "name": "Peach",
     "tier": "common",
     "aliases": [
-     "peach"
+     "peach",
+     "peaches"
     ]
    },
    {
@@ -5995,7 +6487,12 @@
     "name": "Pear",
     "tier": "common",
     "aliases": [
-     "pear"
+     "pear",
+     "asian pear",
+     "bartlett pear",
+     "pears",
+     "anjou pear",
+     "bosc pear"
     ]
    },
    {
@@ -6013,7 +6510,11 @@
     "tier": "common",
     "aliases": [
      "cherry",
-     "cherries"
+     "cherries",
+     "bing cherry",
+     "rainier cherry",
+     "sweet cherry",
+     "sour cherry"
     ]
    },
    {
@@ -6021,7 +6522,8 @@
     "name": "Lemon",
     "tier": "okay",
     "aliases": [
-     "lemon"
+     "lemon",
+     "lemons"
     ]
    },
    {
@@ -6029,7 +6531,8 @@
     "name": "Lime",
     "tier": "okay",
     "aliases": [
-     "lime"
+     "lime",
+     "limes"
     ]
    },
    {
@@ -6049,7 +6552,9 @@
     "tier": "okay",
     "aliases": [
      "raspberry",
-     "raspberries"
+     "raspberries",
+     "rasberry",
+     "rasberries"
     ]
    },
    {
@@ -6057,7 +6562,10 @@
     "name": "Plum",
     "tier": "okay",
     "aliases": [
-     "plum"
+     "plum",
+     "plums",
+     "prune",
+     "prunes"
     ]
    },
    {
@@ -6095,7 +6603,8 @@
     "name": "Coconut",
     "tier": "okay",
     "aliases": [
-     "coconut"
+     "coconut",
+     "coconuts"
     ]
    },
    {
@@ -6103,7 +6612,8 @@
     "name": "Apricot",
     "tier": "okay",
     "aliases": [
-     "apricot"
+     "apricot",
+     "apricots"
     ]
    },
    {
@@ -6139,7 +6649,8 @@
     "tier": "okay",
     "aliases": [
      "tangerine",
-     "tangarine"
+     "tangarine",
+     "tangerines"
     ]
    },
    {
@@ -6149,7 +6660,8 @@
     "aliases": [
      "clementine",
      "cutie",
-     "cuties"
+     "cuties",
+     "clementines"
     ]
    },
    {
@@ -6157,7 +6669,8 @@
     "name": "Nectarine",
     "tier": "okay",
     "aliases": [
-     "nectarine"
+     "nectarine",
+     "nectarines"
     ]
    },
    {
@@ -6165,7 +6678,8 @@
     "name": "Avocado",
     "tier": "okay",
     "aliases": [
-     "avocado"
+     "avocado",
+     "avocados"
     ]
    },
    {
@@ -6174,7 +6688,8 @@
     "tier": "okay",
     "aliases": [
      "cranberry",
-     "cranberries"
+     "cranberries",
+     "craisins"
     ]
    },
    {
@@ -6184,15 +6699,6 @@
     "aliases": [
      "fig",
      "figs"
-    ]
-   },
-   {
-    "id": "date",
-    "name": "Date",
-    "tier": "okay",
-    "aliases": [
-     "date",
-     "dates"
     ]
    },
    {
@@ -6227,9 +6733,27 @@
     ]
    },
    {
+    "id": "melon",
+    "name": "Melon",
+    "tier": "okay",
+    "aliases": [
+     "melon",
+     "melons"
+    ]
+   },
+   {
+    "id": "date",
+    "name": "Date",
+    "tier": "rare",
+    "aliases": [
+     "date",
+     "dates"
+    ]
+   },
+   {
     "id": "guava",
     "name": "Guava",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "guava",
      "guavas"
@@ -6238,7 +6762,7 @@
    {
     "id": "lychee",
     "name": "Lychee",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "lichee",
      "litchi",
@@ -6475,6 +6999,78 @@
     ]
    },
    {
+    "id": "marionberry",
+    "name": "Marionberry",
+    "tier": "rare",
+    "aliases": [
+     "marionberry",
+     "marionberries"
+    ]
+   },
+   {
+    "id": "salmonberry",
+    "name": "Salmonberry",
+    "tier": "rare",
+    "aliases": [
+     "salmonberry",
+     "salmonberries"
+    ]
+   },
+   {
+    "id": "rhubarb",
+    "name": "Rhubarb",
+    "tier": "rare",
+    "aliases": [
+     "rhubarb"
+    ]
+   },
+   {
+    "id": "goji-berry",
+    "name": "Goji Berry",
+    "tier": "rare",
+    "aliases": [
+     "goji berry",
+     "goji",
+     "wolfberry",
+     "goji berries"
+    ]
+   },
+   {
+    "id": "crabapple",
+    "name": "Crabapple",
+    "tier": "rare",
+    "aliases": [
+     "crabapple",
+     "crab apple"
+    ]
+   },
+   {
+    "id": "tangelo",
+    "name": "Tangelo",
+    "tier": "rare",
+    "aliases": [
+     "tangelo",
+     "minneola"
+    ]
+   },
+   {
+    "id": "key-lime",
+    "name": "Key Lime",
+    "tier": "rare",
+    "aliases": [
+     "key lime"
+    ]
+   },
+   {
+    "id": "thimbleberry",
+    "name": "Thimbleberry",
+    "tier": "rare",
+    "aliases": [
+     "thimbleberry",
+     "thimbleberries"
+    ]
+   },
+   {
     "id": "rambutan",
     "name": "Rambutan",
     "tier": "superRare",
@@ -6656,30 +7252,12 @@
     ]
    },
    {
-    "id": "marionberry",
-    "name": "Marionberry",
-    "tier": "superRare",
-    "aliases": [
-     "marionberry",
-     "marionberries"
-    ]
-   },
-   {
     "id": "tayberry",
     "name": "Tayberry",
     "tier": "superRare",
     "aliases": [
      "tayberry",
      "tayberries"
-    ]
-   },
-   {
-    "id": "salmonberry",
-    "name": "Salmonberry",
-    "tier": "superRare",
-    "aliases": [
-     "salmonberry",
-     "salmonberries"
     ]
    },
    {
@@ -6713,60 +7291,6 @@
     "tier": "superRare",
     "aliases": [
      "pluot"
-    ]
-   },
-   {
-    "id": "melon",
-    "name": "Melon",
-    "tier": "okay",
-    "aliases": [
-     "melon",
-     "melons"
-    ]
-   },
-   {
-    "id": "rhubarb",
-    "name": "Rhubarb",
-    "tier": "rare",
-    "aliases": [
-     "rhubarb"
-    ]
-   },
-   {
-    "id": "goji-berry",
-    "name": "Goji Berry",
-    "tier": "rare",
-    "aliases": [
-     "goji berry",
-     "goji",
-     "wolfberry",
-     "goji berries"
-    ]
-   },
-   {
-    "id": "crabapple",
-    "name": "Crabapple",
-    "tier": "rare",
-    "aliases": [
-     "crabapple",
-     "crab apple"
-    ]
-   },
-   {
-    "id": "tangelo",
-    "name": "Tangelo",
-    "tier": "rare",
-    "aliases": [
-     "tangelo",
-     "minneola"
-    ]
-   },
-   {
-    "id": "key-lime",
-    "name": "Key Lime",
-    "tier": "rare",
-    "aliases": [
-     "key lime"
     ]
    },
    {
@@ -6965,6 +7489,107 @@
     "aliases": [
      "squash"
     ]
+   },
+   {
+    "id": "oregon-grape",
+    "name": "Oregon Grape",
+    "tier": "superRare",
+    "aliases": [
+     "oregon grape",
+     "oregon grapes"
+    ]
+   },
+   {
+    "id": "salal",
+    "name": "Salal",
+    "tier": "superRare",
+    "aliases": [
+     "salal",
+     "salal berry",
+     "salal berries"
+    ]
+   },
+   {
+    "id": "rose-hip",
+    "name": "Rose Hip",
+    "tier": "superRare",
+    "aliases": [
+     "rose hip",
+     "rosehip",
+     "rose hips",
+     "rosehips"
+    ]
+   },
+   {
+    "id": "kiwiberry",
+    "name": "Kiwiberry",
+    "tier": "superRare",
+    "aliases": [
+     "kiwiberry",
+     "kiwi berry",
+     "hardy kiwi",
+     "kiwiberries"
+    ]
+   },
+   {
+    "id": "sugar-apple",
+    "name": "Sugar Apple",
+    "tier": "superRare",
+    "aliases": [
+     "sugar apple",
+     "sweetsop"
+    ]
+   },
+   {
+    "id": "atemoya",
+    "name": "Atemoya",
+    "tier": "superRare",
+    "aliases": [
+     "atemoya"
+    ]
+   },
+   {
+    "id": "black-sapote",
+    "name": "Black Sapote",
+    "tier": "superRare",
+    "aliases": [
+     "black sapote",
+     "chocolate pudding fruit"
+    ]
+   },
+   {
+    "id": "surinam-cherry",
+    "name": "Surinam Cherry",
+    "tier": "superRare",
+    "aliases": [
+     "surinam cherry",
+     "pitanga"
+    ]
+   },
+   {
+    "id": "granadilla",
+    "name": "Granadilla",
+    "tier": "superRare",
+    "aliases": [
+     "granadilla"
+    ]
+   },
+   {
+    "id": "nance",
+    "name": "Nance",
+    "tier": "superRare",
+    "aliases": [
+     "nance"
+    ]
+   },
+   {
+    "id": "wineberry",
+    "name": "Wineberry",
+    "tier": "superRare",
+    "aliases": [
+     "wineberry",
+     "wineberries"
+    ]
    }
   ],
   "reject": [
@@ -6992,7 +7617,8 @@
     "tier": "common",
     "aliases": [
      "carrot",
-     "carrots"
+     "carrots",
+     "baby carrots"
     ]
    },
    {
@@ -7002,7 +7628,8 @@
     "aliases": [
      "broccoli",
      "brocoli",
-     "brocolli"
+     "brocolli",
+     "broccolli"
     ]
    },
    {
@@ -7017,7 +7644,12 @@
      "russet",
      "russet potato",
      "red potato",
-     "yukon gold"
+     "yukon gold",
+     "red potatoes",
+     "baked potato",
+     "spud",
+     "spuds",
+     "fingerling"
     ]
    },
    {
@@ -7030,7 +7662,11 @@
      "romaine lettuce",
      "iceberg",
      "iceberg lettuce",
-     "butter lettuce"
+     "butter lettuce",
+     "green leaf lettuce",
+     "red leaf lettuce",
+     "leaf lettuce",
+     "head lettuce"
     ]
    },
    {
@@ -7042,7 +7678,9 @@
      "maize",
      "sweet corn",
      "corn on the cob",
-     "sweetcorn"
+     "sweetcorn",
+     "corn cob",
+     "ears of corn"
     ]
    },
    {
@@ -7066,7 +7704,8 @@
      "string beans",
      "beans",
      "french beans",
-     "haricots verts"
+     "haricots verts",
+     "greenbeans"
     ]
    },
    {
@@ -7075,7 +7714,8 @@
     "tier": "common",
     "aliases": [
      "spinach",
-     "spinnach"
+     "spinnach",
+     "baby spinach"
     ]
    },
    {
@@ -7097,7 +7737,10 @@
      "red onion",
      "white onion",
      "yellow onion",
-     "vidalia onion"
+     "vidalia onion",
+     "sweet onion",
+     "walla walla onion",
+     "walla walla sweet"
     ]
    },
    {
@@ -7107,7 +7750,23 @@
     "aliases": [
      "cucumber",
      "cucumbers",
-     "cuke"
+     "cuke",
+     "pickle",
+     "pickles"
+    ]
+   },
+   {
+    "id": "tomato",
+    "name": "Tomato",
+    "tier": "common",
+    "aliases": [
+     "tomato",
+     "tomatoes",
+     "tomatoe",
+     "cherry tomato",
+     "cherry tomatoes",
+     "roma tomato",
+     "tomatos"
     ]
    },
    {
@@ -7139,7 +7798,8 @@
      "courgette",
      "zucchini",
      "zuchini",
-     "zucchinni"
+     "zucchinni",
+     "zuchinni"
     ]
    },
    {
@@ -7207,7 +7867,11 @@
      "portobello",
      "portabella",
      "shiitake",
-     "button mushroom"
+     "button mushroom",
+     "cremini",
+     "chanterelle",
+     "chanterelles",
+     "oyster mushroom"
     ]
    },
    {
@@ -7286,9 +7950,19 @@
     ]
    },
    {
+    "id": "scallion",
+    "name": "Scallion",
+    "tier": "okay",
+    "aliases": [
+     "green onion",
+     "scallion",
+     "spring onion"
+    ]
+   },
+   {
     "id": "leek",
     "name": "Leek",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "leek"
     ]
@@ -7296,7 +7970,7 @@
    {
     "id": "okra",
     "name": "Okra",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "okra"
     ]
@@ -7401,16 +8075,6 @@
     "tier": "rare",
     "aliases": [
      "shallot"
-    ]
-   },
-   {
-    "id": "scallion",
-    "name": "Scallion",
-    "tier": "rare",
-    "aliases": [
-     "green onion",
-     "scallion",
-     "spring onion"
     ]
    },
    {
@@ -7566,6 +8230,59 @@
     "tier": "rare",
     "aliases": [
      "horseradish"
+    ]
+   },
+   {
+    "id": "chili-pepper",
+    "name": "Chili Pepper",
+    "tier": "rare",
+    "aliases": [
+     "chili pepper",
+     "chili",
+     "chile",
+     "chilli",
+     "hot pepper",
+     "chili peppers",
+     "chile pepper"
+    ]
+   },
+   {
+    "id": "napa-cabbage",
+    "name": "Napa Cabbage",
+    "tier": "rare",
+    "aliases": [
+     "napa cabbage",
+     "chinese cabbage",
+     "napa"
+    ]
+   },
+   {
+    "id": "sugar-snap-peas",
+    "name": "Sugar Snap Peas",
+    "tier": "rare",
+    "aliases": [
+     "sugar snap peas",
+     "snap peas",
+     "sugar snap",
+     "snap pea",
+     "sugar snap pea"
+    ]
+   },
+   {
+    "id": "rhubarb",
+    "name": "Rhubarb",
+    "tier": "rare",
+    "aliases": [
+     "rhubarb"
+    ]
+   },
+   {
+    "id": "yellow-squash",
+    "name": "Yellow Squash",
+    "tier": "rare",
+    "aliases": [
+     "yellow squash",
+     "crookneck squash"
     ]
    },
    {
@@ -7791,33 +8508,6 @@
     ]
    },
    {
-    "id": "tomato",
-    "name": "Tomato",
-    "tier": "common",
-    "aliases": [
-     "tomato",
-     "tomatoes",
-     "tomatoe",
-     "cherry tomato",
-     "cherry tomatoes",
-     "roma tomato"
-    ]
-   },
-   {
-    "id": "chili-pepper",
-    "name": "Chili Pepper",
-    "tier": "rare",
-    "aliases": [
-     "chili pepper",
-     "chili",
-     "chile",
-     "chilli",
-     "hot pepper",
-     "chili peppers",
-     "chile pepper"
-    ]
-   },
-   {
     "id": "habanero",
     "name": "Habanero",
     "tier": "superRare",
@@ -7836,36 +8526,6 @@
     ]
    },
    {
-    "id": "napa-cabbage",
-    "name": "Napa Cabbage",
-    "tier": "rare",
-    "aliases": [
-     "napa cabbage",
-     "chinese cabbage",
-     "napa"
-    ]
-   },
-   {
-    "id": "sugar-snap-peas",
-    "name": "Sugar Snap Peas",
-    "tier": "rare",
-    "aliases": [
-     "sugar snap peas",
-     "snap peas",
-     "sugar snap",
-     "snap pea",
-     "sugar snap pea"
-    ]
-   },
-   {
-    "id": "rhubarb",
-    "name": "Rhubarb",
-    "tier": "rare",
-    "aliases": [
-     "rhubarb"
-    ]
-   },
-   {
     "id": "black-eyed-peas",
     "name": "Black-Eyed Peas",
     "tier": "superRare",
@@ -7873,15 +8533,6 @@
      "black eyed peas",
      "blackeyed peas",
      "cowpeas"
-    ]
-   },
-   {
-    "id": "yellow-squash",
-    "name": "Yellow Squash",
-    "tier": "rare",
-    "aliases": [
-     "yellow squash",
-     "crookneck squash"
     ]
    },
    {
@@ -8009,6 +8660,76 @@
      "calabash",
      "opo squash"
     ]
+   },
+   {
+    "id": "anaheim-pepper",
+    "name": "Anaheim Pepper",
+    "tier": "superRare",
+    "aliases": [
+     "anaheim pepper",
+     "anaheim",
+     "anaheim chili"
+    ]
+   },
+   {
+    "id": "serrano-pepper",
+    "name": "Serrano Pepper",
+    "tier": "superRare",
+    "aliases": [
+     "serrano pepper",
+     "serrano",
+     "serranos"
+    ]
+   },
+   {
+    "id": "banana-pepper",
+    "name": "Banana Pepper",
+    "tier": "superRare",
+    "aliases": [
+     "banana pepper",
+     "banana peppers"
+    ]
+   },
+   {
+    "id": "pepperoncini",
+    "name": "Pepperoncini",
+    "tier": "superRare",
+    "aliases": [
+     "pepperoncini",
+     "pepperoncinis"
+    ]
+   },
+   {
+    "id": "yardlong-bean",
+    "name": "Yardlong Bean",
+    "tier": "superRare",
+    "aliases": [
+     "yardlong bean",
+     "long bean",
+     "chinese long bean",
+     "long beans",
+     "snake bean"
+    ]
+   },
+   {
+    "id": "water-spinach",
+    "name": "Water Spinach",
+    "tier": "superRare",
+    "aliases": [
+     "water spinach",
+     "kangkong",
+     "ong choy"
+    ]
+   },
+   {
+    "id": "morel",
+    "name": "Morel",
+    "tier": "superRare",
+    "aliases": [
+     "morel",
+     "morels",
+     "morel mushroom"
+    ]
    }
   ],
   "reject": [
@@ -8037,7 +8758,9 @@
      "upright piano",
      "electric piano",
      "digital piano",
-     "pianoforte"
+     "pianoforte",
+     "pianos",
+     "piano forte"
     ]
    },
    {
@@ -8051,7 +8774,8 @@
      "classical guitar",
      "twelve string guitar",
      "12 string guitar",
-     "guitars"
+     "guitars",
+     "gitar"
     ]
    },
    {
@@ -8075,7 +8799,8 @@
      "fiddle",
      "violin",
      "violen",
-     "electric violin"
+     "electric violin",
+     "violins"
     ]
    },
    {
@@ -8083,7 +8808,9 @@
     "name": "Trumpet",
     "tier": "common",
     "aliases": [
-     "trumpet"
+     "trumpet",
+     "trumpets",
+     "trumpit"
     ]
    },
    {
@@ -8091,7 +8818,8 @@
     "name": "Flute",
     "tier": "common",
     "aliases": [
-     "flute"
+     "flute",
+     "flutes"
     ]
    },
    {
@@ -8107,7 +8835,9 @@
      "tenor sax",
      "tenor saxophone",
      "baritone sax",
-     "soprano sax"
+     "soprano sax",
+     "saxophones",
+     "saxaphones"
     ]
    },
    {
@@ -8116,7 +8846,8 @@
     "tier": "okay",
     "aliases": [
      "clarinet",
-     "clarinette"
+     "clarinette",
+     "clarinets"
     ]
    },
    {
@@ -8126,7 +8857,8 @@
     "aliases": [
      "cello",
      "violoncello",
-     "chello"
+     "chello",
+     "cellos"
     ]
    },
    {
@@ -8164,7 +8896,8 @@
      "uke",
      "ukulele",
      "ukelele",
-     "ukalele"
+     "ukalele",
+     "ukulelee"
     ]
    },
    {
@@ -8190,7 +8923,8 @@
     "aliases": [
      "harmonica",
      "harmonika",
-     "blues harp"
+     "blues harp",
+     "mouth organ"
     ]
    },
    {
@@ -8222,7 +8956,8 @@
     "aliases": [
      "xylophone",
      "xylaphone",
-     "zylophone"
+     "zylophone",
+     "xylophones"
     ]
    },
    {
@@ -8257,7 +8992,8 @@
     "aliases": [
      "accordion",
      "accordian",
-     "piano accordion"
+     "piano accordion",
+     "acordion"
     ]
    },
    {
@@ -8266,7 +9002,8 @@
     "tier": "okay",
     "aliases": [
      "tambourine",
-     "tamborine"
+     "tamborine",
+     "timbrel"
     ]
    },
    {
@@ -8284,7 +9021,8 @@
     "aliases": [
      "bagpipe",
      "bagpipes",
-     "bag pipes"
+     "bag pipes",
+     "bagpies"
     ]
    },
    {
@@ -8580,6 +9318,121 @@
     ]
    },
    {
+    "id": "kalimba",
+    "name": "Kalimba",
+    "tier": "rare",
+    "aliases": [
+     "kalimba",
+     "mbira",
+     "thumb piano"
+    ]
+   },
+   {
+    "id": "sousaphone",
+    "name": "Sousaphone",
+    "tier": "rare",
+    "aliases": [
+     "sousaphone"
+    ]
+   },
+   {
+    "id": "flugelhorn",
+    "name": "Flugelhorn",
+    "tier": "rare",
+    "aliases": [
+     "flugelhorn"
+    ]
+   },
+   {
+    "id": "cajon",
+    "name": "Cajon",
+    "tier": "rare",
+    "aliases": [
+     "cajon"
+    ]
+   },
+   {
+    "id": "tubular-bells",
+    "name": "Tubular Bells",
+    "tier": "rare",
+    "aliases": [
+     "chimes",
+     "tubular bells",
+     "orchestra chimes"
+    ]
+   },
+   {
+    "id": "bass-drum",
+    "name": "Bass Drum",
+    "tier": "rare",
+    "aliases": [
+     "bass drum",
+     "kick drum"
+    ]
+   },
+   {
+    "id": "bass-clarinet",
+    "name": "Bass Clarinet",
+    "tier": "rare",
+    "aliases": [
+     "bass clarinet"
+    ]
+   },
+   {
+    "id": "gong",
+    "name": "Gong",
+    "tier": "rare",
+    "aliases": [
+     "gong"
+    ]
+   },
+   {
+    "id": "handbells",
+    "name": "Handbells",
+    "tier": "rare",
+    "aliases": [
+     "handbells",
+     "hand bells",
+     "handbell",
+     "hand bell"
+    ]
+   },
+   {
+    "id": "jaw-harp",
+    "name": "Jaw Harp",
+    "tier": "rare",
+    "aliases": [
+     "jaw harp",
+     "jews harp",
+     "juice harp"
+    ]
+   },
+   {
+    "id": "fife",
+    "name": "Fife",
+    "tier": "rare",
+    "aliases": [
+     "fife"
+    ]
+   },
+   {
+    "id": "harmonium",
+    "name": "Harmonium",
+    "tier": "rare",
+    "aliases": [
+     "harmonium"
+    ]
+   },
+   {
+    "id": "baritone-horn",
+    "name": "Baritone Horn",
+    "tier": "rare",
+    "aliases": [
+     "baritone horn",
+     "baritone"
+    ]
+   },
+   {
     "id": "hurdy-gurdy",
     "name": "Hurdy-Gurdy",
     "tier": "superRare",
@@ -8637,16 +9490,6 @@
     ]
    },
    {
-    "id": "kalimba",
-    "name": "Kalimba",
-    "tier": "superRare",
-    "aliases": [
-     "kalimba",
-     "mbira",
-     "thumb piano"
-    ]
-   },
-   {
     "id": "zither",
     "name": "Zither",
     "tier": "superRare",
@@ -8661,22 +9504,6 @@
     "aliases": [
      "handpan",
      "hang drum"
-    ]
-   },
-   {
-    "id": "sousaphone",
-    "name": "Sousaphone",
-    "tier": "superRare",
-    "aliases": [
-     "sousaphone"
-    ]
-   },
-   {
-    "id": "flugelhorn",
-    "name": "Flugelhorn",
-    "tier": "superRare",
-    "aliases": [
-     "flugelhorn"
     ]
    },
    {
@@ -8727,14 +9554,6 @@
     "tier": "superRare",
     "aliases": [
      "bodhran"
-    ]
-   },
-   {
-    "id": "cajon",
-    "name": "Cajon",
-    "tier": "superRare",
-    "aliases": [
-     "cajon"
     ]
    },
    {
@@ -8852,16 +9671,6 @@
     ]
    },
    {
-    "id": "tubular-bells",
-    "name": "Tubular Bells",
-    "tier": "superRare",
-    "aliases": [
-     "chimes",
-     "tubular bells",
-     "orchestra chimes"
-    ]
-   },
-   {
     "id": "sackbut",
     "name": "Sackbut",
     "tier": "superRare",
@@ -8887,68 +9696,6 @@
      "steel guitar",
      "lap steel",
      "lap steel guitar"
-    ]
-   },
-   {
-    "id": "bass-drum",
-    "name": "Bass Drum",
-    "tier": "rare",
-    "aliases": [
-     "bass drum",
-     "kick drum"
-    ]
-   },
-   {
-    "id": "bass-clarinet",
-    "name": "Bass Clarinet",
-    "tier": "superRare",
-    "aliases": [
-     "bass clarinet"
-    ]
-   },
-   {
-    "id": "gong",
-    "name": "Gong",
-    "tier": "rare",
-    "aliases": [
-     "gong"
-    ]
-   },
-   {
-    "id": "handbells",
-    "name": "Handbells",
-    "tier": "rare",
-    "aliases": [
-     "handbells",
-     "hand bells",
-     "handbell",
-     "hand bell"
-    ]
-   },
-   {
-    "id": "jaw-harp",
-    "name": "Jaw Harp",
-    "tier": "rare",
-    "aliases": [
-     "jaw harp",
-     "jews harp",
-     "juice harp"
-    ]
-   },
-   {
-    "id": "fife",
-    "name": "Fife",
-    "tier": "rare",
-    "aliases": [
-     "fife"
-    ]
-   },
-   {
-    "id": "harmonium",
-    "name": "Harmonium",
-    "tier": "rare",
-    "aliases": [
-     "harmonium"
     ]
    },
    {
@@ -8991,15 +9738,6 @@
     "tier": "superRare",
     "aliases": [
      "spoons"
-    ]
-   },
-   {
-    "id": "baritone-horn",
-    "name": "Baritone Horn",
-    "tier": "superRare",
-    "aliases": [
-     "baritone horn",
-     "baritone"
     ]
    },
    {
@@ -9181,6 +9919,146 @@
     "aliases": [
      "ondes martenot"
     ]
+   },
+   {
+    "id": "tenor-drums",
+    "name": "Tenor Drums",
+    "tier": "superRare",
+    "aliases": [
+     "tenor drums",
+     "quads",
+     "quints",
+     "tenors",
+     "marching tenors"
+    ]
+   },
+   {
+    "id": "slide-whistle",
+    "name": "Slide Whistle",
+    "tier": "superRare",
+    "aliases": [
+     "slide whistle",
+     "swanee whistle"
+    ]
+   },
+   {
+    "id": "psaltery",
+    "name": "Psaltery",
+    "tier": "superRare",
+    "aliases": [
+     "psaltery",
+     "bowed psaltery"
+    ]
+   },
+   {
+    "id": "kithara",
+    "name": "Kithara",
+    "tier": "superRare",
+    "aliases": [
+     "kithara",
+     "cithara"
+    ]
+   },
+   {
+    "id": "sistrum",
+    "name": "Sistrum",
+    "tier": "superRare",
+    "aliases": [
+     "sistrum"
+    ]
+   },
+   {
+    "id": "guitarron",
+    "name": "Guitarron",
+    "tier": "superRare",
+    "aliases": [
+     "guitarron"
+    ]
+   },
+   {
+    "id": "melodeon",
+    "name": "Melodeon",
+    "tier": "superRare",
+    "aliases": [
+     "melodeon",
+     "button accordion"
+    ]
+   },
+   {
+    "id": "bandoneon",
+    "name": "Bandoneon",
+    "tier": "superRare",
+    "aliases": [
+     "bandoneon"
+    ]
+   },
+   {
+    "id": "sleigh-bells",
+    "name": "Sleigh Bells",
+    "tier": "superRare",
+    "aliases": [
+     "sleigh bells",
+     "jingle bells"
+    ]
+   },
+   {
+    "id": "mridangam",
+    "name": "Mridangam",
+    "tier": "superRare",
+    "aliases": [
+     "mridangam"
+    ]
+   },
+   {
+    "id": "mandola",
+    "name": "Mandola",
+    "tier": "superRare",
+    "aliases": [
+     "mandola"
+    ]
+   },
+   {
+    "id": "bass-saxophone",
+    "name": "Bass Saxophone",
+    "tier": "superRare",
+    "aliases": [
+     "bass saxophone",
+     "bass sax"
+    ]
+   },
+   {
+    "id": "piccolo-trumpet",
+    "name": "Piccolo Trumpet",
+    "tier": "superRare",
+    "aliases": [
+     "piccolo trumpet"
+    ]
+   },
+   {
+    "id": "tabor",
+    "name": "Tabor",
+    "tier": "superRare",
+    "aliases": [
+     "tabor"
+    ]
+   },
+   {
+    "id": "vihuela",
+    "name": "Vihuela",
+    "tier": "superRare",
+    "aliases": [
+     "vihuela"
+    ]
+   },
+   {
+    "id": "clarsach",
+    "name": "Clarsach",
+    "tier": "superRare",
+    "aliases": [
+     "clarsach",
+     "celtic harp",
+     "irish harp"
+    ]
    }
   ],
   "reject": [
@@ -9249,7 +10127,8 @@
     "tier": "common",
     "aliases": [
      "sacramento",
-     "sacremento"
+     "sacremento",
+     "sacremento ca"
     ]
    },
    {
@@ -9266,7 +10145,18 @@
     "tier": "common",
     "aliases": [
      "honolulu",
-     "honalulu"
+     "honalulu",
+     "honolulu hawaii"
+    ]
+   },
+   {
+    "id": "olympia",
+    "name": "Olympia",
+    "tier": "common",
+    "aliases": [
+     "olympia",
+     "olympia wa",
+     "olympia washington"
     ]
    },
    {
@@ -9285,7 +10175,8 @@
     "aliases": [
      "tallahassee",
      "tallahasee",
-     "talahassee"
+     "talahassee",
+     "tallahasse"
     ]
    },
    {
@@ -9310,7 +10201,8 @@
     "tier": "okay",
     "aliases": [
      "indianapolis",
-     "indy"
+     "indy",
+     "indianappolis"
     ]
    },
    {
@@ -9372,7 +10264,8 @@
     "tier": "okay",
     "aliases": [
      "baton rouge",
-     "batton rouge"
+     "batton rouge",
+     "baton rogue"
     ]
    },
    {
@@ -9403,14 +10296,6 @@
     ]
    },
    {
-    "id": "olympia",
-    "name": "Olympia",
-    "tier": "okay",
-    "aliases": [
-     "olympia"
-    ]
-   },
-   {
     "id": "harrisburg",
     "name": "Harrisburg",
     "tier": "okay",
@@ -9430,9 +10315,30 @@
    {
     "id": "salem",
     "name": "Salem",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
-     "salem"
+     "salem",
+     "salem oregon",
+     "salem or"
+    ]
+   },
+   {
+    "id": "carson-city",
+    "name": "Carson City",
+    "tier": "okay",
+    "aliases": [
+     "carson city",
+     "carson"
+    ]
+   },
+   {
+    "id": "boise",
+    "name": "Boise",
+    "tier": "okay",
+    "aliases": [
+     "boise",
+     "boise idaho",
+     "boise id"
     ]
    },
    {
@@ -9504,15 +10410,6 @@
     ]
    },
    {
-    "id": "carson-city",
-    "name": "Carson City",
-    "tier": "rare",
-    "aliases": [
-     "carson city",
-     "carson"
-    ]
-   },
-   {
     "id": "lincoln",
     "name": "Lincoln",
     "tier": "rare",
@@ -9526,6 +10423,32 @@
     "tier": "rare",
     "aliases": [
      "charleston"
+    ]
+   },
+   {
+    "id": "helena",
+    "name": "Helena",
+    "tier": "rare",
+    "aliases": [
+     "helena"
+    ]
+   },
+   {
+    "id": "cheyenne",
+    "name": "Cheyenne",
+    "tier": "rare",
+    "aliases": [
+     "cheyenne",
+     "cheyene",
+     "cheyanne"
+    ]
+   },
+   {
+    "id": "topeka",
+    "name": "Topeka",
+    "tier": "rare",
+    "aliases": [
+     "topeka"
     ]
    },
    {
@@ -9544,14 +10467,6 @@
     "aliases": [
      "pierre",
      "pierre sd"
-    ]
-   },
-   {
-    "id": "helena",
-    "name": "Helena",
-    "tier": "superRare",
-    "aliases": [
-     "helena"
     ]
    },
    {
@@ -9588,15 +10503,6 @@
     ]
    },
    {
-    "id": "cheyenne",
-    "name": "Cheyenne",
-    "tier": "superRare",
-    "aliases": [
-     "cheyenne",
-     "cheyene"
-    ]
-   },
-   {
     "id": "dover",
     "name": "Dover",
     "tier": "superRare",
@@ -9610,22 +10516,6 @@
     "tier": "superRare",
     "aliases": [
      "concord"
-    ]
-   },
-   {
-    "id": "topeka",
-    "name": "Topeka",
-    "tier": "superRare",
-    "aliases": [
-     "topeka"
-    ]
-   },
-   {
-    "id": "boise",
-    "name": "Boise",
-    "tier": "superRare",
-    "aliases": [
-     "boise"
     ]
    }
   ],
@@ -9701,7 +10591,11 @@
     "name": "Diamond",
     "tier": "common",
     "aliases": [
-     "diamond"
+     "diamond",
+     "diamonds",
+     "black diamond",
+     "pink diamond",
+     "yellow diamond"
     ]
    },
    {
@@ -9710,7 +10604,8 @@
     "tier": "common",
     "aliases": [
      "ruby",
-     "rubies"
+     "rubies",
+     "star ruby"
     ]
    },
    {
@@ -9719,7 +10614,9 @@
     "tier": "common",
     "aliases": [
      "emerald",
-     "emerold"
+     "emerold",
+     "emeralds",
+     "emrald"
     ]
    },
    {
@@ -9741,7 +10638,8 @@
     "aliases": [
      "amethyst",
      "amythest",
-     "amethist"
+     "amethist",
+     "amethysts"
     ]
    },
    {
@@ -9751,7 +10649,8 @@
     "aliases": [
      "pearl",
      "mother of pearl",
-     "black pearl"
+     "black pearl",
+     "pearls"
     ]
    },
    {
@@ -9761,7 +10660,8 @@
     "aliases": [
      "opal",
      "fire opal",
-     "black opal"
+     "black opal",
+     "opals"
     ]
    },
    {
@@ -9771,7 +10671,8 @@
     "aliases": [
      "topaz",
      "blue topaz",
-     "imperial topaz"
+     "imperial topaz",
+     "topas"
     ]
    },
    {
@@ -9789,7 +10690,8 @@
     "name": "Garnet",
     "tier": "okay",
     "aliases": [
-     "garnet"
+     "garnet",
+     "garnets"
     ]
    },
    {
@@ -9845,7 +10747,8 @@
     "aliases": [
      "quartz",
      "clear quartz",
-     "rock crystal"
+     "rock crystal",
+     "quarts"
     ]
    },
    {
@@ -9854,15 +10757,6 @@
     "tier": "okay",
     "aliases": [
      "citrine"
-    ]
-   },
-   {
-    "id": "tanzanite",
-    "name": "Tanzanite",
-    "tier": "okay",
-    "aliases": [
-     "tanzanite",
-     "tanzinite"
     ]
    },
    {
@@ -9894,6 +10788,15 @@
     ]
    },
    {
+    "id": "tanzanite",
+    "name": "Tanzanite",
+    "tier": "rare",
+    "aliases": [
+     "tanzanite",
+     "tanzinite"
+    ]
+   },
+   {
     "id": "jasper",
     "name": "Jasper",
     "tier": "rare",
@@ -9906,7 +10809,9 @@
     "name": "Agate",
     "tier": "rare",
     "aliases": [
-     "agate"
+     "agate",
+     "blue lace agate",
+     "moss agate"
     ]
    },
    {
@@ -10059,6 +10964,30 @@
     ]
    },
    {
+    "id": "fluorite",
+    "name": "Fluorite",
+    "tier": "rare",
+    "aliases": [
+     "fluorite"
+    ]
+   },
+   {
+    "id": "moissanite",
+    "name": "Moissanite",
+    "tier": "rare",
+    "aliases": [
+     "moissanite"
+    ]
+   },
+   {
+    "id": "sunstone",
+    "name": "Sunstone",
+    "tier": "rare",
+    "aliases": [
+     "sunstone"
+    ]
+   },
+   {
     "id": "benitoite",
     "name": "Benitoite",
     "tier": "superRare",
@@ -10188,14 +11117,6 @@
     ]
    },
    {
-    "id": "fluorite",
-    "name": "Fluorite",
-    "tier": "superRare",
-    "aliases": [
-     "fluorite"
-    ]
-   },
-   {
     "id": "sodalite",
     "name": "Sodalite",
     "tier": "superRare",
@@ -10303,14 +11224,6 @@
     ]
    },
    {
-    "id": "moissanite",
-    "name": "Moissanite",
-    "tier": "superRare",
-    "aliases": [
-     "moissanite"
-    ]
-   },
-   {
     "id": "aventurine",
     "name": "Aventurine",
     "tier": "superRare",
@@ -10340,14 +11253,6 @@
     "tier": "superRare",
     "aliases": [
      "howlite"
-    ]
-   },
-   {
-    "id": "sunstone",
-    "name": "Sunstone",
-    "tier": "superRare",
-    "aliases": [
-     "sunstone"
     ]
    },
    {
@@ -10463,6 +11368,54 @@
     "aliases": [
      "rubellite"
     ]
+   },
+   {
+    "id": "petrified-wood",
+    "name": "Petrified Wood",
+    "tier": "superRare",
+    "aliases": [
+     "petrified wood"
+    ]
+   },
+   {
+    "id": "unakite",
+    "name": "Unakite",
+    "tier": "superRare",
+    "aliases": [
+     "unakite"
+    ]
+   },
+   {
+    "id": "serpentine",
+    "name": "Serpentine",
+    "tier": "superRare",
+    "aliases": [
+     "serpentine"
+    ]
+   },
+   {
+    "id": "fire-agate",
+    "name": "Fire Agate",
+    "tier": "superRare",
+    "aliases": [
+     "fire agate"
+    ]
+   },
+   {
+    "id": "lepidolite",
+    "name": "Lepidolite",
+    "tier": "superRare",
+    "aliases": [
+     "lepidolite"
+    ]
+   },
+   {
+    "id": "smithsonite",
+    "name": "Smithsonite",
+    "tier": "superRare",
+    "aliases": [
+     "smithsonite"
+    ]
    }
   ],
   "reject": [
@@ -10509,7 +11462,9 @@
     "tier": "common",
     "aliases": [
      "robin",
-     "american robin"
+     "american robin",
+     "robins",
+     "robin redbreast"
     ]
    },
    {
@@ -10517,7 +11472,9 @@
     "name": "Cardinal",
     "tier": "common",
     "aliases": [
-     "cardinal"
+     "cardinal",
+     "cardinals",
+     "northern cardinal"
     ]
    },
    {
@@ -10535,7 +11492,9 @@
     "name": "Crow",
     "tier": "common",
     "aliases": [
-     "crow"
+     "crow",
+     "crows",
+     "american crow"
     ]
    },
    {
@@ -10548,7 +11507,12 @@
      "snowy owl",
      "great horned owl",
      "horned owl",
-     "owls"
+     "owls",
+     "spotted owl",
+     "screech owl",
+     "burrowing owl",
+     "eagle owl",
+     "barred owl"
     ]
    },
    {
@@ -10568,7 +11532,10 @@
     "aliases": [
      "hawk",
      "red tailed hawk",
-     "redtail hawk"
+     "redtail hawk",
+     "harris hawk",
+     "coopers hawk",
+     "hawks"
     ]
    },
    {
@@ -10579,7 +11546,8 @@
      "parrot",
      "african grey",
      "african gray",
-     "parrots"
+     "parrots",
+     "parot"
     ]
    },
    {
@@ -10599,7 +11567,8 @@
     "aliases": [
      "pigeon",
      "rock dove",
-     "rock pigeon"
+     "rock pigeon",
+     "pigeons"
     ]
    },
    {
@@ -10616,7 +11585,10 @@
     "name": "Sparrow",
     "tier": "okay",
     "aliases": [
-     "sparrow"
+     "sparrow",
+     "sparrows",
+     "song sparrow",
+     "house sparrow"
     ]
    },
    {
@@ -10625,7 +11597,10 @@
     "tier": "okay",
     "aliases": [
      "hummingbird",
-     "humming bird"
+     "humming bird",
+     "hummingbirds",
+     "annas hummingbird",
+     "rufous hummingbird"
     ]
    },
    {
@@ -10636,7 +11611,8 @@
      "gull",
      "seagull",
      "sea gull",
-     "gulls"
+     "gulls",
+     "seagulls"
     ]
    },
    {
@@ -10647,7 +11623,10 @@
      "duck",
      "mallard",
      "wood duck",
-     "ducks"
+     "ducks",
+     "mandarin duck",
+     "muscovy duck",
+     "mallard duck"
     ]
    },
    {
@@ -10666,7 +11645,8 @@
     "name": "Pelican",
     "tier": "okay",
     "aliases": [
-     "pelican"
+     "pelican",
+     "pelicans"
     ]
    },
    {
@@ -10676,7 +11656,8 @@
     "aliases": [
      "peacock",
      "peafowl",
-     "peahen"
+     "peahen",
+     "peacocks"
     ]
    },
    {
@@ -10685,7 +11666,10 @@
     "tier": "okay",
     "aliases": [
      "woodpecker",
-     "wood pecker"
+     "wood pecker",
+     "pileated woodpecker",
+     "downy woodpecker",
+     "red headed woodpecker"
     ]
    },
    {
@@ -10740,7 +11724,9 @@
      "goose",
      "geese",
      "canada goose",
-     "snow goose"
+     "snow goose",
+     "canadian goose",
+     "canadian geese"
     ]
    },
    {
@@ -10750,7 +11736,9 @@
     "aliases": [
      "buzzard",
      "vulture",
-     "turkey vulture"
+     "turkey vulture",
+     "vultures",
+     "buzzards"
     ]
    },
    {
@@ -10798,7 +11786,10 @@
     "name": "Finch",
     "tier": "okay",
     "aliases": [
-     "finch"
+     "finch",
+     "house finch",
+     "zebra finch",
+     "finches"
     ]
    },
    {
@@ -10808,7 +11799,8 @@
     "aliases": [
      "heron",
      "great blue heron",
-     "blue heron"
+     "blue heron",
+     "herons"
     ]
    },
    {
@@ -10865,6 +11857,24 @@
     ]
    },
    {
+    "id": "chickadee",
+    "name": "Chickadee",
+    "tier": "okay",
+    "aliases": [
+     "chickadee"
+    ]
+   },
+   {
+    "id": "cockatiel",
+    "name": "Cockatiel",
+    "tier": "okay",
+    "aliases": [
+     "cockatiel",
+     "cockateil",
+     "cockatiels"
+    ]
+   },
+   {
     "id": "albatross",
     "name": "Albatross",
     "tier": "rare",
@@ -10878,7 +11888,9 @@
     "tier": "rare",
     "aliases": [
      "puffin",
-     "atlantic puffin"
+     "atlantic puffin",
+     "tufted puffin",
+     "puffins"
     ]
    },
    {
@@ -10965,20 +11977,13 @@
     ]
    },
    {
-    "id": "chickadee",
-    "name": "Chickadee",
-    "tier": "rare",
-    "aliases": [
-     "chickadee"
-    ]
-   },
-   {
     "id": "swallow",
     "name": "Swallow",
     "tier": "rare",
     "aliases": [
      "swallow",
-     "barn swallow"
+     "barn swallow",
+     "swallows"
     ]
    },
    {
@@ -11073,7 +12078,8 @@
     "aliases": [
      "thrush",
      "wood thrush",
-     "song thrush"
+     "song thrush",
+     "varied thrush"
     ]
    },
    {
@@ -11218,6 +12224,78 @@
     "tier": "rare",
     "aliases": [
      "dodo"
+    ]
+   },
+   {
+    "id": "flicker",
+    "name": "Flicker",
+    "tier": "rare",
+    "aliases": [
+     "flicker"
+    ]
+   },
+   {
+    "id": "towhee",
+    "name": "Towhee",
+    "tier": "rare",
+    "aliases": [
+     "towhee"
+    ]
+   },
+   {
+    "id": "mynah",
+    "name": "Mynah",
+    "tier": "rare",
+    "aliases": [
+     "mynah",
+     "myna",
+     "mynah bird",
+     "myna bird"
+    ]
+   },
+   {
+    "id": "lorikeet",
+    "name": "Lorikeet",
+    "tier": "rare",
+    "aliases": [
+     "lorikeet",
+     "rainbow lorikeet"
+    ]
+   },
+   {
+    "id": "conure",
+    "name": "Conure",
+    "tier": "rare",
+    "aliases": [
+     "conure"
+    ]
+   },
+   {
+    "id": "jackdaw",
+    "name": "Jackdaw",
+    "tier": "rare",
+    "aliases": [
+     "jackdaw"
+    ]
+   },
+   {
+    "id": "guinea-fowl",
+    "name": "Guinea Fowl",
+    "tier": "rare",
+    "aliases": [
+     "guinea fowl",
+     "guineafowl",
+     "guinea hen"
+    ]
+   },
+   {
+    "id": "stellers-jay",
+    "name": "Steller's Jay",
+    "tier": "rare",
+    "aliases": [
+     "stellers jay",
+     "steller jay",
+     "stellers"
     ]
    },
    {
@@ -11401,14 +12479,6 @@
     ]
    },
    {
-    "id": "flicker",
-    "name": "Flicker",
-    "tier": "superRare",
-    "aliases": [
-     "flicker"
-    ]
-   },
-   {
     "id": "sapsucker",
     "name": "Sapsucker",
     "tier": "superRare",
@@ -11446,14 +12516,6 @@
     "tier": "superRare",
     "aliases": [
      "meadowlark"
-    ]
-   },
-   {
-    "id": "towhee",
-    "name": "Towhee",
-    "tier": "superRare",
-    "aliases": [
-     "towhee"
     ]
    },
    {
@@ -11613,44 +12675,6 @@
     ]
    },
    {
-    "id": "cockatiel",
-    "name": "Cockatiel",
-    "tier": "okay",
-    "aliases": [
-     "cockatiel",
-     "cockateil",
-     "cockatiels"
-    ]
-   },
-   {
-    "id": "mynah",
-    "name": "Mynah",
-    "tier": "rare",
-    "aliases": [
-     "mynah",
-     "myna",
-     "mynah bird",
-     "myna bird"
-    ]
-   },
-   {
-    "id": "lorikeet",
-    "name": "Lorikeet",
-    "tier": "rare",
-    "aliases": [
-     "lorikeet",
-     "rainbow lorikeet"
-    ]
-   },
-   {
-    "id": "conure",
-    "name": "Conure",
-    "tier": "rare",
-    "aliases": [
-     "conure"
-    ]
-   },
-   {
     "id": "rosella",
     "name": "Rosella",
     "tier": "superRare",
@@ -11675,14 +12699,6 @@
     ]
    },
    {
-    "id": "jackdaw",
-    "name": "Jackdaw",
-    "tier": "rare",
-    "aliases": [
-     "jackdaw"
-    ]
-   },
-   {
     "id": "rook",
     "name": "Rook",
     "tier": "superRare",
@@ -11696,16 +12712,6 @@
     "tier": "superRare",
     "aliases": [
      "cowbird"
-    ]
-   },
-   {
-    "id": "guinea-fowl",
-    "name": "Guinea Fowl",
-    "tier": "rare",
-    "aliases": [
-     "guinea fowl",
-     "guineafowl",
-     "guinea hen"
     ]
    },
    {
@@ -12058,6 +13064,298 @@
     "aliases": [
      "prairie chicken"
     ]
+   },
+   {
+    "id": "canada-jay",
+    "name": "Canada Jay",
+    "tier": "superRare",
+    "aliases": [
+     "canada jay",
+     "gray jay",
+     "grey jay",
+     "whiskey jack",
+     "whisky jack"
+    ]
+   },
+   {
+    "id": "clarks-nutcracker",
+    "name": "Clark's Nutcracker",
+    "tier": "superRare",
+    "aliases": [
+     "clarks nutcracker",
+     "nutcracker"
+    ]
+   },
+   {
+    "id": "kinglet",
+    "name": "Kinglet",
+    "tier": "superRare",
+    "aliases": [
+     "kinglet",
+     "golden crowned kinglet",
+     "ruby crowned kinglet"
+    ]
+   },
+   {
+    "id": "murre",
+    "name": "Murre",
+    "tier": "superRare",
+    "aliases": [
+     "murre",
+     "common murre"
+    ]
+   },
+   {
+    "id": "guillemot",
+    "name": "Guillemot",
+    "tier": "superRare",
+    "aliases": [
+     "guillemot",
+     "pigeon guillemot"
+    ]
+   },
+   {
+    "id": "scoter",
+    "name": "Scoter",
+    "tier": "superRare",
+    "aliases": [
+     "scoter",
+     "surf scoter"
+    ]
+   },
+   {
+    "id": "bufflehead",
+    "name": "Bufflehead",
+    "tier": "superRare",
+    "aliases": [
+     "bufflehead"
+    ]
+   },
+   {
+    "id": "canvasback",
+    "name": "Canvasback",
+    "tier": "superRare",
+    "aliases": [
+     "canvasback"
+    ]
+   },
+   {
+    "id": "wigeon",
+    "name": "Wigeon",
+    "tier": "superRare",
+    "aliases": [
+     "wigeon",
+     "widgeon",
+     "american wigeon"
+    ]
+   },
+   {
+    "id": "pintail",
+    "name": "Pintail",
+    "tier": "superRare",
+    "aliases": [
+     "pintail",
+     "northern pintail"
+    ]
+   },
+   {
+    "id": "gadwall",
+    "name": "Gadwall",
+    "tier": "superRare",
+    "aliases": [
+     "gadwall"
+    ]
+   },
+   {
+    "id": "shoveler",
+    "name": "Shoveler",
+    "tier": "superRare",
+    "aliases": [
+     "shoveler",
+     "northern shoveler"
+    ]
+   },
+   {
+    "id": "goldeneye",
+    "name": "Goldeneye",
+    "tier": "superRare",
+    "aliases": [
+     "goldeneye",
+     "common goldeneye"
+    ]
+   },
+   {
+    "id": "dunlin",
+    "name": "Dunlin",
+    "tier": "superRare",
+    "aliases": [
+     "dunlin"
+    ]
+   },
+   {
+    "id": "turnstone",
+    "name": "Turnstone",
+    "tier": "superRare",
+    "aliases": [
+     "turnstone",
+     "ruddy turnstone"
+    ]
+   },
+   {
+    "id": "phalarope",
+    "name": "Phalarope",
+    "tier": "superRare",
+    "aliases": [
+     "phalarope"
+    ]
+   },
+   {
+    "id": "longspur",
+    "name": "Longspur",
+    "tier": "superRare",
+    "aliases": [
+     "longspur"
+    ]
+   },
+   {
+    "id": "tinamou",
+    "name": "Tinamou",
+    "tier": "superRare",
+    "aliases": [
+     "tinamou"
+    ]
+   },
+   {
+    "id": "trogon",
+    "name": "Trogon",
+    "tier": "superRare",
+    "aliases": [
+     "trogon"
+    ]
+   },
+   {
+    "id": "motmot",
+    "name": "Motmot",
+    "tier": "superRare",
+    "aliases": [
+     "motmot"
+    ]
+   },
+   {
+    "id": "potoo",
+    "name": "Potoo",
+    "tier": "superRare",
+    "aliases": [
+     "potoo"
+    ]
+   },
+   {
+    "id": "frogmouth",
+    "name": "Frogmouth",
+    "tier": "superRare",
+    "aliases": [
+     "frogmouth",
+     "tawny frogmouth"
+    ]
+   },
+   {
+    "id": "honeyeater",
+    "name": "Honeyeater",
+    "tier": "superRare",
+    "aliases": [
+     "honeyeater"
+    ]
+   },
+   {
+    "id": "marabou-stork",
+    "name": "Marabou Stork",
+    "tier": "superRare",
+    "aliases": [
+     "marabou stork",
+     "marabou"
+    ]
+   },
+   {
+    "id": "jabiru",
+    "name": "Jabiru",
+    "tier": "superRare",
+    "aliases": [
+     "jabiru"
+    ]
+   },
+   {
+    "id": "hamerkop",
+    "name": "Hamerkop",
+    "tier": "superRare",
+    "aliases": [
+     "hamerkop",
+     "hammerkop",
+     "hammerhead stork"
+    ]
+   },
+   {
+    "id": "elephant-bird",
+    "name": "Elephant Bird",
+    "tier": "superRare",
+    "aliases": [
+     "elephant bird"
+    ]
+   },
+   {
+    "id": "chough",
+    "name": "Chough",
+    "tier": "superRare",
+    "aliases": [
+     "chough"
+    ]
+   },
+   {
+    "id": "bulbul",
+    "name": "Bulbul",
+    "tier": "superRare",
+    "aliases": [
+     "bulbul"
+    ]
+   },
+   {
+    "id": "drongo",
+    "name": "Drongo",
+    "tier": "superRare",
+    "aliases": [
+     "drongo"
+    ]
+   },
+   {
+    "id": "oxpecker",
+    "name": "Oxpecker",
+    "tier": "superRare",
+    "aliases": [
+     "oxpecker"
+    ]
+   },
+   {
+    "id": "ovenbird",
+    "name": "Ovenbird",
+    "tier": "superRare",
+    "aliases": [
+     "ovenbird"
+    ]
+   },
+   {
+    "id": "wood-stork",
+    "name": "Wood Stork",
+    "tier": "superRare",
+    "aliases": [
+     "wood stork"
+    ]
+   },
+   {
+    "id": "harlequin-duck",
+    "name": "Harlequin Duck",
+    "tier": "superRare",
+    "aliases": [
+     "harlequin duck"
+    ]
    }
   ],
   "reject": [
@@ -12095,7 +13393,9 @@
     "aliases": [
      "cheerios",
      "cheerio",
-     "plain cheerios"
+     "plain cheerios",
+     "cherrios",
+     "cheerioes"
     ]
    },
    {
@@ -12115,7 +13415,9 @@
     "tier": "common",
     "aliases": [
      "lucky charms",
-     "lucky charm"
+     "lucky charm",
+     "luckycharms",
+     "lucky charmes"
     ]
    },
    {
@@ -12126,7 +13428,9 @@
      "froot loops",
      "fruit loops",
      "fruit loop",
-     "froot loop"
+     "froot loop",
+     "frootloops",
+     "fruitloops"
     ]
    },
    {
@@ -12139,7 +13443,8 @@
      "cinnamon toast",
      "cini minis",
      "curiously cinnamon",
-     "cinnamon crunch"
+     "cinnamon crunch",
+     "cinamon toast crunch"
     ]
    },
    {
@@ -12151,7 +13456,9 @@
      "captain crunch",
      "cap n crunch",
      "captain crunch cereal",
-     "capt crunch"
+     "capt crunch",
+     "captn crunch",
+     "cap crunch"
     ]
    },
    {
@@ -12173,7 +13480,8 @@
      "rice krispies",
      "rice bubbles",
      "rice crispy",
-     "rice krispy"
+     "rice krispy",
+     "ricekrispies"
     ]
    },
    {
@@ -12267,7 +13575,8 @@
     "aliases": [
      "honey bunches of oats",
      "honey bunches",
-     "hboo"
+     "hboo",
+     "honey bunches oats"
     ]
    },
    {
@@ -12315,7 +13624,8 @@
      "reeses puffs",
      "reese puffs",
      "reeces puffs",
-     "reese s puffs"
+     "reese s puffs",
+     "reeses"
     ]
    },
    {
@@ -12401,7 +13711,7 @@
    {
     "id": "cookie-crisp",
     "name": "Cookie Crisp",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cookie crisp"
     ]
@@ -12575,6 +13885,39 @@
     ]
    },
    {
+    "id": "bran-flakes",
+    "name": "Bran Flakes",
+    "tier": "rare",
+    "aliases": [
+     "bran flakes",
+     "40 bran flakes"
+    ]
+   },
+   {
+    "id": "all-bran",
+    "name": "All-Bran",
+    "tier": "rare",
+    "aliases": [
+     "all bran"
+    ]
+   },
+   {
+    "id": "puffed-rice",
+    "name": "Puffed Rice",
+    "tier": "rare",
+    "aliases": [
+     "puffed rice"
+    ]
+   },
+   {
+    "id": "puffed-wheat",
+    "name": "Puffed Wheat",
+    "tier": "rare",
+    "aliases": [
+     "puffed wheat"
+    ]
+   },
+   {
     "id": "quisp",
     "name": "Quisp",
     "tier": "superRare",
@@ -12730,39 +14073,6 @@
     ]
    },
    {
-    "id": "bran-flakes",
-    "name": "Bran Flakes",
-    "tier": "rare",
-    "aliases": [
-     "bran flakes",
-     "40 bran flakes"
-    ]
-   },
-   {
-    "id": "all-bran",
-    "name": "All-Bran",
-    "tier": "rare",
-    "aliases": [
-     "all bran"
-    ]
-   },
-   {
-    "id": "puffed-rice",
-    "name": "Puffed Rice",
-    "tier": "rare",
-    "aliases": [
-     "puffed rice"
-    ]
-   },
-   {
-    "id": "puffed-wheat",
-    "name": "Puffed Wheat",
-    "tier": "rare",
-    "aliases": [
-     "puffed wheat"
-    ]
-   },
-   {
     "id": "oops-all-berries",
     "name": "Oops! All Berries",
     "tier": "superRare",
@@ -12862,6 +14172,74 @@
     "aliases": [
      "apple cinnamon cheerios"
     ]
+   },
+   {
+    "id": "banana-nut-crunch",
+    "name": "Banana Nut Crunch",
+    "tier": "superRare",
+    "aliases": [
+     "banana nut crunch"
+    ]
+   },
+   {
+    "id": "blueberry-morning",
+    "name": "Blueberry Morning",
+    "tier": "superRare",
+    "aliases": [
+     "blueberry morning"
+    ]
+   },
+   {
+    "id": "oatmeal-squares",
+    "name": "Oatmeal Squares",
+    "tier": "superRare",
+    "aliases": [
+     "oatmeal squares",
+     "quaker oatmeal squares"
+    ]
+   },
+   {
+    "id": "king-vitaman",
+    "name": "King Vitaman",
+    "tier": "superRare",
+    "aliases": [
+     "king vitaman"
+    ]
+   },
+   {
+    "id": "marshmallow-mateys",
+    "name": "Marshmallow Mateys",
+    "tier": "superRare",
+    "aliases": [
+     "marshmallow mateys"
+    ]
+   },
+   {
+    "id": "tootie-fruities",
+    "name": "Tootie Fruities",
+    "tier": "superRare",
+    "aliases": [
+     "tootie fruities"
+    ]
+   },
+   {
+    "id": "c-3pos",
+    "name": "C-3PO's",
+    "tier": "superRare",
+    "aliases": [
+     "c 3pos",
+     "c3pos",
+     "c 3po cereal",
+     "c3po cereal"
+    ]
+   },
+   {
+    "id": "cinnamon-toasters",
+    "name": "Cinnamon Toasters",
+    "tier": "superRare",
+    "aliases": [
+     "cinnamon toasters"
+    ]
    }
   ],
   "reject": [
@@ -12894,7 +14272,9 @@
      "spaghetti",
      "spagetti",
      "spahgetti",
-     "spaghetti noodles"
+     "spaghetti noodles",
+     "spaghetti and meatballs",
+     "spagheti"
     ]
    },
    {
@@ -12921,7 +14301,10 @@
      "elbow noodles",
      "elbow pasta",
      "maccaroni",
-     "macaroni noodles"
+     "macaroni noodles",
+     "mac and cheese",
+     "mac n cheese",
+     "maccheroni"
     ]
    },
    {
@@ -12933,7 +14316,9 @@
      "lasagne",
      "lasagna noodles",
      "lasagne sheets",
-     "lasagna sheets"
+     "lasagna sheets",
+     "lazagna",
+     "lasagnia"
     ]
    },
    {
@@ -12945,7 +14330,10 @@
      "fettuccini",
      "fettucine",
      "fettucini",
-     "fettuccini noodles"
+     "fettuccini noodles",
+     "fettuccine alfredo",
+     "fettucine alfredo",
+     "fettuccini alfredo"
     ]
    },
    {
@@ -12953,7 +14341,9 @@
     "name": "Ravioli",
     "tier": "common",
     "aliases": [
-     "ravioli"
+     "ravioli",
+     "raviolis",
+     "raviolli"
     ]
    },
    {
@@ -12972,13 +14362,14 @@
     "tier": "common",
     "aliases": [
      "rigatoni",
-     "mezzi rigatoni"
+     "mezzi rigatoni",
+     "rigitoni"
     ]
    },
    {
     "id": "farfalle",
     "name": "Farfalle",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "bow tie",
      "bow ties",
@@ -13018,7 +14409,9 @@
     "aliases": [
      "angel hair",
      "capellini",
-     "cappellini"
+     "cappellini",
+     "angel hair pasta",
+     "angelhair"
     ]
    },
    {
@@ -13028,7 +14421,8 @@
     "aliases": [
      "tortellini",
      "tortelini",
-     "tortellinis"
+     "tortellinis",
+     "tortelinni"
     ]
    },
    {
@@ -13050,7 +14444,9 @@
      "shells",
      "shell pasta",
      "conchigliette",
-     "small shells"
+     "small shells",
+     "shell noodles",
+     "seashells"
     ]
    },
    {
@@ -13715,6 +15111,40 @@
      "mezze penne",
      "pennette"
     ]
+   },
+   {
+    "id": "fiori",
+    "name": "Fiori",
+    "tier": "superRare",
+    "aliases": [
+     "fiori",
+     "flower pasta"
+    ]
+   },
+   {
+    "id": "torchio",
+    "name": "Torchio",
+    "tier": "superRare",
+    "aliases": [
+     "torchio",
+     "torchietti"
+    ]
+   },
+   {
+    "id": "candele",
+    "name": "Candele",
+    "tier": "superRare",
+    "aliases": [
+     "candele"
+    ]
+   },
+   {
+    "id": "bavette",
+    "name": "Bavette",
+    "tier": "superRare",
+    "aliases": [
+     "bavette"
+    ]
    }
   ],
   "reject": [
@@ -13748,7 +15178,8 @@
     "name": "Toyota",
     "tier": "common",
     "aliases": [
-     "toyota"
+     "toyota",
+     "toyoda"
     ]
    },
    {
@@ -13774,7 +15205,9 @@
     "aliases": [
      "chevrolet",
      "chevrolette",
-     "chevy"
+     "chevy",
+     "chevvy",
+     "chevey"
     ]
    },
    {
@@ -13805,7 +15238,9 @@
      "merc",
      "mercedes",
      "mercedes benz",
-     "mercedesbenz"
+     "mercedesbenz",
+     "mercedez",
+     "mercedes bens"
     ]
    },
    {
@@ -13840,7 +15275,17 @@
     "aliases": [
      "volkswagen",
      "volkswagon",
-     "vw"
+     "vw",
+     "volks wagon"
+    ]
+   },
+   {
+    "id": "subaru",
+    "name": "Subaru",
+    "tier": "common",
+    "aliases": [
+     "subaroo",
+     "subaru"
     ]
    },
    {
@@ -13868,15 +15313,6 @@
     "tier": "okay",
     "aliases": [
      "kia"
-    ]
-   },
-   {
-    "id": "subaru",
-    "name": "Subaru",
-    "tier": "okay",
-    "aliases": [
-     "subaroo",
-     "subaru"
     ]
    },
    {
@@ -14084,6 +15520,22 @@
     ]
    },
    {
+    "id": "pontiac",
+    "name": "Pontiac",
+    "tier": "okay",
+    "aliases": [
+     "pontiac"
+    ]
+   },
+   {
+    "id": "oldsmobile",
+    "name": "Oldsmobile",
+    "tier": "okay",
+    "aliases": [
+     "oldsmobile"
+    ]
+   },
+   {
     "id": "fiat",
     "name": "Fiat",
     "tier": "rare",
@@ -14143,27 +15595,11 @@
     ]
    },
    {
-    "id": "pontiac",
-    "name": "Pontiac",
-    "tier": "rare",
-    "aliases": [
-     "pontiac"
-    ]
-   },
-   {
     "id": "saturn",
     "name": "Saturn",
     "tier": "rare",
     "aliases": [
      "saturn"
-    ]
-   },
-   {
-    "id": "oldsmobile",
-    "name": "Oldsmobile",
-    "tier": "rare",
-    "aliases": [
-     "oldsmobile"
     ]
    },
    {
@@ -14379,6 +15815,30 @@
     ]
    },
    {
+    "id": "edsel",
+    "name": "Edsel",
+    "tier": "rare",
+    "aliases": [
+     "edsel"
+    ]
+   },
+   {
+    "id": "yugo",
+    "name": "Yugo",
+    "tier": "rare",
+    "aliases": [
+     "yugo"
+    ]
+   },
+   {
+    "id": "daihatsu",
+    "name": "Daihatsu",
+    "tier": "rare",
+    "aliases": [
+     "daihatsu"
+    ]
+   },
+   {
     "id": "tata",
     "name": "Tata",
     "tier": "superRare",
@@ -14515,14 +15975,6 @@
     ]
    },
    {
-    "id": "edsel",
-    "name": "Edsel",
-    "tier": "superRare",
-    "aliases": [
-     "edsel"
-    ]
-   },
-   {
     "id": "nash",
     "name": "Nash",
     "tier": "superRare",
@@ -14613,14 +16065,6 @@
     ]
    },
    {
-    "id": "yugo",
-    "name": "Yugo",
-    "tier": "superRare",
-    "aliases": [
-     "yugo"
-    ]
-   },
-   {
     "id": "great-wall",
     "name": "Great Wall",
     "tier": "superRare",
@@ -14698,14 +16142,6 @@
     "tier": "superRare",
     "aliases": [
      "xpeng"
-    ]
-   },
-   {
-    "id": "daihatsu",
-    "name": "Daihatsu",
-    "tier": "rare",
-    "aliases": [
-     "daihatsu"
     ]
    },
    {
@@ -14929,6 +16365,178 @@
     "aliases": [
      "faraday future"
     ]
+   },
+   {
+    "id": "international-harvester",
+    "name": "International Harvester",
+    "tier": "superRare",
+    "aliases": [
+     "international harvester",
+     "international"
+    ]
+   },
+   {
+    "id": "imperial",
+    "name": "Imperial",
+    "tier": "superRare",
+    "aliases": [
+     "imperial",
+     "chrysler imperial"
+    ]
+   },
+   {
+    "id": "hupmobile",
+    "name": "Hupmobile",
+    "tier": "superRare",
+    "aliases": [
+     "hupmobile"
+    ]
+   },
+   {
+    "id": "reo",
+    "name": "REO",
+    "tier": "superRare",
+    "aliases": [
+     "reo",
+     "reo motor car"
+    ]
+   },
+   {
+    "id": "lasalle",
+    "name": "LaSalle",
+    "tier": "superRare",
+    "aliases": [
+     "lasalle",
+     "la salle"
+    ]
+   },
+   {
+    "id": "merkur",
+    "name": "Merkur",
+    "tier": "superRare",
+    "aliases": [
+     "merkur"
+    ]
+   },
+   {
+    "id": "bricklin",
+    "name": "Bricklin",
+    "tier": "superRare",
+    "aliases": [
+     "bricklin"
+    ]
+   },
+   {
+    "id": "vector",
+    "name": "Vector",
+    "tier": "superRare",
+    "aliases": [
+     "vector",
+     "vector motors"
+    ]
+   },
+   {
+    "id": "panoz",
+    "name": "Panoz",
+    "tier": "superRare",
+    "aliases": [
+     "panoz"
+    ]
+   },
+   {
+    "id": "ssc",
+    "name": "SSC",
+    "tier": "superRare",
+    "aliases": [
+     "ssc",
+     "ssc north america"
+    ]
+   },
+   {
+    "id": "automobili-pininfarina",
+    "name": "Automobili Pininfarina",
+    "tier": "superRare",
+    "aliases": [
+     "automobili pininfarina",
+     "pininfarina"
+    ]
+   },
+   {
+    "id": "ineos",
+    "name": "Ineos",
+    "tier": "superRare",
+    "aliases": [
+     "ineos",
+     "ineos automotive"
+    ]
+   },
+   {
+    "id": "ac-cars",
+    "name": "AC Cars",
+    "tier": "superRare",
+    "aliases": [
+     "ac cars",
+     "ac cobra"
+    ]
+   },
+   {
+    "id": "reliant",
+    "name": "Reliant",
+    "tier": "superRare",
+    "aliases": [
+     "reliant"
+    ]
+   },
+   {
+    "id": "austin-healey",
+    "name": "Austin-Healey",
+    "tier": "superRare",
+    "aliases": [
+     "austin healey"
+    ]
+   },
+   {
+    "id": "daimler",
+    "name": "Daimler",
+    "tier": "superRare",
+    "aliases": [
+     "daimler"
+    ]
+   },
+   {
+    "id": "de-tomaso",
+    "name": "De Tomaso",
+    "tier": "superRare",
+    "aliases": [
+     "de tomaso",
+     "detomaso"
+    ]
+   },
+   {
+    "id": "tatra",
+    "name": "Tatra",
+    "tier": "superRare",
+    "aliases": [
+     "tatra"
+    ]
+   },
+   {
+    "id": "li-auto",
+    "name": "Li Auto",
+    "tier": "superRare",
+    "aliases": [
+     "li auto"
+    ]
+   },
+   {
+    "id": "stanley",
+    "name": "Stanley",
+    "tier": "superRare",
+    "aliases": [
+     "stanley",
+     "stanley steamer",
+     "stanley motor carriage"
+    ]
    }
   ],
   "reject": [
@@ -14966,7 +16574,11 @@
     "tier": "common",
     "aliases": [
      "monopolly",
-     "monopoly"
+     "monopoly",
+     "monopoly board game",
+     "monoply",
+     "monopoly junior",
+     "monopoly jr"
     ]
    },
    {
@@ -14994,7 +16606,8 @@
     "aliases": [
      "checkers",
      "chequers",
-     "draughts"
+     "draughts",
+     "checker"
     ]
    },
    {
@@ -15004,7 +16617,9 @@
     "aliases": [
      "clue",
      "clue board game",
-     "cluedo"
+     "cluedo",
+     "clue junior",
+     "clue jr"
     ]
    },
    {
@@ -15041,7 +16656,9 @@
      "game of life",
      "life",
      "life the game",
-     "the game of life"
+     "the game of life",
+     "game of life twists and turns",
+     "life board game"
     ]
    },
    {
@@ -15089,7 +16706,9 @@
      "chutes and ladders",
      "shoots and ladders",
      "snakes and ladder",
-     "snakes and ladders"
+     "snakes and ladders",
+     "chutes and ladder",
+     "chutes n ladders"
     ]
    },
    {
@@ -15117,7 +16736,11 @@
      "catan",
      "settlers",
      "settlers of catan",
-     "the settlers of catan"
+     "the settlers of catan",
+     "settlers of katan",
+     "katan",
+     "catan junior",
+     "catan jr"
     ]
    },
    {
@@ -15125,7 +16748,9 @@
     "name": "Ticket to Ride",
     "tier": "okay",
     "aliases": [
-     "ticket to ride"
+     "ticket to ride",
+     "tickettoride",
+     "ticket to ride europe"
     ]
    },
    {
@@ -15233,7 +16858,7 @@
    {
     "id": "cranium",
     "name": "Cranium",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "cranium"
     ]
@@ -15467,6 +17092,22 @@
     ]
    },
    {
+    "id": "cascadia",
+    "name": "Cascadia",
+    "tier": "rare",
+    "aliases": [
+     "cascadia"
+    ]
+   },
+   {
+    "id": "cribbage",
+    "name": "Cribbage",
+    "tier": "rare",
+    "aliases": [
+     "cribbage"
+    ]
+   },
+   {
     "id": "twilight-imperium",
     "name": "Twilight Imperium",
     "tier": "superRare",
@@ -15503,7 +17144,9 @@
     "name": "Brass",
     "tier": "superRare",
     "aliases": [
-     "brass"
+     "brass",
+     "brass birmingham",
+     "brass lancashire"
     ]
    },
    {
@@ -15512,14 +17155,6 @@
     "tier": "superRare",
     "aliases": [
      "everdell"
-    ]
-   },
-   {
-    "id": "cascadia",
-    "name": "Cascadia",
-    "tier": "superRare",
-    "aliases": [
-     "cascadia"
     ]
    },
    {
@@ -15768,14 +17403,6 @@
     ]
    },
    {
-    "id": "cribbage",
-    "name": "Cribbage",
-    "tier": "rare",
-    "aliases": [
-     "cribbage"
-    ]
-   },
-   {
     "id": "upwords",
     "name": "Upwords",
     "tier": "superRare",
@@ -15796,7 +17423,8 @@
     "name": "Splendor",
     "tier": "superRare",
     "aliases": [
-     "splendor"
+     "splendor",
+     "splendor duel"
     ]
    },
    {
@@ -16000,6 +17628,170 @@
     "aliases": [
      "great western trail"
     ]
+   },
+   {
+    "id": "halma",
+    "name": "Halma",
+    "tier": "superRare",
+    "aliases": [
+     "halma"
+    ]
+   },
+   {
+    "id": "janggi",
+    "name": "Janggi",
+    "tier": "superRare",
+    "aliases": [
+     "janggi",
+     "korean chess"
+    ]
+   },
+   {
+    "id": "gomoku",
+    "name": "Gomoku",
+    "tier": "superRare",
+    "aliases": [
+     "gomoku"
+    ]
+   },
+   {
+    "id": "takenoko",
+    "name": "Takenoko",
+    "tier": "superRare",
+    "aliases": [
+     "takenoko"
+    ]
+   },
+   {
+    "id": "tokaido",
+    "name": "Tokaido",
+    "tier": "superRare",
+    "aliases": [
+     "tokaido"
+    ]
+   },
+   {
+    "id": "santorini",
+    "name": "Santorini",
+    "tier": "superRare",
+    "aliases": [
+     "santorini"
+    ]
+   },
+   {
+    "id": "onitama",
+    "name": "Onitama",
+    "tier": "superRare",
+    "aliases": [
+     "onitama"
+    ]
+   },
+   {
+    "id": "quarto",
+    "name": "Quarto",
+    "tier": "superRare",
+    "aliases": [
+     "quarto"
+    ]
+   },
+   {
+    "id": "forbidden-island",
+    "name": "Forbidden Island",
+    "tier": "superRare",
+    "aliases": [
+     "forbidden island"
+    ]
+   },
+   {
+    "id": "forbidden-desert",
+    "name": "Forbidden Desert",
+    "tier": "superRare",
+    "aliases": [
+     "forbidden desert"
+    ]
+   },
+   {
+    "id": "flash-point-fire-rescue",
+    "name": "Flash Point: Fire Rescue",
+    "tier": "superRare",
+    "aliases": [
+     "flash point fire rescue",
+     "flash point"
+    ]
+   },
+   {
+    "id": "horrified",
+    "name": "Horrified",
+    "tier": "superRare",
+    "aliases": [
+     "horrified"
+    ]
+   },
+   {
+    "id": "clank",
+    "name": "Clank!",
+    "tier": "superRare",
+    "aliases": [
+     "clank"
+    ]
+   },
+   {
+    "id": "mansions-of-madness",
+    "name": "Mansions of Madness",
+    "tier": "superRare",
+    "aliases": [
+     "mansions of madness"
+    ]
+   },
+   {
+    "id": "war-of-the-ring",
+    "name": "War of the Ring",
+    "tier": "superRare",
+    "aliases": [
+     "war of the ring"
+    ]
+   },
+   {
+    "id": "memoir-44",
+    "name": "Memoir '44",
+    "tier": "superRare",
+    "aliases": [
+     "memoir 44",
+     "memoir forty four"
+    ]
+   },
+   {
+    "id": "outfoxed",
+    "name": "Outfoxed",
+    "tier": "superRare",
+    "aliases": [
+     "outfoxed"
+    ]
+   },
+   {
+    "id": "hoot-owl-hoot",
+    "name": "Hoot Owl Hoot",
+    "tier": "superRare",
+    "aliases": [
+     "hoot owl hoot"
+    ]
+   },
+   {
+    "id": "heat-pedal-to-the-metal",
+    "name": "Heat: Pedal to the Metal",
+    "tier": "superRare",
+    "aliases": [
+     "heat pedal to the metal"
+    ]
+   },
+   {
+    "id": "lost-ruins-of-arnak",
+    "name": "Lost Ruins of Arnak",
+    "tier": "superRare",
+    "aliases": [
+     "lost ruins of arnak",
+     "arnak"
+    ]
    }
   ],
   "reject": [
@@ -16044,7 +17836,9 @@
      "tyrannosaurus",
      "tyrannosaurus rex",
      "tyranosaurus",
-     "tyranosaurus rex"
+     "tyranosaurus rex",
+     "tyrannosaur",
+     "rex"
     ]
    },
    {
@@ -16055,7 +17849,8 @@
      "triceratop",
      "triceratops",
      "tricerotops",
-     "tricops"
+     "tricops",
+     "trike"
     ]
    },
    {
@@ -16067,7 +17862,8 @@
      "raptors",
      "velocirapter",
      "velociraptor",
-     "velociraptors"
+     "velociraptors",
+     "velocoraptor"
     ]
    },
    {
@@ -16078,7 +17874,8 @@
      "stegasaurus",
      "stego",
      "stegosaurous",
-     "stegosaurus"
+     "stegosaurus",
+     "stegosaur"
     ]
    },
    {
@@ -16089,7 +17886,8 @@
      "bracheosaurus",
      "brachio",
      "brachiosaurous",
-     "brachiosaurus"
+     "brachiosaurus",
+     "brachiosaur"
     ]
    },
    {
@@ -16100,7 +17898,8 @@
      "brontasaurus",
      "bronto",
      "brontosaurous",
-     "brontosaurus"
+     "brontosaurus",
+     "brontosaur"
     ]
    },
    {
@@ -16110,7 +17909,8 @@
     "aliases": [
      "spino",
      "spinosaurous",
-     "spinosaurus"
+     "spinosaurus",
+     "spinosaur"
     ]
    },
    {
@@ -16139,7 +17939,8 @@
     "tier": "okay",
     "aliases": [
      "allosaurous",
-     "allosaurus"
+     "allosaurus",
+     "allosaur"
     ]
    },
    {
@@ -16149,7 +17950,8 @@
     "aliases": [
      "parasaurlophus",
      "parasaurolophis",
-     "parasaurolophus"
+     "parasaurolophus",
+     "parasaur"
     ]
    },
    {
@@ -16190,22 +17992,6 @@
     ]
    },
    {
-    "id": "gallimimus",
-    "name": "Gallimimus",
-    "tier": "okay",
-    "aliases": [
-     "gallimimus"
-    ]
-   },
-   {
-    "id": "compsognathus",
-    "name": "Compsognathus",
-    "tier": "okay",
-    "aliases": [
-     "compsognathus"
-    ]
-   },
-   {
     "id": "carnotaurus",
     "name": "Carnotaurus",
     "tier": "okay",
@@ -16221,6 +18007,22 @@
      "giga",
      "giganotosaurus",
      "gigantosaurus"
+    ]
+   },
+   {
+    "id": "gallimimus",
+    "name": "Gallimimus",
+    "tier": "rare",
+    "aliases": [
+     "gallimimus"
+    ]
+   },
+   {
+    "id": "compsognathus",
+    "name": "Compsognathus",
+    "tier": "rare",
+    "aliases": [
+     "compsognathus"
     ]
    },
    {
@@ -17566,6 +19368,310 @@
     "aliases": [
      "halszkaraptor"
     ]
+   },
+   {
+    "id": "zuniceratops",
+    "name": "Zuniceratops",
+    "tier": "superRare",
+    "aliases": [
+     "zuniceratops"
+    ]
+   },
+   {
+    "id": "medusaceratops",
+    "name": "Medusaceratops",
+    "tier": "superRare",
+    "aliases": [
+     "medusaceratops"
+    ]
+   },
+   {
+    "id": "bistahieversor",
+    "name": "Bistahieversor",
+    "tier": "superRare",
+    "aliases": [
+     "bistahieversor"
+    ]
+   },
+   {
+    "id": "albertaceratops",
+    "name": "Albertaceratops",
+    "tier": "superRare",
+    "aliases": [
+     "albertaceratops"
+    ]
+   },
+   {
+    "id": "mojoceratops",
+    "name": "Mojoceratops",
+    "tier": "superRare",
+    "aliases": [
+     "mojoceratops"
+    ]
+   },
+   {
+    "id": "dacentrurus",
+    "name": "Dacentrurus",
+    "tier": "superRare",
+    "aliases": [
+     "dacentrurus"
+    ]
+   },
+   {
+    "id": "miragaia",
+    "name": "Miragaia",
+    "tier": "superRare",
+    "aliases": [
+     "miragaia"
+    ]
+   },
+   {
+    "id": "lesothosaurus",
+    "name": "Lesothosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "lesothosaurus"
+    ]
+   },
+   {
+    "id": "riojasaurus",
+    "name": "Riojasaurus",
+    "tier": "superRare",
+    "aliases": [
+     "riojasaurus"
+    ]
+   },
+   {
+    "id": "melanorosaurus",
+    "name": "Melanorosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "melanorosaurus"
+    ]
+   },
+   {
+    "id": "bambiraptor",
+    "name": "Bambiraptor",
+    "tier": "superRare",
+    "aliases": [
+     "bambiraptor"
+    ]
+   },
+   {
+    "id": "saurornitholestes",
+    "name": "Saurornitholestes",
+    "tier": "superRare",
+    "aliases": [
+     "saurornitholestes"
+    ]
+   },
+   {
+    "id": "unenlagia",
+    "name": "Unenlagia",
+    "tier": "superRare",
+    "aliases": [
+     "unenlagia"
+    ]
+   },
+   {
+    "id": "buitreraptor",
+    "name": "Buitreraptor",
+    "tier": "superRare",
+    "aliases": [
+     "buitreraptor"
+    ]
+   },
+   {
+    "id": "linheraptor",
+    "name": "Linheraptor",
+    "tier": "superRare",
+    "aliases": [
+     "linheraptor"
+    ]
+   },
+   {
+    "id": "tsaagan",
+    "name": "Tsaagan",
+    "tier": "superRare",
+    "aliases": [
+     "tsaagan"
+    ]
+   },
+   {
+    "id": "zanabazar",
+    "name": "Zanabazar",
+    "tier": "superRare",
+    "aliases": [
+     "zanabazar"
+    ]
+   },
+   {
+    "id": "beipiaosaurus",
+    "name": "Beipiaosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "beipiaosaurus"
+    ]
+   },
+   {
+    "id": "erlikosaurus",
+    "name": "Erlikosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "erlikosaurus"
+    ]
+   },
+   {
+    "id": "alxasaurus",
+    "name": "Alxasaurus",
+    "tier": "superRare",
+    "aliases": [
+     "alxasaurus"
+    ]
+   },
+   {
+    "id": "elaphrosaurus",
+    "name": "Elaphrosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "elaphrosaurus"
+    ]
+   },
+   {
+    "id": "limusaurus",
+    "name": "Limusaurus",
+    "tier": "superRare",
+    "aliases": [
+     "limusaurus"
+    ]
+   },
+   {
+    "id": "eustreptospondylus",
+    "name": "Eustreptospondylus",
+    "tier": "superRare",
+    "aliases": [
+     "eustreptospondylus"
+    ]
+   },
+   {
+    "id": "afrovenator",
+    "name": "Afrovenator",
+    "tier": "superRare",
+    "aliases": [
+     "afrovenator"
+    ]
+   },
+   {
+    "id": "aucasaurus",
+    "name": "Aucasaurus",
+    "tier": "superRare",
+    "aliases": [
+     "aucasaurus"
+    ]
+   },
+   {
+    "id": "piatnitzkysaurus",
+    "name": "Piatnitzkysaurus",
+    "tier": "superRare",
+    "aliases": [
+     "piatnitzkysaurus"
+    ]
+   },
+   {
+    "id": "meraxes",
+    "name": "Meraxes",
+    "tier": "superRare",
+    "aliases": [
+     "meraxes"
+    ]
+   },
+   {
+    "id": "fukuiraptor",
+    "name": "Fukuiraptor",
+    "tier": "superRare",
+    "aliases": [
+     "fukuiraptor"
+    ]
+   },
+   {
+    "id": "aerosteon",
+    "name": "Aerosteon",
+    "tier": "superRare",
+    "aliases": [
+     "aerosteon"
+    ]
+   },
+   {
+    "id": "siats",
+    "name": "Siats",
+    "tier": "superRare",
+    "aliases": [
+     "siats"
+    ]
+   },
+   {
+    "id": "zhuchengtyrannus",
+    "name": "Zhuchengtyrannus",
+    "tier": "superRare",
+    "aliases": [
+     "zhuchengtyrannus"
+    ]
+   },
+   {
+    "id": "appalachiosaurus",
+    "name": "Appalachiosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "appalachiosaurus"
+    ]
+   },
+   {
+    "id": "dryptosaurus",
+    "name": "Dryptosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "dryptosaurus"
+    ]
+   },
+   {
+    "id": "eotyrannus",
+    "name": "Eotyrannus",
+    "tier": "superRare",
+    "aliases": [
+     "eotyrannus"
+    ]
+   },
+   {
+    "id": "proceratosaurus",
+    "name": "Proceratosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "proceratosaurus"
+    ]
+   },
+   {
+    "id": "raptorex",
+    "name": "Raptorex",
+    "tier": "superRare",
+    "aliases": [
+     "raptorex"
+    ]
+   },
+   {
+    "id": "incisivosaurus",
+    "name": "Incisivosaurus",
+    "tier": "superRare",
+    "aliases": [
+     "incisivosaurus"
+    ]
+   },
+   {
+    "id": "sigilmassasaurus",
+    "name": "Sigilmassasaurus",
+    "tier": "superRare",
+    "aliases": [
+     "sigilmassasaurus"
+    ]
    }
   ],
   "reject": [
@@ -17592,7 +19698,20 @@
    "pterosaur",
    "plesiosaur",
    "mososaurus",
-   "dinosaur"
+   "dinosaur",
+   "elasmosaurus",
+   "liopleurodon",
+   "sarcosuchus",
+   "deinosuchus",
+   "postosuchus",
+   "rhamphorhynchus",
+   "kronosaurus",
+   "tylosaurus",
+   "dunkleosteus",
+   "shonisaurus",
+   "hatzegopteryx",
+   "tanystropheus",
+   "edaphosaurus"
   ]
  },
  {
@@ -17609,7 +19728,9 @@
      "davinci",
      "leonardo",
      "leonardo da vinci",
-     "leonardo davinci"
+     "leonardo davinci",
+     "leonardo da vinchi",
+     "da vinchi"
     ]
    },
    {
@@ -17622,7 +19743,9 @@
      "van gough",
      "vangogh",
      "vincent",
-     "vincent van gogh"
+     "vincent van gogh",
+     "vincent van gough",
+     "vincent van goh"
     ]
    },
    {
@@ -17644,7 +19767,8 @@
      "michael angelo",
      "michaelangelo",
      "michelangelo",
-     "michelangelo buonarroti"
+     "michelangelo buonarroti",
+     "micheal angelo"
     ]
    },
    {
@@ -17654,7 +19778,8 @@
     "aliases": [
      "claude monet",
      "monet",
-     "monnet"
+     "monnet",
+     "claude monnet"
     ]
    },
    {
@@ -17684,7 +19809,8 @@
      "dahli",
      "dali",
      "salvador dali",
-     "salvadore dali"
+     "salvadore dali",
+     "salvidor dali"
     ]
    },
    {
@@ -17772,7 +19898,8 @@
      "jackson pollack",
      "jackson pollock",
      "pollack",
-     "pollock"
+     "pollock",
+     "jackson pollak"
     ]
    },
    {
@@ -17781,7 +19908,8 @@
     "tier": "okay",
     "aliases": [
      "norman rockwell",
-     "rockwell"
+     "rockwell",
+     "norman rockwel"
     ]
    },
    {
@@ -17794,32 +19922,14 @@
     ]
    },
    {
-    "id": "paul-cezanne",
-    "name": "Paul Cezanne",
-    "tier": "okay",
-    "aliases": [
-     "cezanne",
-     "cezzane",
-     "paul cezanne"
-    ]
-   },
-   {
     "id": "thomas-kinkade",
     "name": "Thomas Kinkade",
     "tier": "okay",
     "aliases": [
      "kinkade",
-     "thomas kinkade"
-    ]
-   },
-   {
-    "id": "edvard-munch",
-    "name": "Edvard Munch",
-    "tier": "okay",
-    "aliases": [
-     "edvard munch",
-     "edward munch",
-     "munch"
+     "thomas kinkade",
+     "thomas kincade",
+     "kincade"
     ]
    },
    {
@@ -17832,9 +19942,29 @@
     ]
    },
    {
+    "id": "paul-cezanne",
+    "name": "Paul Cezanne",
+    "tier": "rare",
+    "aliases": [
+     "cezanne",
+     "cezzane",
+     "paul cezanne"
+    ]
+   },
+   {
+    "id": "edvard-munch",
+    "name": "Edvard Munch",
+    "tier": "rare",
+    "aliases": [
+     "edvard munch",
+     "edward munch",
+     "munch"
+    ]
+   },
+   {
     "id": "sandro-botticelli",
     "name": "Sandro Botticelli",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "botticelli",
      "sandro botticelli"
@@ -18178,6 +20308,41 @@
     ]
    },
    {
+    "id": "katsushika-hokusai",
+    "name": "Katsushika Hokusai",
+    "tier": "rare",
+    "aliases": [
+     "hokusai",
+     "katsushika hokusai"
+    ]
+   },
+   {
+    "id": "grandma-moses",
+    "name": "Grandma Moses",
+    "tier": "rare",
+    "aliases": [
+     "grandma moses"
+    ]
+   },
+   {
+    "id": "gilbert-stuart",
+    "name": "Gilbert Stuart",
+    "tier": "rare",
+    "aliases": [
+     "gilbert stuart",
+     "stuart"
+    ]
+   },
+   {
+    "id": "georges-braque",
+    "name": "Georges Braque",
+    "tier": "rare",
+    "aliases": [
+     "braque",
+     "georges braque"
+    ]
+   },
+   {
     "id": "giotto",
     "name": "Giotto",
     "tier": "superRare",
@@ -18458,15 +20623,6 @@
     ]
    },
    {
-    "id": "katsushika-hokusai",
-    "name": "Katsushika Hokusai",
-    "tier": "superRare",
-    "aliases": [
-     "hokusai",
-     "katsushika hokusai"
-    ]
-   },
-   {
     "id": "utagawa-hiroshige",
     "name": "Utagawa Hiroshige",
     "tier": "superRare",
@@ -18490,14 +20646,6 @@
     "tier": "superRare",
     "aliases": [
      "thomas cole"
-    ]
-   },
-   {
-    "id": "grandma-moses",
-    "name": "Grandma Moses",
-    "tier": "superRare",
-    "aliases": [
-     "grandma moses"
     ]
    },
    {
@@ -18582,15 +20730,6 @@
     "tier": "superRare",
     "aliases": [
      "jan steen"
-    ]
-   },
-   {
-    "id": "gilbert-stuart",
-    "name": "Gilbert Stuart",
-    "tier": "rare",
-    "aliases": [
-     "gilbert stuart",
-     "stuart"
     ]
    },
    {
@@ -18709,15 +20848,6 @@
     "aliases": [
      "paul signac",
      "signac"
-    ]
-   },
-   {
-    "id": "georges-braque",
-    "name": "Georges Braque",
-    "tier": "rare",
-    "aliases": [
-     "braque",
-     "georges braque"
     ]
    },
    {
@@ -19403,6 +21533,161 @@
      "gericault",
      "theodore gericault"
     ]
+   },
+   {
+    "id": "bev-doolittle",
+    "name": "Bev Doolittle",
+    "tier": "superRare",
+    "aliases": [
+     "bev doolittle",
+     "doolittle"
+    ]
+   },
+   {
+    "id": "terry-redlin",
+    "name": "Terry Redlin",
+    "tier": "superRare",
+    "aliases": [
+     "terry redlin",
+     "redlin"
+    ]
+   },
+   {
+    "id": "peter-max",
+    "name": "Peter Max",
+    "tier": "superRare",
+    "aliases": [
+     "peter max"
+    ]
+   },
+   {
+    "id": "jean-baptiste-simeon-chardin",
+    "name": "Jean-Baptiste-Simeon Chardin",
+    "tier": "superRare",
+    "aliases": [
+     "jean baptiste simeon chardin",
+     "chardin"
+    ]
+   },
+   {
+    "id": "john-singleton-copley",
+    "name": "John Singleton Copley",
+    "tier": "superRare",
+    "aliases": [
+     "john singleton copley",
+     "copley"
+    ]
+   },
+   {
+    "id": "charles-willson-peale",
+    "name": "Charles Willson Peale",
+    "tier": "superRare",
+    "aliases": [
+     "charles willson peale",
+     "charles wilson peale",
+     "peale"
+    ]
+   },
+   {
+    "id": "benjamin-west",
+    "name": "Benjamin West",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin west"
+    ]
+   },
+   {
+    "id": "george-caleb-bingham",
+    "name": "George Caleb Bingham",
+    "tier": "superRare",
+    "aliases": [
+     "george caleb bingham",
+     "bingham"
+    ]
+   },
+   {
+    "id": "jean-leon-gerome",
+    "name": "Jean-Leon Gerome",
+    "tier": "superRare",
+    "aliases": [
+     "jean leon gerome",
+     "gerome"
+    ]
+   },
+   {
+    "id": "william-adolphe-bouguereau",
+    "name": "William-Adolphe Bouguereau",
+    "tier": "superRare",
+    "aliases": [
+     "william adolphe bouguereau",
+     "bouguereau"
+    ]
+   },
+   {
+    "id": "odilon-redon",
+    "name": "Odilon Redon",
+    "tier": "superRare",
+    "aliases": [
+     "odilon redon",
+     "redon"
+    ]
+   },
+   {
+    "id": "mark-tobey",
+    "name": "Mark Tobey",
+    "tier": "superRare",
+    "aliases": [
+     "mark tobey",
+     "tobey"
+    ]
+   },
+   {
+    "id": "morris-graves",
+    "name": "Morris Graves",
+    "tier": "superRare",
+    "aliases": [
+     "morris graves"
+    ]
+   },
+   {
+    "id": "emily-carr",
+    "name": "Emily Carr",
+    "tier": "superRare",
+    "aliases": [
+     "emily carr"
+    ]
+   },
+   {
+    "id": "ernie-barnes",
+    "name": "Ernie Barnes",
+    "tier": "superRare",
+    "aliases": [
+     "ernie barnes"
+    ]
+   },
+   {
+    "id": "jamie-wyeth",
+    "name": "Jamie Wyeth",
+    "tier": "superRare",
+    "aliases": [
+     "jamie wyeth"
+    ]
+   },
+   {
+    "id": "lawren-harris",
+    "name": "Lawren Harris",
+    "tier": "superRare",
+    "aliases": [
+     "lawren harris"
+    ]
+   },
+   {
+    "id": "tom-thomson",
+    "name": "Tom Thomson",
+    "tier": "superRare",
+    "aliases": [
+     "tom thomson"
+    ]
    }
   ],
   "reject": [
@@ -19414,7 +21699,11 @@
    "leonardo dicaprio",
    "auguste rodin",
    "bernini",
-   "mozart"
+   "mozart",
+   "ansel adams",
+   "dale chihuly",
+   "chihuly",
+   "ai weiwei"
   ]
  },
  {
@@ -19437,7 +21726,8 @@
     "aliases": [
      "castilian",
      "espanol",
-     "spanish"
+     "spanish",
+     "spannish"
     ]
    },
    {
@@ -19466,7 +21756,8 @@
      "chineese",
      "chinese",
      "mandarin",
-     "mandarin chinese"
+     "mandarin chinese",
+     "chinese mandarin"
     ]
    },
    {
@@ -19475,7 +21766,8 @@
     "tier": "common",
     "aliases": [
      "japanese",
-     "japenese"
+     "japenese",
+     "japaneese"
     ]
    },
    {
@@ -19501,7 +21793,9 @@
     "aliases": [
      "portugese",
      "portugeuse",
-     "portuguese"
+     "portuguese",
+     "portugeese",
+     "portugues"
     ]
    },
    {
@@ -19610,7 +21904,8 @@
      "filipino",
      "phillipino",
      "pilipino",
-     "tagalog"
+     "tagalog",
+     "tagolog"
     ]
    },
    {
@@ -19670,7 +21965,8 @@
     "aliases": [
      "american sign language",
      "asl",
-     "sign language"
+     "sign language",
+     "sign langauge"
     ]
    },
    {
@@ -20046,6 +22342,24 @@
     ]
    },
    {
+    "id": "klingon",
+    "name": "Klingon",
+    "tier": "rare",
+    "aliases": [
+     "klingon"
+    ]
+   },
+   {
+    "id": "elvish",
+    "name": "Elvish",
+    "tier": "rare",
+    "aliases": [
+     "elven",
+     "elvish",
+     "tolkien elvish"
+    ]
+   },
+   {
     "id": "xhosa",
     "name": "Xhosa",
     "tier": "superRare",
@@ -20367,7 +22681,9 @@
     "tier": "superRare",
     "aliases": [
      "haitian creole",
-     "kreyol"
+     "kreyol",
+     "creole",
+     "haitian"
     ]
    },
    {
@@ -20473,14 +22789,6 @@
     "aliases": [
      "anglo saxon",
      "old english"
-    ]
-   },
-   {
-    "id": "klingon",
-    "name": "Klingon",
-    "tier": "superRare",
-    "aliases": [
-     "klingon"
     ]
    },
    {
@@ -21010,16 +23318,6 @@
     ]
    },
    {
-    "id": "elvish",
-    "name": "Elvish",
-    "tier": "superRare",
-    "aliases": [
-     "elven",
-     "elvish",
-     "tolkien elvish"
-    ]
-   },
-   {
     "id": "dothraki",
     "name": "Dothraki",
     "tier": "superRare",
@@ -21075,6 +23373,220 @@
     "aliases": [
      "volapuk"
     ]
+   },
+   {
+    "id": "lushootseed",
+    "name": "Lushootseed",
+    "tier": "superRare",
+    "aliases": [
+     "lushootseed",
+     "puget salish"
+    ]
+   },
+   {
+    "id": "chinook-jargon",
+    "name": "Chinook Jargon",
+    "tier": "superRare",
+    "aliases": [
+     "chinook jargon",
+     "chinook wawa",
+     "chinuk wawa",
+     "chinook"
+    ]
+   },
+   {
+    "id": "nez-perce",
+    "name": "Nez Perce",
+    "tier": "superRare",
+    "aliases": [
+     "nez perce",
+     "niimiipuutimt"
+    ]
+   },
+   {
+    "id": "sahaptin",
+    "name": "Sahaptin",
+    "tier": "superRare",
+    "aliases": [
+     "sahaptin",
+     "yakama",
+     "ichishkiin"
+    ]
+   },
+   {
+    "id": "tlingit",
+    "name": "Tlingit",
+    "tier": "superRare",
+    "aliases": [
+     "tlingit"
+    ]
+   },
+   {
+    "id": "haida",
+    "name": "Haida",
+    "tier": "superRare",
+    "aliases": [
+     "haida"
+    ]
+   },
+   {
+    "id": "aleut",
+    "name": "Aleut",
+    "tier": "superRare",
+    "aliases": [
+     "aleut",
+     "unangan"
+    ]
+   },
+   {
+    "id": "dakota",
+    "name": "Dakota",
+    "tier": "superRare",
+    "aliases": [
+     "dakota"
+    ]
+   },
+   {
+    "id": "comanche",
+    "name": "Comanche",
+    "tier": "superRare",
+    "aliases": [
+     "comanche"
+    ]
+   },
+   {
+    "id": "blackfoot",
+    "name": "Blackfoot",
+    "tier": "superRare",
+    "aliases": [
+     "blackfoot",
+     "siksika"
+    ]
+   },
+   {
+    "id": "cheyenne",
+    "name": "Cheyenne",
+    "tier": "superRare",
+    "aliases": [
+     "cheyenne"
+    ]
+   },
+   {
+    "id": "zuni",
+    "name": "Zuni",
+    "tier": "superRare",
+    "aliases": [
+     "zuni"
+    ]
+   },
+   {
+    "id": "shoshone",
+    "name": "Shoshone",
+    "tier": "superRare",
+    "aliases": [
+     "shoshone",
+     "shoshoni"
+    ]
+   },
+   {
+    "id": "muscogee",
+    "name": "Muscogee",
+    "tier": "superRare",
+    "aliases": [
+     "muscogee",
+     "creek",
+     "mvskoke"
+    ]
+   },
+   {
+    "id": "chamorro",
+    "name": "Chamorro",
+    "tier": "superRare",
+    "aliases": [
+     "chamorro"
+    ]
+   },
+   {
+    "id": "marshallese",
+    "name": "Marshallese",
+    "tier": "superRare",
+    "aliases": [
+     "marshallese"
+    ]
+   },
+   {
+    "id": "tahitian",
+    "name": "Tahitian",
+    "tier": "superRare",
+    "aliases": [
+     "tahitian"
+    ]
+   },
+   {
+    "id": "greenlandic",
+    "name": "Greenlandic",
+    "tier": "superRare",
+    "aliases": [
+     "greenlandic",
+     "kalaallisut"
+    ]
+   },
+   {
+    "id": "flemish",
+    "name": "Flemish",
+    "tier": "superRare",
+    "aliases": [
+     "flemish"
+    ]
+   },
+   {
+    "id": "syriac",
+    "name": "Syriac",
+    "tier": "superRare",
+    "aliases": [
+     "syriac"
+    ]
+   },
+   {
+    "id": "geez",
+    "name": "Ge'ez",
+    "tier": "superRare",
+    "aliases": [
+     "geez",
+     "ge ez"
+    ]
+   },
+   {
+    "id": "ugaritic",
+    "name": "Ugaritic",
+    "tier": "superRare",
+    "aliases": [
+     "ugaritic"
+    ]
+   },
+   {
+    "id": "avestan",
+    "name": "Avestan",
+    "tier": "superRare",
+    "aliases": [
+     "avestan"
+    ]
+   },
+   {
+    "id": "tocharian",
+    "name": "Tocharian",
+    "tier": "superRare",
+    "aliases": [
+     "tocharian"
+    ]
+   },
+   {
+    "id": "babylonian",
+    "name": "Babylonian",
+    "tier": "superRare",
+    "aliases": [
+     "babylonian"
+    ]
    }
   ],
   "reject": [
@@ -21114,7 +23626,8 @@
      "femer",
      "femur",
      "thigh bone",
-     "thighbone"
+     "thighbone",
+     "femur bone"
     ]
    },
    {
@@ -21152,7 +23665,9 @@
      "thoracic vertebrae",
      "vertebra",
      "vertebrae",
-     "vertebral column"
+     "vertebral column",
+     "vertebrate",
+     "vertabrae"
     ]
    },
    {
@@ -21199,7 +23714,8 @@
      "jaw bone",
      "jawbone",
      "lower jaw",
-     "mandible"
+     "mandible",
+     "mandable"
     ]
    },
    {
@@ -21210,7 +23726,8 @@
      "clavical",
      "clavicle",
      "collar bone",
-     "collarbone"
+     "collarbone",
+     "clavicel"
     ]
    },
    {
@@ -21245,7 +23762,8 @@
      "breast bone",
      "breastbone",
      "sternem",
-     "sternum"
+     "sternum",
+     "sturnum"
     ]
    },
    {
@@ -21256,7 +23774,8 @@
      "knee cap",
      "kneecap",
      "patela",
-     "patella"
+     "patella",
+     "knee bone"
     ]
    },
    {
@@ -21293,7 +23812,8 @@
      "phalanx",
      "phalanx bone",
      "toe bone",
-     "toe bones"
+     "toe bones",
+     "phalanxes"
     ]
    },
    {
@@ -21317,7 +23837,7 @@
    {
     "id": "sacrum",
     "name": "Sacrum",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "sacrum"
     ]
@@ -21505,7 +24025,8 @@
     "tier": "superRare",
     "aliases": [
      "nasal",
-     "nasal bone"
+     "nasal bone",
+     "nose bone"
     ]
    },
    {
@@ -21675,7 +24196,10 @@
    "marrow",
    "bone marrow",
    "spleen",
-   "achilles"
+   "achilles",
+   "teeth",
+   "tooth",
+   "wishbone"
   ]
  },
  {
@@ -21688,7 +24212,9 @@
     "tier": "common",
     "aliases": [
      "rose",
-     "roses"
+     "roses",
+     "rosebud",
+     "red rose"
     ]
    },
    {
@@ -21708,7 +24234,9 @@
      "daisies",
      "daisy",
      "daisys",
-     "shasta daisy"
+     "shasta daisy",
+     "english daisy",
+     "oxeye daisy"
     ]
    },
    {
@@ -21717,7 +24245,8 @@
     "tier": "common",
     "aliases": [
      "sunflower",
-     "sunflowers"
+     "sunflowers",
+     "sun flower"
     ]
    },
    {
@@ -21732,7 +24261,9 @@
      "lilys",
      "stargazer",
      "stargazer lily",
-     "tiger lily"
+     "tiger lily",
+     "asiatic lily",
+     "oriental lily"
     ]
    },
    {
@@ -21741,7 +24272,9 @@
     "tier": "common",
     "aliases": [
      "orchid",
-     "orchids"
+     "orchids",
+     "moth orchid",
+     "phalaenopsis"
     ]
    },
    {
@@ -21753,7 +24286,9 @@
      "daffodill",
      "daffodils",
      "jonquil",
-     "narcissus"
+     "narcissus",
+     "daffadil",
+     "dafodil"
     ]
    },
    {
@@ -21836,7 +24371,9 @@
     "tier": "okay",
     "aliases": [
      "poppies",
-     "poppy"
+     "poppy",
+     "california poppy",
+     "oriental poppy"
     ]
    },
    {
@@ -21858,7 +24395,8 @@
     "tier": "okay",
     "aliases": [
      "violet",
-     "violets"
+     "violets",
+     "viola"
     ]
    },
    {
@@ -21945,7 +24483,10 @@
     "tier": "okay",
     "aliases": [
      "gerbera",
-     "gerbera daisy"
+     "gerbera daisy",
+     "gerber daisy",
+     "gerber",
+     "gerber daisies"
     ]
    },
    {
@@ -22018,6 +24559,14 @@
     ]
    },
    {
+    "id": "rhododendron",
+    "name": "Rhododendron",
+    "tier": "okay",
+    "aliases": [
+     "rhododendron"
+    ]
+   },
+   {
     "id": "cherry-blossom",
     "name": "Cherry Blossom",
     "tier": "rare",
@@ -22056,7 +24605,8 @@
     "name": "Hyacinth",
     "tier": "rare",
     "aliases": [
-     "hyacinth"
+     "hyacinth",
+     "grape hyacinth"
     ]
    },
    {
@@ -22158,14 +24708,6 @@
     "tier": "rare",
     "aliases": [
      "bougainvillea"
-    ]
-   },
-   {
-    "id": "rhododendron",
-    "name": "Rhododendron",
-    "tier": "rare",
-    "aliases": [
-     "rhododendron"
     ]
    },
    {
@@ -22375,6 +24917,68 @@
     ]
    },
    {
+    "id": "water-lily",
+    "name": "Water lily",
+    "tier": "rare",
+    "aliases": [
+     "water lilies",
+     "water lily",
+     "waterlily"
+    ]
+   },
+   {
+    "id": "goldenrod",
+    "name": "Goldenrod",
+    "tier": "rare",
+    "aliases": [
+     "goldenrod"
+    ]
+   },
+   {
+    "id": "thistle",
+    "name": "Thistle",
+    "tier": "rare",
+    "aliases": [
+     "thistle"
+    ]
+   },
+   {
+    "id": "bluebonnet",
+    "name": "Bluebonnet",
+    "tier": "rare",
+    "aliases": [
+     "bluebonnet",
+     "bluebonnets"
+    ]
+   },
+   {
+    "id": "fuchsia",
+    "name": "Fuchsia",
+    "tier": "rare",
+    "aliases": [
+     "fuchsia",
+     "fuschia"
+    ]
+   },
+   {
+    "id": "dogwood",
+    "name": "Dogwood",
+    "tier": "rare",
+    "aliases": [
+     "dogwood",
+     "dogwood blossom"
+    ]
+   },
+   {
+    "id": "african-violet",
+    "name": "African Violet",
+    "tier": "rare",
+    "aliases": [
+     "african violet",
+     "african violets"
+    ]
+   },
+   {
     "id": "hellebore",
     "name": "Hellebore",
     "tier": "superRare",
@@ -22460,7 +25064,8 @@
     "name": "Gaillardia",
     "tier": "superRare",
     "aliases": [
-     "gaillardia"
+     "gaillardia",
+     "blanket flower"
     ]
    },
    {
@@ -22595,7 +25200,8 @@
     "name": "Celosia",
     "tier": "superRare",
     "aliases": [
-     "celosia"
+     "celosia",
+     "cockscomb"
     ]
    },
    {
@@ -22656,16 +25262,6 @@
     ]
    },
    {
-    "id": "water-lily",
-    "name": "Water lily",
-    "tier": "rare",
-    "aliases": [
-     "water lilies",
-     "water lily",
-     "waterlily"
-    ]
-   },
-   {
     "id": "daylily",
     "name": "Daylily",
     "tier": "superRare",
@@ -22675,27 +25271,11 @@
     ]
    },
    {
-    "id": "goldenrod",
-    "name": "Goldenrod",
-    "tier": "rare",
-    "aliases": [
-     "goldenrod"
-    ]
-   },
-   {
     "id": "queen-annes-lace",
     "name": "Queen Anne's Lace",
     "tier": "superRare",
     "aliases": [
      "queen annes lace"
-    ]
-   },
-   {
-    "id": "thistle",
-    "name": "Thistle",
-    "tier": "rare",
-    "aliases": [
-     "thistle"
     ]
    },
    {
@@ -22713,24 +25293,6 @@
     "aliases": [
      "indian paintbrush",
      "paintbrush"
-    ]
-   },
-   {
-    "id": "bluebonnet",
-    "name": "Bluebonnet",
-    "tier": "rare",
-    "aliases": [
-     "bluebonnet",
-     "bluebonnets"
-    ]
-   },
-   {
-    "id": "fuchsia",
-    "name": "Fuchsia",
-    "tier": "rare",
-    "aliases": [
-     "fuchsia",
-     "fuschia"
     ]
    },
    {
@@ -22755,15 +25317,6 @@
     "tier": "superRare",
     "aliases": [
      "apple blossom"
-    ]
-   },
-   {
-    "id": "dogwood",
-    "name": "Dogwood",
-    "tier": "rare",
-    "aliases": [
-     "dogwood",
-     "dogwood blossom"
     ]
    },
    {
@@ -22848,15 +25401,6 @@
     ]
    },
    {
-    "id": "african-violet",
-    "name": "African Violet",
-    "tier": "rare",
-    "aliases": [
-     "african violet",
-     "african violets"
-    ]
-   },
-   {
     "id": "cyclamen",
     "name": "Cyclamen",
     "tier": "superRare",
@@ -22904,6 +25448,121 @@
     "aliases": [
      "larkspur"
     ]
+   },
+   {
+    "id": "camas",
+    "name": "Camas",
+    "tier": "superRare",
+    "aliases": [
+     "camas",
+     "camas lily",
+     "blue camas"
+    ]
+   },
+   {
+    "id": "oregon-grape",
+    "name": "Oregon Grape",
+    "tier": "superRare",
+    "aliases": [
+     "oregon grape"
+    ]
+   },
+   {
+    "id": "mock-orange",
+    "name": "Mock Orange",
+    "tier": "superRare",
+    "aliases": [
+     "mock orange",
+     "syringa"
+    ]
+   },
+   {
+    "id": "fireweed",
+    "name": "Fireweed",
+    "tier": "superRare",
+    "aliases": [
+     "fireweed"
+    ]
+   },
+   {
+    "id": "ladys-slipper",
+    "name": "Lady's Slipper",
+    "tier": "superRare",
+    "aliases": [
+     "ladys slipper",
+     "lady slipper",
+     "lady slipper orchid"
+    ]
+   },
+   {
+    "id": "bee-balm",
+    "name": "Bee Balm",
+    "tier": "superRare",
+    "aliases": [
+     "bee balm",
+     "monarda",
+     "bergamot"
+    ]
+   },
+   {
+    "id": "cowslip",
+    "name": "Cowslip",
+    "tier": "superRare",
+    "aliases": [
+     "cowslip"
+    ]
+   },
+   {
+    "id": "peace-lily",
+    "name": "Peace Lily",
+    "tier": "superRare",
+    "aliases": [
+     "peace lily",
+     "spathiphyllum"
+    ]
+   },
+   {
+    "id": "chamomile",
+    "name": "Chamomile",
+    "tier": "superRare",
+    "aliases": [
+     "chamomile",
+     "camomile"
+    ]
+   },
+   {
+    "id": "red-hot-poker",
+    "name": "Red Hot Poker",
+    "tier": "superRare",
+    "aliases": [
+     "red hot poker",
+     "torch lily",
+     "kniphofia"
+    ]
+   },
+   {
+    "id": "spider-lily",
+    "name": "Spider Lily",
+    "tier": "superRare",
+    "aliases": [
+     "spider lily"
+    ]
+   },
+   {
+    "id": "ixia",
+    "name": "Ixia",
+    "tier": "superRare",
+    "aliases": [
+     "ixia"
+    ]
+   },
+   {
+    "id": "bergenia",
+    "name": "Bergenia",
+    "tier": "superRare",
+    "aliases": [
+     "bergenia"
+    ]
    }
   ],
   "reject": [
@@ -22936,7 +25595,10 @@
      "oaks",
      "pin oak",
      "red oak",
-     "white oak"
+     "white oak",
+     "garry oak",
+     "oregon white oak",
+     "oak trees"
     ]
    },
    {
@@ -22954,7 +25616,11 @@
      "ponderosa",
      "ponderosa pine",
      "scots pine",
-     "white pine"
+     "white pine",
+     "shore pine",
+     "western white pine",
+     "sugar pine",
+     "pine trees"
     ]
    },
    {
@@ -22967,7 +25633,11 @@
      "maple tree",
      "red maple",
      "silver maple",
-     "sugar maple"
+     "sugar maple",
+     "vine maple",
+     "bigleaf maple",
+     "big leaf maple",
+     "maples"
     ]
    },
    {
@@ -22982,7 +25652,8 @@
      "palm",
      "palm tree",
      "palmetto",
-     "palms"
+     "palms",
+     "palm trees"
     ]
    },
    {
@@ -22994,7 +25665,8 @@
      "birch tree",
      "paper birch",
      "silver birch",
-     "white birch"
+     "white birch",
+     "birches"
     ]
    },
    {
@@ -23005,7 +25677,8 @@
      "pussy willow",
      "weeping willow",
      "willow",
-     "willow tree"
+     "willow tree",
+     "willows"
     ]
    },
    {
@@ -23016,7 +25689,22 @@
      "coast redwood",
      "redwood",
      "redwood tree",
-     "redwoods"
+     "redwoods",
+     "redwood trees"
+    ]
+   },
+   {
+    "id": "cedar",
+    "name": "Cedar",
+    "tier": "common",
+    "aliases": [
+     "cedar",
+     "red cedar",
+     "western red cedar",
+     "cedars",
+     "cedar tree",
+     "alaska cedar",
+     "yellow cedar"
     ]
    },
    {
@@ -23029,16 +25717,6 @@
     ]
    },
    {
-    "id": "cedar",
-    "name": "Cedar",
-    "tier": "okay",
-    "aliases": [
-     "cedar",
-     "red cedar",
-     "western red cedar"
-    ]
-   },
-   {
     "id": "spruce",
     "name": "Spruce",
     "tier": "okay",
@@ -23047,7 +25725,9 @@
      "colorado spruce",
      "norway spruce",
      "sitka spruce",
-     "spruce"
+     "spruce",
+     "spruce tree",
+     "engelmann spruce"
     ]
    },
    {
@@ -23059,7 +25739,10 @@
      "fir",
      "fir tree",
      "fraser fir",
-     "noble fir"
+     "noble fir",
+     "grand fir",
+     "subalpine fir",
+     "firs"
     ]
    },
    {
@@ -23097,7 +25780,8 @@
     "tier": "okay",
     "aliases": [
      "cypress",
-     "cyprus"
+     "cyprus",
+     "leyland cypress"
     ]
    },
    {
@@ -23134,7 +25818,9 @@
      "black cherry",
      "cherry",
      "cherry tree",
-     "weeping cherry"
+     "weeping cherry",
+     "flowering cherry",
+     "japanese cherry"
     ]
    },
    {
@@ -23200,7 +25886,9 @@
     "name": "Hemlock",
     "tier": "okay",
     "aliases": [
-     "hemlock"
+     "hemlock",
+     "western hemlock",
+     "mountain hemlock"
     ]
    },
    {
@@ -23212,22 +25900,6 @@
      "eucalyptus",
      "gum",
      "gum tree"
-    ]
-   },
-   {
-    "id": "banyan",
-    "name": "Banyan",
-    "tier": "okay",
-    "aliases": [
-     "banyan"
-    ]
-   },
-   {
-    "id": "baobab",
-    "name": "Baobab",
-    "tier": "okay",
-    "aliases": [
-     "baobab"
     ]
    },
    {
@@ -23248,14 +25920,6 @@
     ]
    },
    {
-    "id": "joshua-tree",
-    "name": "Joshua Tree",
-    "tier": "okay",
-    "aliases": [
-     "joshua tree"
-    ]
-   },
-   {
     "id": "holly",
     "name": "Holly",
     "tier": "okay",
@@ -23264,9 +25928,51 @@
     ]
    },
    {
+    "id": "alder",
+    "name": "Alder",
+    "tier": "okay",
+    "aliases": [
+     "alder"
+    ]
+   },
+   {
+    "id": "douglas-fir",
+    "name": "Douglas Fir",
+    "tier": "okay",
+    "aliases": [
+     "douglas fir",
+     "doug fir",
+     "douglas fir tree"
+    ]
+   },
+   {
+    "id": "banyan",
+    "name": "Banyan",
+    "tier": "rare",
+    "aliases": [
+     "banyan"
+    ]
+   },
+   {
+    "id": "baobab",
+    "name": "Baobab",
+    "tier": "rare",
+    "aliases": [
+     "baobab"
+    ]
+   },
+   {
+    "id": "joshua-tree",
+    "name": "Joshua Tree",
+    "tier": "rare",
+    "aliases": [
+     "joshua tree"
+    ]
+   },
+   {
     "id": "hawthorn",
     "name": "Hawthorn",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hawthorn"
     ]
@@ -23277,7 +25983,8 @@
     "tier": "rare",
     "aliases": [
      "larch",
-     "tamarack"
+     "tamarack",
+     "western larch"
     ]
    },
    {
@@ -23285,15 +25992,8 @@
     "name": "Yew",
     "tier": "rare",
     "aliases": [
-     "yew"
-    ]
-   },
-   {
-    "id": "alder",
-    "name": "Alder",
-    "tier": "rare",
-    "aliases": [
-     "alder"
+     "yew",
+     "pacific yew"
     ]
    },
    {
@@ -23361,7 +26061,9 @@
     "name": "Acacia",
     "tier": "rare",
     "aliases": [
-     "acacia"
+     "acacia",
+     "shittim",
+     "shittim wood"
     ]
    },
    {
@@ -23494,14 +26196,6 @@
     ]
    },
    {
-    "id": "douglas-fir",
-    "name": "Douglas Fir",
-    "tier": "rare",
-    "aliases": [
-     "douglas fir"
-    ]
-   },
-   {
     "id": "bristlecone-pine",
     "name": "Bristlecone Pine",
     "tier": "rare",
@@ -23542,6 +26236,82 @@
      "london plane",
      "plane",
      "plane tree"
+    ]
+   },
+   {
+    "id": "pear",
+    "name": "Pear",
+    "tier": "rare",
+    "aliases": [
+     "bradford pear",
+     "pear",
+     "pear tree"
+    ]
+   },
+   {
+    "id": "peach",
+    "name": "Peach",
+    "tier": "rare",
+    "aliases": [
+     "peach",
+     "peach tree"
+    ]
+   },
+   {
+    "id": "plum",
+    "name": "Plum",
+    "tier": "rare",
+    "aliases": [
+     "plum",
+     "plum tree"
+    ]
+   },
+   {
+    "id": "orange",
+    "name": "Orange",
+    "tier": "rare",
+    "aliases": [
+     "orange",
+     "orange tree"
+    ]
+   },
+   {
+    "id": "lemon",
+    "name": "Lemon",
+    "tier": "rare",
+    "aliases": [
+     "lemon",
+     "lemon tree"
+    ]
+   },
+   {
+    "id": "crabapple",
+    "name": "Crabapple",
+    "tier": "rare",
+    "aliases": [
+     "crab apple",
+     "crabapple"
+    ]
+   },
+   {
+    "id": "mangrove",
+    "name": "Mangrove",
+    "tier": "rare",
+    "aliases": [
+     "mangrove",
+     "mangroves"
+    ]
+   },
+   {
+    "id": "pacific-madrone",
+    "name": "Pacific Madrone",
+    "tier": "rare",
+    "aliases": [
+     "pacific madrone",
+     "madrone",
+     "madrona",
+     "arbutus",
+     "madrones"
     ]
    },
    {
@@ -23785,52 +26555,6 @@
     ]
    },
    {
-    "id": "pear",
-    "name": "Pear",
-    "tier": "rare",
-    "aliases": [
-     "bradford pear",
-     "pear",
-     "pear tree"
-    ]
-   },
-   {
-    "id": "peach",
-    "name": "Peach",
-    "tier": "rare",
-    "aliases": [
-     "peach",
-     "peach tree"
-    ]
-   },
-   {
-    "id": "plum",
-    "name": "Plum",
-    "tier": "rare",
-    "aliases": [
-     "plum",
-     "plum tree"
-    ]
-   },
-   {
-    "id": "orange",
-    "name": "Orange",
-    "tier": "rare",
-    "aliases": [
-     "orange",
-     "orange tree"
-    ]
-   },
-   {
-    "id": "lemon",
-    "name": "Lemon",
-    "tier": "rare",
-    "aliases": [
-     "lemon",
-     "lemon tree"
-    ]
-   },
-   {
     "id": "apricot",
     "name": "Apricot",
     "tier": "superRare",
@@ -23891,24 +26615,6 @@
     "aliases": [
      "grapefruit",
      "grapefruit tree"
-    ]
-   },
-   {
-    "id": "crabapple",
-    "name": "Crabapple",
-    "tier": "rare",
-    "aliases": [
-     "crab apple",
-     "crabapple"
-    ]
-   },
-   {
-    "id": "mangrove",
-    "name": "Mangrove",
-    "tier": "rare",
-    "aliases": [
-     "mangrove",
-     "mangroves"
     ]
    },
    {
@@ -24061,6 +26767,134 @@
     "aliases": [
      "cinchona"
     ]
+   },
+   {
+    "id": "cascara",
+    "name": "Cascara",
+    "tier": "superRare",
+    "aliases": [
+     "cascara",
+     "cascara buckthorn"
+    ]
+   },
+   {
+    "id": "oregon-myrtle",
+    "name": "Oregon Myrtle",
+    "tier": "superRare",
+    "aliases": [
+     "oregon myrtle",
+     "myrtlewood",
+     "california bay laurel",
+     "bay laurel"
+    ]
+   },
+   {
+    "id": "port-orford-cedar",
+    "name": "Port Orford Cedar",
+    "tier": "superRare",
+    "aliases": [
+     "port orford cedar"
+    ]
+   },
+   {
+    "id": "incense-cedar",
+    "name": "Incense Cedar",
+    "tier": "superRare",
+    "aliases": [
+     "incense cedar"
+    ]
+   },
+   {
+    "id": "tanoak",
+    "name": "Tanoak",
+    "tier": "superRare",
+    "aliases": [
+     "tanoak",
+     "tan oak"
+    ]
+   },
+   {
+    "id": "cinnamon-tree",
+    "name": "Cinnamon Tree",
+    "tier": "superRare",
+    "aliases": [
+     "cinnamon tree",
+     "cinnamon"
+    ]
+   },
+   {
+    "id": "terebinth",
+    "name": "Terebinth",
+    "tier": "superRare",
+    "aliases": [
+     "terebinth"
+    ]
+   },
+   {
+    "id": "tamarisk",
+    "name": "Tamarisk",
+    "tier": "superRare",
+    "aliases": [
+     "tamarisk",
+     "tamarisk tree",
+     "salt cedar"
+    ]
+   },
+   {
+    "id": "pomegranate-tree",
+    "name": "Pomegranate Tree",
+    "tier": "superRare",
+    "aliases": [
+     "pomegranate tree",
+     "pomegranate"
+    ]
+   },
+   {
+    "id": "myrtle",
+    "name": "Myrtle",
+    "tier": "superRare",
+    "aliases": [
+     "myrtle",
+     "myrtle tree"
+    ]
+   },
+   {
+    "id": "pawpaw",
+    "name": "Pawpaw",
+    "tier": "superRare",
+    "aliases": [
+     "pawpaw",
+     "paw paw",
+     "pawpaw tree"
+    ]
+   },
+   {
+    "id": "norfolk-island-pine",
+    "name": "Norfolk Island Pine",
+    "tier": "superRare",
+    "aliases": [
+     "norfolk island pine",
+     "norfolk pine"
+    ]
+   },
+   {
+    "id": "smoke-tree",
+    "name": "Smoke Tree",
+    "tier": "superRare",
+    "aliases": [
+     "smoke tree",
+     "smokebush"
+    ]
+   },
+   {
+    "id": "elderberry",
+    "name": "Elderberry",
+    "tier": "superRare",
+    "aliases": [
+     "elderberry",
+     "elder",
+     "elder tree"
+    ]
    }
   ],
   "reject": [
@@ -24081,7 +26915,9 @@
    "hedge",
    "fern",
    "rose bush",
-   "pineapple"
+   "pineapple",
+   "saguaro",
+   "cactus tree"
   ]
  },
  {
@@ -24094,7 +26930,9 @@
     "name": "Frozen",
     "tier": "common",
     "aliases": [
-     "frozen"
+     "frozen",
+     "frozen 1",
+     "frozen one"
     ]
    },
    {
@@ -24131,7 +26969,9 @@
     "tier": "common",
     "aliases": [
      "little mermaid",
-     "the little mermaid"
+     "the little mermaid",
+     "the little mermade",
+     "little mermade"
     ]
    },
    {
@@ -24139,7 +26979,8 @@
     "name": "Beauty and the Beast",
     "tier": "common",
     "aliases": [
-     "beauty and the beast"
+     "beauty and the beast",
+     "beauty and beast"
     ]
    },
    {
@@ -24157,7 +26998,8 @@
     "aliases": [
      "snow white",
      "snow white and the 7 dwarfs",
-     "snow white and the seven dwarfs"
+     "snow white and the seven dwarfs",
+     "snow white and seven dwarfs"
     ]
    },
    {
@@ -24247,7 +27089,9 @@
     "tier": "okay",
     "aliases": [
      "incredibles",
-     "the incredibles"
+     "the incredibles",
+     "the incredibles 1",
+     "incredibles 1"
     ]
    },
    {
@@ -24277,7 +27121,9 @@
     "aliases": [
      "ratatouie",
      "ratatouille",
-     "ratatoullie"
+     "ratatoullie",
+     "ratatouile",
+     "ratatoulie"
     ]
    },
    {
@@ -24374,7 +27220,9 @@
     "aliases": [
      "lilo and stitch",
      "lilo stitch",
-     "stitch"
+     "stitch",
+     "lilo and stich",
+     "lilo n stitch"
     ]
    },
    {
@@ -24503,7 +27351,7 @@
    {
     "id": "the-hunchback-of-notre-dame",
     "name": "The Hunchback of Notre Dame",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hunchback",
      "hunchback of notre dame",
@@ -24513,11 +27361,30 @@
    {
     "id": "the-emperors-new-groove",
     "name": "The Emperor's New Groove",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "emperors new groove",
      "emperors new grove",
      "the emperors new groove"
+    ]
+   },
+   {
+    "id": "finding-dory",
+    "name": "Finding Dory",
+    "tier": "okay",
+    "aliases": [
+     "finding dori",
+     "finding dory"
+    ]
+   },
+   {
+    "id": "the-nightmare-before-christmas",
+    "name": "The Nightmare Before Christmas",
+    "tier": "okay",
+    "aliases": [
+     "nightmare before christmas",
+     "nightmare before xmas",
+     "the nightmare before christmas"
     ]
    },
    {
@@ -24602,15 +27469,6 @@
      "incredibles 2",
      "incredibles two",
      "the incredibles 2"
-    ]
-   },
-   {
-    "id": "finding-dory",
-    "name": "Finding Dory",
-    "tier": "rare",
-    "aliases": [
-     "finding dori",
-     "finding dory"
     ]
    },
    {
@@ -24737,6 +27595,96 @@
     ]
    },
    {
+    "id": "treasure-planet",
+    "name": "Treasure Planet",
+    "tier": "rare",
+    "aliases": [
+     "treasure planet"
+    ]
+   },
+   {
+    "id": "chicken-little",
+    "name": "Chicken Little",
+    "tier": "rare",
+    "aliases": [
+     "chicken little"
+    ]
+   },
+   {
+    "id": "meet-the-robinsons",
+    "name": "Meet the Robinsons",
+    "tier": "rare",
+    "aliases": [
+     "meet the robinsons"
+    ]
+   },
+   {
+    "id": "the-good-dinosaur",
+    "name": "The Good Dinosaur",
+    "tier": "rare",
+    "aliases": [
+     "good dinosaur",
+     "the good dinosaur"
+    ]
+   },
+   {
+    "id": "toy-story-5",
+    "name": "Toy Story 5",
+    "tier": "rare",
+    "aliases": [
+     "toy story 5",
+     "toy story five"
+    ]
+   },
+   {
+    "id": "a-goofy-movie",
+    "name": "A Goofy Movie",
+    "tier": "rare",
+    "aliases": [
+     "a goofy movie",
+     "goofy movie"
+    ]
+   },
+   {
+    "id": "the-lion-king-ii-simbas-pride",
+    "name": "The Lion King II: Simba's Pride",
+    "tier": "rare",
+    "aliases": [
+     "lion king 2",
+     "lion king ii",
+     "simbas pride",
+     "the lion king 2",
+     "the lion king ii simbas pride"
+    ]
+   },
+   {
+    "id": "the-return-of-jafar",
+    "name": "The Return of Jafar",
+    "tier": "rare",
+    "aliases": [
+     "aladdin 2",
+     "return of jafar",
+     "the return of jafar"
+    ]
+   },
+   {
+    "id": "planes",
+    "name": "Planes",
+    "tier": "rare",
+    "aliases": [
+     "planes"
+    ]
+   },
+   {
+    "id": "tinker-bell",
+    "name": "Tinker Bell",
+    "tier": "rare",
+    "aliases": [
+     "tinker bell",
+     "tinkerbell"
+    ]
+   },
+   {
     "id": "saludos-amigos",
     "name": "Saludos Amigos",
     "tier": "superRare",
@@ -24855,72 +27803,11 @@
     ]
    },
    {
-    "id": "treasure-planet",
-    "name": "Treasure Planet",
-    "tier": "superRare",
-    "aliases": [
-     "treasure planet"
-    ]
-   },
-   {
-    "id": "chicken-little",
-    "name": "Chicken Little",
-    "tier": "superRare",
-    "aliases": [
-     "chicken little"
-    ]
-   },
-   {
-    "id": "meet-the-robinsons",
-    "name": "Meet the Robinsons",
-    "tier": "superRare",
-    "aliases": [
-     "meet the robinsons"
-    ]
-   },
-   {
-    "id": "the-good-dinosaur",
-    "name": "The Good Dinosaur",
-    "tier": "superRare",
-    "aliases": [
-     "good dinosaur",
-     "the good dinosaur"
-    ]
-   },
-   {
-    "id": "toy-story-5",
-    "name": "Toy Story 5",
-    "tier": "rare",
-    "aliases": [
-     "toy story 5",
-     "toy story five"
-    ]
-   },
-   {
     "id": "hoppers",
     "name": "Hoppers",
     "tier": "superRare",
     "aliases": [
      "hoppers"
-    ]
-   },
-   {
-    "id": "the-nightmare-before-christmas",
-    "name": "The Nightmare Before Christmas",
-    "tier": "rare",
-    "aliases": [
-     "nightmare before christmas",
-     "nightmare before xmas",
-     "the nightmare before christmas"
-    ]
-   },
-   {
-    "id": "a-goofy-movie",
-    "name": "A Goofy Movie",
-    "tier": "rare",
-    "aliases": [
-     "a goofy movie",
-     "goofy movie"
     ]
    },
    {
@@ -24933,18 +27820,6 @@
     ]
    },
    {
-    "id": "the-lion-king-ii-simbas-pride",
-    "name": "The Lion King II: Simba's Pride",
-    "tier": "rare",
-    "aliases": [
-     "lion king 2",
-     "lion king ii",
-     "simbas pride",
-     "the lion king 2",
-     "the lion king ii simbas pride"
-    ]
-   },
-   {
     "id": "the-lion-king-112",
     "name": "The Lion King 1½",
     "tier": "superRare",
@@ -24954,16 +27829,6 @@
      "lion king 3",
      "lion king one and a half",
      "the lion king 112"
-    ]
-   },
-   {
-    "id": "the-return-of-jafar",
-    "name": "The Return of Jafar",
-    "tier": "superRare",
-    "aliases": [
-     "aladdin 2",
-     "return of jafar",
-     "the return of jafar"
     ]
    },
    {
@@ -25133,29 +27998,12 @@
     ]
    },
    {
-    "id": "planes",
-    "name": "Planes",
-    "tier": "superRare",
-    "aliases": [
-     "planes"
-    ]
-   },
-   {
     "id": "planes-fire-and-rescue",
     "name": "Planes: Fire & Rescue",
     "tier": "superRare",
     "aliases": [
      "planes 2",
      "planes fire and rescue"
-    ]
-   },
-   {
-    "id": "tinker-bell",
-    "name": "Tinker Bell",
-    "tier": "superRare",
-    "aliases": [
-     "tinker bell",
-     "tinkerbell"
     ]
    },
    {
@@ -25214,6 +28062,139 @@
     "tier": "superRare",
     "aliases": [
      "leroy and stitch"
+    ]
+   },
+   {
+    "id": "lilo-stitch-2-stitch-has-a-glitch",
+    "name": "Lilo & Stitch 2: Stitch Has a Glitch",
+    "tier": "superRare",
+    "aliases": [
+     "lilo stitch 2 stitch has a glitch",
+     "lilo and stitch 2",
+     "stitch has a glitch",
+     "lilo stitch 2"
+    ]
+   },
+   {
+    "id": "poohs-grand-adventure-the-search-for-christopher-robin",
+    "name": "Pooh's Grand Adventure: The Search for Christopher Robin",
+    "tier": "superRare",
+    "aliases": [
+     "poohs grand adventure the search for christopher robin",
+     "poohs grand adventure",
+     "search for christopher robin"
+    ]
+   },
+   {
+    "id": "beauty-and-the-beast-the-enchanted-christmas",
+    "name": "Beauty and the Beast: The Enchanted Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "beauty and the beast the enchanted christmas",
+     "enchanted christmas",
+     "beauty and the beast enchanted christmas",
+     "beauty and the beast 2"
+    ]
+   },
+   {
+    "id": "mickeys-once-upon-a-christmas",
+    "name": "Mickey's Once Upon a Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "mickeys once upon a christmas",
+     "once upon a christmas"
+    ]
+   },
+   {
+    "id": "mickeys-twice-upon-a-christmas",
+    "name": "Mickey's Twice Upon a Christmas",
+    "tier": "superRare",
+    "aliases": [
+     "mickeys twice upon a christmas",
+     "twice upon a christmas"
+    ]
+   },
+   {
+    "id": "tinker-bell-and-the-lost-treasure",
+    "name": "Tinker Bell and the Lost Treasure",
+    "tier": "superRare",
+    "aliases": [
+     "tinker bell and the lost treasure"
+    ]
+   },
+   {
+    "id": "tinker-bell-and-the-great-fairy-rescue",
+    "name": "Tinker Bell and the Great Fairy Rescue",
+    "tier": "superRare",
+    "aliases": [
+     "tinker bell and the great fairy rescue",
+     "great fairy rescue"
+    ]
+   },
+   {
+    "id": "secret-of-the-wings",
+    "name": "Secret of the Wings",
+    "tier": "superRare",
+    "aliases": [
+     "secret of the wings",
+     "tinker bell secret of the wings"
+    ]
+   },
+   {
+    "id": "the-pirate-fairy",
+    "name": "The Pirate Fairy",
+    "tier": "superRare",
+    "aliases": [
+     "the pirate fairy",
+     "pirate fairy"
+    ]
+   },
+   {
+    "id": "tinker-bell-and-the-legend-of-the-neverbeast",
+    "name": "Tinker Bell and the Legend of the NeverBeast",
+    "tier": "superRare",
+    "aliases": [
+     "tinker bell and the legend of the neverbeast",
+     "legend of the neverbeast",
+     "neverbeast"
+    ]
+   },
+   {
+    "id": "dougs-1st-movie",
+    "name": "Doug's 1st Movie",
+    "tier": "superRare",
+    "aliases": [
+     "dougs 1st movie",
+     "dougs first movie"
+    ]
+   },
+   {
+    "id": "recess-schools-out",
+    "name": "Recess: School's Out",
+    "tier": "superRare",
+    "aliases": [
+     "recess schools out",
+     "recess"
+    ]
+   },
+   {
+    "id": "disneys-a-christmas-carol",
+    "name": "Disney's A Christmas Carol",
+    "tier": "superRare",
+    "aliases": [
+     "disneys a christmas carol",
+     "a christmas carol",
+     "christmas carol"
+    ]
+   },
+   {
+    "id": "mickey-donald-goofy-the-three-musketeers",
+    "name": "Mickey, Donald, Goofy: The Three Musketeers",
+    "tier": "superRare",
+    "aliases": [
+     "mickey donald goofy the three musketeers",
+     "the three musketeers",
+     "three musketeers"
     ]
    }
   ],
@@ -25280,7 +28261,8 @@
      "mount everst",
      "mt everest",
      "mt everst",
-     "sagarmatha"
+     "sagarmatha",
+     "everest peak"
     ]
    },
    {
@@ -25329,17 +28311,9 @@
      "fujiyama",
      "mount fuji",
      "mt fuji",
-     "mt fuji san"
-    ]
-   },
-   {
-    "id": "matterhorn",
-    "name": "Matterhorn",
-    "tier": "common",
-    "aliases": [
-     "cervino",
-     "matterhorn",
-     "the matterhorn"
+     "mt fuji san",
+     "mt fugi",
+     "mount fugi"
     ]
    },
    {
@@ -25352,7 +28326,8 @@
      "mount denali",
      "mount mckinley",
      "mt denali",
-     "mt mckinley"
+     "mt mckinley",
+     "mount mc kinley"
     ]
    },
    {
@@ -25367,7 +28342,34 @@
      "mt st helen",
      "mt st helens",
      "saint helens",
-     "st helens"
+     "st helens",
+     "st helens volcano",
+     "mt saint helen"
+    ]
+   },
+   {
+    "id": "mount-rainier",
+    "name": "Mount Rainier",
+    "tier": "common",
+    "aliases": [
+     "mount rainier",
+     "mount tahoma",
+     "mt rainier",
+     "rainier",
+     "tahoma",
+     "mt ranier",
+     "mount ranier",
+     "ranier"
+    ]
+   },
+   {
+    "id": "matterhorn",
+    "name": "Matterhorn",
+    "tier": "okay",
+    "aliases": [
+     "cervino",
+     "matterhorn",
+     "the matterhorn"
     ]
    },
    {
@@ -25397,18 +28399,6 @@
     "tier": "okay",
     "aliases": [
      "pikes peak"
-    ]
-   },
-   {
-    "id": "mount-rainier",
-    "name": "Mount Rainier",
-    "tier": "okay",
-    "aliases": [
-     "mount rainier",
-     "mount tahoma",
-     "mt rainier",
-     "rainier",
-     "tahoma"
     ]
    },
    {
@@ -25444,14 +28434,6 @@
     ]
    },
    {
-    "id": "aconcagua",
-    "name": "Aconcagua",
-    "tier": "okay",
-    "aliases": [
-     "aconcagua"
-    ]
-   },
-   {
     "id": "mount-whitney",
     "name": "Mount Whitney",
     "tier": "okay",
@@ -25472,14 +28454,6 @@
     ]
    },
    {
-    "id": "ben-nevis",
-    "name": "Ben Nevis",
-    "tier": "okay",
-    "aliases": [
-     "ben nevis"
-    ]
-   },
-   {
     "id": "mount-ararat",
     "name": "Mount Ararat",
     "tier": "okay",
@@ -25487,14 +28461,6 @@
      "ararat",
      "mount ararat",
      "mt ararat"
-    ]
-   },
-   {
-    "id": "table-mountain",
-    "name": "Table Mountain",
-    "tier": "okay",
-    "aliases": [
-     "table mountain"
     ]
    },
    {
@@ -25518,9 +28484,43 @@
     ]
    },
    {
+    "id": "mount-baker",
+    "name": "Mount Baker",
+    "tier": "okay",
+    "aliases": [
+     "baker",
+     "mount baker",
+     "mt baker"
+    ]
+   },
+   {
+    "id": "aconcagua",
+    "name": "Aconcagua",
+    "tier": "rare",
+    "aliases": [
+     "aconcagua"
+    ]
+   },
+   {
+    "id": "ben-nevis",
+    "name": "Ben Nevis",
+    "tier": "rare",
+    "aliases": [
+     "ben nevis"
+    ]
+   },
+   {
+    "id": "table-mountain",
+    "name": "Table Mountain",
+    "tier": "rare",
+    "aliases": [
+     "table mountain"
+    ]
+   },
+   {
     "id": "mount-elbrus",
     "name": "Mount Elbrus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "elbrus",
      "mount elbrus",
@@ -25530,7 +28530,7 @@
    {
     "id": "mount-kosciuszko",
     "name": "Mount Kosciuszko",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "kosciusko",
      "kosciuszko",
@@ -25875,13 +28875,40 @@
     ]
    },
    {
-    "id": "mount-baker",
-    "name": "Mount Baker",
+    "id": "mount-adams",
+    "name": "Mount Adams",
     "tier": "rare",
     "aliases": [
-     "baker",
-     "mount baker",
-     "mt baker"
+     "adams",
+     "mount adams",
+     "mt adams"
+    ]
+   },
+   {
+    "id": "mount-si",
+    "name": "Mount Si",
+    "tier": "rare",
+    "aliases": [
+     "mount si",
+     "mt si"
+    ]
+   },
+   {
+    "id": "mount-bachelor",
+    "name": "Mount Bachelor",
+    "tier": "rare",
+    "aliases": [
+     "mount bachelor",
+     "mt bachelor"
+    ]
+   },
+   {
+    "id": "kilauea",
+    "name": "Kilauea",
+    "tier": "rare",
+    "aliases": [
+     "kilauea",
+     "mount kilauea"
     ]
    },
    {
@@ -26143,16 +29170,6 @@
     ]
    },
    {
-    "id": "mount-adams",
-    "name": "Mount Adams",
-    "tier": "superRare",
-    "aliases": [
-     "adams",
-     "mount adams",
-     "mt adams"
-    ]
-   },
-   {
     "id": "mount-zion",
     "name": "Mount Zion",
     "tier": "superRare",
@@ -26203,15 +29220,6 @@
     ]
    },
    {
-    "id": "mount-si",
-    "name": "Mount Si",
-    "tier": "superRare",
-    "aliases": [
-     "mount si",
-     "mt si"
-    ]
-   },
-   {
     "id": "mount-shuksan",
     "name": "Mount Shuksan",
     "tier": "superRare",
@@ -26239,15 +29247,6 @@
     ]
    },
    {
-    "id": "mount-bachelor",
-    "name": "Mount Bachelor",
-    "tier": "superRare",
-    "aliases": [
-     "mount bachelor",
-     "mt bachelor"
-    ]
-   },
-   {
     "id": "lassen-peak",
     "name": "Lassen Peak",
     "tier": "superRare",
@@ -26255,15 +29254,6 @@
      "lassen peak",
      "mount lassen",
      "mt lassen"
-    ]
-   },
-   {
-    "id": "kilauea",
-    "name": "Kilauea",
-    "tier": "rare",
-    "aliases": [
-     "kilauea",
-     "mount kilauea"
     ]
    },
    {
@@ -26531,6 +29521,275 @@
      "mount elgon",
      "mt elgon"
     ]
+   },
+   {
+    "id": "mount-pilchuck",
+    "name": "Mount Pilchuck",
+    "tier": "superRare",
+    "aliases": [
+     "mount pilchuck",
+     "mt pilchuck",
+     "pilchuck"
+    ]
+   },
+   {
+    "id": "mount-stuart",
+    "name": "Mount Stuart",
+    "tier": "superRare",
+    "aliases": [
+     "mount stuart",
+     "mt stuart"
+    ]
+   },
+   {
+    "id": "mount-garibaldi",
+    "name": "Mount Garibaldi",
+    "tier": "superRare",
+    "aliases": [
+     "mount garibaldi",
+     "mt garibaldi",
+     "garibaldi"
+    ]
+   },
+   {
+    "id": "three-sisters",
+    "name": "Three Sisters",
+    "tier": "superRare",
+    "aliases": [
+     "three sisters",
+     "the three sisters",
+     "south sister",
+     "north sister",
+     "middle sister"
+    ]
+   },
+   {
+    "id": "mount-thielsen",
+    "name": "Mount Thielsen",
+    "tier": "superRare",
+    "aliases": [
+     "mount thielsen",
+     "mt thielsen"
+    ]
+   },
+   {
+    "id": "mount-mcloughlin",
+    "name": "Mount McLoughlin",
+    "tier": "superRare",
+    "aliases": [
+     "mount mcloughlin",
+     "mt mcloughlin"
+    ]
+   },
+   {
+    "id": "mount-mazama",
+    "name": "Mount Mazama",
+    "tier": "superRare",
+    "aliases": [
+     "mount mazama",
+     "mt mazama",
+     "mazama"
+    ]
+   },
+   {
+    "id": "mount-index",
+    "name": "Mount Index",
+    "tier": "superRare",
+    "aliases": [
+     "mount index",
+     "mt index"
+    ]
+   },
+   {
+    "id": "tiger-mountain",
+    "name": "Tiger Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "tiger mountain",
+     "tiger mtn"
+    ]
+   },
+   {
+    "id": "mount-ellinor",
+    "name": "Mount Ellinor",
+    "tier": "superRare",
+    "aliases": [
+     "mount ellinor",
+     "mt ellinor"
+    ]
+   },
+   {
+    "id": "mount-constance",
+    "name": "Mount Constance",
+    "tier": "superRare",
+    "aliases": [
+     "mount constance",
+     "mt constance"
+    ]
+   },
+   {
+    "id": "calvary",
+    "name": "Calvary",
+    "tier": "superRare",
+    "aliases": [
+     "calvary",
+     "mount calvary",
+     "golgotha",
+     "mt calvary"
+    ]
+   },
+   {
+    "id": "mount-seir",
+    "name": "Mount Seir",
+    "tier": "superRare",
+    "aliases": [
+     "mount seir",
+     "mt seir"
+    ]
+   },
+   {
+    "id": "mount-ebal",
+    "name": "Mount Ebal",
+    "tier": "superRare",
+    "aliases": [
+     "mount ebal",
+     "mt ebal"
+    ]
+   },
+   {
+    "id": "mount-hor",
+    "name": "Mount Hor",
+    "tier": "superRare",
+    "aliases": [
+     "mount hor",
+     "mt hor"
+    ]
+   },
+   {
+    "id": "mount-lebanon",
+    "name": "Mount Lebanon",
+    "tier": "superRare",
+    "aliases": [
+     "mount lebanon",
+     "mt lebanon"
+    ]
+   },
+   {
+    "id": "haleakala",
+    "name": "Haleakala",
+    "tier": "superRare",
+    "aliases": [
+     "haleakala"
+    ]
+   },
+   {
+    "id": "diamond-head",
+    "name": "Diamond Head",
+    "tier": "superRare",
+    "aliases": [
+     "diamond head"
+    ]
+   },
+   {
+    "id": "camelback-mountain",
+    "name": "Camelback Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "camelback mountain",
+     "camelback"
+    ]
+   },
+   {
+    "id": "black-elk-peak",
+    "name": "Black Elk Peak",
+    "tier": "superRare",
+    "aliases": [
+     "black elk peak",
+     "harney peak"
+    ]
+   },
+   {
+    "id": "borah-peak",
+    "name": "Borah Peak",
+    "tier": "superRare",
+    "aliases": [
+     "borah peak"
+    ]
+   },
+   {
+    "id": "kings-peak",
+    "name": "Kings Peak",
+    "tier": "superRare",
+    "aliases": [
+     "kings peak"
+    ]
+   },
+   {
+    "id": "paricutin",
+    "name": "Paricutin",
+    "tier": "superRare",
+    "aliases": [
+     "paricutin"
+    ]
+   },
+   {
+    "id": "sakurajima",
+    "name": "Sakurajima",
+    "tier": "superRare",
+    "aliases": [
+     "sakurajima"
+    ]
+   },
+   {
+    "id": "taal-volcano",
+    "name": "Taal Volcano",
+    "tier": "superRare",
+    "aliases": [
+     "taal volcano",
+     "taal"
+    ]
+   },
+   {
+    "id": "shishapangma",
+    "name": "Shishapangma",
+    "tier": "superRare",
+    "aliases": [
+     "shishapangma"
+    ]
+   },
+   {
+    "id": "nuptse",
+    "name": "Nuptse",
+    "tier": "superRare",
+    "aliases": [
+     "nuptse"
+    ]
+   },
+   {
+    "id": "monch",
+    "name": "Monch",
+    "tier": "superRare",
+    "aliases": [
+     "monch",
+     "moench"
+    ]
+   },
+   {
+    "id": "mount-stanley",
+    "name": "Mount Stanley",
+    "tier": "superRare",
+    "aliases": [
+     "mount stanley",
+     "mt stanley"
+    ]
+   },
+   {
+    "id": "corcovado",
+    "name": "Corcovado",
+    "tier": "superRare",
+    "aliases": [
+     "corcovado"
+    ]
    }
   ],
   "reject": [
@@ -26557,7 +29816,10 @@
    "mount pleasant",
    "mount olive",
    "yosemite",
-   "everest base camp"
+   "everest base camp",
+   "mont saint michel",
+   "cascade range",
+   "olympic mountains"
   ]
  },
  {
@@ -26585,7 +29847,11 @@
      "singapore dollar",
      "us dollar",
      "usd",
-     "zimbabwe dollar"
+     "zimbabwe dollar",
+     "toonie",
+     "us dollars",
+     "american dollars",
+     "canadian dollars"
     ]
    },
    {
@@ -26610,7 +29876,8 @@
      "pound sterling",
      "pounds",
      "quid",
-     "sterling"
+     "sterling",
+     "british pounds"
     ]
    },
    {
@@ -26632,7 +29899,8 @@
      "mexican peso",
      "peso",
      "pesos",
-     "philippine peso"
+     "philippine peso",
+     "mexican pesos"
     ]
    },
    {
@@ -26643,7 +29911,8 @@
      "indian rupee",
      "pakistani rupee",
      "rupee",
-     "rupees"
+     "rupees",
+     "ruppee"
     ]
    },
    {
@@ -26680,7 +29949,8 @@
      "roubles",
      "ruble",
      "rubles",
-     "russian ruble"
+     "russian ruble",
+     "russian rubles"
     ]
    },
    {
@@ -26719,49 +29989,6 @@
     ]
    },
    {
-    "id": "krona",
-    "name": "Krona",
-    "tier": "okay",
-    "aliases": [
-     "icelandic krona",
-     "krona",
-     "kronor",
-     "swedish krona"
-    ]
-   },
-   {
-    "id": "krone",
-    "name": "Krone",
-    "tier": "okay",
-    "aliases": [
-     "danish krone",
-     "krone",
-     "kroner",
-     "norwegian krone"
-    ]
-   },
-   {
-    "id": "real",
-    "name": "Real",
-    "tier": "okay",
-    "aliases": [
-     "brazilian reais",
-     "brazilian real",
-     "reais",
-     "real"
-    ]
-   },
-   {
-    "id": "rand",
-    "name": "Rand",
-    "tier": "okay",
-    "aliases": [
-     "rand",
-     "rands",
-     "south african rand"
-    ]
-   },
-   {
     "id": "shekel",
     "name": "Shekel",
     "tier": "okay",
@@ -26774,9 +30001,61 @@
     ]
    },
    {
+    "id": "bitcoin",
+    "name": "Bitcoin",
+    "tier": "okay",
+    "aliases": [
+     "bitcoin",
+     "btc"
+    ]
+   },
+   {
+    "id": "krona",
+    "name": "Krona",
+    "tier": "rare",
+    "aliases": [
+     "icelandic krona",
+     "krona",
+     "kronor",
+     "swedish krona"
+    ]
+   },
+   {
+    "id": "krone",
+    "name": "Krone",
+    "tier": "rare",
+    "aliases": [
+     "danish krone",
+     "krone",
+     "kroner",
+     "norwegian krone"
+    ]
+   },
+   {
+    "id": "real",
+    "name": "Real",
+    "tier": "rare",
+    "aliases": [
+     "brazilian reais",
+     "brazilian real",
+     "reais",
+     "real"
+    ]
+   },
+   {
+    "id": "rand",
+    "name": "Rand",
+    "tier": "rare",
+    "aliases": [
+     "rand",
+     "rands",
+     "south african rand"
+    ]
+   },
+   {
     "id": "peseta",
     "name": "Peseta",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "peseta"
     ]
@@ -26784,7 +30063,7 @@
    {
     "id": "drachma",
     "name": "Drachma",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "drachma"
     ]
@@ -27361,15 +30640,6 @@
     ]
    },
    {
-    "id": "bitcoin",
-    "name": "Bitcoin",
-    "tier": "rare",
-    "aliases": [
-     "bitcoin",
-     "btc"
-    ]
-   },
-   {
     "id": "somoni",
     "name": "Somoni",
     "tier": "superRare",
@@ -27517,6 +30787,132 @@
     "aliases": [
      "guinea"
     ]
+   },
+   {
+    "id": "ethereum",
+    "name": "Ethereum",
+    "tier": "superRare",
+    "aliases": [
+     "ethereum",
+     "ether"
+    ]
+   },
+   {
+    "id": "dogecoin",
+    "name": "Dogecoin",
+    "tier": "superRare",
+    "aliases": [
+     "dogecoin"
+    ]
+   },
+   {
+    "id": "mite",
+    "name": "Mite",
+    "tier": "superRare",
+    "aliases": [
+     "mite",
+     "widows mite",
+     "lepton"
+    ]
+   },
+   {
+    "id": "stater",
+    "name": "Stater",
+    "tier": "superRare",
+    "aliases": [
+     "stater"
+    ]
+   },
+   {
+    "id": "farthing",
+    "name": "Farthing",
+    "tier": "superRare",
+    "aliases": [
+     "farthing"
+    ]
+   },
+   {
+    "id": "wampum",
+    "name": "Wampum",
+    "tier": "superRare",
+    "aliases": [
+     "wampum"
+    ]
+   },
+   {
+    "id": "continental-currency",
+    "name": "Continental Currency",
+    "tier": "superRare",
+    "aliases": [
+     "continental currency",
+     "continental",
+     "continental dollar"
+    ]
+   },
+   {
+    "id": "lek",
+    "name": "Lek",
+    "tier": "superRare",
+    "aliases": [
+     "lek",
+     "albanian lek"
+    ]
+   },
+   {
+    "id": "pataca",
+    "name": "Pataca",
+    "tier": "superRare",
+    "aliases": [
+     "pataca"
+    ]
+   },
+   {
+    "id": "sucre",
+    "name": "Sucre",
+    "tier": "superRare",
+    "aliases": [
+     "sucre"
+    ]
+   },
+   {
+    "id": "austral",
+    "name": "Austral",
+    "tier": "superRare",
+    "aliases": [
+     "austral"
+    ]
+   },
+   {
+    "id": "cruzeiro",
+    "name": "Cruzeiro",
+    "tier": "superRare",
+    "aliases": [
+     "cruzeiro"
+    ]
+   },
+   {
+    "id": "zaire",
+    "name": "Zaire",
+    "tier": "superRare",
+    "aliases": [
+     "zaire"
+    ]
+   },
+   {
+    "id": "inti",
+    "name": "Inti",
+    "tier": "superRare",
+    "aliases": [
+     "inti"
+    ]
+   },
+   {
+    "id": "ryo",
+    "name": "Ryo",
+    "tier": "superRare",
+    "aliases": [
+     "ryo"
+    ]
    }
   ],
   "reject": [
@@ -27548,7 +30944,8 @@
     "name": "London",
     "tier": "common",
     "aliases": [
-     "london"
+     "london",
+     "london england"
     ]
    },
    {
@@ -27556,7 +30953,8 @@
     "name": "Paris",
     "tier": "common",
     "aliases": [
-     "paris"
+     "paris",
+     "paris france"
     ]
    },
    {
@@ -27576,7 +30974,9 @@
      "washington",
      "washington d c",
      "washington dc",
-     "washington district of columbia"
+     "washington district of columbia",
+     "washington dc usa",
+     "dc usa"
     ]
    },
    {
@@ -27628,7 +31028,8 @@
     "tier": "common",
     "aliases": [
      "otawa",
-     "ottawa"
+     "ottawa",
+     "ottowa"
     ]
    },
    {
@@ -27637,7 +31038,8 @@
     "tier": "okay",
     "aliases": [
      "canbera",
-     "canberra"
+     "canberra",
+     "canberra australia"
     ]
    },
    {
@@ -27670,7 +31072,8 @@
     "tier": "okay",
     "aliases": [
      "ciudad de mexico",
-     "mexico city"
+     "mexico city",
+     "mexico city mexico"
     ]
    },
    {
@@ -27777,7 +31180,9 @@
     "tier": "okay",
     "aliases": [
      "delhi",
-     "new delhi"
+     "new delhi",
+     "new dehli",
+     "dehli"
     ]
    },
    {
@@ -27793,7 +31198,8 @@
     "name": "Buenos Aires",
     "tier": "okay",
     "aliases": [
-     "buenos aires"
+     "buenos aires",
+     "buenos aries"
     ]
    },
    {
@@ -27815,14 +31221,6 @@
     ]
    },
    {
-    "id": "nairobi",
-    "name": "Nairobi",
-    "tier": "okay",
-    "aliases": [
-     "nairobi"
-    ]
-   },
-   {
     "id": "havana",
     "name": "Havana",
     "tier": "okay",
@@ -27831,20 +31229,36 @@
     ]
    },
    {
-    "id": "bern",
-    "name": "Bern",
-    "tier": "okay",
-    "aliases": [
-     "bern",
-     "berne"
-    ]
-   },
-   {
     "id": "edinburgh",
     "name": "Edinburgh",
     "tier": "okay",
     "aliases": [
      "edinburgh"
+    ]
+   },
+   {
+    "id": "baghdad",
+    "name": "Baghdad",
+    "tier": "okay",
+    "aliases": [
+     "baghdad"
+    ]
+   },
+   {
+    "id": "nairobi",
+    "name": "Nairobi",
+    "tier": "rare",
+    "aliases": [
+     "nairobi"
+    ]
+   },
+   {
+    "id": "bern",
+    "name": "Bern",
+    "tier": "rare",
+    "aliases": [
+     "bern",
+     "berne"
     ]
    },
    {
@@ -27941,7 +31355,8 @@
     "name": "Kuala Lumpur",
     "tier": "rare",
     "aliases": [
-     "kuala lumpur"
+     "kuala lumpur",
+     "kl"
     ]
    },
    {
@@ -27958,14 +31373,6 @@
     "tier": "rare",
     "aliases": [
      "tehran"
-    ]
-   },
-   {
-    "id": "baghdad",
-    "name": "Baghdad",
-    "tier": "rare",
-    "aliases": [
-     "baghdad"
     ]
    },
    {
@@ -28054,7 +31461,8 @@
     "tier": "rare",
     "aliases": [
      "reykjavic",
-     "reykjavik"
+     "reykjavik",
+     "reykavik"
     ]
    },
    {
@@ -29268,7 +32676,12 @@
    "calgary",
    "glasgow",
    "manchester",
-   "liverpool"
+   "liverpool",
+   "yangon",
+   "rangoon",
+   "dubai",
+   "bonn",
+   "lhasa"
   ]
  },
  {
@@ -29283,7 +32696,9 @@
     "aliases": [
      "orion",
      "orion the hunter",
-     "the hunter"
+     "the hunter",
+     "orions",
+     "orian"
     ]
    },
    {
@@ -29293,7 +32708,8 @@
     "aliases": [
      "great bear",
      "the great bear",
-     "ursa major"
+     "ursa major",
+     "ursa majors"
     ]
    },
    {
@@ -29314,7 +32730,8 @@
      "casiopeia",
      "cassiopea",
      "cassiopeia",
-     "cassiopia"
+     "cassiopia",
+     "cassiopiea"
     ]
    },
    {
@@ -29334,7 +32751,8 @@
      "scorpio",
      "scorpion",
      "scorpius",
-     "the scorpion"
+     "the scorpion",
+     "scorpious"
     ]
    },
    {
@@ -29400,7 +32818,8 @@
      "saggittarius",
      "sagitarius",
      "sagittarius",
-     "the archer"
+     "the archer",
+     "sagitarious"
     ]
    },
    {
@@ -29488,15 +32907,6 @@
     ]
    },
    {
-    "id": "hercules",
-    "name": "Hercules",
-    "tier": "okay",
-    "aliases": [
-     "herakles",
-     "hercules"
-    ]
-   },
-   {
     "id": "canis-major",
     "name": "Canis Major",
     "tier": "okay",
@@ -29507,9 +32917,18 @@
     ]
    },
    {
+    "id": "hercules",
+    "name": "Hercules",
+    "tier": "rare",
+    "aliases": [
+     "herakles",
+     "hercules"
+    ]
+   },
+   {
     "id": "crux",
     "name": "Crux",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "crux",
      "southern cross",
@@ -30070,7 +33489,9 @@
      "cinamon",
      "cinnamin",
      "cinnamon",
-     "cinnimon"
+     "cinnimon",
+     "cinnamon stick",
+     "ground cinnamon"
     ]
    },
    {
@@ -30080,7 +33501,8 @@
     "aliases": [
      "oregano",
      "oregeno",
-     "oregono"
+     "oregono",
+     "mexican oregano"
     ]
    },
    {
@@ -30092,7 +33514,8 @@
      "holy basil",
      "sweet basil",
      "thai basil",
-     "tulsi"
+     "tulsi",
+     "basil leaves"
     ]
    },
    {
@@ -30112,7 +33535,9 @@
     "aliases": [
      "cumen",
      "cumin",
-     "cummin"
+     "cummin",
+     "ground cumin",
+     "cumin seed"
     ]
    },
    {
@@ -30122,7 +33547,9 @@
     "aliases": [
      "parsely",
      "parsley",
-     "parsly"
+     "parsly",
+     "italian parsley",
+     "flat leaf parsley"
     ]
    },
    {
@@ -30144,6 +33571,16 @@
     ]
    },
    {
+    "id": "garlic",
+    "name": "Garlic",
+    "tier": "common",
+    "aliases": [
+     "garlic",
+     "garlic powder",
+     "garlic salt"
+    ]
+   },
+   {
     "id": "nutmeg",
     "name": "Nutmeg",
     "tier": "okay",
@@ -30159,7 +33596,8 @@
     "aliases": [
      "ginger",
      "ginger root",
-     "ground ginger"
+     "ground ginger",
+     "ginger powder"
     ]
    },
    {
@@ -30227,7 +33665,8 @@
     "aliases": [
      "mint",
      "peppermint",
-     "spearmint"
+     "spearmint",
+     "mint leaves"
     ]
    },
    {
@@ -30257,7 +33696,9 @@
     "tier": "okay",
     "aliases": [
      "all spice",
-     "allspice"
+     "allspice",
+     "pimento",
+     "jamaica pepper"
     ]
    },
    {
@@ -30319,16 +33760,6 @@
     ]
    },
    {
-    "id": "garlic",
-    "name": "Garlic",
-    "tier": "okay",
-    "aliases": [
-     "garlic",
-     "garlic powder",
-     "garlic salt"
-    ]
-   },
-   {
     "id": "red-pepper-flakes",
     "name": "Red Pepper Flakes",
     "tier": "okay",
@@ -30356,14 +33787,6 @@
     ]
    },
    {
-    "id": "star-anise",
-    "name": "Star Anise",
-    "tier": "okay",
-    "aliases": [
-     "star anise"
-    ]
-   },
-   {
     "id": "anise",
     "name": "Anise",
     "tier": "okay",
@@ -30379,6 +33802,30 @@
     "tier": "okay",
     "aliases": [
      "marjoram"
+    ]
+   },
+   {
+    "id": "italian-seasoning",
+    "name": "Italian Seasoning",
+    "tier": "okay",
+    "aliases": [
+     "italian seasoning"
+    ]
+   },
+   {
+    "id": "onion-powder",
+    "name": "Onion Powder",
+    "tier": "okay",
+    "aliases": [
+     "onion powder"
+    ]
+   },
+   {
+    "id": "star-anise",
+    "name": "Star Anise",
+    "tier": "rare",
+    "aliases": [
+     "star anise"
     ]
    },
    {
@@ -30535,14 +33982,6 @@
     ]
    },
    {
-    "id": "italian-seasoning",
-    "name": "Italian Seasoning",
-    "tier": "rare",
-    "aliases": [
-     "italian seasoning"
-    ]
-   },
-   {
     "id": "chipotle",
     "name": "Chipotle",
     "tier": "rare",
@@ -30551,11 +33990,47 @@
     ]
    },
    {
-    "id": "onion-powder",
-    "name": "Onion Powder",
+    "id": "white-pepper",
+    "name": "White Pepper",
     "tier": "rare",
     "aliases": [
-     "onion powder"
+     "white pepper",
+     "white peppercorns"
+    ]
+   },
+   {
+    "id": "lemon-pepper",
+    "name": "Lemon Pepper",
+    "tier": "rare",
+    "aliases": [
+     "lemon pepper"
+    ]
+   },
+   {
+    "id": "old-bay",
+    "name": "Old Bay",
+    "tier": "rare",
+    "aliases": [
+     "old bay",
+     "old bay seasoning"
+    ]
+   },
+   {
+    "id": "cajun-seasoning",
+    "name": "Cajun Seasoning",
+    "tier": "rare",
+    "aliases": [
+     "cajun",
+     "cajun seasoning"
+    ]
+   },
+   {
+    "id": "pumpkin-pie-spice",
+    "name": "Pumpkin Pie Spice",
+    "tier": "rare",
+    "aliases": [
+     "pumpkin pie spice",
+     "pumpkin spice"
     ]
    },
    {
@@ -30779,50 +34254,6 @@
     ]
    },
    {
-    "id": "white-pepper",
-    "name": "White Pepper",
-    "tier": "rare",
-    "aliases": [
-     "white pepper",
-     "white peppercorns"
-    ]
-   },
-   {
-    "id": "lemon-pepper",
-    "name": "Lemon Pepper",
-    "tier": "superRare",
-    "aliases": [
-     "lemon pepper"
-    ]
-   },
-   {
-    "id": "old-bay",
-    "name": "Old Bay",
-    "tier": "superRare",
-    "aliases": [
-     "old bay",
-     "old bay seasoning"
-    ]
-   },
-   {
-    "id": "cajun-seasoning",
-    "name": "Cajun Seasoning",
-    "tier": "superRare",
-    "aliases": [
-     "cajun",
-     "cajun seasoning"
-    ]
-   },
-   {
-    "id": "pumpkin-pie-spice",
-    "name": "Pumpkin Pie Spice",
-    "tier": "superRare",
-    "aliases": [
-     "pumpkin pie spice",
-     "pumpkin spice"
-    ]
-   },
-   {
     "id": "chamomile",
     "name": "Chamomile",
     "tier": "superRare",
@@ -30894,6 +34325,93 @@
      "cassia",
      "chinese cinnamon"
     ]
+   },
+   {
+    "id": "everything-bagel-seasoning",
+    "name": "Everything Bagel Seasoning",
+    "tier": "superRare",
+    "aliases": [
+     "everything bagel seasoning",
+     "everything seasoning",
+     "everything but the bagel"
+    ]
+   },
+   {
+    "id": "taco-seasoning",
+    "name": "Taco Seasoning",
+    "tier": "superRare",
+    "aliases": [
+     "taco seasoning"
+    ]
+   },
+   {
+    "id": "poultry-seasoning",
+    "name": "Poultry Seasoning",
+    "tier": "superRare",
+    "aliases": [
+     "poultry seasoning"
+    ]
+   },
+   {
+    "id": "montreal-steak-seasoning",
+    "name": "Montreal Steak Seasoning",
+    "tier": "superRare",
+    "aliases": [
+     "montreal steak seasoning",
+     "steak seasoning",
+     "montreal steak"
+    ]
+   },
+   {
+    "id": "tajin",
+    "name": "Tajin",
+    "tier": "superRare",
+    "aliases": [
+     "tajin"
+    ]
+   },
+   {
+    "id": "adobo",
+    "name": "Adobo",
+    "tier": "superRare",
+    "aliases": [
+     "adobo",
+     "adobo seasoning"
+    ]
+   },
+   {
+    "id": "celery-salt",
+    "name": "Celery Salt",
+    "tier": "superRare",
+    "aliases": [
+     "celery salt"
+    ]
+   },
+   {
+    "id": "catnip",
+    "name": "Catnip",
+    "tier": "superRare",
+    "aliases": [
+     "catnip"
+    ]
+   },
+   {
+    "id": "angelica",
+    "name": "Angelica",
+    "tier": "superRare",
+    "aliases": [
+     "angelica"
+    ]
+   },
+   {
+    "id": "seasoned-salt",
+    "name": "Seasoned Salt",
+    "tier": "superRare",
+    "aliases": [
+     "seasoned salt",
+     "seasoning salt",
+     "lawrys"
+    ]
    }
   ],
   "reject": [
@@ -30910,7 +34428,8 @@
    "honey",
    "baking soda",
    "olive oil",
-   "butter"
+   "butter",
+   "cream of tartar"
   ]
  },
  {
@@ -30927,7 +34446,8 @@
      "mozart",
      "mozzart",
      "wolfgang amadeus mozart",
-     "wolfgang mozart"
+     "wolfgang mozart",
+     "motzart"
     ]
    },
    {
@@ -30939,7 +34459,8 @@
      "beethoven",
      "bethoven",
      "betoven",
-     "ludwig van beethoven"
+     "ludwig van beethoven",
+     "ludwig beethoven"
     ]
    },
    {
@@ -30951,7 +34472,8 @@
      "j s bach",
      "johann sebastian bach",
      "js bach",
-     "sebastian bach"
+     "sebastian bach",
+     "johann bach"
     ]
    },
    {
@@ -30986,13 +34508,14 @@
      "tchaikovski",
      "tchaikovsky",
      "tchaikowsky",
-     "tschaikowsky"
+     "tschaikowsky",
+     "chaikovski"
     ]
    },
    {
     "id": "george-frideric-handel",
     "name": "George Frideric Handel",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "george frideric handel",
      "george handel",
@@ -31088,14 +34611,6 @@
     ]
    },
    {
-    "id": "richard-strauss",
-    "name": "Richard Strauss",
-    "tier": "okay",
-    "aliases": [
-     "richard strauss"
-    ]
-   },
-   {
     "id": "johann-pachelbel",
     "name": "Johann Pachelbel",
     "tier": "okay",
@@ -31165,15 +34680,6 @@
     ]
    },
    {
-    "id": "aaron-copland",
-    "name": "Aaron Copland",
-    "tier": "okay",
-    "aliases": [
-     "aaron copland",
-     "copland"
-    ]
-   },
-   {
     "id": "edvard-grieg",
     "name": "Edvard Grieg",
     "tier": "okay",
@@ -31184,9 +34690,37 @@
     ]
    },
    {
+    "id": "andrew-lloyd-webber",
+    "name": "Andrew Lloyd Webber",
+    "tier": "okay",
+    "aliases": [
+     "andrew lloyd webber",
+     "andrew lloyd weber",
+     "lloyd webber",
+     "lloyd weber"
+    ]
+   },
+   {
+    "id": "richard-strauss",
+    "name": "Richard Strauss",
+    "tier": "rare",
+    "aliases": [
+     "richard strauss"
+    ]
+   },
+   {
+    "id": "aaron-copland",
+    "name": "Aaron Copland",
+    "tier": "rare",
+    "aliases": [
+     "aaron copland",
+     "copland"
+    ]
+   },
+   {
     "id": "antonin-dvorak",
     "name": "Antonin Dvorak",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "antonin dvorak",
      "dvorak"
@@ -31195,7 +34729,7 @@
    {
     "id": "gioachino-rossini",
     "name": "Gioachino Rossini",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "gioachino rossini",
      "rossini"
@@ -31204,7 +34738,7 @@
    {
     "id": "gustav-holst",
     "name": "Gustav Holst",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "gustav holst",
      "holst"
@@ -31213,7 +34747,7 @@
    {
     "id": "edward-elgar",
     "name": "Edward Elgar",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "edward elgar",
      "elgar"
@@ -31222,7 +34756,7 @@
    {
     "id": "erik-satie",
     "name": "Erik Satie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "erik satie",
      "satie"
@@ -31231,7 +34765,7 @@
    {
     "id": "maurice-ravel",
     "name": "Maurice Ravel",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "maurice ravel",
      "ravel"
@@ -31484,17 +35018,6 @@
     ]
    },
    {
-    "id": "andrew-lloyd-webber",
-    "name": "Andrew Lloyd Webber",
-    "tier": "rare",
-    "aliases": [
-     "andrew lloyd webber",
-     "andrew lloyd weber",
-     "lloyd webber",
-     "lloyd weber"
-    ]
-   },
-   {
     "id": "stephen-sondheim",
     "name": "Stephen Sondheim",
     "tier": "rare",
@@ -31554,6 +35077,102 @@
     "aliases": [
      "aram khachaturian",
      "khachaturian"
+    ]
+   },
+   {
+    "id": "alan-menken",
+    "name": "Alan Menken",
+    "tier": "rare",
+    "aliases": [
+     "alan menken",
+     "menken"
+    ]
+   },
+   {
+    "id": "lin-manuel-miranda",
+    "name": "Lin-Manuel Miranda",
+    "tier": "rare",
+    "aliases": [
+     "lin manuel",
+     "lin manuel miranda"
+    ]
+   },
+   {
+    "id": "richard-rodgers",
+    "name": "Richard Rodgers",
+    "tier": "rare",
+    "aliases": [
+     "richard rodgers",
+     "rodgers",
+     "rodgers and hammerstein"
+    ]
+   },
+   {
+    "id": "irving-berlin",
+    "name": "Irving Berlin",
+    "tier": "rare",
+    "aliases": [
+     "irving berlin"
+    ]
+   },
+   {
+    "id": "cole-porter",
+    "name": "Cole Porter",
+    "tier": "rare",
+    "aliases": [
+     "cole porter"
+    ]
+   },
+   {
+    "id": "ludovico-einaudi",
+    "name": "Ludovico Einaudi",
+    "tier": "rare",
+    "aliases": [
+     "einaudi",
+     "ludovico einaudi"
+    ]
+   },
+   {
+    "id": "randy-newman",
+    "name": "Randy Newman",
+    "tier": "rare",
+    "aliases": [
+     "randy newman"
+    ]
+   },
+   {
+    "id": "henry-mancini",
+    "name": "Henry Mancini",
+    "tier": "rare",
+    "aliases": [
+     "henry mancini",
+     "mancini"
+    ]
+   },
+   {
+    "id": "arthur-sullivan",
+    "name": "Arthur Sullivan",
+    "tier": "rare",
+    "aliases": [
+     "arthur sullivan",
+     "gilbert and sullivan",
+     "sullivan"
+    ]
+   },
+   {
+    "id": "stephen-foster",
+    "name": "Stephen Foster",
+    "tier": "rare",
+    "aliases": [
+     "stephen foster"
+    ]
+   },
+   {
+    "id": "elton-john",
+    "name": "Elton John",
+    "tier": "rare",
+    "aliases": [
+     "elton john"
     ]
    },
    {
@@ -31906,59 +35525,6 @@
     ]
    },
    {
-    "id": "alan-menken",
-    "name": "Alan Menken",
-    "tier": "rare",
-    "aliases": [
-     "alan menken",
-     "menken"
-    ]
-   },
-   {
-    "id": "lin-manuel-miranda",
-    "name": "Lin-Manuel Miranda",
-    "tier": "rare",
-    "aliases": [
-     "lin manuel",
-     "lin manuel miranda"
-    ]
-   },
-   {
-    "id": "richard-rodgers",
-    "name": "Richard Rodgers",
-    "tier": "rare",
-    "aliases": [
-     "richard rodgers",
-     "rodgers",
-     "rodgers and hammerstein"
-    ]
-   },
-   {
-    "id": "irving-berlin",
-    "name": "Irving Berlin",
-    "tier": "rare",
-    "aliases": [
-     "irving berlin"
-    ]
-   },
-   {
-    "id": "cole-porter",
-    "name": "Cole Porter",
-    "tier": "rare",
-    "aliases": [
-     "cole porter"
-    ]
-   },
-   {
-    "id": "ludovico-einaudi",
-    "name": "Ludovico Einaudi",
-    "tier": "rare",
-    "aliases": [
-     "einaudi",
-     "ludovico einaudi"
-    ]
-   },
-   {
     "id": "james-newton-howard",
     "name": "James Newton Howard",
     "tier": "superRare",
@@ -31999,14 +35565,6 @@
     "tier": "superRare",
     "aliases": [
      "thomas newman"
-    ]
-   },
-   {
-    "id": "randy-newman",
-    "name": "Randy Newman",
-    "tier": "superRare",
-    "aliases": [
-     "randy newman"
     ]
    },
    {
@@ -32154,15 +35712,6 @@
     ]
    },
    {
-    "id": "henry-mancini",
-    "name": "Henry Mancini",
-    "tier": "superRare",
-    "aliases": [
-     "henry mancini",
-     "mancini"
-    ]
-   },
-   {
     "id": "nino-rota",
     "name": "Nino Rota",
     "tier": "superRare",
@@ -32218,24 +35767,6 @@
     "tier": "superRare",
     "aliases": [
      "john powell"
-    ]
-   },
-   {
-    "id": "arthur-sullivan",
-    "name": "Arthur Sullivan",
-    "tier": "superRare",
-    "aliases": [
-     "arthur sullivan",
-     "gilbert and sullivan",
-     "sullivan"
-    ]
-   },
-   {
-    "id": "stephen-foster",
-    "name": "Stephen Foster",
-    "tier": "superRare",
-    "aliases": [
-     "stephen foster"
     ]
    },
    {
@@ -32331,6 +35862,543 @@
     "aliases": [
      "karl jenkins"
     ]
+   },
+   {
+    "id": "harry-gregson-williams",
+    "name": "Harry Gregson-Williams",
+    "tier": "superRare",
+    "aliases": [
+     "harry gregson williams",
+     "gregson williams"
+    ]
+   },
+   {
+    "id": "rachel-portman",
+    "name": "Rachel Portman",
+    "tier": "superRare",
+    "aliases": [
+     "rachel portman"
+    ]
+   },
+   {
+    "id": "basil-poledouris",
+    "name": "Basil Poledouris",
+    "tier": "superRare",
+    "aliases": [
+     "basil poledouris",
+     "poledouris"
+    ]
+   },
+   {
+    "id": "brian-tyler",
+    "name": "Brian Tyler",
+    "tier": "superRare",
+    "aliases": [
+     "brian tyler"
+    ]
+   },
+   {
+    "id": "christophe-beck",
+    "name": "Christophe Beck",
+    "tier": "superRare",
+    "aliases": [
+     "christophe beck"
+    ]
+   },
+   {
+    "id": "robert-lopez",
+    "name": "Robert Lopez",
+    "tier": "superRare",
+    "aliases": [
+     "robert lopez",
+     "kristen anderson lopez",
+     "anderson lopez"
+    ]
+   },
+   {
+    "id": "henry-jackman",
+    "name": "Henry Jackman",
+    "tier": "superRare",
+    "aliases": [
+     "henry jackman"
+    ]
+   },
+   {
+    "id": "patrick-doyle",
+    "name": "Patrick Doyle",
+    "tier": "superRare",
+    "aliases": [
+     "patrick doyle"
+    ]
+   },
+   {
+    "id": "john-debney",
+    "name": "John Debney",
+    "tier": "superRare",
+    "aliases": [
+     "john debney"
+    ]
+   },
+   {
+    "id": "germaine-franco",
+    "name": "Germaine Franco",
+    "tier": "superRare",
+    "aliases": [
+     "germaine franco"
+    ]
+   },
+   {
+    "id": "mark-mancina",
+    "name": "Mark Mancina",
+    "tier": "superRare",
+    "aliases": [
+     "mark mancina"
+    ]
+   },
+   {
+    "id": "pasek-and-paul",
+    "name": "Pasek and Paul",
+    "tier": "superRare",
+    "aliases": [
+     "pasek and paul",
+     "benj pasek",
+     "justin paul"
+    ]
+   },
+   {
+    "id": "justin-hurwitz",
+    "name": "Justin Hurwitz",
+    "tier": "superRare",
+    "aliases": [
+     "justin hurwitz"
+    ]
+   },
+   {
+    "id": "dario-marianelli",
+    "name": "Dario Marianelli",
+    "tier": "superRare",
+    "aliases": [
+     "dario marianelli"
+    ]
+   },
+   {
+    "id": "michel-legrand",
+    "name": "Michel Legrand",
+    "tier": "superRare",
+    "aliases": [
+     "michel legrand"
+    ]
+   },
+   {
+    "id": "maurice-jarre",
+    "name": "Maurice Jarre",
+    "tier": "superRare",
+    "aliases": [
+     "maurice jarre"
+    ]
+   },
+   {
+    "id": "dimitri-tiomkin",
+    "name": "Dimitri Tiomkin",
+    "tier": "superRare",
+    "aliases": [
+     "dimitri tiomkin",
+     "tiomkin"
+    ]
+   },
+   {
+    "id": "erich-wolfgang-korngold",
+    "name": "Erich Wolfgang Korngold",
+    "tier": "superRare",
+    "aliases": [
+     "erich wolfgang korngold",
+     "korngold"
+    ]
+   },
+   {
+    "id": "miklos-rozsa",
+    "name": "Miklos Rozsa",
+    "tier": "superRare",
+    "aliases": [
+     "miklos rozsa",
+     "rozsa"
+    ]
+   },
+   {
+    "id": "alfred-newman",
+    "name": "Alfred Newman",
+    "tier": "superRare",
+    "aliases": [
+     "alfred newman"
+    ]
+   },
+   {
+    "id": "frank-loesser",
+    "name": "Frank Loesser",
+    "tier": "superRare",
+    "aliases": [
+     "frank loesser",
+     "loesser"
+    ]
+   },
+   {
+    "id": "jule-styne",
+    "name": "Jule Styne",
+    "tier": "superRare",
+    "aliases": [
+     "jule styne"
+    ]
+   },
+   {
+    "id": "jerry-herman",
+    "name": "Jerry Herman",
+    "tier": "superRare",
+    "aliases": [
+     "jerry herman"
+    ]
+   },
+   {
+    "id": "john-kander",
+    "name": "John Kander",
+    "tier": "superRare",
+    "aliases": [
+     "john kander",
+     "kander and ebb"
+    ]
+   },
+   {
+    "id": "meredith-willson",
+    "name": "Meredith Willson",
+    "tier": "superRare",
+    "aliases": [
+     "meredith willson",
+     "meredith wilson"
+    ]
+   },
+   {
+    "id": "marvin-hamlisch",
+    "name": "Marvin Hamlisch",
+    "tier": "superRare",
+    "aliases": [
+     "marvin hamlisch",
+     "hamlisch"
+    ]
+   },
+   {
+    "id": "johann-nepomuk-hummel",
+    "name": "Johann Nepomuk Hummel",
+    "tier": "superRare",
+    "aliases": [
+     "johann nepomuk hummel",
+     "hummel"
+    ]
+   },
+   {
+    "id": "carl-czerny",
+    "name": "Carl Czerny",
+    "tier": "superRare",
+    "aliases": [
+     "carl czerny",
+     "czerny"
+    ]
+   },
+   {
+    "id": "muzio-clementi",
+    "name": "Muzio Clementi",
+    "tier": "superRare",
+    "aliases": [
+     "muzio clementi",
+     "clementi"
+    ]
+   },
+   {
+    "id": "dmitry-kabalevsky",
+    "name": "Dmitry Kabalevsky",
+    "tier": "superRare",
+    "aliases": [
+     "dmitry kabalevsky",
+     "kabalevsky",
+     "dmitri kabalevsky"
+    ]
+   },
+   {
+    "id": "isaac-albeniz",
+    "name": "Isaac Albeniz",
+    "tier": "superRare",
+    "aliases": [
+     "isaac albeniz",
+     "albeniz"
+    ]
+   },
+   {
+    "id": "enrique-granados",
+    "name": "Enrique Granados",
+    "tier": "superRare",
+    "aliases": [
+     "enrique granados",
+     "granados"
+    ]
+   },
+   {
+    "id": "manuel-de-falla",
+    "name": "Manuel de Falla",
+    "tier": "superRare",
+    "aliases": [
+     "manuel de falla",
+     "de falla"
+    ]
+   },
+   {
+    "id": "joaquin-rodrigo",
+    "name": "Joaquin Rodrigo",
+    "tier": "superRare",
+    "aliases": [
+     "joaquin rodrigo",
+     "rodrigo"
+    ]
+   },
+   {
+    "id": "heitor-villa-lobos",
+    "name": "Heitor Villa-Lobos",
+    "tier": "superRare",
+    "aliases": [
+     "heitor villa lobos",
+     "villa lobos",
+     "villalobos"
+    ]
+   },
+   {
+    "id": "astor-piazzolla",
+    "name": "Astor Piazzolla",
+    "tier": "superRare",
+    "aliases": [
+     "astor piazzolla",
+     "piazzolla"
+    ]
+   },
+   {
+    "id": "carl-nielsen",
+    "name": "Carl Nielsen",
+    "tier": "superRare",
+    "aliases": [
+     "carl nielsen"
+    ]
+   },
+   {
+    "id": "frederick-delius",
+    "name": "Frederick Delius",
+    "tier": "superRare",
+    "aliases": [
+     "frederick delius",
+     "delius"
+    ]
+   },
+   {
+    "id": "william-walton",
+    "name": "William Walton",
+    "tier": "superRare",
+    "aliases": [
+     "william walton"
+    ]
+   },
+   {
+    "id": "hubert-parry",
+    "name": "Hubert Parry",
+    "tier": "superRare",
+    "aliases": [
+     "hubert parry",
+     "parry"
+    ]
+   },
+   {
+    "id": "john-tavener",
+    "name": "John Tavener",
+    "tier": "superRare",
+    "aliases": [
+     "john tavener",
+     "tavener"
+    ]
+   },
+   {
+    "id": "edward-macdowell",
+    "name": "Edward MacDowell",
+    "tier": "superRare",
+    "aliases": [
+     "edward macdowell",
+     "macdowell"
+    ]
+   },
+   {
+    "id": "gian-carlo-menotti",
+    "name": "Gian Carlo Menotti",
+    "tier": "superRare",
+    "aliases": [
+     "gian carlo menotti",
+     "menotti"
+    ]
+   },
+   {
+    "id": "ola-gjeilo",
+    "name": "Ola Gjeilo",
+    "tier": "superRare",
+    "aliases": [
+     "ola gjeilo",
+     "gjeilo"
+    ]
+   },
+   {
+    "id": "lowell-mason",
+    "name": "Lowell Mason",
+    "tier": "superRare",
+    "aliases": [
+     "lowell mason"
+    ]
+   },
+   {
+    "id": "heinrich-schutz",
+    "name": "Heinrich Schutz",
+    "tier": "superRare",
+    "aliases": [
+     "heinrich schutz",
+     "schutz",
+     "schuetz"
+    ]
+   },
+   {
+    "id": "francois-couperin",
+    "name": "Francois Couperin",
+    "tier": "superRare",
+    "aliases": [
+     "francois couperin",
+     "couperin"
+    ]
+   },
+   {
+    "id": "giuseppe-tartini",
+    "name": "Giuseppe Tartini",
+    "tier": "superRare",
+    "aliases": [
+     "giuseppe tartini",
+     "tartini"
+    ]
+   },
+   {
+    "id": "c-p-e-bach",
+    "name": "C. P. E. Bach",
+    "tier": "superRare",
+    "aliases": [
+     "c p e bach",
+     "cpe bach",
+     "carl philipp emanuel bach"
+    ]
+   },
+   {
+    "id": "leopold-mozart",
+    "name": "Leopold Mozart",
+    "tier": "superRare",
+    "aliases": [
+     "leopold mozart"
+    ]
+   },
+   {
+    "id": "giacomo-meyerbeer",
+    "name": "Giacomo Meyerbeer",
+    "tier": "superRare",
+    "aliases": [
+     "giacomo meyerbeer",
+     "meyerbeer"
+    ]
+   },
+   {
+    "id": "ruggero-leoncavallo",
+    "name": "Ruggero Leoncavallo",
+    "tier": "superRare",
+    "aliases": [
+     "ruggero leoncavallo",
+     "leoncavallo"
+    ]
+   },
+   {
+    "id": "franz-lehar",
+    "name": "Franz Lehar",
+    "tier": "superRare",
+    "aliases": [
+     "franz lehar",
+     "lehar"
+    ]
+   },
+   {
+    "id": "franz-von-suppe",
+    "name": "Franz von Suppe",
+    "tier": "superRare",
+    "aliases": [
+     "franz von suppe",
+     "suppe",
+     "von suppe"
+    ]
+   },
+   {
+    "id": "alexander-glazunov",
+    "name": "Alexander Glazunov",
+    "tier": "superRare",
+    "aliases": [
+     "alexander glazunov",
+     "glazunov"
+    ]
+   },
+   {
+    "id": "alfred-schnittke",
+    "name": "Alfred Schnittke",
+    "tier": "superRare",
+    "aliases": [
+     "alfred schnittke",
+     "schnittke"
+    ]
+   },
+   {
+    "id": "darius-milhaud",
+    "name": "Darius Milhaud",
+    "tier": "superRare",
+    "aliases": [
+     "darius milhaud",
+     "milhaud"
+    ]
+   },
+   {
+    "id": "pierre-boulez",
+    "name": "Pierre Boulez",
+    "tier": "superRare",
+    "aliases": [
+     "pierre boulez",
+     "boulez"
+    ]
+   },
+   {
+    "id": "karlheinz-stockhausen",
+    "name": "Karlheinz Stockhausen",
+    "tier": "superRare",
+    "aliases": [
+     "karlheinz stockhausen",
+     "stockhausen"
+    ]
+   },
+   {
+    "id": "paul-hindemith",
+    "name": "Paul Hindemith",
+    "tier": "superRare",
+    "aliases": [
+     "paul hindemith",
+     "hindemith"
+    ]
+   },
+   {
+    "id": "kurt-weill",
+    "name": "Kurt Weill",
+    "tier": "superRare",
+    "aliases": [
+     "kurt weill",
+     "weill"
+    ]
    }
   ],
   "reject": [
@@ -32345,7 +36413,6 @@
    "andrea bocelli",
    "luciano pavarotti",
    "pavarotti",
-   "elton john",
    "billy joel",
    "lady gaga",
    "yo yo ma",

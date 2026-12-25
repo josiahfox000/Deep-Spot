@@ -109,7 +109,7 @@
    {
     "id": "fredegar-bolger",
     "name": "Fredegar Bolger",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fredegar bolger",
      "fatty",
@@ -120,7 +120,7 @@
    {
     "id": "hamfast-gamgee",
     "name": "Hamfast Gamgee",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hamfast gamgee",
      "gaffer",
@@ -486,7 +486,8 @@
     "name": "Odo Proudfoot",
     "tier": "superRare",
     "aliases": [
-     "odo proudfoot"
+     "odo proudfoot",
+     "odo"
     ]
    },
    {
@@ -494,7 +495,8 @@
     "name": "Olo Proudfoot",
     "tier": "superRare",
     "aliases": [
-     "olo proudfoot"
+     "olo proudfoot",
+     "olo"
     ]
    },
    {
@@ -502,7 +504,8 @@
     "name": "Sancho Proudfoot",
     "tier": "superRare",
     "aliases": [
-     "sancho proudfoot"
+     "sancho proudfoot",
+     "sancho"
     ]
    },
    {
@@ -511,7 +514,10 @@
     "tier": "superRare",
     "aliases": [
      "everard proudfoot",
-     "mr proudfoot"
+     "mr proudfoot",
+     "proudfoot",
+     "proudfeet",
+     "everard"
     ]
    },
    {
@@ -1120,6 +1126,14 @@
      "gilly brownlock",
      "gilly baggins"
     ]
+   },
+   {
+    "id": "mrs-proudfoot",
+    "name": "Mrs. Proudfoot",
+    "tier": "superRare",
+    "aliases": [
+     "mrs proudfoot"
+    ]
    }
   ],
   "reject": [
@@ -1271,7 +1285,8 @@
     "tier": "okay",
     "aliases": [
      "bree land",
-     "breeland"
+     "breeland",
+     "bree"
     ]
    },
    {
@@ -1306,7 +1321,7 @@
    {
     "id": "eriador",
     "name": "Eriador",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "eriador"
     ]
@@ -1314,7 +1329,7 @@
    {
     "id": "rhun",
     "name": "Rhûn",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "rhun"
     ]
@@ -1322,7 +1337,7 @@
    {
     "id": "dunland",
     "name": "Dunland",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "dunland"
     ]
@@ -2101,6 +2116,16 @@
     "aliases": [
      "araman"
     ]
+   },
+   {
+    "id": "erebor",
+    "name": "Erebor (Kingdom under the Mountain)",
+    "tier": "okay",
+    "aliases": [
+     "erebor",
+     "kingdom under the mountain",
+     "lonely mountain"
+    ]
    }
   ],
   "reject": [
@@ -2226,7 +2251,8 @@
      "ulairi",
      "nazgal",
      "nine riders",
-     "nine"
+     "nine",
+     "wraiths"
     ]
    },
    {
@@ -2462,7 +2488,9 @@
      "woses",
      "wose",
      "wild men",
-     "woodwoses"
+     "woodwoses",
+     "pukel men",
+     "pukelmen"
     ]
    },
    {
@@ -2757,7 +2785,8 @@
      "ghosts",
      "ghost army",
      "shadow host",
-     "grey host"
+     "grey host",
+     "dead men"
     ]
    },
    {
@@ -3001,6 +3030,49 @@
     "aliases": [
      "kine of araw"
     ]
+   },
+   {
+    "id": "horses",
+    "name": "Horses",
+    "tier": "okay",
+    "aliases": [
+     "horses",
+     "horse",
+     "steeds"
+    ]
+   },
+   {
+    "id": "ponies",
+    "name": "Ponies",
+    "tier": "rare",
+    "aliases": [
+     "ponies",
+     "pony"
+    ]
+   },
+   {
+    "id": "war-goats",
+    "name": "War-goats (mountain goats)",
+    "tier": "superRare",
+    "aliases": [
+     "goats",
+     "goat",
+     "war goats",
+     "mountain goats",
+     "rams",
+     "war rams"
+    ]
+   },
+   {
+    "id": "war-boars",
+    "name": "War-boars",
+    "tier": "superRare",
+    "aliases": [
+     "boars",
+     "boar",
+     "war boars",
+     "war pigs"
+    ]
    }
   ],
   "reject": []
@@ -3117,7 +3189,7 @@
    {
     "id": "grishnakh",
     "name": "Grishnákh",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "grishnakh"
     ]
@@ -3497,7 +3569,8 @@
      "elijah wood",
      "elijah",
      "elijah woods",
-     "elija wood"
+     "elija wood",
+     "wood"
     ]
    },
    {
@@ -3569,7 +3642,8 @@
      "kate blanchett",
      "cate blanchet",
      "kate blanchet",
-     "cate blanchette"
+     "cate blanchette",
+     "cate"
     ]
    },
    {
@@ -3600,7 +3674,8 @@
     "aliases": [
      "liv tyler",
      "liv tylor",
-     "liv"
+     "liv",
+     "tyler"
     ]
    },
    {
@@ -3610,7 +3685,8 @@
     "aliases": [
      "hugo weaving",
      "weaving",
-     "hugo weeving"
+     "hugo weeving",
+     "hugo"
     ]
    },
    {
@@ -3631,7 +3707,8 @@
      "dominic monaghan",
      "dom monaghan",
      "monaghan",
-     "dominic monahan"
+     "dominic monahan",
+     "dominic"
     ]
    },
    {
@@ -3660,7 +3737,8 @@
     "aliases": [
      "benedict cumberbatch",
      "cumberbatch",
-     "benedict cumberbach"
+     "benedict cumberbach",
+     "benedict"
     ]
    },
    {
@@ -3685,7 +3763,9 @@
     "name": "Karl Urban",
     "tier": "okay",
     "aliases": [
-     "karl urban"
+     "karl urban",
+     "karl",
+     "urban"
     ]
    },
    {
@@ -3710,7 +3790,9 @@
     "name": "Evangeline Lilly",
     "tier": "okay",
     "aliases": [
-     "evangeline lilly"
+     "evangeline lilly",
+     "evangeline",
+     "lilly"
     ]
    },
    {
@@ -3803,7 +3885,8 @@
     "name": "Peter Jackson",
     "tier": "rare",
     "aliases": [
-     "peter jackson"
+     "peter jackson",
+     "jackson"
     ]
    },
    {
@@ -4400,7 +4483,8 @@
     "tier": "rare",
     "aliases": [
      "feanor",
-     "curufinwe"
+     "curufinwe",
+     "feanaro"
     ]
    },
    {
@@ -5559,7 +5643,7 @@
    {
     "id": "bill-ferny",
     "name": "Bill Ferny",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "bill ferny",
      "ferny"
@@ -5568,7 +5652,7 @@
    {
     "id": "hama",
     "name": "Háma",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hama"
     ]
@@ -5576,7 +5660,7 @@
    {
     "id": "gamling",
     "name": "Gamling",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "gamling"
     ]
@@ -6507,6 +6591,26 @@
     "aliases": [
      "arador"
     ]
+   },
+   {
+    "id": "king-of-the-dead",
+    "name": "King of the Dead",
+    "tier": "rare",
+    "aliases": [
+     "king of the dead",
+     "king of the mountain",
+     "dead king"
+    ]
+   },
+   {
+    "id": "witch-king",
+    "name": "Witch-king of Angmar (once a Man)",
+    "tier": "superRare",
+    "aliases": [
+     "witch king",
+     "witch king of angmar",
+     "witchking"
+    ]
    }
   ],
   "reject": [
@@ -6936,7 +7040,9 @@
      "gorthaur",
      "sauran",
      "mairon",
-     "sauron the deceiver"
+     "sauron the deceiver",
+     "eye",
+     "great eye"
     ]
    },
    {
@@ -7014,7 +7120,8 @@
      "azog",
      "azog the defiler",
      "pale orc",
-     "azogg"
+     "azogg",
+     "defiler"
     ]
    },
    {
@@ -7028,7 +7135,7 @@
    {
     "id": "lurtz",
     "name": "Lurtz",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "lurtz"
     ]
@@ -7046,7 +7153,8 @@
     "name": "Gothmog",
     "tier": "okay",
     "aliases": [
-     "gothmog"
+     "gothmog",
+     "gothmog the orc"
     ]
    },
    {
@@ -7082,7 +7190,7 @@
    {
     "id": "ugluk",
     "name": "Uglúk",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "ugluk"
     ]
@@ -7158,7 +7266,8 @@
     "tier": "rare",
     "aliases": [
      "tom the troll",
-     "tom troll"
+     "tom troll",
+     "tom"
     ]
    },
    {
@@ -7563,7 +7672,7 @@
    {
     "id": "entwash",
     "name": "Entwash",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "entwash",
      "onodlo"
@@ -7572,7 +7681,7 @@
    {
     "id": "withywindle",
     "name": "Withywindle",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "withywindle"
     ]
@@ -7580,7 +7689,7 @@
    {
     "id": "forest-river",
     "name": "Forest River",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "forest river"
     ]
@@ -7591,7 +7700,9 @@
     "tier": "rare",
     "aliases": [
      "silverlode",
-     "celebrant"
+     "celebrant",
+     "kibil nala",
+     "celebrant river"
     ]
    },
    {
@@ -8084,7 +8195,9 @@
     "aliases": [
      "lonely mountain",
      "erebor",
-     "mount erebor"
+     "mount erebor",
+     "mountain",
+     "erebor mountain"
     ]
    },
    {
@@ -8135,7 +8248,7 @@
    {
     "id": "emyn-muil",
     "name": "Emyn Muil",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "emyn muil"
     ]
@@ -8762,7 +8875,7 @@
    {
     "id": "asfaloth",
     "name": "Asfaloth",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "asfaloth"
     ]
@@ -8778,7 +8891,7 @@
    {
     "id": "hasufel",
     "name": "Hasufel",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hasufel"
     ]
@@ -8786,7 +8899,7 @@
    {
     "id": "arod",
     "name": "Arod",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "arod"
     ]
@@ -9033,7 +9146,11 @@
     "aliases": [
      "rhosgobel rabbits",
      "rhosgobel rabbit",
-     "rabbits"
+     "rabbits",
+     "radagasts rabbits",
+     "radagast s rabbits",
+     "sled rabbits",
+     "rabbits of rhosgobel"
     ]
    },
    {
@@ -9108,7 +9225,8 @@
      "siege of minas tirith",
      "battle of pelennor fields",
      "battle of the pelennor",
-     "battle of pelennor"
+     "battle of pelennor",
+     "minas tirith"
     ]
    },
    {
@@ -9121,7 +9239,8 @@
      "battle of 5 armies",
      "five armies battle",
      "battle of erebor",
-     "battle of the lonely mountain"
+     "battle of the lonely mountain",
+     "erebor"
     ]
    },
    {
@@ -9160,7 +9279,8 @@
     "tier": "okay",
     "aliases": [
      "battle of osgiliath",
-     "osgiliath"
+     "osgiliath",
+     "defense of osgiliath"
     ]
    },
    {
@@ -9177,7 +9297,7 @@
    {
     "id": "battle-of-bywater",
     "name": "Battle of Bywater",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of bywater",
      "bywater",
@@ -9192,7 +9312,10 @@
      "battle of azanulbizar",
      "azanulbizar",
      "battle of moria",
-     "battle of nanduhirion"
+     "battle of nanduhirion",
+     "moria",
+     "dimrill dale",
+     "battle of dimrill dale"
     ]
    },
    {
@@ -9220,7 +9343,9 @@
     "tier": "rare",
     "aliases": [
      "fall of gondolin",
-     "sack of gondolin"
+     "sack of gondolin",
+     "gondolin",
+     "battle of gondolin"
     ]
    },
    {
@@ -9337,7 +9462,9 @@
     "tier": "superRare",
     "aliases": [
      "battle of the field of celebrant",
-     "field of celebrant"
+     "field of celebrant",
+     "celebrant",
+     "battle of celebrant"
     ]
    },
    {
@@ -9363,7 +9490,8 @@
     "name": "Battle under the Trees",
     "tier": "superRare",
     "aliases": [
-     "battle under the trees"
+     "battle under the trees",
+     "battle of the trees"
     ]
    },
    {
@@ -9497,7 +9625,9 @@
     "tier": "superRare",
     "aliases": [
      "battle of weathertop",
-     "attack on weathertop"
+     "attack on weathertop",
+     "weathertop",
+     "fight at weathertop"
     ]
    },
    {
@@ -9508,7 +9638,9 @@
      "attack on lake town",
      "destruction of lake town",
      "attack on laketown",
-     "fall of lake town"
+     "fall of lake town",
+     "lake town",
+     "laketown"
     ]
    },
    {
@@ -9547,6 +9679,35 @@
      "wars of beleriand",
      "war of the jewels",
      "war of the great jewels"
+    ]
+   },
+   {
+    "id": "bridge-of-khazad-dum",
+    "name": "Fight on the Bridge of Khazad-dûm (Gandalf vs the Balrog)",
+    "tier": "okay",
+    "aliases": [
+     "bridge of khazad dum",
+     "battle of the bridge",
+     "battle of the bridge of khazad dum",
+     "gandalf vs balrog",
+     "gandalf vs the balrog",
+     "gandalf and the balrog",
+     "balrog fight",
+     "khazad dum"
+    ]
+   },
+   {
+    "id": "chamber-of-mazarbul-fight",
+    "name": "Fight in the Chamber of Mazarbul (Balin's Tomb)",
+    "tier": "rare",
+    "aliases": [
+     "chamber of mazarbul",
+     "balins tomb",
+     "fight in balins tomb",
+     "battle in moria",
+     "battle of balins tomb",
+     "cave troll fight",
+     "fight in moria"
     ]
    }
   ],
@@ -9618,7 +9779,8 @@
      "sword of elendil",
      "shards of narsil",
      "broken sword",
-     "blade that was broken"
+     "blade that was broken",
+     "shards"
     ]
    },
    {
@@ -9644,7 +9806,7 @@
    {
     "id": "mithril-shirt",
     "name": "Mithril shirt",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mithril shirt",
      "mithril coat",
@@ -9686,7 +9848,7 @@
    {
     "id": "silmarils",
     "name": "Silmarils",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "silmarils",
      "silmaril"
@@ -9845,7 +10007,8 @@
     "tier": "rare",
     "aliases": [
      "mirror of galadriel",
-     "galadriels mirror"
+     "galadriels mirror",
+     "mirror"
     ]
    },
    {
@@ -10247,7 +10410,9 @@
      "beer",
      "pint",
      "half pint",
-     "ale from the green dragon"
+     "ale from the green dragon",
+     "green dragon ale",
+     "prancing pony ale"
     ]
    },
    {
@@ -10270,7 +10435,8 @@
      "coneys",
      "stewed coneys",
      "stew",
-     "coney stew"
+     "coney stew",
+     "conies"
     ]
    },
    {
@@ -10332,7 +10498,9 @@
     "name": "Bacon",
     "tier": "rare",
     "aliases": [
-     "bacon"
+     "bacon",
+     "bacon and eggs",
+     "crispy bacon"
     ]
    },
    {
@@ -10444,7 +10612,8 @@
     "tier": "superRare",
     "aliases": [
      "salted pork",
-     "salt pork"
+     "salt pork",
+     "pork"
     ]
    },
    {
@@ -10615,7 +10784,8 @@
     "tier": "superRare",
     "aliases": [
      "blackberry tart",
-     "blackberry tarts"
+     "blackberry tarts",
+     "blackberries"
     ]
    },
    {
@@ -10693,6 +10863,34 @@
     "tier": "superRare",
     "aliases": [
      "red wine"
+    ]
+   },
+   {
+    "id": "sausages",
+    "name": "Sausages",
+    "tier": "okay",
+    "aliases": [
+     "sausages",
+     "sausage"
+    ]
+   },
+   {
+    "id": "tomatoes",
+    "name": "Tomatoes",
+    "tier": "rare",
+    "aliases": [
+     "tomatoes",
+     "tomato"
+    ]
+   },
+   {
+    "id": "orc-draught",
+    "name": "Orc-draught",
+    "tier": "superRare",
+    "aliases": [
+     "orc draught",
+     "orc liquor",
+     "orc drink"
     ]
    }
   ],
@@ -10912,7 +11110,7 @@
    {
     "id": "faramir",
     "name": "Faramir",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "faramir",
      "prince of ithilien"
@@ -10932,7 +11130,9 @@
     "tier": "rare",
     "aliases": [
      "master of lake town",
-     "master of laketown"
+     "master of laketown",
+     "master",
+     "burgomaster"
     ]
    },
    {
@@ -11660,7 +11860,7 @@
    {
     "id": "telperion",
     "name": "Telperion",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "telperion",
      "silver tree",
@@ -11671,7 +11871,7 @@
    {
     "id": "laurelin",
     "name": "Laurelin",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "laurelin",
      "golden tree",
@@ -11702,7 +11902,8 @@
     "aliases": [
      "elanor",
      "sun star",
-     "elanor flower"
+     "elanor flower",
+     "golden flower"
     ]
    },
    {
@@ -11973,7 +12174,10 @@
     "aliases": [
      "fir trees",
      "fir tree",
-     "fir"
+     "fir",
+     "pine",
+     "pines",
+     "pine trees"
     ]
    },
    {
@@ -12148,6 +12352,63 @@
      "oak",
      "oak trees"
     ]
+   },
+   {
+    "id": "potatoes",
+    "name": "Potatoes (taters)",
+    "tier": "rare",
+    "aliases": [
+     "potatoes",
+     "potato",
+     "taters"
+    ]
+   },
+   {
+    "id": "snapdragons",
+    "name": "Snapdragons",
+    "tier": "superRare",
+    "aliases": [
+     "snapdragons",
+     "snapdragon",
+     "snap dragons"
+    ]
+   },
+   {
+    "id": "sunflowers",
+    "name": "Sunflowers",
+    "tier": "superRare",
+    "aliases": [
+     "sunflowers",
+     "sunflower"
+    ]
+   },
+   {
+    "id": "nasturtians",
+    "name": "Nasturtians",
+    "tier": "superRare",
+    "aliases": [
+     "nasturtians",
+     "nasturtiums",
+     "nasturtium"
+    ]
+   },
+   {
+    "id": "carrots",
+    "name": "Carrots (Farmer Maggot's)",
+    "tier": "superRare",
+    "aliases": [
+     "carrots",
+     "carrot"
+    ]
+   },
+   {
+    "id": "cabbages",
+    "name": "Cabbages (Farmer Maggot's)",
+    "tier": "superRare",
+    "aliases": [
+     "cabbages",
+     "cabbage"
+    ]
    }
   ],
   "reject": [
@@ -12170,7 +12431,8 @@
      "old walking song",
      "roads go ever on",
      "road goes ever ever on",
-     "road goes on"
+     "road goes on",
+     "road"
     ]
    },
    {
@@ -12185,7 +12447,8 @@
      "song of the misty mountains",
      "song of the dwarves",
      "dwarves song",
-     "over the misty mountains cold"
+     "over the misty mountains cold",
+     "over the misty mountains"
     ]
    },
    {
@@ -12302,7 +12565,8 @@
     "tier": "rare",
     "aliases": [
      "lament for gandalf",
-     "lament for mithrandir"
+     "lament for mithrandir",
+     "gandalfs lament"
     ]
    },
    {
@@ -12314,7 +12578,8 @@
      "hey dol merry dol",
      "ho tom bombadil",
      "tom bombadils song",
-     "tom bombadil song"
+     "tom bombadil song",
+     "tom bombadil"
     ]
    },
    {
@@ -12465,7 +12730,8 @@
     "aliases": [
      "down down to goblin town",
      "goblin song",
-     "clap snap the black crack"
+     "clap snap the black crack",
+     "goblin town"
     ]
    },
    {
@@ -12533,7 +12799,8 @@
     "tier": "superRare",
     "aliases": [
      "song of the ents and entwives",
-     "ent and entwife"
+     "ent and entwife",
+     "ent and the entwife"
     ]
    },
    {
@@ -12682,7 +12949,8 @@
     "tier": "superRare",
     "aliases": [
      "riders of rohan",
-     "rohan theme"
+     "rohan theme",
+     "rohan"
     ]
    },
    {
@@ -12716,7 +12984,9 @@
     "tier": "superRare",
     "aliases": [
      "shire theme",
-     "in the shire"
+     "in the shire",
+     "shire",
+     "shire song theme"
     ]
    },
    {
@@ -12898,6 +13168,111 @@
      "to the sea",
      "legolas song"
     ]
+   },
+   {
+    "id": "lothlorien-track",
+    "name": "Lothlórien (score)",
+    "tier": "superRare",
+    "aliases": [
+     "lothlorien",
+     "lothlorien theme"
+    ]
+   },
+   {
+    "id": "council-of-elrond-track",
+    "name": "The Council of Elrond (score)",
+    "tier": "superRare",
+    "aliases": [
+     "council of elrond"
+    ]
+   },
+   {
+    "id": "flight-to-the-ford",
+    "name": "Flight to the Ford",
+    "tier": "superRare",
+    "aliases": [
+     "flight to the ford"
+    ]
+   },
+   {
+    "id": "the-great-river",
+    "name": "The Great River",
+    "tier": "superRare",
+    "aliases": [
+     "great river"
+    ]
+   },
+   {
+    "id": "the-white-tree-track",
+    "name": "The White Tree (score)",
+    "tier": "superRare",
+    "aliases": [
+     "white tree"
+    ]
+   },
+   {
+    "id": "ride-of-the-rohirrim",
+    "name": "The Ride of the Rohirrim",
+    "tier": "superRare",
+    "aliases": [
+     "ride of the rohirrim"
+    ]
+   },
+   {
+    "id": "forth-eorlingas",
+    "name": "Forth Eorlingas",
+    "tier": "superRare",
+    "aliases": [
+     "forth eorlingas"
+    ]
+   },
+   {
+    "id": "samwise-the-brave-track",
+    "name": "Samwise the Brave (score)",
+    "tier": "superRare",
+    "aliases": [
+     "samwise the brave"
+    ]
+   },
+   {
+    "id": "the-black-gate-opens",
+    "name": "The Black Gate Opens",
+    "tier": "superRare",
+    "aliases": [
+     "black gate opens"
+    ]
+   },
+   {
+    "id": "the-end-of-all-things",
+    "name": "The End of All Things",
+    "tier": "superRare",
+    "aliases": [
+     "end of all things"
+    ]
+   },
+   {
+    "id": "a-storm-is-coming",
+    "name": "A Storm Is Coming",
+    "tier": "superRare",
+    "aliases": [
+     "storm is coming"
+    ]
+   },
+   {
+    "id": "isengard-unleashed",
+    "name": "Isengard Unleashed",
+    "tier": "superRare",
+    "aliases": [
+     "isengard unleashed"
+    ]
+   },
+   {
+    "id": "the-shadow-of-the-past",
+    "name": "The Shadow of the Past",
+    "tier": "superRare",
+    "aliases": [
+     "shadow of the past"
+    ]
    }
   ],
   "reject": [
@@ -13013,7 +13388,11 @@
     "name": "Bagshot Row",
     "tier": "rare",
     "aliases": [
-     "bagshot row"
+     "bagshot row",
+     "3 bagshot row",
+     "number 3 bagshot row",
+     "number three bagshot row",
+     "sams house"
     ]
    },
    {
@@ -13209,7 +13588,8 @@
     "name": "Bindbole Wood",
     "tier": "superRare",
     "aliases": [
-     "bindbole wood"
+     "bindbole wood",
+     "bindbole"
     ]
    },
    {
@@ -13550,6 +13930,14 @@
      "emyn beraid",
      "white towers"
     ]
+   },
+   {
+    "id": "bridge-inn",
+    "name": "Bridge Inn",
+    "tier": "superRare",
+    "aliases": [
+     "bridge inn"
+    ]
    }
   ],
   "reject": [
@@ -13830,7 +14218,8 @@
     "aliases": [
      "master of lake town",
      "master",
-     "master of laketown"
+     "master of laketown",
+     "burgomaster"
     ]
    },
    {
@@ -14176,6 +14565,27 @@
     "aliases": [
      "bungo baggins",
      "bungo"
+    ]
+   },
+   {
+    "id": "witch-king",
+    "name": "Witch-king of Angmar",
+    "tier": "rare",
+    "aliases": [
+     "witch king",
+     "witch king of angmar",
+     "witchking"
+    ]
+   },
+   {
+    "id": "nazgul",
+    "name": "The Nazgûl (Ringwraiths)",
+    "tier": "rare",
+    "aliases": [
+     "nazgul",
+     "ringwraiths",
+     "nine",
+     "ring wraiths"
     ]
    }
   ],
@@ -15621,7 +16031,10 @@
      "thranduil s halls",
      "thranduils halls",
      "elvenkings halls",
-     "halls of the elvenking"
+     "halls of the elvenking",
+     "woodland realm",
+     "halls of thranduil",
+     "elven halls"
     ]
    },
    {
@@ -15673,7 +16086,8 @@
     "tier": "rare",
     "aliases": [
      "amon sul",
-     "weathertop tower"
+     "weathertop tower",
+     "weathertop"
     ]
    },
    {
@@ -15794,7 +16208,9 @@
     "tier": "superRare",
     "aliases": [
      "tower of ecthelion",
-     "white tower"
+     "white tower",
+     "citadel",
+     "citadel of minas tirith"
     ]
    },
    {
@@ -16098,6 +16514,15 @@
     "aliases": [
      "vinyamar"
     ]
+   },
+   {
+    "id": "halls-of-mandos",
+    "name": "Halls of Mandos",
+    "tier": "superRare",
+    "aliases": [
+     "halls of mandos",
+     "halls of awaiting"
+    ]
    }
   ],
   "reject": [
@@ -16340,7 +16765,10 @@
      "doors of durin",
      "west gate of moria",
      "west door",
-     "gates of moria"
+     "gates of moria",
+     "west gate",
+     "moria gate",
+     "walls of moria"
     ]
    },
    {
@@ -16349,7 +16777,9 @@
     "tier": "rare",
     "aliases": [
      "caradhras",
-     "redhorn pass"
+     "redhorn pass",
+     "pass of caradhras",
+     "redhorn gate"
     ]
    },
    {
@@ -16373,7 +16803,8 @@
     "name": "Bucklebury Ferry",
     "tier": "rare",
     "aliases": [
-     "bucklebury ferry"
+     "bucklebury ferry",
+     "ferry"
     ]
    },
    {
@@ -16436,7 +16867,8 @@
     "name": "Minas Morgul",
     "tier": "rare",
     "aliases": [
-     "minas morgul"
+     "minas morgul",
+     "minas ithil"
     ]
    },
    {
@@ -16924,6 +17356,41 @@
      "misty mountains",
      "hithaeglir"
     ]
+   },
+   {
+    "id": "mirror-of-galadriel",
+    "name": "Mirror of Galadriel",
+    "tier": "rare",
+    "aliases": [
+     "mirror of galadriel",
+     "galadriels mirror",
+     "mirror"
+    ]
+   },
+   {
+    "id": "forsaken-inn",
+    "name": "The Forsaken Inn",
+    "tier": "superRare",
+    "aliases": [
+     "forsaken inn"
+    ]
+   },
+   {
+    "id": "sarn-gebir",
+    "name": "Sarn Gebir",
+    "tier": "superRare",
+    "aliases": [
+     "sarn gebir",
+     "rapids"
+    ]
+   },
+   {
+    "id": "brown-lands",
+    "name": "Brown Lands",
+    "tier": "superRare",
+    "aliases": [
+     "brown lands"
+    ]
    }
   ],
   "reject": [
@@ -16999,7 +17466,8 @@
     "name": "Elessar",
     "tier": "okay",
     "aliases": [
-     "elessar"
+     "elessar",
+     "king elessar"
     ]
    },
    {
@@ -17078,7 +17546,8 @@
     "name": "Samwise the Brave",
     "tier": "okay",
     "aliases": [
-     "samwise the brave"
+     "samwise the brave",
+     "sam the brave"
     ]
    },
    {
@@ -17094,13 +17563,14 @@
     "name": "Radagast the Brown",
     "tier": "okay",
     "aliases": [
-     "radagast the brown"
+     "radagast the brown",
+     "brown wizard"
     ]
    },
    {
     "id": "pippin",
     "name": "Pippin",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "pippin"
     ]
@@ -17108,7 +17578,7 @@
    {
     "id": "merry",
     "name": "Merry",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "merry"
     ]
@@ -17253,7 +17723,9 @@
     "aliases": [
      "evenstar",
      "undomiel",
-     "evenstar of her people"
+     "evenstar of her people",
+     "arwen undomiel",
+     "queen arwen"
     ]
    },
    {
@@ -17421,7 +17893,7 @@
    {
     "id": "precious",
     "name": "Precious",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "precious",
      "my precious"
@@ -17650,7 +18122,8 @@
     "name": "White Lady of Rohan",
     "tier": "superRare",
     "aliases": [
-     "white lady of rohan"
+     "white lady of rohan",
+     "white lady"
     ]
    },
    {
@@ -17775,7 +18248,7 @@
    {
     "id": "halfling",
     "name": "Halfling",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "halfling",
      "halflings",
@@ -17785,7 +18258,7 @@
    {
     "id": "sam",
     "name": "Sam",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sam",
      "sam gamgee"
@@ -17834,7 +18307,8 @@
     "name": "Lord of Barad-dûr",
     "tier": "superRare",
     "aliases": [
-     "lord of barad dur"
+     "lord of barad dur",
+     "lord of mordor"
     ]
    },
    {
@@ -18030,6 +18504,105 @@
      "captain of gondor",
      "captain faramir"
     ]
+   },
+   {
+    "id": "mr-frodo",
+    "name": "Mr. Frodo",
+    "tier": "rare",
+    "aliases": [
+     "mr frodo",
+     "mister frodo",
+     "master frodo"
+    ]
+   },
+   {
+    "id": "steward-of-gondor",
+    "name": "Steward of Gondor",
+    "tier": "rare",
+    "aliases": [
+     "steward of gondor",
+     "steward",
+     "lord steward"
+    ]
+   },
+   {
+    "id": "ranger-of-the-north",
+    "name": "Ranger of the North",
+    "tier": "rare",
+    "aliases": [
+     "ranger",
+     "ranger of the north",
+     "rangers"
+    ]
+   },
+   {
+    "id": "goblin-king",
+    "name": "Goblin King",
+    "tier": "rare",
+    "aliases": [
+     "goblin king",
+     "king of the goblins"
+    ]
+   },
+   {
+    "id": "flame-of-udun",
+    "name": "Flame of Udûn",
+    "tier": "rare",
+    "aliases": [
+     "flame of udun"
+    ]
+   },
+   {
+    "id": "king-of-the-mark",
+    "name": "King of the Mark",
+    "tier": "superRare",
+    "aliases": [
+     "king of the mark",
+     "lord of the mark",
+     "lord of the riddermark"
+    ]
+   },
+   {
+    "id": "fool-of-a-took",
+    "name": "Fool of a Took",
+    "tier": "okay",
+    "aliases": [
+     "fool of a took"
+    ]
+   },
+   {
+    "id": "master-of-wood-water-and-hill",
+    "name": "Master of wood, water and hill",
+    "tier": "superRare",
+    "aliases": [
+     "master of wood water and hill"
+    ]
+   },
+   {
+    "id": "oathbreakers",
+    "name": "Oathbreakers",
+    "tier": "rare",
+    "aliases": [
+     "oathbreakers",
+     "dead men of dunharrow",
+     "dead"
+    ]
+   },
+   {
+    "id": "lord-of-all-horses",
+    "name": "Lord of all horses",
+    "tier": "rare",
+    "aliases": [
+     "lord of all horses"
+    ]
+   },
+   {
+    "id": "holdwine",
+    "name": "Holdwine",
+    "tier": "superRare",
+    "aliases": [
+     "holdwine"
+    ]
    }
   ],
   "reject": [
@@ -18108,7 +18681,7 @@
    {
     "id": "bolger",
     "name": "Bolger",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "bolger"
     ]
@@ -18637,7 +19210,9 @@
      "rankin bass the hobbit",
      "rankin bass hobbit",
      "rankin bass",
-     "1977 hobbit"
+     "1977 hobbit",
+     "hobbit cartoon",
+     "animated hobbit"
     ]
    },
    {
@@ -18886,7 +19461,8 @@
     "tier": "superRare",
     "aliases": [
      "road goes ever on song cycle",
-     "road goes ever on a song cycle"
+     "road goes ever on a song cycle",
+     "road goes ever on"
     ]
    },
    {
@@ -18913,7 +19489,9 @@
     "aliases": [
      "rankin bass the return of the king",
      "rankin bass return of the king",
-     "1980 return of the king"
+     "1980 return of the king",
+     "return of the king cartoon",
+     "animated return of the king"
     ]
    },
    {
@@ -19116,7 +19694,7 @@
    {
     "id": "dol-amroth",
     "name": "Dol Amroth",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "dol amroth"
     ]
@@ -19132,7 +19710,7 @@
    {
     "id": "fords-of-isen",
     "name": "Fords of Isen",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fords of isen"
     ]
@@ -19142,7 +19720,9 @@
     "name": "Dunharrow",
     "tier": "okay",
     "aliases": [
-     "dunharrow"
+     "dunharrow",
+     "dunharrow hold",
+     "hold of dunharrow"
     ]
    },
    {
@@ -19157,7 +19737,7 @@
    {
     "id": "westfold",
     "name": "Westfold",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "westfold"
     ]
@@ -19234,7 +19814,8 @@
     "name": "Rammas Echor",
     "tier": "rare",
     "aliases": [
-     "rammas echor"
+     "rammas echor",
+     "rammas"
     ]
    },
    {
@@ -19432,7 +20013,8 @@
     "name": "Mindolluin",
     "tier": "superRare",
     "aliases": [
-     "mindolluin"
+     "mindolluin",
+     "mount mindolluin"
     ]
    },
    {
@@ -19482,7 +20064,8 @@
     "name": "Deeping-coomb",
     "tier": "superRare",
     "aliases": [
-     "deeping coomb"
+     "deeping coomb",
+     "deeping"
     ]
    },
    {
@@ -19767,7 +20350,8 @@
     "tier": "superRare",
     "aliases": [
      "court of the fountain",
-     "fountain court"
+     "fountain court",
+     "white tree"
     ]
    },
    {
@@ -19861,6 +20445,33 @@
      "imlad morgul",
      "morgul vale"
     ]
+   },
+   {
+    "id": "white-mountains",
+    "name": "White Mountains (Ered Nimrais)",
+    "tier": "rare",
+    "aliases": [
+     "white mountains",
+     "ered nimrais"
+    ]
+   },
+   {
+    "id": "beacons-of-gondor",
+    "name": "Beacons of Gondor",
+    "tier": "okay",
+    "aliases": [
+     "beacons",
+     "beacon hills",
+     "lighting of the beacons"
+    ]
+   },
+   {
+    "id": "dol-baran",
+    "name": "Dol Baran",
+    "tier": "superRare",
+    "aliases": [
+     "dol baran"
+    ]
    }
   ],
   "reject": [
@@ -19882,7 +20493,8 @@
      "imladris",
      "last homely house",
      "rivendel",
-     "rivendale"
+     "rivendale",
+     "house of elrond"
     ]
    },
    {
@@ -19907,7 +20519,8 @@
      "greenwood",
      "eryn lasgalen",
      "greenwood the great",
-     "murkwood"
+     "murkwood",
+     "taur e ndaedelos"
     ]
    },
    {
@@ -19948,7 +20561,10 @@
      "thranduil s halls",
      "thranduils halls",
      "elvenkings halls",
-     "halls of the elvenking"
+     "halls of the elvenking",
+     "elven halls",
+     "halls of thranduil",
+     "mirkwood halls"
     ]
    },
    {
@@ -20223,7 +20839,8 @@
     "aliases": [
      "elostirion",
      "tower hills",
-     "emyn beraid"
+     "emyn beraid",
+     "white towers"
     ]
    },
    {

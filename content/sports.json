@@ -203,7 +203,7 @@
    {
     "id": "oakland-raiders",
     "name": "Oakland Raiders",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "oakland raiders",
      "oakland"
@@ -212,7 +212,7 @@
    {
     "id": "los-angeles-raiders",
     "name": "Los Angeles Raiders",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "los angeles raiders",
      "la raiders"
@@ -304,7 +304,7 @@
    {
     "id": "boston-patriots",
     "name": "Boston Patriots",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "boston patriots"
     ]
@@ -389,12 +389,13 @@
    {
     "id": "seattle-seahawks",
     "name": "Seattle Seahawks",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "seattle seahawks",
      "seahawks",
      "seattle",
-     "hawks"
+     "hawks",
+     "legion of boom"
     ]
    },
    {
@@ -751,6 +752,128 @@
     "tier": "superRare",
     "aliases": [
      "baltimore colts 1947"
+    ]
+   },
+   {
+    "id": "duluth-eskimos",
+    "name": "Duluth Eskimos",
+    "tier": "superRare",
+    "aliases": [
+     "duluth eskimos"
+    ]
+   },
+   {
+    "id": "oorang-indians",
+    "name": "Oorang Indians",
+    "tier": "superRare",
+    "aliases": [
+     "oorang indians",
+     "oorang"
+    ]
+   },
+   {
+    "id": "muncie-flyers",
+    "name": "Muncie Flyers",
+    "tier": "superRare",
+    "aliases": [
+     "muncie flyers"
+    ]
+   },
+   {
+    "id": "chicago-tigers",
+    "name": "Chicago Tigers",
+    "tier": "superRare",
+    "aliases": [
+     "chicago tigers"
+    ]
+   },
+   {
+    "id": "los-angeles-buccaneers",
+    "name": "Los Angeles Buccaneers",
+    "tier": "superRare",
+    "aliases": [
+     "los angeles buccaneers",
+     "la buccaneers"
+    ]
+   },
+   {
+    "id": "detroit-wolverines",
+    "name": "Detroit Wolverines",
+    "tier": "superRare",
+    "aliases": [
+     "detroit wolverines"
+    ]
+   },
+   {
+    "id": "cleveland-bulldogs",
+    "name": "Cleveland Bulldogs",
+    "tier": "superRare",
+    "aliases": [
+     "cleveland bulldogs"
+    ]
+   },
+   {
+    "id": "buffalo-all-americans",
+    "name": "Buffalo All-Americans",
+    "tier": "superRare",
+    "aliases": [
+     "buffalo all americans"
+    ]
+   },
+   {
+    "id": "orange-tornadoes",
+    "name": "Orange Tornadoes",
+    "tier": "superRare",
+    "aliases": [
+     "orange tornadoes"
+    ]
+   },
+   {
+    "id": "newark-tornadoes",
+    "name": "Newark Tornadoes",
+    "tier": "superRare",
+    "aliases": [
+     "newark tornadoes"
+    ]
+   },
+   {
+    "id": "cincinnati-celts",
+    "name": "Cincinnati Celts",
+    "tier": "superRare",
+    "aliases": [
+     "cincinnati celts"
+    ]
+   },
+   {
+    "id": "detroit-panthers",
+    "name": "Detroit Panthers",
+    "tier": "superRare",
+    "aliases": [
+     "detroit panthers"
+    ]
+   },
+   {
+    "id": "hartford-blues",
+    "name": "Hartford Blues",
+    "tier": "superRare",
+    "aliases": [
+     "hartford blues"
+    ]
+   },
+   {
+    "id": "kansas-city-cowboys",
+    "name": "Kansas City Cowboys",
+    "tier": "superRare",
+    "aliases": [
+     "kansas city cowboys"
+    ]
+   },
+   {
+    "id": "kansas-city-blues",
+    "name": "Kansas City Blues",
+    "tier": "superRare",
+    "aliases": [
+     "kansas city blues"
     ]
    }
   ],
@@ -1170,7 +1293,7 @@
    {
     "id": "portland-trail-blazers",
     "name": "Portland Trail Blazers",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "portland trail blazers",
      "trail blazers",
@@ -1298,7 +1421,7 @@
    {
     "id": "seattle-supersonics",
     "name": "Seattle SuperSonics",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "seattle supersonics",
      "supersonics",
@@ -1479,6 +1602,22 @@
     "tier": "superRare",
     "aliases": [
      "kansas city omaha kings"
+    ]
+   },
+   {
+    "id": "new-jersey-americans",
+    "name": "New Jersey Americans",
+    "tier": "superRare",
+    "aliases": [
+     "new jersey americans"
+    ]
+   },
+   {
+    "id": "denver-rockets",
+    "name": "Denver Rockets",
+    "tier": "superRare",
+    "aliases": [
+     "denver rockets"
     ]
    }
   ],
@@ -1752,7 +1891,7 @@
    {
     "id": "brooklyn-dodgers",
     "name": "Brooklyn Dodgers",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "brooklyn dodgers",
      "brooklyn"
@@ -1817,7 +1956,7 @@
    {
     "id": "seattle-pilots",
     "name": "Seattle Pilots",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "seattle pilots",
      "pilots"
@@ -1977,7 +2116,7 @@
    {
     "id": "seattle-mariners",
     "name": "Seattle Mariners",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "seattle mariners",
      "mariners",
@@ -2189,6 +2328,113 @@
     "aliases": [
      "washington senators 1961",
      "expansion senators"
+    ]
+   },
+   {
+    "id": "boston-red-stockings",
+    "name": "Boston Red Stockings",
+    "tier": "superRare",
+    "aliases": [
+     "boston red stockings"
+    ]
+   },
+   {
+    "id": "cincinnati-red-stockings",
+    "name": "Cincinnati Red Stockings",
+    "tier": "superRare",
+    "aliases": [
+     "cincinnati red stockings"
+    ]
+   },
+   {
+    "id": "philadelphia-quakers",
+    "name": "Philadelphia Quakers",
+    "tier": "superRare",
+    "aliases": [
+     "philadelphia quakers"
+    ]
+   },
+   {
+    "id": "baltimore-terrapins",
+    "name": "Baltimore Terrapins",
+    "tier": "superRare",
+    "aliases": [
+     "baltimore terrapins"
+    ]
+   },
+   {
+    "id": "brooklyn-tip-tops",
+    "name": "Brooklyn Tip-Tops",
+    "tier": "superRare",
+    "aliases": [
+     "brooklyn tip tops"
+    ]
+   },
+   {
+    "id": "chicago-whales",
+    "name": "Chicago Whales",
+    "tier": "superRare",
+    "aliases": [
+     "chicago whales"
+    ]
+   },
+   {
+    "id": "providence-grays",
+    "name": "Providence Grays",
+    "tier": "superRare",
+    "aliases": [
+     "providence grays"
+    ]
+   },
+   {
+    "id": "detroit-wolverines-baseball",
+    "name": "Detroit Wolverines (baseball)",
+    "tier": "superRare",
+    "aliases": [
+     "detroit wolverines baseball",
+     "detroit wolverines"
+    ]
+   },
+   {
+    "id": "buffalo-bisons-baseball",
+    "name": "Buffalo Bisons (baseball)",
+    "tier": "superRare",
+    "aliases": [
+     "buffalo bisons baseball",
+     "buffalo bisons"
+    ]
+   },
+   {
+    "id": "kansas-city-monarchs",
+    "name": "Kansas City Monarchs",
+    "tier": "superRare",
+    "aliases": [
+     "kansas city monarchs",
+     "monarchs"
+    ]
+   },
+   {
+    "id": "homestead-grays",
+    "name": "Homestead Grays",
+    "tier": "superRare",
+    "aliases": [
+     "homestead grays"
+    ]
+   },
+   {
+    "id": "pittsburgh-crawfords",
+    "name": "Pittsburgh Crawfords",
+    "tier": "superRare",
+    "aliases": [
+     "pittsburgh crawfords"
+    ]
+   },
+   {
+    "id": "newark-eagles",
+    "name": "Newark Eagles",
+    "tier": "superRare",
+    "aliases": [
+     "newark eagles"
     ]
    }
   ],
@@ -2568,7 +2814,7 @@
    {
     "id": "seattle-kraken",
     "name": "Seattle Kraken",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "seattle kraken",
      "kraken",
@@ -2812,7 +3058,10 @@
    "pittsburgh steelers",
    "boston celtics",
    "seattle thunderbirds",
-   "quebec remparts"
+   "quebec remparts",
+   "seattle totems",
+   "seattle metropolitans",
+   "portland winterhawks"
   ]
  },
  {
@@ -3088,7 +3337,6 @@
     "aliases": [
      "manchester city",
      "man city",
-     "city",
      "citizens",
      "mcfc"
     ]
@@ -3102,7 +3350,6 @@
      "man united",
      "man utd",
      "man u",
-     "united",
      "red devils",
      "manchester utd",
      "mufc",
@@ -3265,7 +3512,7 @@
    {
     "id": "tottenham-hotspur",
     "name": "Tottenham Hotspur",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "tottenham hotspur",
      "tottenham",
@@ -3350,7 +3597,13 @@
    "sheffield",
    "bristol city",
    "millwall",
-   "wrexham"
+   "wrexham",
+   "richmond",
+   "afc richmond",
+   "psg",
+   "paris saint germain",
+   "inter miami",
+   "seattle sounders"
   ]
  },
  {
@@ -4040,6 +4293,23 @@
     "aliases": [
      "harbor bowl"
     ]
+   },
+   {
+    "id": "hula-bowl",
+    "name": "Hula Bowl",
+    "tier": "superRare",
+    "aliases": [
+     "hula bowl"
+    ]
+   },
+   {
+    "id": "heritage-bowl",
+    "name": "Heritage Bowl",
+    "tier": "superRare",
+    "aliases": [
+     "heritage bowl",
+     "hbcu heritage bowl"
+    ]
    }
   ],
   "reject": [
@@ -4047,7 +4317,13 @@
    "pro bowl",
    "puppy bowl",
    "toilet bowl",
-   "national championship"
+   "national championship",
+   "college football playoff",
+   "cfp",
+   "bcs",
+   "kentucky derby",
+   "stanley cup",
+   "world series"
   ]
  },
  {
@@ -4218,20 +4494,22 @@
    {
     "id": "t-mobile-park",
     "name": "T-Mobile Park",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "t mobile park",
      "safeco field",
      "safeco",
-     "tmobile park"
+     "tmobile park",
+     "safe"
     ]
    },
    {
     "id": "kingdome",
     "name": "Kingdome",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
-     "kingdome"
+     "kingdome",
+     "king dome"
     ]
    },
    {
@@ -4838,6 +5116,97 @@
      "estadio alfredo harp helu",
      "alfredo harp helu"
     ]
+   },
+   {
+    "id": "london-stadium",
+    "name": "London Stadium",
+    "tier": "superRare",
+    "aliases": [
+     "london stadium"
+    ]
+   },
+   {
+    "id": "gocheok-sky-dome",
+    "name": "Gocheok Sky Dome",
+    "tier": "superRare",
+    "aliases": [
+     "gocheok sky dome",
+     "gocheok skydome",
+     "seoul sky dome"
+    ]
+   },
+   {
+    "id": "sydney-cricket-ground",
+    "name": "Sydney Cricket Ground",
+    "tier": "superRare",
+    "aliases": [
+     "sydney cricket ground",
+     "scg"
+    ]
+   },
+   {
+    "id": "bristol-motor-speedway",
+    "name": "Bristol Motor Speedway",
+    "tier": "superRare",
+    "aliases": [
+     "bristol motor speedway",
+     "bristol"
+    ]
+   },
+   {
+    "id": "bowman-field",
+    "name": "Bowman Field",
+    "tier": "superRare",
+    "aliases": [
+     "bowman field",
+     "historic bowman field",
+     "muncy bank ballpark"
+    ]
+   },
+   {
+    "id": "cashman-field",
+    "name": "Cashman Field",
+    "tier": "superRare",
+    "aliases": [
+     "cashman field"
+    ]
+   },
+   {
+    "id": "estadio-de-beisbol-monterrey",
+    "name": "Estadio de Beisbol Monterrey",
+    "tier": "superRare",
+    "aliases": [
+     "estadio de beisbol monterrey",
+     "monterrey stadium"
+    ]
+   },
+   {
+    "id": "fort-bragg-field",
+    "name": "Fort Bragg Field",
+    "tier": "superRare",
+    "aliases": [
+     "fort bragg field",
+     "fort bragg"
+    ]
+   },
+   {
+    "id": "disney-wide-world-of-sports",
+    "name": "Disney Wide World of Sports",
+    "tier": "superRare",
+    "aliases": [
+     "disney wide world of sports",
+     "champion stadium",
+     "espn wide world of sports"
+    ]
+   },
+   {
+    "id": "busch-memorial-stadium",
+    "name": "Busch Memorial Stadium",
+    "tier": "superRare",
+    "aliases": [
+     "busch memorial stadium",
+     "busch stadium ii"
+    ]
    }
   ],
   "reject": [
@@ -4846,7 +5215,12 @@
    "soldier field",
    "rose bowl",
    "safeco park",
-   "miller field"
+   "miller field",
+   "lumen field",
+   "climate pledge arena",
+   "husky stadium",
+   "key arena",
+   "cheney stadium"
   ]
  },
  {
@@ -4893,7 +5267,7 @@
    {
     "id": "st-louis",
     "name": "St. Louis",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "st louis",
      "saint louis"
@@ -5009,7 +5383,10 @@
     "aliases": [
      "squaw valley",
      "palisades tahoe",
-     "olympic valley"
+     "olympic valley",
+     "palisades",
+     "lake tahoe",
+     "tahoe"
     ]
    },
    {
@@ -5193,7 +5570,7 @@
    {
     "id": "vancouver",
     "name": "Vancouver",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "vancouver"
     ]
@@ -5318,6 +5695,91 @@
     "tier": "superRare",
     "aliases": [
      "livigno"
+    ]
+   },
+   {
+    "id": "oklahoma-city",
+    "name": "Oklahoma City",
+    "tier": "superRare",
+    "aliases": [
+     "oklahoma city",
+     "okc"
+    ]
+   },
+   {
+    "id": "tahiti",
+    "name": "Tahiti",
+    "tier": "superRare",
+    "aliases": [
+     "tahiti",
+     "teahupoo"
+    ]
+   },
+   {
+    "id": "gangneung",
+    "name": "Gangneung",
+    "tier": "superRare",
+    "aliases": [
+     "gangneung"
+    ]
+   },
+   {
+    "id": "yanqing",
+    "name": "Yanqing",
+    "tier": "superRare",
+    "aliases": [
+     "yanqing"
+    ]
+   },
+   {
+    "id": "sestriere",
+    "name": "Sestriere",
+    "tier": "superRare",
+    "aliases": [
+     "sestriere"
+    ]
+   },
+   {
+    "id": "val-di-fiemme",
+    "name": "Val di Fiemme",
+    "tier": "superRare",
+    "aliases": [
+     "val di fiemme",
+     "predazzo",
+     "tesero"
+    ]
+   },
+   {
+    "id": "anterselva",
+    "name": "Anterselva",
+    "tier": "superRare",
+    "aliases": [
+     "anterselva",
+     "antholz"
+    ]
+   },
+   {
+    "id": "krasnaya-polyana",
+    "name": "Krasnaya Polyana",
+    "tier": "superRare",
+    "aliases": [
+     "krasnaya polyana"
+    ]
+   },
+   {
+    "id": "lyon",
+    "name": "Lyon",
+    "tier": "superRare",
+    "aliases": [
+     "lyon"
+    ]
+   },
+   {
+    "id": "courchevel",
+    "name": "Courchevel",
+    "tier": "superRare",
+    "aliases": [
+     "courchevel"
     ]
    }
   ],
@@ -5488,7 +5950,7 @@
    {
     "id": "field-hockey",
     "name": "Field Hockey",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "field hockey"
     ]
@@ -5561,7 +6023,7 @@
    {
     "id": "biathlon",
     "name": "Biathlon",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "biathlon"
     ]
@@ -5676,7 +6138,7 @@
    {
     "id": "fencing",
     "name": "Fencing",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fencing"
     ]
@@ -5764,7 +6226,7 @@
    {
     "id": "triathlon",
     "name": "Triathlon",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "triathlon",
      "tri"
@@ -5773,7 +6235,7 @@
    {
     "id": "water-polo",
     "name": "Water Polo",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "water polo"
     ]
@@ -5860,7 +6322,7 @@
    {
     "id": "skateboarding",
     "name": "Skateboarding",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "skateboarding"
     ]
@@ -5868,7 +6330,7 @@
    {
     "id": "surfing",
     "name": "Surfing",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "surfing"
     ]
@@ -5920,7 +6382,7 @@
    {
     "id": "marathon",
     "name": "Marathon",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "marathon"
     ]
@@ -6220,6 +6682,108 @@
      "freestyle swimming",
      "freestyle"
     ]
+   },
+   {
+    "id": "uneven-bars",
+    "name": "Uneven Bars",
+    "tier": "superRare",
+    "aliases": [
+     "uneven bars"
+    ]
+   },
+   {
+    "id": "balance-beam",
+    "name": "Balance Beam",
+    "tier": "superRare",
+    "aliases": [
+     "balance beam",
+     "beam"
+    ]
+   },
+   {
+    "id": "pommel-horse",
+    "name": "Pommel Horse",
+    "tier": "superRare",
+    "aliases": [
+     "pommel horse"
+    ]
+   },
+   {
+    "id": "vault",
+    "name": "Vault",
+    "tier": "superRare",
+    "aliases": [
+     "vault"
+    ]
+   },
+   {
+    "id": "floor-exercise",
+    "name": "Floor Exercise",
+    "tier": "superRare",
+    "aliases": [
+     "floor exercise",
+     "floor"
+    ]
+   },
+   {
+    "id": "still-rings",
+    "name": "Still Rings",
+    "tier": "superRare",
+    "aliases": [
+     "still rings",
+     "rings"
+    ]
+   },
+   {
+    "id": "parallel-bars",
+    "name": "Parallel Bars",
+    "tier": "superRare",
+    "aliases": [
+     "parallel bars"
+    ]
+   },
+   {
+    "id": "horizontal-bar",
+    "name": "Horizontal Bar",
+    "tier": "superRare",
+    "aliases": [
+     "horizontal bar",
+     "high bar"
+    ]
+   },
+   {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "tier": "superRare",
+    "aliases": [
+     "butterfly",
+     "butterfly stroke"
+    ]
+   },
+   {
+    "id": "backstroke",
+    "name": "Backstroke",
+    "tier": "superRare",
+    "aliases": [
+     "backstroke"
+    ]
+   },
+   {
+    "id": "breaststroke",
+    "name": "Breaststroke",
+    "tier": "superRare",
+    "aliases": [
+     "breaststroke"
+    ]
+   },
+   {
+    "id": "medley",
+    "name": "Medley",
+    "tier": "superRare",
+    "aliases": [
+     "medley",
+     "individual medley"
+    ]
    }
   ],
   "reject": [
@@ -6237,7 +6801,13 @@
    "kickball",
    "arm wrestling",
    "poker",
-   "rodeo"
+   "rodeo",
+   "frisbee",
+   "ultimate frisbee",
+   "disc golf",
+   "paintball",
+   "kickboxing",
+   "sumo"
   ]
  },
  {
@@ -6463,7 +7033,7 @@
    {
     "id": "croquet",
     "name": "Croquet",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "croquet"
     ]
@@ -6480,7 +7050,7 @@
    {
     "id": "wiffle-ball",
     "name": "Wiffle Ball",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wiffle ball",
      "wiffleball"
@@ -6497,7 +7067,7 @@
    {
     "id": "beach-volleyball",
     "name": "Beach Volleyball",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "beach volleyball"
     ]
@@ -6505,7 +7075,7 @@
    {
     "id": "four-square",
     "name": "Four Square",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "four square",
      "foursquare"
@@ -6775,7 +7345,7 @@
    {
     "id": "flag-football",
     "name": "Flag Football",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "flag football"
     ]
@@ -7057,6 +7627,23 @@
     "tier": "superRare",
     "aliases": [
      "indoor soccer"
+    ]
+   },
+   {
+    "id": "real-tennis",
+    "name": "Real Tennis",
+    "tier": "superRare",
+    "aliases": [
+     "real tennis",
+     "court tennis"
+    ]
+   },
+   {
+    "id": "speedball",
+    "name": "Speedball",
+    "tier": "superRare",
+    "aliases": [
+     "speedball"
     ]
    }
   ],
@@ -8091,7 +8678,7 @@
    {
     "id": "elena-rybakina",
     "name": "Elena Rybakina",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "elena rybakina",
      "rybakina"
@@ -8225,6 +8812,15 @@
      "nancy richey",
      "richey",
      "nancy richey gunter"
+    ]
+   },
+   {
+    "id": "bill-bowrey",
+    "name": "Bill Bowrey",
+    "tier": "superRare",
+    "aliases": [
+     "bill bowrey",
+     "bowrey"
     ]
    }
   ],
@@ -8475,7 +9071,7 @@
    {
     "id": "kevin-garnett",
     "name": "Kevin Garnett",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kevin garnett",
      "kg",
@@ -8486,7 +9082,7 @@
    {
     "id": "karl-malone",
     "name": "Karl Malone",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "karl malone",
      "the mailman",
@@ -8496,7 +9092,7 @@
    {
     "id": "john-stockton",
     "name": "John Stockton",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "john stockton",
      "stockton"
@@ -8604,7 +9200,7 @@
    {
     "id": "yao-ming",
     "name": "Yao Ming",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "yao ming",
      "yao"
@@ -8643,7 +9239,7 @@
    {
     "id": "klay-thompson",
     "name": "Klay Thompson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "klay thompson",
      "klay",
@@ -8722,12 +9318,13 @@
    {
     "id": "damian-lillard",
     "name": "Damian Lillard",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "damian lillard",
      "dame",
      "dame lillard",
-     "lillard"
+     "lillard",
+     "dame time"
     ]
    },
    {
@@ -8842,17 +9439,18 @@
    {
     "id": "gary-payton",
     "name": "Gary Payton",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "gary payton",
      "the glove",
-     "payton"
+     "payton",
+     "gp"
     ]
    },
    {
     "id": "clyde-drexler",
     "name": "Clyde Drexler",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "clyde drexler",
      "clyde the glide",
@@ -8957,7 +9555,7 @@
    {
     "id": "bill-walton",
     "name": "Bill Walton",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bill walton",
      "walton"
@@ -9222,7 +9820,7 @@
    {
     "id": "shawn-kemp",
     "name": "Shawn Kemp",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "shawn kemp",
      "reign man",
@@ -10318,6 +10916,382 @@
      "carlos boozer",
      "boozer"
     ]
+   },
+   {
+    "id": "lamarcus-aldridge",
+    "name": "LaMarcus Aldridge",
+    "tier": "superRare",
+    "aliases": [
+     "lamarcus aldridge",
+     "aldridge"
+    ]
+   },
+   {
+    "id": "greg-oden",
+    "name": "Greg Oden",
+    "tier": "superRare",
+    "aliases": [
+     "greg oden",
+     "oden"
+    ]
+   },
+   {
+    "id": "sam-bowie",
+    "name": "Sam Bowie",
+    "tier": "superRare",
+    "aliases": [
+     "sam bowie",
+     "bowie"
+    ]
+   },
+   {
+    "id": "terry-porter",
+    "name": "Terry Porter",
+    "tier": "superRare",
+    "aliases": [
+     "terry porter"
+    ]
+   },
+   {
+    "id": "clifford-robinson",
+    "name": "Clifford Robinson",
+    "tier": "superRare",
+    "aliases": [
+     "clifford robinson",
+     "uncle cliffy"
+    ]
+   },
+   {
+    "id": "jerome-kersey",
+    "name": "Jerome Kersey",
+    "tier": "superRare",
+    "aliases": [
+     "jerome kersey",
+     "kersey"
+    ]
+   },
+   {
+    "id": "dejounte-murray",
+    "name": "Dejounte Murray",
+    "tier": "superRare",
+    "aliases": [
+     "dejounte murray"
+    ]
+   },
+   {
+    "id": "jalen-suggs",
+    "name": "Jalen Suggs",
+    "tier": "superRare",
+    "aliases": [
+     "jalen suggs",
+     "suggs"
+    ]
+   },
+   {
+    "id": "rui-hachimura",
+    "name": "Rui Hachimura",
+    "tier": "superRare",
+    "aliases": [
+     "rui hachimura",
+     "hachimura"
+    ]
+   },
+   {
+    "id": "adam-morrison",
+    "name": "Adam Morrison",
+    "tier": "superRare",
+    "aliases": [
+     "adam morrison"
+    ]
+   },
+   {
+    "id": "scoot-henderson",
+    "name": "Scoot Henderson",
+    "tier": "superRare",
+    "aliases": [
+     "scoot henderson",
+     "scoot"
+    ]
+   },
+   {
+    "id": "anfernee-simons",
+    "name": "Anfernee Simons",
+    "tier": "superRare",
+    "aliases": [
+     "anfernee simons",
+     "ant simons"
+    ]
+   },
+   {
+    "id": "jason-williams",
+    "name": "Jason Williams",
+    "tier": "superRare",
+    "aliases": [
+     "jason williams",
+     "white chocolate"
+    ]
+   },
+   {
+    "id": "dale-ellis",
+    "name": "Dale Ellis",
+    "tier": "superRare",
+    "aliases": [
+     "dale ellis"
+    ]
+   },
+   {
+    "id": "spencer-haywood",
+    "name": "Spencer Haywood",
+    "tier": "superRare",
+    "aliases": [
+     "spencer haywood"
+    ]
+   },
+   {
+    "id": "lenny-wilkens",
+    "name": "Lenny Wilkens",
+    "tier": "superRare",
+    "aliases": [
+     "lenny wilkens"
+    ]
+   },
+   {
+    "id": "tom-chambers",
+    "name": "Tom Chambers",
+    "tier": "superRare",
+    "aliases": [
+     "tom chambers"
+    ]
+   },
+   {
+    "id": "nate-mcmillan",
+    "name": "Nate McMillan",
+    "tier": "superRare",
+    "aliases": [
+     "nate mcmillan"
+    ]
+   },
+   {
+    "id": "mark-jackson",
+    "name": "Mark Jackson",
+    "tier": "superRare",
+    "aliases": [
+     "mark jackson"
+    ]
+   },
+   {
+    "id": "avery-johnson",
+    "name": "Avery Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "avery johnson"
+    ]
+   },
+   {
+    "id": "sean-elliott",
+    "name": "Sean Elliott",
+    "tier": "superRare",
+    "aliases": [
+     "sean elliott"
+    ]
+   },
+   {
+    "id": "bruce-bowen",
+    "name": "Bruce Bowen",
+    "tier": "superRare",
+    "aliases": [
+     "bruce bowen"
+    ]
+   },
+   {
+    "id": "charles-oakley",
+    "name": "Charles Oakley",
+    "tier": "superRare",
+    "aliases": [
+     "charles oakley",
+     "oakley"
+    ]
+   },
+   {
+    "id": "john-starks",
+    "name": "John Starks",
+    "tier": "superRare",
+    "aliases": [
+     "john starks",
+     "starks"
+    ]
+   },
+   {
+    "id": "dan-majerle",
+    "name": "Dan Majerle",
+    "tier": "superRare",
+    "aliases": [
+     "dan majerle",
+     "majerle",
+     "thunder dan"
+    ]
+   },
+   {
+    "id": "andrei-kirilenko",
+    "name": "Andrei Kirilenko",
+    "tier": "superRare",
+    "aliases": [
+     "andrei kirilenko",
+     "kirilenko",
+     "ak47"
+    ]
+   },
+   {
+    "id": "jeff-hornacek",
+    "name": "Jeff Hornacek",
+    "tier": "superRare",
+    "aliases": [
+     "jeff hornacek",
+     "hornacek"
+    ]
+   },
+   {
+    "id": "mark-eaton",
+    "name": "Mark Eaton",
+    "tier": "superRare",
+    "aliases": [
+     "mark eaton"
+    ]
+   },
+   {
+    "id": "kenyon-martin",
+    "name": "Kenyon Martin",
+    "tier": "superRare",
+    "aliases": [
+     "kenyon martin"
+    ]
+   },
+   {
+    "id": "richard-hamilton",
+    "name": "Richard Hamilton",
+    "tier": "superRare",
+    "aliases": [
+     "richard hamilton",
+     "rip hamilton"
+    ]
+   },
+   {
+    "id": "tayshaun-prince",
+    "name": "Tayshaun Prince",
+    "tier": "superRare",
+    "aliases": [
+     "tayshaun prince"
+    ]
+   },
+   {
+    "id": "elton-brand",
+    "name": "Elton Brand",
+    "tier": "superRare",
+    "aliases": [
+     "elton brand"
+    ]
+   },
+   {
+    "id": "peja-stojakovic",
+    "name": "Peja Stojakovic",
+    "tier": "superRare",
+    "aliases": [
+     "peja stojakovic",
+     "peja"
+    ]
+   },
+   {
+    "id": "mike-bibby",
+    "name": "Mike Bibby",
+    "tier": "superRare",
+    "aliases": [
+     "mike bibby",
+     "bibby"
+    ]
+   },
+   {
+    "id": "shareef-abdur-rahim",
+    "name": "Shareef Abdur-Rahim",
+    "tier": "superRare",
+    "aliases": [
+     "shareef abdur rahim"
+    ]
+   },
+   {
+    "id": "bryant-reeves",
+    "name": "Bryant Reeves",
+    "tier": "superRare",
+    "aliases": [
+     "bryant reeves",
+     "big country"
+    ]
+   },
+   {
+    "id": "john-paxson",
+    "name": "John Paxson",
+    "tier": "superRare",
+    "aliases": [
+     "john paxson",
+     "paxson"
+    ]
+   },
+   {
+    "id": "ron-harper",
+    "name": "Ron Harper",
+    "tier": "superRare",
+    "aliases": [
+     "ron harper"
+    ]
+   },
+   {
+    "id": "luc-longley",
+    "name": "Luc Longley",
+    "tier": "superRare",
+    "aliases": [
+     "luc longley",
+     "longley"
+    ]
+   },
+   {
+    "id": "darius-garland",
+    "name": "Darius Garland",
+    "tier": "superRare",
+    "aliases": [
+     "darius garland",
+     "garland"
+    ]
+   },
+   {
+    "id": "derrick-white",
+    "name": "Derrick White",
+    "tier": "superRare",
+    "aliases": [
+     "derrick white"
+    ]
+   },
+   {
+    "id": "jalen-green",
+    "name": "Jalen Green",
+    "tier": "superRare",
+    "aliases": [
+     "jalen green"
+    ]
+   },
+   {
+    "id": "amen-thompson",
+    "name": "Amen Thompson",
+    "tier": "superRare",
+    "aliases": [
+     "amen thompson"
+    ]
+   },
+   {
+    "id": "jabari-parker",
+    "name": "Jabari Parker",
+    "tier": "superRare",
+    "aliases": [
+     "jabari parker"
+    ]
    }
   ],
   "reject": [
@@ -10509,7 +11483,7 @@
    {
     "id": "johnny-unitas",
     "name": "Johnny Unitas",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "johnny unitas",
      "johnny u",
@@ -10554,7 +11528,7 @@
    {
     "id": "joe-namath",
     "name": "Joe Namath",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "joe namath",
      "broadway joe",
@@ -10564,7 +11538,7 @@
    {
     "id": "michael-vick",
     "name": "Michael Vick",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "michael vick",
      "mike vick",
@@ -10574,7 +11548,7 @@
    {
     "id": "cam-newton",
     "name": "Cam Newton",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cam newton",
      "superman",
@@ -11099,7 +12073,7 @@
    {
     "id": "ryan-leaf",
     "name": "Ryan Leaf",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ryan leaf",
      "leaf"
@@ -11135,7 +12109,7 @@
    {
     "id": "matt-hasselbeck",
     "name": "Matt Hasselbeck",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "matt hasselbeck",
      "hasselbeck"
@@ -11217,7 +12191,7 @@
    {
     "id": "sam-darnold",
     "name": "Sam Darnold",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "sam darnold",
      "darnold"
@@ -11252,7 +12226,7 @@
    {
     "id": "drake-maye",
     "name": "Drake Maye",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "drake maye",
      "maye"
@@ -11261,9 +12235,10 @@
    {
     "id": "geno-smith",
     "name": "Geno Smith",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
-     "geno smith"
+     "geno smith",
+     "geno"
     ]
    },
    {
@@ -12120,6 +13095,237 @@
     "aliases": [
      "joe milton iii",
      "joe milton"
+    ]
+   },
+   {
+    "id": "tarvaris-jackson",
+    "name": "Tarvaris Jackson",
+    "tier": "superRare",
+    "aliases": [
+     "tarvaris jackson",
+     "t jack"
+    ]
+   },
+   {
+    "id": "seneca-wallace",
+    "name": "Seneca Wallace",
+    "tier": "superRare",
+    "aliases": [
+     "seneca wallace"
+    ]
+   },
+   {
+    "id": "jake-locker",
+    "name": "Jake Locker",
+    "tier": "superRare",
+    "aliases": [
+     "jake locker",
+     "locker"
+    ]
+   },
+   {
+    "id": "brock-huard",
+    "name": "Brock Huard",
+    "tier": "superRare",
+    "aliases": [
+     "brock huard"
+    ]
+   },
+   {
+    "id": "damon-huard",
+    "name": "Damon Huard",
+    "tier": "superRare",
+    "aliases": [
+     "damon huard"
+    ]
+   },
+   {
+    "id": "jeff-kemp",
+    "name": "Jeff Kemp",
+    "tier": "superRare",
+    "aliases": [
+     "jeff kemp"
+    ]
+   },
+   {
+    "id": "rick-mirer",
+    "name": "Rick Mirer",
+    "tier": "superRare",
+    "aliases": [
+     "rick mirer",
+     "mirer"
+    ]
+   },
+   {
+    "id": "matt-flynn",
+    "name": "Matt Flynn",
+    "tier": "superRare",
+    "aliases": [
+     "matt flynn"
+    ]
+   },
+   {
+    "id": "charlie-whitehurst",
+    "name": "Charlie Whitehurst",
+    "tier": "superRare",
+    "aliases": [
+     "charlie whitehurst",
+     "clipboard jesus"
+    ]
+   },
+   {
+    "id": "tyler-huntley",
+    "name": "Tyler Huntley",
+    "tier": "superRare",
+    "aliases": [
+     "tyler huntley"
+    ]
+   },
+   {
+    "id": "josh-dobbs",
+    "name": "Josh Dobbs",
+    "tier": "superRare",
+    "aliases": [
+     "josh dobbs",
+     "passtronaut"
+    ]
+   },
+   {
+    "id": "cooper-rush",
+    "name": "Cooper Rush",
+    "tier": "superRare",
+    "aliases": [
+     "cooper rush"
+    ]
+   },
+   {
+    "id": "mike-glennon",
+    "name": "Mike Glennon",
+    "tier": "superRare",
+    "aliases": [
+     "mike glennon"
+    ]
+   },
+   {
+    "id": "chad-henne",
+    "name": "Chad Henne",
+    "tier": "superRare",
+    "aliases": [
+     "chad henne"
+    ]
+   },
+   {
+    "id": "elvis-grbac",
+    "name": "Elvis Grbac",
+    "tier": "superRare",
+    "aliases": [
+     "elvis grbac"
+    ]
+   },
+   {
+    "id": "steve-beuerlein",
+    "name": "Steve Beuerlein",
+    "tier": "superRare",
+    "aliases": [
+     "steve beuerlein"
+    ]
+   },
+   {
+    "id": "jeff-hostetler",
+    "name": "Jeff Hostetler",
+    "tier": "superRare",
+    "aliases": [
+     "jeff hostetler"
+    ]
+   },
+   {
+    "id": "bubby-brister",
+    "name": "Bubby Brister",
+    "tier": "superRare",
+    "aliases": [
+     "bubby brister"
+    ]
+   },
+   {
+    "id": "chris-chandler",
+    "name": "Chris Chandler",
+    "tier": "superRare",
+    "aliases": [
+     "chris chandler"
+    ]
+   },
+   {
+    "id": "gus-frerotte",
+    "name": "Gus Frerotte",
+    "tier": "superRare",
+    "aliases": [
+     "gus frerotte"
+    ]
+   },
+   {
+    "id": "aaron-brooks",
+    "name": "Aaron Brooks",
+    "tier": "superRare",
+    "aliases": [
+     "aaron brooks"
+    ]
+   },
+   {
+    "id": "tommy-maddox",
+    "name": "Tommy Maddox",
+    "tier": "superRare",
+    "aliases": [
+     "tommy maddox"
+    ]
+   },
+   {
+    "id": "neil-o-donnell",
+    "name": "Neil O'Donnell",
+    "tier": "superRare",
+    "aliases": [
+     "neil o donnell",
+     "neil odonnell"
+    ]
+   },
+   {
+    "id": "stan-humphries",
+    "name": "Stan Humphries",
+    "tier": "superRare",
+    "aliases": [
+     "stan humphries"
+    ]
+   },
+   {
+    "id": "dan-pastorini",
+    "name": "Dan Pastorini",
+    "tier": "superRare",
+    "aliases": [
+     "dan pastorini"
+    ]
+   },
+   {
+    "id": "tony-eason",
+    "name": "Tony Eason",
+    "tier": "superRare",
+    "aliases": [
+     "tony eason"
+    ]
+   },
+   {
+    "id": "danny-white",
+    "name": "Danny White",
+    "tier": "superRare",
+    "aliases": [
+     "danny white"
+    ]
+   },
+   {
+    "id": "don-meredith",
+    "name": "Don Meredith",
+    "tier": "superRare",
+    "aliases": [
+     "don meredith",
+     "dandy don"
     ]
    }
   ],
@@ -13642,6 +14848,185 @@
      "jean pierre jabouille",
      "jabouille"
     ]
+   },
+   {
+    "id": "alexander-rossi",
+    "name": "Alexander Rossi",
+    "tier": "superRare",
+    "aliases": [
+     "alexander rossi",
+     "rossi"
+    ]
+   },
+   {
+    "id": "bob-bondurant",
+    "name": "Bob Bondurant",
+    "tier": "superRare",
+    "aliases": [
+     "bob bondurant"
+    ]
+   },
+   {
+    "id": "max-chilton",
+    "name": "Max Chilton",
+    "tier": "superRare",
+    "aliases": [
+     "max chilton"
+    ]
+   },
+   {
+    "id": "charles-pic",
+    "name": "Charles Pic",
+    "tier": "superRare",
+    "aliases": [
+     "charles pic"
+    ]
+   },
+   {
+    "id": "kazuki-nakajima",
+    "name": "Kazuki Nakajima",
+    "tier": "superRare",
+    "aliases": [
+     "kazuki nakajima"
+    ]
+   },
+   {
+    "id": "satoru-nakajima",
+    "name": "Satoru Nakajima",
+    "tier": "superRare",
+    "aliases": [
+     "satoru nakajima"
+    ]
+   },
+   {
+    "id": "anthony-davidson",
+    "name": "Anthony Davidson",
+    "tier": "superRare",
+    "aliases": [
+     "anthony davidson"
+    ]
+   },
+   {
+    "id": "lucas-di-grassi",
+    "name": "Lucas di Grassi",
+    "tier": "superRare",
+    "aliases": [
+     "lucas di grassi",
+     "di grassi"
+    ]
+   },
+   {
+    "id": "timo-glock",
+    "name": "Timo Glock",
+    "tier": "superRare",
+    "aliases": [
+     "timo glock",
+     "glock"
+    ]
+   },
+   {
+    "id": "justin-wilson",
+    "name": "Justin Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "justin wilson"
+    ]
+   },
+   {
+    "id": "christijan-albers",
+    "name": "Christijan Albers",
+    "tier": "superRare",
+    "aliases": [
+     "christijan albers"
+    ]
+   },
+   {
+    "id": "ukyo-katayama",
+    "name": "Ukyo Katayama",
+    "tier": "superRare",
+    "aliases": [
+     "ukyo katayama"
+    ]
+   },
+   {
+    "id": "aguri-suzuki",
+    "name": "Aguri Suzuki",
+    "tier": "superRare",
+    "aliases": [
+     "aguri suzuki"
+    ]
+   },
+   {
+    "id": "will-stevens",
+    "name": "Will Stevens",
+    "tier": "superRare",
+    "aliases": [
+     "will stevens"
+    ]
+   },
+   {
+    "id": "roberto-merhi",
+    "name": "Roberto Merhi",
+    "tier": "superRare",
+    "aliases": [
+     "roberto merhi"
+    ]
+   },
+   {
+    "id": "luigi-musso",
+    "name": "Luigi Musso",
+    "tier": "superRare",
+    "aliases": [
+     "luigi musso"
+    ]
+   },
+   {
+    "id": "harry-schell",
+    "name": "Harry Schell",
+    "tier": "superRare",
+    "aliases": [
+     "harry schell"
+    ]
+   },
+   {
+    "id": "jo-bonnier",
+    "name": "Jo Bonnier",
+    "tier": "superRare",
+    "aliases": [
+     "jo bonnier"
+    ]
+   },
+   {
+    "id": "gunnar-nilsson",
+    "name": "Gunnar Nilsson",
+    "tier": "superRare",
+    "aliases": [
+     "gunnar nilsson"
+    ]
+   },
+   {
+    "id": "martin-donnelly",
+    "name": "Martin Donnelly",
+    "tier": "superRare",
+    "aliases": [
+     "martin donnelly"
+    ]
+   },
+   {
+    "id": "stefan-johansson",
+    "name": "Stefan Johansson",
+    "tier": "superRare",
+    "aliases": [
+     "stefan johansson"
+    ]
+   },
+   {
+    "id": "mark-blundell",
+    "name": "Mark Blundell",
+    "tier": "superRare",
+    "aliases": [
+     "mark blundell"
+    ]
    }
   ],
   "reject": [
@@ -13827,13 +15212,14 @@
    {
     "id": "apolo-ohno",
     "name": "Apolo Ohno",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "apolo ohno",
      "apolo anton ohno",
      "ohno",
      "apollo ohno",
-     "apollo anton ohno"
+     "apollo anton ohno",
+     "apolo"
     ]
    },
    {
@@ -13902,7 +15288,7 @@
    {
     "id": "nancy-kerrigan",
     "name": "Nancy Kerrigan",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "nancy kerrigan",
      "kerrigan"
@@ -13920,10 +15306,11 @@
    {
     "id": "mikaela-shiffrin",
     "name": "Mikaela Shiffrin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mikaela shiffrin",
-     "shiffrin"
+     "shiffrin",
+     "mikaela schiffrin"
     ]
    },
    {
@@ -14425,7 +15812,7 @@
    {
     "id": "jordan-chiles",
     "name": "Jordan Chiles",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jordan chiles",
      "chiles"
@@ -14434,7 +15821,7 @@
    {
     "id": "eddie-the-eagle",
     "name": "Eddie the Eagle",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "eddie the eagle",
      "eddie edwards",
@@ -14538,7 +15925,7 @@
    {
     "id": "kobe-bryant",
     "name": "Kobe Bryant",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "kobe bryant",
      "kobe",
@@ -14557,7 +15944,7 @@
    {
     "id": "tonya-harding",
     "name": "Tonya Harding",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tonya harding",
      "harding"
@@ -15439,7 +16826,7 @@
    {
     "id": "sue-bird",
     "name": "Sue Bird",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "sue bird"
     ]
@@ -15533,7 +16920,7 @@
    {
     "id": "megan-rapinoe",
     "name": "Megan Rapinoe",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "megan rapinoe",
      "rapinoe"
@@ -15550,7 +16937,7 @@
    {
     "id": "hope-solo",
     "name": "Hope Solo",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hope solo"
     ]
@@ -15708,6 +17095,201 @@
      "duke kahanamoku",
      "kahanamoku"
     ]
+   },
+   {
+    "id": "dick-button",
+    "name": "Dick Button",
+    "tier": "superRare",
+    "aliases": [
+     "dick button"
+    ]
+   },
+   {
+    "id": "jenny-thompson",
+    "name": "Jenny Thompson",
+    "tier": "superRare",
+    "aliases": [
+     "jenny thompson"
+    ]
+   },
+   {
+    "id": "amy-van-dyken",
+    "name": "Amy Van Dyken",
+    "tier": "superRare",
+    "aliases": [
+     "amy van dyken"
+    ]
+   },
+   {
+    "id": "simone-manuel",
+    "name": "Simone Manuel",
+    "tier": "superRare",
+    "aliases": [
+     "simone manuel"
+    ]
+   },
+   {
+    "id": "bobby-finke",
+    "name": "Bobby Finke",
+    "tier": "superRare",
+    "aliases": [
+     "bobby finke"
+    ]
+   },
+   {
+    "id": "carli-lloyd",
+    "name": "Carli Lloyd",
+    "tier": "superRare",
+    "aliases": [
+     "carli lloyd"
+    ]
+   },
+   {
+    "id": "tommy-moe",
+    "name": "Tommy Moe",
+    "tier": "superRare",
+    "aliases": [
+     "tommy moe"
+    ]
+   },
+   {
+    "id": "phil-mahre",
+    "name": "Phil Mahre",
+    "tier": "superRare",
+    "aliases": [
+     "phil mahre"
+    ]
+   },
+   {
+    "id": "jonny-moseley",
+    "name": "Jonny Moseley",
+    "tier": "superRare",
+    "aliases": [
+     "jonny moseley",
+     "johnny moseley"
+    ]
+   },
+   {
+    "id": "hannah-kearney",
+    "name": "Hannah Kearney",
+    "tier": "superRare",
+    "aliases": [
+     "hannah kearney"
+    ]
+   },
+   {
+    "id": "kelly-clark",
+    "name": "Kelly Clark",
+    "tier": "superRare",
+    "aliases": [
+     "kelly clark"
+    ]
+   },
+   {
+    "id": "torah-bright",
+    "name": "Torah Bright",
+    "tier": "superRare",
+    "aliases": [
+     "torah bright"
+    ]
+   },
+   {
+    "id": "mark-mcmorris",
+    "name": "Mark McMorris",
+    "tier": "superRare",
+    "aliases": [
+     "mark mcmorris"
+    ]
+   },
+   {
+    "id": "jordan-stolz",
+    "name": "Jordan Stolz",
+    "tier": "superRare",
+    "aliases": [
+     "jordan stolz",
+     "stolz"
+    ]
+   },
+   {
+    "id": "erin-jackson",
+    "name": "Erin Jackson",
+    "tier": "superRare",
+    "aliases": [
+     "erin jackson"
+    ]
+   },
+   {
+    "id": "elana-meyers-taylor",
+    "name": "Elana Meyers Taylor",
+    "tier": "superRare",
+    "aliases": [
+     "elana meyers taylor",
+     "elana meyers"
+    ]
+   },
+   {
+    "id": "kaillie-humphries",
+    "name": "Kaillie Humphries",
+    "tier": "superRare",
+    "aliases": [
+     "kaillie humphries"
+    ]
+   },
+   {
+    "id": "breezy-johnson",
+    "name": "Breezy Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "breezy johnson"
+    ]
+   },
+   {
+    "id": "quincy-wilson",
+    "name": "Quincy Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "quincy wilson"
+    ]
+   },
+   {
+    "id": "don-schollander",
+    "name": "Don Schollander",
+    "tier": "superRare",
+    "aliases": [
+     "don schollander"
+    ]
+   },
+   {
+    "id": "lenny-krayzelburg",
+    "name": "Lenny Krayzelburg",
+    "tier": "superRare",
+    "aliases": [
+     "lenny krayzelburg"
+    ]
+   },
+   {
+    "id": "debbie-meyer",
+    "name": "Debbie Meyer",
+    "tier": "superRare",
+    "aliases": [
+     "debbie meyer"
+    ]
+   },
+   {
+    "id": "steve-mesler",
+    "name": "Steve Mesler",
+    "tier": "superRare",
+    "aliases": [
+     "steve mesler"
+    ]
+   },
+   {
+    "id": "bill-johnson",
+    "name": "Bill Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "bill johnson"
+    ]
    }
   ],
   "reject": [
@@ -15861,7 +17443,7 @@
    {
     "id": "fred-couples",
     "name": "Fred Couples",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fred couples",
      "boom boom",
@@ -16462,7 +18044,7 @@
    {
     "id": "nelly-korda",
     "name": "Nelly Korda",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "nelly korda",
      "korda"
@@ -17368,6 +18950,175 @@
      "corey conners",
      "conners"
     ]
+   },
+   {
+    "id": "ryan-moore",
+    "name": "Ryan Moore",
+    "tier": "superRare",
+    "aliases": [
+     "ryan moore"
+    ]
+   },
+   {
+    "id": "kirk-triplett",
+    "name": "Kirk Triplett",
+    "tier": "superRare",
+    "aliases": [
+     "kirk triplett"
+    ]
+   },
+   {
+    "id": "tommy-armour",
+    "name": "Tommy Armour",
+    "tier": "superRare",
+    "aliases": [
+     "tommy armour"
+    ]
+   },
+   {
+    "id": "lee-janzen",
+    "name": "Lee Janzen",
+    "tier": "superRare",
+    "aliases": [
+     "lee janzen"
+    ]
+   },
+   {
+    "id": "ben-curtis",
+    "name": "Ben Curtis",
+    "tier": "superRare",
+    "aliases": [
+     "ben curtis"
+    ]
+   },
+   {
+    "id": "todd-hamilton",
+    "name": "Todd Hamilton",
+    "tier": "superRare",
+    "aliases": [
+     "todd hamilton"
+    ]
+   },
+   {
+    "id": "lee-elder",
+    "name": "Lee Elder",
+    "tier": "superRare",
+    "aliases": [
+     "lee elder"
+    ]
+   },
+   {
+    "id": "notah-begay-iii",
+    "name": "Notah Begay III",
+    "tier": "superRare",
+    "aliases": [
+     "notah begay iii",
+     "notah begay"
+    ]
+   },
+   {
+    "id": "hal-sutton",
+    "name": "Hal Sutton",
+    "tier": "superRare",
+    "aliases": [
+     "hal sutton"
+    ]
+   },
+   {
+    "id": "steve-elkington",
+    "name": "Steve Elkington",
+    "tier": "superRare",
+    "aliases": [
+     "steve elkington"
+    ]
+   },
+   {
+    "id": "bob-tway",
+    "name": "Bob Tway",
+    "tier": "superRare",
+    "aliases": [
+     "bob tway"
+    ]
+   },
+   {
+    "id": "scott-hoch",
+    "name": "Scott Hoch",
+    "tier": "superRare",
+    "aliases": [
+     "scott hoch"
+    ]
+   },
+   {
+    "id": "chris-dimarco",
+    "name": "Chris DiMarco",
+    "tier": "superRare",
+    "aliases": [
+     "chris dimarco"
+    ]
+   },
+   {
+    "id": "aaron-rai",
+    "name": "Aaron Rai",
+    "tier": "superRare",
+    "aliases": [
+     "aaron rai"
+    ]
+   },
+   {
+    "id": "sepp-straka",
+    "name": "Sepp Straka",
+    "tier": "superRare",
+    "aliases": [
+     "sepp straka"
+    ]
+   },
+   {
+    "id": "nicolai-hojgaard",
+    "name": "Nicolai Hojgaard",
+    "tier": "superRare",
+    "aliases": [
+     "nicolai hojgaard"
+    ]
+   },
+   {
+    "id": "rasmus-hojgaard",
+    "name": "Rasmus Hojgaard",
+    "tier": "superRare",
+    "aliases": [
+     "rasmus hojgaard"
+    ]
+   },
+   {
+    "id": "fred-funk",
+    "name": "Fred Funk",
+    "tier": "superRare",
+    "aliases": [
+     "fred funk"
+    ]
+   },
+   {
+    "id": "duffy-waldorf",
+    "name": "Duffy Waldorf",
+    "tier": "superRare",
+    "aliases": [
+     "duffy waldorf"
+    ]
+   },
+   {
+    "id": "boo-weekley",
+    "name": "Boo Weekley",
+    "tier": "superRare",
+    "aliases": [
+     "boo weekley"
+    ]
+   },
+   {
+    "id": "gary-mccord",
+    "name": "Gary McCord",
+    "tier": "superRare",
+    "aliases": [
+     "gary mccord"
+    ]
    }
   ],
   "reject": [
@@ -17861,10 +19612,11 @@
    {
     "id": "kasey-kahne",
     "name": "Kasey Kahne",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "kasey kahne",
-     "kahne"
+     "kahne",
+     "casey kahne"
     ]
    },
    {
@@ -17879,7 +19631,7 @@
    {
     "id": "greg-biffle",
     "name": "Greg Biffle",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "greg biffle",
      "biffle"
@@ -18562,6 +20314,168 @@
      "mario andretti",
      "andretti"
     ]
+   },
+   {
+    "id": "chad-little",
+    "name": "Chad Little",
+    "tier": "superRare",
+    "aliases": [
+     "chad little"
+    ]
+   },
+   {
+    "id": "hershel-mcgriff",
+    "name": "Hershel McGriff",
+    "tier": "superRare",
+    "aliases": [
+     "hershel mcgriff"
+    ]
+   },
+   {
+    "id": "red-byron",
+    "name": "Red Byron",
+    "tier": "superRare",
+    "aliases": [
+     "red byron"
+    ]
+   },
+   {
+    "id": "ryan-preece",
+    "name": "Ryan Preece",
+    "tier": "superRare",
+    "aliases": [
+     "ryan preece"
+    ]
+   },
+   {
+    "id": "chris-buescher",
+    "name": "Chris Buescher",
+    "tier": "superRare",
+    "aliases": [
+     "chris buescher"
+    ]
+   },
+   {
+    "id": "ty-dillon",
+    "name": "Ty Dillon",
+    "tier": "superRare",
+    "aliases": [
+     "ty dillon"
+    ]
+   },
+   {
+    "id": "riley-herbst",
+    "name": "Riley Herbst",
+    "tier": "superRare",
+    "aliases": [
+     "riley herbst"
+    ]
+   },
+   {
+    "id": "david-gilliland",
+    "name": "David Gilliland",
+    "tier": "superRare",
+    "aliases": [
+     "david gilliland"
+    ]
+   },
+   {
+    "id": "dick-trickle",
+    "name": "Dick Trickle",
+    "tier": "superRare",
+    "aliases": [
+     "dick trickle"
+    ]
+   },
+   {
+    "id": "j-foyt",
+    "name": "A.J. Foyt",
+    "tier": "superRare",
+    "aliases": [
+     "j foyt",
+     "aj foyt",
+     "foyt"
+    ]
+   },
+   {
+    "id": "dan-gurney",
+    "name": "Dan Gurney",
+    "tier": "superRare",
+    "aliases": [
+     "dan gurney"
+    ]
+   },
+   {
+    "id": "parnelli-jones",
+    "name": "Parnelli Jones",
+    "tier": "superRare",
+    "aliases": [
+     "parnelli jones"
+    ]
+   },
+   {
+    "id": "cotton-owens",
+    "name": "Cotton Owens",
+    "tier": "superRare",
+    "aliases": [
+     "cotton owens"
+    ]
+   },
+   {
+    "id": "ralph-earnhardt",
+    "name": "Ralph Earnhardt",
+    "tier": "superRare",
+    "aliases": [
+     "ralph earnhardt"
+    ]
+   },
+   {
+    "id": "kerry-earnhardt",
+    "name": "Kerry Earnhardt",
+    "tier": "superRare",
+    "aliases": [
+     "kerry earnhardt"
+    ]
+   },
+   {
+    "id": "brendan-gaughan",
+    "name": "Brendan Gaughan",
+    "tier": "superRare",
+    "aliases": [
+     "brendan gaughan"
+    ]
+   },
+   {
+    "id": "john-andretti",
+    "name": "John Andretti",
+    "tier": "superRare",
+    "aliases": [
+     "john andretti"
+    ]
+   },
+   {
+    "id": "steve-park",
+    "name": "Steve Park",
+    "tier": "superRare",
+    "aliases": [
+     "steve park"
+    ]
+   },
+   {
+    "id": "dave-blaney",
+    "name": "Dave Blaney",
+    "tier": "superRare",
+    "aliases": [
+     "dave blaney"
+    ]
+   },
+   {
+    "id": "johnny-benson",
+    "name": "Johnny Benson",
+    "tier": "superRare",
+    "aliases": [
+     "johnny benson"
+    ]
    }
   ],
   "reject": [
@@ -18757,7 +20671,7 @@
    {
     "id": "julio-cesar-chavez",
     "name": "Julio Cesar Chavez",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "julio cesar chavez",
      "chavez"
@@ -18784,7 +20698,7 @@
    {
     "id": "jack-johnson",
     "name": "Jack Johnson",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jack johnson",
      "galveston giant",
@@ -19246,7 +21160,7 @@
    {
     "id": "jake-paul",
     "name": "Jake Paul",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jake paul"
     ]
@@ -19316,7 +21230,7 @@
    {
     "id": "logan-paul",
     "name": "Logan Paul",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "logan paul"
     ]
@@ -20054,6 +21968,135 @@
     "tier": "superRare",
     "aliases": [
      "ike ibeabuchi"
+    ]
+   },
+   {
+    "id": "andre-ward",
+    "name": "Andre Ward",
+    "tier": "superRare",
+    "aliases": [
+     "andre ward"
+    ]
+   },
+   {
+    "id": "bob-foster",
+    "name": "Bob Foster",
+    "tier": "superRare",
+    "aliases": [
+     "bob foster"
+    ]
+   },
+   {
+    "id": "carl-froch",
+    "name": "Carl Froch",
+    "tier": "superRare",
+    "aliases": [
+     "carl froch",
+     "froch"
+    ]
+   },
+   {
+    "id": "vinny-paz",
+    "name": "Vinny Paz",
+    "tier": "superRare",
+    "aliases": [
+     "vinny paz",
+     "vinny pazienza",
+     "pazienza"
+    ]
+   },
+   {
+    "id": "rubin-carter",
+    "name": "Rubin Carter",
+    "tier": "superRare",
+    "aliases": [
+     "rubin carter",
+     "hurricane carter",
+     "rubin hurricane carter"
+    ]
+   },
+   {
+    "id": "james-j-jeffries",
+    "name": "James J. Jeffries",
+    "tier": "superRare",
+    "aliases": [
+     "james j jeffries",
+     "jim jeffries",
+     "james jeffries"
+    ]
+   },
+   {
+    "id": "freddie-roach",
+    "name": "Freddie Roach",
+    "tier": "superRare",
+    "aliases": [
+     "freddie roach"
+    ]
+   },
+   {
+    "id": "dicky-eklund",
+    "name": "Dicky Eklund",
+    "tier": "superRare",
+    "aliases": [
+     "dicky eklund",
+     "dickie eklund"
+    ]
+   },
+   {
+    "id": "ray-mercer",
+    "name": "Ray Mercer",
+    "tier": "superRare",
+    "aliases": [
+     "ray mercer"
+    ]
+   },
+   {
+    "id": "jaron-ennis",
+    "name": "Jaron Ennis",
+    "tier": "superRare",
+    "aliases": [
+     "jaron ennis",
+     "boots ennis"
+    ]
+   },
+   {
+    "id": "junto-nakatani",
+    "name": "Junto Nakatani",
+    "tier": "superRare",
+    "aliases": [
+     "junto nakatani"
+    ]
+   },
+   {
+    "id": "moses-itauma",
+    "name": "Moses Itauma",
+    "tier": "superRare",
+    "aliases": [
+     "moses itauma"
+    ]
+   },
+   {
+    "id": "kid-chocolate",
+    "name": "Kid Chocolate",
+    "tier": "superRare",
+    "aliases": [
+     "kid chocolate"
+    ]
+   },
+   {
+    "id": "gene-fullmer",
+    "name": "Gene Fullmer",
+    "tier": "superRare",
+    "aliases": [
+     "gene fullmer"
+    ]
+   },
+   {
+    "id": "jose-torres",
+    "name": "Jose Torres",
+    "tier": "superRare",
+    "aliases": [
+     "jose torres"
     ]
    }
   ],
@@ -20804,7 +22847,7 @@
    {
     "id": "abby-wambach",
     "name": "Abby Wambach",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "abby wambach",
      "wambach"
@@ -20822,10 +22865,11 @@
    {
     "id": "megan-rapinoe",
     "name": "Megan Rapinoe",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "megan rapinoe",
-     "rapinoe"
+     "rapinoe",
+     "pinoe"
     ]
    },
    {
@@ -20858,10 +22902,11 @@
    {
     "id": "clint-dempsey",
     "name": "Clint Dempsey",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "clint dempsey",
-     "dempsey"
+     "dempsey",
+     "deuce"
     ]
    },
    {
@@ -22230,9 +24275,10 @@
    {
     "id": "jordan-morris",
     "name": "Jordan Morris",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
-     "jordan morris"
+     "jordan morris",
+     "morris"
     ]
    },
    {
@@ -22617,6 +24663,203 @@
      "viktor gyokeres",
      "gyokeres"
     ]
+   },
+   {
+    "id": "nicolas-lodeiro",
+    "name": "Nicolas Lodeiro",
+    "tier": "superRare",
+    "aliases": [
+     "nicolas lodeiro",
+     "lodeiro"
+    ]
+   },
+   {
+    "id": "raul-ruidiaz",
+    "name": "Raul Ruidiaz",
+    "tier": "superRare",
+    "aliases": [
+     "raul ruidiaz",
+     "ruidiaz"
+    ]
+   },
+   {
+    "id": "obafemi-martins",
+    "name": "Obafemi Martins",
+    "tier": "superRare",
+    "aliases": [
+     "obafemi martins",
+     "oba martins"
+    ]
+   },
+   {
+    "id": "stefan-frei",
+    "name": "Stefan Frei",
+    "tier": "superRare",
+    "aliases": [
+     "stefan frei"
+    ]
+   },
+   {
+    "id": "cristian-roldan",
+    "name": "Cristian Roldan",
+    "tier": "superRare",
+    "aliases": [
+     "cristian roldan"
+    ]
+   },
+   {
+    "id": "osvaldo-alonso",
+    "name": "Osvaldo Alonso",
+    "tier": "superRare",
+    "aliases": [
+     "osvaldo alonso",
+     "ozzie alonso"
+    ]
+   },
+   {
+    "id": "fredy-montero",
+    "name": "Fredy Montero",
+    "tier": "superRare",
+    "aliases": [
+     "fredy montero"
+    ]
+   },
+   {
+    "id": "diego-valeri",
+    "name": "Diego Valeri",
+    "tier": "superRare",
+    "aliases": [
+     "diego valeri"
+    ]
+   },
+   {
+    "id": "darlington-nagbe",
+    "name": "Darlington Nagbe",
+    "tier": "superRare",
+    "aliases": [
+     "darlington nagbe"
+    ]
+   },
+   {
+    "id": "jess-fishlock",
+    "name": "Jess Fishlock",
+    "tier": "superRare",
+    "aliases": [
+     "jess fishlock"
+    ]
+   },
+   {
+    "id": "bebeto",
+    "name": "Bebeto",
+    "tier": "superRare",
+    "aliases": [
+     "bebeto"
+    ]
+   },
+   {
+    "id": "diego-simeone",
+    "name": "Diego Simeone",
+    "tier": "superRare",
+    "aliases": [
+     "diego simeone",
+     "simeone"
+    ]
+   },
+   {
+    "id": "javier-zanetti",
+    "name": "Javier Zanetti",
+    "tier": "superRare",
+    "aliases": [
+     "javier zanetti",
+     "zanetti"
+    ]
+   },
+   {
+    "id": "juan-sebastian-veron",
+    "name": "Juan Sebastian Veron",
+    "tier": "superRare",
+    "aliases": [
+     "juan sebastian veron",
+     "veron"
+    ]
+   },
+   {
+    "id": "hernan-crespo",
+    "name": "Hernan Crespo",
+    "tier": "superRare",
+    "aliases": [
+     "hernan crespo",
+     "crespo"
+    ]
+   },
+   {
+    "id": "ivan-zamorano",
+    "name": "Ivan Zamorano",
+    "tier": "superRare",
+    "aliases": [
+     "ivan zamorano",
+     "zamorano"
+    ]
+   },
+   {
+    "id": "alexis-sanchez",
+    "name": "Alexis Sanchez",
+    "tier": "superRare",
+    "aliases": [
+     "alexis sanchez"
+    ]
+   },
+   {
+    "id": "arturo-vidal",
+    "name": "Arturo Vidal",
+    "tier": "superRare",
+    "aliases": [
+     "arturo vidal"
+    ]
+   },
+   {
+    "id": "keylor-navas",
+    "name": "Keylor Navas",
+    "tier": "superRare",
+    "aliases": [
+     "keylor navas"
+    ]
+   },
+   {
+    "id": "ivan-rakitic",
+    "name": "Ivan Rakitic",
+    "tier": "superRare",
+    "aliases": [
+     "ivan rakitic",
+     "rakitic"
+    ]
+   },
+   {
+    "id": "dimitar-berbatov",
+    "name": "Dimitar Berbatov",
+    "tier": "superRare",
+    "aliases": [
+     "dimitar berbatov",
+     "berbatov"
+    ]
+   },
+   {
+    "id": "nemanja-vidic",
+    "name": "Nemanja Vidic",
+    "tier": "superRare",
+    "aliases": [
+     "nemanja vidic",
+     "vidic"
+    ]
+   },
+   {
+    "id": "edin-dzeko",
+    "name": "Edin Dzeko",
+    "tier": "superRare",
+    "aliases": [
+     "edin dzeko",
+     "dzeko"
+    ]
    }
   ],
   "reject": [
@@ -22749,7 +24992,7 @@
    {
     "id": "ken-griffey-jr",
     "name": "Ken Griffey Jr.",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ken griffey jr",
      "griffey",
@@ -22838,7 +25081,7 @@
    {
     "id": "cal-ripken-jr",
     "name": "Cal Ripken Jr.",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cal ripken jr",
      "cal ripken",
@@ -22849,7 +25092,7 @@
    {
     "id": "mark-mcgwire",
     "name": "Mark McGwire",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mark mcgwire",
      "big mac",
@@ -22859,7 +25102,7 @@
    {
     "id": "sammy-sosa",
     "name": "Sammy Sosa",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sammy sosa",
      "sosa"
@@ -22897,7 +25140,7 @@
    {
     "id": "ichiro-suzuki",
     "name": "Ichiro Suzuki",
-    "tier": "rare",
+    "tier": "common",
     "aliases": [
      "ichiro suzuki",
      "ichiro",
@@ -22907,7 +25150,7 @@
    {
     "id": "randy-johnson",
     "name": "Randy Johnson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "randy johnson",
      "big unit"
@@ -23596,15 +25839,17 @@
    {
     "id": "edgar-martinez",
     "name": "Edgar Martinez",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
-     "edgar martinez"
+     "edgar martinez",
+     "edgar",
+     "gar"
     ]
    },
    {
     "id": "cal-raleigh",
     "name": "Cal Raleigh",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cal raleigh",
      "big dumper",
@@ -23997,16 +26242,17 @@
    {
     "id": "felix-hernandez",
     "name": "Felix Hernandez",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "felix hernandez",
-     "king felix"
+     "king felix",
+     "felix"
     ]
    },
    {
     "id": "jay-buhner",
     "name": "Jay Buhner",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jay buhner",
      "buhner",
@@ -24025,7 +26271,7 @@
    {
     "id": "julio-rodriguez",
     "name": "Julio Rodriguez",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "julio rodriguez",
      "j rod",
@@ -24813,6 +27059,218 @@
     "tier": "superRare",
     "aliases": [
      "vince coleman"
+    ]
+   },
+   {
+    "id": "dan-wilson",
+    "name": "Dan Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "dan wilson"
+    ]
+   },
+   {
+    "id": "mike-cameron",
+    "name": "Mike Cameron",
+    "tier": "superRare",
+    "aliases": [
+     "mike cameron"
+    ]
+   },
+   {
+    "id": "bret-boone",
+    "name": "Bret Boone",
+    "tier": "superRare",
+    "aliases": [
+     "bret boone"
+    ]
+   },
+   {
+    "id": "john-olerud",
+    "name": "John Olerud",
+    "tier": "superRare",
+    "aliases": [
+     "john olerud",
+     "olerud"
+    ]
+   },
+   {
+    "id": "kazuhiro-sasaki",
+    "name": "Kazuhiro Sasaki",
+    "tier": "superRare",
+    "aliases": [
+     "kazuhiro sasaki"
+    ]
+   },
+   {
+    "id": "robinson-cano",
+    "name": "Robinson Cano",
+    "tier": "superRare",
+    "aliases": [
+     "robinson cano",
+     "cano"
+    ]
+   },
+   {
+    "id": "nelson-cruz",
+    "name": "Nelson Cruz",
+    "tier": "superRare",
+    "aliases": [
+     "nelson cruz"
+    ]
+   },
+   {
+    "id": "alvin-davis",
+    "name": "Alvin Davis",
+    "tier": "superRare",
+    "aliases": [
+     "alvin davis"
+    ]
+   },
+   {
+    "id": "harold-reynolds",
+    "name": "Harold Reynolds",
+    "tier": "superRare",
+    "aliases": [
+     "harold reynolds"
+    ]
+   },
+   {
+    "id": "omar-vizquel",
+    "name": "Omar Vizquel",
+    "tier": "superRare",
+    "aliases": [
+     "omar vizquel",
+     "vizquel"
+    ]
+   },
+   {
+    "id": "logan-gilbert",
+    "name": "Logan Gilbert",
+    "tier": "superRare",
+    "aliases": [
+     "logan gilbert"
+    ]
+   },
+   {
+    "id": "george-kirby",
+    "name": "George Kirby",
+    "tier": "superRare",
+    "aliases": [
+     "george kirby"
+    ]
+   },
+   {
+    "id": "raul-ibanez",
+    "name": "Raul Ibanez",
+    "tier": "superRare",
+    "aliases": [
+     "raul ibanez",
+     "ibanez"
+    ]
+   },
+   {
+    "id": "adam-jones",
+    "name": "Adam Jones",
+    "tier": "superRare",
+    "aliases": [
+     "adam jones"
+    ]
+   },
+   {
+    "id": "mitch-haniger",
+    "name": "Mitch Haniger",
+    "tier": "superRare",
+    "aliases": [
+     "mitch haniger",
+     "haniger"
+    ]
+   },
+   {
+    "id": "j-p-crawford",
+    "name": "J.P. Crawford",
+    "tier": "superRare",
+    "aliases": [
+     "j p crawford",
+     "jp crawford"
+    ]
+   },
+   {
+    "id": "eugenio-suarez",
+    "name": "Eugenio Suarez",
+    "tier": "superRare",
+    "aliases": [
+     "eugenio suarez",
+     "geno suarez"
+    ]
+   },
+   {
+    "id": "dave-stewart",
+    "name": "Dave Stewart",
+    "tier": "superRare",
+    "aliases": [
+     "dave stewart"
+    ]
+   },
+   {
+    "id": "mark-teixeira",
+    "name": "Mark Teixeira",
+    "tier": "superRare",
+    "aliases": [
+     "mark teixeira",
+     "teixeira"
+    ]
+   },
+   {
+    "id": "alex-bregman",
+    "name": "Alex Bregman",
+    "tier": "superRare",
+    "aliases": [
+     "alex bregman",
+     "bregman"
+    ]
+   },
+   {
+    "id": "carlos-correa",
+    "name": "Carlos Correa",
+    "tier": "superRare",
+    "aliases": [
+     "carlos correa",
+     "correa"
+    ]
+   },
+   {
+    "id": "justin-turner",
+    "name": "Justin Turner",
+    "tier": "superRare",
+    "aliases": [
+     "justin turner"
+    ]
+   },
+   {
+    "id": "max-muncy",
+    "name": "Max Muncy",
+    "tier": "superRare",
+    "aliases": [
+     "max muncy",
+     "muncy"
+    ]
+   },
+   {
+    "id": "kenji-johjima",
+    "name": "Kenji Johjima",
+    "tier": "superRare",
+    "aliases": [
+     "kenji johjima",
+     "johjima"
+    ]
+   },
+   {
+    "id": "mark-langston",
+    "name": "Mark Langston",
+    "tier": "superRare",
+    "aliases": [
+     "mark langston"
     ]
    }
   ],
@@ -26704,6 +29162,244 @@
     "aliases": [
      "ken morrow"
     ]
+   },
+   {
+    "id": "vince-dunn",
+    "name": "Vince Dunn",
+    "tier": "superRare",
+    "aliases": [
+     "vince dunn"
+    ]
+   },
+   {
+    "id": "yanni-gourde",
+    "name": "Yanni Gourde",
+    "tier": "superRare",
+    "aliases": [
+     "yanni gourde"
+    ]
+   },
+   {
+    "id": "joey-daccord",
+    "name": "Joey Daccord",
+    "tier": "superRare",
+    "aliases": [
+     "joey daccord",
+     "daccord"
+    ]
+   },
+   {
+    "id": "shane-wright",
+    "name": "Shane Wright",
+    "tier": "superRare",
+    "aliases": [
+     "shane wright"
+    ]
+   },
+   {
+    "id": "brandon-montour",
+    "name": "Brandon Montour",
+    "tier": "superRare",
+    "aliases": [
+     "brandon montour"
+    ]
+   },
+   {
+    "id": "brock-boeser",
+    "name": "Brock Boeser",
+    "tier": "superRare",
+    "aliases": [
+     "brock boeser",
+     "boeser"
+    ]
+   },
+   {
+    "id": "j-t-miller",
+    "name": "J.T. Miller",
+    "tier": "superRare",
+    "aliases": [
+     "j t miller",
+     "jt miller"
+    ]
+   },
+   {
+    "id": "thatcher-demko",
+    "name": "Thatcher Demko",
+    "tier": "superRare",
+    "aliases": [
+     "thatcher demko",
+     "demko"
+    ]
+   },
+   {
+    "id": "ryan-kesler",
+    "name": "Ryan Kesler",
+    "tier": "superRare",
+    "aliases": [
+     "ryan kesler",
+     "kesler"
+    ]
+   },
+   {
+    "id": "kirk-mclean",
+    "name": "Kirk McLean",
+    "tier": "superRare",
+    "aliases": [
+     "kirk mclean"
+    ]
+   },
+   {
+    "id": "tim-thomas",
+    "name": "Tim Thomas",
+    "tier": "superRare",
+    "aliases": [
+     "tim thomas"
+    ]
+   },
+   {
+    "id": "ryan-suter",
+    "name": "Ryan Suter",
+    "tier": "superRare",
+    "aliases": [
+     "ryan suter"
+    ]
+   },
+   {
+    "id": "paul-kariya",
+    "name": "Paul Kariya",
+    "tier": "superRare",
+    "aliases": [
+     "paul kariya",
+     "kariya"
+    ]
+   },
+   {
+    "id": "eric-staal",
+    "name": "Eric Staal",
+    "tier": "superRare",
+    "aliases": [
+     "eric staal"
+    ]
+   },
+   {
+    "id": "rod-brind-amour",
+    "name": "Rod Brind'Amour",
+    "tier": "superRare",
+    "aliases": [
+     "rod brind amour",
+     "rod brindamour",
+     "brindamour"
+    ]
+   },
+   {
+    "id": "pekka-rinne",
+    "name": "Pekka Rinne",
+    "tier": "superRare",
+    "aliases": [
+     "pekka rinne",
+     "rinne"
+    ]
+   },
+   {
+    "id": "ryan-o-reilly",
+    "name": "Ryan O'Reilly",
+    "tier": "superRare",
+    "aliases": [
+     "ryan o reilly",
+     "ryan oreilly"
+    ]
+   },
+   {
+    "id": "logan-couture",
+    "name": "Logan Couture",
+    "tier": "superRare",
+    "aliases": [
+     "logan couture"
+    ]
+   },
+   {
+    "id": "brent-burns",
+    "name": "Brent Burns",
+    "tier": "superRare",
+    "aliases": [
+     "brent burns"
+    ]
+   },
+   {
+    "id": "joe-pavelski",
+    "name": "Joe Pavelski",
+    "tier": "superRare",
+    "aliases": [
+     "joe pavelski",
+     "pavelski"
+    ]
+   },
+   {
+    "id": "claude-giroux",
+    "name": "Claude Giroux",
+    "tier": "superRare",
+    "aliases": [
+     "claude giroux",
+     "giroux"
+    ]
+   },
+   {
+    "id": "sergei-makarov",
+    "name": "Sergei Makarov",
+    "tier": "superRare",
+    "aliases": [
+     "sergei makarov"
+    ]
+   },
+   {
+    "id": "gump-worsley",
+    "name": "Gump Worsley",
+    "tier": "superRare",
+    "aliases": [
+     "gump worsley"
+    ]
+   },
+   {
+    "id": "cyclone-taylor",
+    "name": "Cyclone Taylor",
+    "tier": "superRare",
+    "aliases": [
+     "cyclone taylor"
+    ]
+   },
+   {
+    "id": "georges-vezina",
+    "name": "Georges Vezina",
+    "tier": "superRare",
+    "aliases": [
+     "georges vezina",
+     "vezina"
+    ]
+   },
+   {
+    "id": "king-clancy",
+    "name": "King Clancy",
+    "tier": "superRare",
+    "aliases": [
+     "king clancy"
+    ]
+   },
+   {
+    "id": "milt-schmidt",
+    "name": "Milt Schmidt",
+    "tier": "superRare",
+    "aliases": [
+     "milt schmidt"
+    ]
+   },
+   {
+    "id": "bill-barilko",
+    "name": "Bill Barilko",
+    "tier": "superRare",
+    "aliases": [
+     "bill barilko",
+     "barilko"
+    ]
    }
   ],
   "reject": [
@@ -28336,6 +31032,79 @@
      "dancer s image",
      "dancers image"
     ]
+   },
+   {
+    "id": "lexington",
+    "name": "Lexington",
+    "tier": "superRare",
+    "aliases": [
+     "lexington"
+    ]
+   },
+   {
+    "id": "equipoise",
+    "name": "Equipoise",
+    "tier": "superRare",
+    "aliases": [
+     "equipoise"
+    ]
+   },
+   {
+    "id": "sham",
+    "name": "Sham",
+    "tier": "superRare",
+    "aliases": [
+     "sham"
+    ]
+   },
+   {
+    "id": "forego",
+    "name": "Forego",
+    "tier": "superRare",
+    "aliases": [
+     "forego"
+    ]
+   },
+   {
+    "id": "slew-o-gold",
+    "name": "Slew o' Gold",
+    "tier": "superRare",
+    "aliases": [
+     "slew o gold",
+     "slew of gold"
+    ]
+   },
+   {
+    "id": "knicks-go",
+    "name": "Knicks Go",
+    "tier": "superRare",
+    "aliases": [
+     "knicks go"
+    ]
+   },
+   {
+    "id": "fierceness",
+    "name": "Fierceness",
+    "tier": "superRare",
+    "aliases": [
+     "fierceness"
+    ]
+   },
+   {
+    "id": "journalism",
+    "name": "Journalism",
+    "tier": "superRare",
+    "aliases": [
+     "journalism"
+    ]
+   },
+   {
+    "id": "thorpedo-anna",
+    "name": "Thorpedo Anna",
+    "tier": "superRare",
+    "aliases": [
+     "thorpedo anna"
+    ]
    }
   ],
   "reject": [
@@ -28496,7 +31265,7 @@
    {
     "id": "vans",
     "name": "Vans",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "vans"
     ]
@@ -28504,7 +31273,7 @@
    {
     "id": "skechers",
     "name": "Skechers",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "skechers",
      "sketchers",
@@ -28522,7 +31291,7 @@
    {
     "id": "columbia",
     "name": "Columbia",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "columbia",
      "columbia sportswear"
@@ -28531,7 +31300,7 @@
    {
     "id": "the-north-face",
     "name": "The North Face",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "the north face",
      "north face",
@@ -28541,7 +31310,7 @@
    {
     "id": "patagonia",
     "name": "Patagonia",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "patagonia"
     ]
@@ -28640,7 +31409,7 @@
    {
     "id": "brooks",
     "name": "Brooks",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "brooks",
      "brooks running"
@@ -29897,6 +32666,104 @@
     "aliases": [
      "decathlon"
     ]
+   },
+   {
+    "id": "rei-co-op",
+    "name": "REI Co-op",
+    "tier": "superRare",
+    "aliases": [
+     "rei co op",
+     "rei"
+    ]
+   },
+   {
+    "id": "eddie-bauer",
+    "name": "Eddie Bauer",
+    "tier": "superRare",
+    "aliases": [
+     "eddie bauer"
+    ]
+   },
+   {
+    "id": "keen",
+    "name": "KEEN",
+    "tier": "superRare",
+    "aliases": [
+     "keen",
+     "keen footwear"
+    ]
+   },
+   {
+    "id": "danner",
+    "name": "Danner",
+    "tier": "superRare",
+    "aliases": [
+     "danner"
+    ]
+   },
+   {
+    "id": "lib-tech",
+    "name": "Lib Tech",
+    "tier": "superRare",
+    "aliases": [
+     "lib tech"
+    ]
+   },
+   {
+    "id": "black-diamond",
+    "name": "Black Diamond",
+    "tier": "superRare",
+    "aliases": [
+     "black diamond"
+    ]
+   },
+   {
+    "id": "mammut",
+    "name": "Mammut",
+    "tier": "superRare",
+    "aliases": [
+     "mammut"
+    ]
+   },
+   {
+    "id": "petzl",
+    "name": "Petzl",
+    "tier": "superRare",
+    "aliases": [
+     "petzl"
+    ]
+   },
+   {
+    "id": "la-sportiva",
+    "name": "La Sportiva",
+    "tier": "superRare",
+    "aliases": [
+     "la sportiva"
+    ]
+   },
+   {
+    "id": "smartwool",
+    "name": "Smartwool",
+    "tier": "superRare",
+    "aliases": [
+     "smartwool"
+    ]
+   },
+   {
+    "id": "filson",
+    "name": "Filson",
+    "tier": "superRare",
+    "aliases": [
+     "filson"
+    ]
+   },
+   {
+    "id": "hammer-strength",
+    "name": "Hammer Strength",
+    "tier": "superRare",
+    "aliases": [
+     "hammer strength"
+    ]
    }
   ],
   "reject": [
@@ -30130,7 +32997,7 @@
    {
     "id": "wood",
     "name": "Wood",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wood",
      "woods",
@@ -30285,7 +33152,7 @@
    {
     "id": "water-hazard",
     "name": "Water Hazard",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "water hazard"
     ]
@@ -30326,7 +33193,7 @@
    {
     "id": "shank",
     "name": "Shank",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "shank",
      "shanks",
@@ -30600,7 +33467,7 @@
    {
     "id": "golf-cart",
     "name": "Golf Cart",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "golf cart",
      "cart"
@@ -30692,7 +33559,7 @@
    {
     "id": "driving-range",
     "name": "Driving Range",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "driving range",
      "range"
@@ -30826,7 +33693,7 @@
    {
     "id": "golf-bag",
     "name": "Golf Bag",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "golf bag",
      "bag"
@@ -31406,6 +34273,83 @@
      "white tees",
      "red tees"
     ]
+   },
+   {
+    "id": "skull",
+    "name": "Skull",
+    "tier": "superRare",
+    "aliases": [
+     "skull"
+    ]
+   },
+   {
+    "id": "greenskeeper",
+    "name": "Greenskeeper",
+    "tier": "superRare",
+    "aliases": [
+     "greenskeeper",
+     "greenkeeper"
+    ]
+   },
+   {
+    "id": "marshal",
+    "name": "Marshal",
+    "tier": "superRare",
+    "aliases": [
+     "marshal",
+     "course marshal"
+    ]
+   },
+   {
+    "id": "slope-rating",
+    "name": "Slope Rating",
+    "tier": "superRare",
+    "aliases": [
+     "slope rating",
+     "slope"
+    ]
+   },
+   {
+    "id": "course-rating",
+    "name": "Course Rating",
+    "tier": "superRare",
+    "aliases": [
+     "course rating"
+    ]
+   },
+   {
+    "id": "turn",
+    "name": "The Turn",
+    "tier": "superRare",
+    "aliases": [
+     "turn",
+     "making the turn"
+    ]
+   },
+   {
+    "id": "breakfast-ball",
+    "name": "Breakfast Ball",
+    "tier": "superRare",
+    "aliases": [
+     "breakfast ball"
+    ]
+   },
+   {
+    "id": "sandy",
+    "name": "Sandy",
+    "tier": "superRare",
+    "aliases": [
+     "sandy",
+     "sandie"
+    ]
+   },
+   {
+    "id": "greenie",
+    "name": "Greenie",
+    "tier": "superRare",
+    "aliases": [
+     "greenie"
+    ]
    }
   ],
   "reject": [
@@ -31584,7 +34528,7 @@
    {
     "id": "sumo",
     "name": "Sumo",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sumo",
      "sumo wrestling"
@@ -32281,6 +35225,32 @@
     "aliases": [
      "musti yuddha"
     ]
+   },
+   {
+    "id": "dambe",
+    "name": "Dambe",
+    "tier": "superRare",
+    "aliases": [
+     "dambe"
+    ]
+   },
+   {
+    "id": "cornish-wrestling",
+    "name": "Cornish Wrestling",
+    "tier": "superRare",
+    "aliases": [
+     "cornish wrestling"
+    ]
+   },
+   {
+    "id": "bataireacht",
+    "name": "Bataireacht",
+    "tier": "superRare",
+    "aliases": [
+     "bataireacht",
+     "shillelagh",
+     "shillelagh fighting"
+    ]
    }
   ],
   "reject": [
@@ -32482,7 +35452,7 @@
    {
     "id": "defensive-tackle",
     "name": "Defensive Tackle",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "defensive tackle",
      "dt"
@@ -32667,7 +35637,7 @@
    {
     "id": "outfielder",
     "name": "Outfielder",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "outfielder",
      "outfield"
@@ -32685,7 +35655,7 @@
    {
     "id": "designated-hitter",
     "name": "Designated Hitter",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "designated hitter",
      "dh"
@@ -33442,6 +36412,24 @@
      "defensive specialist",
      "ds"
     ]
+   },
+   {
+    "id": "bow",
+    "name": "Bow",
+    "tier": "superRare",
+    "aliases": [
+     "bow",
+     "bow seat"
+    ]
+   },
+   {
+    "id": "stretch-four",
+    "name": "Stretch Four",
+    "tier": "superRare",
+    "aliases": [
+     "stretch four",
+     "stretch 4"
+    ]
    }
   ],
   "reject": [
@@ -33645,7 +36633,7 @@
    {
     "id": "tubing",
     "name": "Tubing",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tubing"
     ]
@@ -33698,7 +36686,7 @@
    {
     "id": "fishing",
     "name": "Fishing",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fishing",
      "sport fishing",
@@ -34056,6 +37044,32 @@
     "tier": "superRare",
     "aliases": [
      "show skiing"
+    ]
+   },
+   {
+    "id": "cliff-jumping",
+    "name": "Cliff Jumping",
+    "tier": "rare",
+    "aliases": [
+     "cliff jumping"
+    ]
+   },
+   {
+    "id": "polar-plunge",
+    "name": "Polar Plunge",
+    "tier": "superRare",
+    "aliases": [
+     "polar plunge"
+    ]
+   },
+   {
+    "id": "pedal-boating",
+    "name": "Pedal Boating",
+    "tier": "superRare",
+    "aliases": [
+     "pedal boating",
+     "paddle boating",
+     "paddle boat"
     ]
    }
   ],
@@ -34675,6 +37689,30 @@
     "tier": "superRare",
     "aliases": [
      "knattleikr"
+    ]
+   },
+   {
+    "id": "pond-hockey",
+    "name": "Pond Hockey",
+    "tier": "superRare",
+    "aliases": [
+     "pond hockey"
+    ]
+   },
+   {
+    "id": "floor-hockey",
+    "name": "Floor Hockey",
+    "tier": "rare",
+    "aliases": [
+     "floor hockey"
+    ]
+   },
+   {
+    "id": "racketball",
+    "name": "Racketball",
+    "tier": "okay",
+    "aliases": [
+     "racketball"
     ]
    }
   ],
@@ -35309,6 +38347,16 @@
      "100 yard dash",
      "100 yd dash"
     ]
+   },
+   {
+    "id": "1000-meters",
+    "name": "1000 Meters",
+    "tier": "superRare",
+    "aliases": [
+     "1000 meters",
+     "1000m",
+     "1000 metres"
+    ]
    }
   ],
   "reject": [
@@ -35319,7 +38367,9 @@
    "bobsled",
    "gymnastics",
    "cycling",
-   "cross fit"
+   "cross fit",
+   "triathlon",
+   "40 yard dash"
   ]
  },
  {
@@ -35718,7 +38768,7 @@
    {
     "id": "kettlebell",
     "name": "Kettlebell",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kettlebell"
     ]
@@ -35726,7 +38776,7 @@
    {
     "id": "weight-plate",
     "name": "Weight Plate",
-    "tier": "superRare",
+    "tier": "okay",
     "aliases": [
      "weight plate",
      "plates",
@@ -35782,7 +38832,7 @@
    {
     "id": "tee",
     "name": "Tee",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tee",
      "golf tee",
@@ -35927,7 +38977,7 @@
    {
     "id": "mat",
     "name": "Mat",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mat",
      "gym mat",
@@ -36024,7 +39074,7 @@
    {
     "id": "cones",
     "name": "Cones",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cones",
      "cone"
@@ -36153,7 +39203,7 @@
    {
     "id": "life-jacket",
     "name": "Life Jacket",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "life jacket",
      "life vest",
@@ -36266,7 +39316,7 @@
    {
     "id": "frisbee",
     "name": "Frisbee",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "frisbee",
      "flying disc",
@@ -36276,7 +39326,7 @@
    {
     "id": "treadmill",
     "name": "Treadmill",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "treadmill"
     ]
@@ -36976,6 +40026,50 @@
     "tier": "superRare",
     "aliases": [
      "golf glove"
+    ]
+   },
+   {
+    "id": "track-spikes",
+    "name": "Track Spikes",
+    "tier": "superRare",
+    "aliases": [
+     "track spikes"
+    ]
+   },
+   {
+    "id": "climbing-wall",
+    "name": "Climbing Wall",
+    "tier": "superRare",
+    "aliases": [
+     "climbing wall",
+     "rock wall"
+    ]
+   },
+   {
+    "id": "ankle-weights",
+    "name": "Ankle Weights",
+    "tier": "superRare",
+    "aliases": [
+     "ankle weights"
+    ]
+   },
+   {
+    "id": "cornhole-boards",
+    "name": "Cornhole Boards",
+    "tier": "superRare",
+    "aliases": [
+     "cornhole boards",
+     "cornhole"
+    ]
+   },
+   {
+    "id": "athletic-tape",
+    "name": "Athletic Tape",
+    "tier": "superRare",
+    "aliases": [
+     "athletic tape",
+     "tape",
+     "kt tape"
     ]
    }
   ],

@@ -10,7 +10,8 @@
     "tier": "common",
     "aliases": [
      "snow white and the seven dwarfs",
-     "snow white"
+     "snow white",
+     "snow white and the 7 dwarfs"
     ]
    },
    {
@@ -128,7 +129,8 @@
      "one hundred and one dalmatians",
      "101 dalmatians",
      "one hundred one dalmatians",
-     "101 dalmations"
+     "101 dalmations",
+     "one hundred and one dalmations"
     ]
    },
    {
@@ -143,7 +145,7 @@
    {
     "id": "tangled",
     "name": "Tangled",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "tangled"
     ]
@@ -176,9 +178,10 @@
    {
     "id": "lilo-and-stitch",
     "name": "Lilo & Stitch",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
-     "lilo and stitch"
+     "lilo and stitch",
+     "lilo n stitch"
     ]
    },
    {
@@ -237,13 +240,14 @@
     "name": "Wreck-It Ralph",
     "tier": "okay",
     "aliases": [
-     "wreck it ralph"
+     "wreck it ralph",
+     "wreckit ralph"
     ]
    },
    {
     "id": "fantasia",
     "name": "Fantasia",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fantasia"
     ]
@@ -260,7 +264,7 @@
    {
     "id": "robin-hood",
     "name": "Robin Hood",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "robin hood"
     ]
@@ -268,7 +272,7 @@
    {
     "id": "the-hunchback-of-notre-dame",
     "name": "The Hunchback of Notre Dame",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "the hunchback of notre dame",
      "hunchback of notre dame",
@@ -296,7 +300,7 @@
    {
     "id": "the-princess-and-the-frog",
     "name": "The Princess and the Frog",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "the princess and the frog",
      "princess and the frog"
@@ -324,7 +328,7 @@
    {
     "id": "the-emperors-new-groove",
     "name": "The Emperor's New Groove",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "emperors new groove",
      "the emperors new groove"
@@ -375,7 +379,7 @@
    {
     "id": "moana-2",
     "name": "Moana 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "moana two",
      "moana 2"
@@ -384,10 +388,11 @@
    {
     "id": "zootopia-2",
     "name": "Zootopia 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "zootopia two",
-     "zootopia 2"
+     "zootopia 2",
+     "zootopia ii"
     ]
    },
    {
@@ -437,7 +442,8 @@
     "tier": "rare",
     "aliases": [
      "the many adventures of winnie the pooh",
-     "many adventures of winnie the pooh"
+     "many adventures of winnie the pooh",
+     "winnie the pooh 1977"
     ]
    },
    {
@@ -566,13 +572,28 @@
     "aliases": [
      "victory through air power"
     ]
+   },
+   {
+    "id": "hexed",
+    "name": "Hexed",
+    "tier": "rare",
+    "aliases": [
+     "hexed",
+     "hexed disney"
+    ]
    }
   ],
   "reject": [
    "pixar",
    "toy story",
    "finding nemo",
-   "shrek"
+   "shrek",
+   "the nightmare before christmas",
+   "nightmare before christmas",
+   "a goofy movie",
+   "the lion king 2",
+   "anastasia",
+   "the land before time"
   ]
  },
  {
@@ -650,7 +671,7 @@
    {
     "id": "toy-story-2",
     "name": "Toy Story 2",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "toy story two",
      "toy story 2"
@@ -659,7 +680,7 @@
    {
     "id": "toy-story-3",
     "name": "Toy Story 3",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "toy story 3",
      "toy story three"
@@ -677,7 +698,7 @@
    {
     "id": "ratatouille",
     "name": "Ratatouille",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ratatouille"
     ]
@@ -685,7 +706,7 @@
    {
     "id": "wall-e",
     "name": "WALL-E",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "wall e",
      "walle"
@@ -772,7 +793,7 @@
    {
     "id": "turning-red",
     "name": "Turning Red",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "turning red"
     ]
@@ -789,7 +810,7 @@
    {
     "id": "onward",
     "name": "Onward",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "onward"
     ]
@@ -797,7 +818,7 @@
    {
     "id": "lightyear",
     "name": "Lightyear",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "lightyear"
     ]
@@ -805,7 +826,7 @@
    {
     "id": "elemental",
     "name": "Elemental",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "elemental"
     ]
@@ -839,7 +860,7 @@
    {
     "id": "bao",
     "name": "Bao",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bao"
     ]
@@ -1235,12 +1256,95 @@
     "aliases": [
      "forky asks a question"
     ]
+   },
+   {
+    "id": "toy-story-5",
+    "name": "Toy Story 5",
+    "tier": "okay",
+    "aliases": [
+     "toy story 5",
+     "toy story five",
+     "ts5"
+    ]
+   },
+   {
+    "id": "hoppers",
+    "name": "Hoppers",
+    "tier": "rare",
+    "aliases": [
+     "hoppers",
+     "hoppers pixar"
+    ]
+   },
+   {
+    "id": "22-vs-earth",
+    "name": "22 vs. Earth",
+    "tier": "superRare",
+    "aliases": [
+     "22 vs earth",
+     "22 versus earth"
+    ]
+   },
+   {
+    "id": "tokyo-mater",
+    "name": "Tokyo Mater",
+    "tier": "superRare",
+    "aliases": [
+     "tokyo mater"
+    ]
+   },
+   {
+    "id": "maters-tall-tales",
+    "name": "Mater's Tall Tales",
+    "tier": "superRare",
+    "aliases": [
+     "maters tall tales",
+     "cars toons"
+    ]
+   },
+   {
+    "id": "dug-days",
+    "name": "Dug Days",
+    "tier": "superRare",
+    "aliases": [
+     "dug days"
+    ]
+   },
+   {
+    "id": "win-or-lose",
+    "name": "Win or Lose",
+    "tier": "superRare",
+    "aliases": [
+     "win or lose"
+    ]
+   },
+   {
+    "id": "monsters-at-work",
+    "name": "Monsters at Work",
+    "tier": "superRare",
+    "aliases": [
+     "monsters at work"
+    ]
+   },
+   {
+    "id": "self",
+    "name": "Self",
+    "tier": "superRare",
+    "aliases": [
+     "self",
+     "self pixar short"
+    ]
    }
   ],
   "reject": [
    "shrek",
    "madagascar",
-   "kung fu panda"
+   "kung fu panda",
+   "despicable me",
+   "minions",
+   "ice age",
+   "how to train your dragon",
+   "frozen"
   ]
  },
  {
@@ -1312,7 +1416,7 @@
    {
     "id": "high-school-musical",
     "name": "High School Musical",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "high school musical",
      "hsm"
@@ -1497,7 +1601,7 @@
    {
     "id": "mary-poppins-returns",
     "name": "Mary Poppins Returns",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mary poppins returns"
     ]
@@ -1521,7 +1625,7 @@
    {
     "id": "hocus-pocus-2",
     "name": "Hocus Pocus 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hocus pocus two",
      "hocus pocus 2"
@@ -1587,7 +1691,7 @@
    {
     "id": "jungle-cruise",
     "name": "Jungle Cruise",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jungle cruise"
     ]
@@ -1595,7 +1699,7 @@
    {
     "id": "the-haunted-mansion",
     "name": "The Haunted Mansion",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "the haunted mansion",
      "haunted mansion"
@@ -1629,7 +1733,7 @@
    {
     "id": "sky-high",
     "name": "Sky High",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sky high"
     ]
@@ -1671,7 +1775,7 @@
    {
     "id": "air-bud",
     "name": "Air Bud",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "air bud"
     ]
@@ -2183,7 +2287,7 @@
    {
     "id": "freakier-friday",
     "name": "Freakier Friday",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "freakier friday",
      "freaky friday 2",
@@ -2401,7 +2505,7 @@
    {
     "id": "hannah-montana-the-movie",
     "name": "Hannah Montana: The Movie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "hannah montana the movie",
      "hannah montana",
@@ -2761,9 +2865,1199 @@
     "aliases": [
      "better nate than ever"
     ]
+   },
+   {
+    "id": "high-school-musical-2",
+    "name": "High School Musical 2",
+    "tier": "okay",
+    "aliases": [
+     "high school musical 2",
+     "high school musical two",
+     "hsm 2",
+     "hsm two",
+     "hsm2"
+    ]
+   },
+   {
+    "id": "camp-rock",
+    "name": "Camp Rock",
+    "tier": "okay",
+    "aliases": [
+     "camp rock"
+    ]
+   },
+   {
+    "id": "descendants",
+    "name": "Descendants",
+    "tier": "okay",
+    "aliases": [
+     "descendants",
+     "descendants 1"
+    ]
+   },
+   {
+    "id": "halloweentown",
+    "name": "Halloweentown",
+    "tier": "okay",
+    "aliases": [
+     "halloweentown"
+    ]
+   },
+   {
+    "id": "zombies",
+    "name": "Zombies",
+    "tier": "okay",
+    "aliases": [
+     "zombies",
+     "zombies 1",
+     "z o m b i e s"
+    ]
+   },
+   {
+    "id": "twitches",
+    "name": "Twitches",
+    "tier": "okay",
+    "aliases": [
+     "twitches"
+    ]
+   },
+   {
+    "id": "the-cheetah-girls",
+    "name": "The Cheetah Girls",
+    "tier": "okay",
+    "aliases": [
+     "the cheetah girls",
+     "cheetah girls"
+    ]
+   },
+   {
+    "id": "camp-rock-2-the-final-jam",
+    "name": "Camp Rock 2: The Final Jam",
+    "tier": "rare",
+    "aliases": [
+     "camp rock 2 the final jam",
+     "camp rock two the final jam",
+     "camp rock 2",
+     "camp rock two"
+    ]
+   },
+   {
+    "id": "descendants-2",
+    "name": "Descendants 2",
+    "tier": "rare",
+    "aliases": [
+     "descendants 2",
+     "descendants two"
+    ]
+   },
+   {
+    "id": "descendants-3",
+    "name": "Descendants 3",
+    "tier": "rare",
+    "aliases": [
+     "descendants 3",
+     "descendants three"
+    ]
+   },
+   {
+    "id": "zombies-2",
+    "name": "Zombies 2",
+    "tier": "rare",
+    "aliases": [
+     "zombies 2",
+     "zombies two"
+    ]
+   },
+   {
+    "id": "zombies-3",
+    "name": "Zombies 3",
+    "tier": "rare",
+    "aliases": [
+     "zombies 3",
+     "zombies three"
+    ]
+   },
+   {
+    "id": "lemonade-mouth",
+    "name": "Lemonade Mouth",
+    "tier": "rare",
+    "aliases": [
+     "lemonade mouth"
+    ]
+   },
+   {
+    "id": "teen-beach-movie",
+    "name": "Teen Beach Movie",
+    "tier": "rare",
+    "aliases": [
+     "teen beach movie"
+    ]
+   },
+   {
+    "id": "halloweentown-ii-kalabars-revenge",
+    "name": "Halloweentown II: Kalabar's Revenge",
+    "tier": "rare",
+    "aliases": [
+     "halloweentown ii kalabars revenge",
+     "halloweentown two kalabars revenge",
+     "halloweentown 2 kalabars revenge",
+     "halloweentown two",
+     "halloweentown 2",
+     "halloweentown ii"
+    ]
+   },
+   {
+    "id": "halloweentown-high",
+    "name": "Halloweentown High",
+    "tier": "rare",
+    "aliases": [
+     "halloweentown high"
+    ]
+   },
+   {
+    "id": "return-to-halloweentown",
+    "name": "Return to Halloweentown",
+    "tier": "rare",
+    "aliases": [
+     "return to halloweentown",
+     "halloweentown 4",
+     "halloweentown four"
+    ]
+   },
+   {
+    "id": "cadet-kelly",
+    "name": "Cadet Kelly",
+    "tier": "rare",
+    "aliases": [
+     "cadet kelly"
+    ]
+   },
+   {
+    "id": "starstruck",
+    "name": "Starstruck",
+    "tier": "rare",
+    "aliases": [
+     "starstruck"
+    ]
+   },
+   {
+    "id": "smart-house",
+    "name": "Smart House",
+    "tier": "rare",
+    "aliases": [
+     "smart house"
+    ]
+   },
+   {
+    "id": "princess-protection-program",
+    "name": "Princess Protection Program",
+    "tier": "rare",
+    "aliases": [
+     "princess protection program"
+    ]
+   },
+   {
+    "id": "wizards-of-waverly-place-the-movie",
+    "name": "Wizards of Waverly Place: The Movie",
+    "tier": "rare",
+    "aliases": [
+     "wizards of waverly place the movie",
+     "wizards of waverly place movie"
+    ]
+   },
+   {
+    "id": "twitches-too",
+    "name": "Twitches Too",
+    "tier": "superRare",
+    "aliases": [
+     "twitches too"
+    ]
+   },
+   {
+    "id": "the-cheetah-girls-2",
+    "name": "The Cheetah Girls 2",
+    "tier": "superRare",
+    "aliases": [
+     "the cheetah girls 2",
+     "the cheetah girls two",
+     "cheetah girls 2",
+     "cheetah girls two"
+    ]
+   },
+   {
+    "id": "the-cheetah-girls-one-world",
+    "name": "The Cheetah Girls: One World",
+    "tier": "superRare",
+    "aliases": [
+     "the cheetah girls one world",
+     "cheetah girls one world",
+     "cheetah girls 3",
+     "cheetah girls three"
+    ]
+   },
+   {
+    "id": "teen-beach-2",
+    "name": "Teen Beach 2",
+    "tier": "superRare",
+    "aliases": [
+     "teen beach 2",
+     "teen beach two",
+     "teen beach movie 2",
+     "teen beach movie two"
+    ]
+   },
+   {
+    "id": "jump-in",
+    "name": "Jump In!",
+    "tier": "superRare",
+    "aliases": [
+     "jump in"
+    ]
+   },
+   {
+    "id": "zenon-girl-of-the-21st-century",
+    "name": "Zenon: Girl of the 21st Century",
+    "tier": "superRare",
+    "aliases": [
+     "zenon girl of the 21st century",
+     "zenon"
+    ]
+   },
+   {
+    "id": "life-size",
+    "name": "Life-Size",
+    "tier": "superRare",
+    "aliases": [
+     "life size"
+    ]
+   },
+   {
+    "id": "johnny-tsunami",
+    "name": "Johnny Tsunami",
+    "tier": "superRare",
+    "aliases": [
+     "johnny tsunami"
+    ]
+   },
+   {
+    "id": "motocrossed",
+    "name": "Motocrossed",
+    "tier": "superRare",
+    "aliases": [
+     "motocrossed"
+    ]
+   },
+   {
+    "id": "brink",
+    "name": "Brink!",
+    "tier": "superRare",
+    "aliases": [
+     "brink"
+    ]
+   },
+   {
+    "id": "the-luck-of-the-irish",
+    "name": "The Luck of the Irish",
+    "tier": "superRare",
+    "aliases": [
+     "the luck of the irish",
+     "luck of the irish"
+    ]
+   },
+   {
+    "id": "read-it-and-weep",
+    "name": "Read It and Weep",
+    "tier": "superRare",
+    "aliases": [
+     "read it and weep"
+    ]
+   },
+   {
+    "id": "geek-charming",
+    "name": "Geek Charming",
+    "tier": "superRare",
+    "aliases": [
+     "geek charming"
+    ]
+   },
+   {
+    "id": "let-it-shine",
+    "name": "Let It Shine",
+    "tier": "superRare",
+    "aliases": [
+     "let it shine"
+    ]
+   },
+   {
+    "id": "radio-rebel",
+    "name": "Radio Rebel",
+    "tier": "superRare",
+    "aliases": [
+     "radio rebel"
+    ]
+   },
+   {
+    "id": "frenemies",
+    "name": "Frenemies",
+    "tier": "superRare",
+    "aliases": [
+     "frenemies"
+    ]
+   },
+   {
+    "id": "cloud-9",
+    "name": "Cloud 9",
+    "tier": "superRare",
+    "aliases": [
+     "cloud 9",
+     "cloud nine"
+    ]
+   },
+   {
+    "id": "girl-vs-monster",
+    "name": "Girl vs. Monster",
+    "tier": "superRare",
+    "aliases": [
+     "girl vs monster",
+     "girl versus monster"
+    ]
+   },
+   {
+    "id": "16-wishes",
+    "name": "16 Wishes",
+    "tier": "superRare",
+    "aliases": [
+     "16 wishes",
+     "sixteen wishes"
+    ]
+   },
+   {
+    "id": "adventures-in-babysitting-2016",
+    "name": "Adventures in Babysitting (2016)",
+    "tier": "superRare",
+    "aliases": [
+     "adventures in babysitting 2016",
+     "adventures in babysitting"
+    ]
+   },
+   {
+    "id": "under-wraps",
+    "name": "Under Wraps",
+    "tier": "superRare",
+    "aliases": [
+     "under wraps"
+    ]
+   },
+   {
+    "id": "zombies-4-dawn-of-the-vampires",
+    "name": "Zombies 4: Dawn of the Vampires",
+    "tier": "superRare",
+    "aliases": [
+     "zombies 4 dawn of the vampires",
+     "zombies four dawn of the vampires",
+     "zombies 4",
+     "zombies four"
+    ]
+   },
+   {
+    "id": "hatching-pete",
+    "name": "Hatching Pete",
+    "tier": "superRare",
+    "aliases": [
+     "hatching pete"
+    ]
+   },
+   {
+    "id": "den-brother",
+    "name": "Den Brother",
+    "tier": "superRare",
+    "aliases": [
+     "den brother"
+    ]
+   },
+   {
+    "id": "minutemen",
+    "name": "Minutemen",
+    "tier": "superRare",
+    "aliases": [
+     "minutemen"
+    ]
+   },
+   {
+    "id": "pixel-perfect",
+    "name": "Pixel Perfect",
+    "tier": "superRare",
+    "aliases": [
+     "pixel perfect"
+    ]
+   },
+   {
+    "id": "gotta-kick-it-up",
+    "name": "Gotta Kick It Up!",
+    "tier": "superRare",
+    "aliases": [
+     "gotta kick it up"
+    ]
+   },
+   {
+    "id": "the-thirteenth-year",
+    "name": "The Thirteenth Year",
+    "tier": "superRare",
+    "aliases": [
+     "the thirteenth year",
+     "thirteenth year",
+     "the 13th year",
+     "13th year"
+    ]
+   },
+   {
+    "id": "double-teamed",
+    "name": "Double Teamed",
+    "tier": "superRare",
+    "aliases": [
+     "double teamed"
+    ]
+   },
+   {
+    "id": "stuck-in-the-suburbs",
+    "name": "Stuck in the Suburbs",
+    "tier": "superRare",
+    "aliases": [
+     "stuck in the suburbs"
+    ]
+   },
+   {
+    "id": "get-a-clue",
+    "name": "Get a Clue",
+    "tier": "superRare",
+    "aliases": [
+     "get a clue"
+    ]
+   },
+   {
+    "id": "go-figure",
+    "name": "Go Figure",
+    "tier": "superRare",
+    "aliases": [
+     "go figure"
+    ]
+   },
+   {
+    "id": "cow-belles",
+    "name": "Cow Belles",
+    "tier": "superRare",
+    "aliases": [
+     "cow belles"
+    ]
+   },
+   {
+    "id": "model-behavior",
+    "name": "Model Behavior",
+    "tier": "superRare",
+    "aliases": [
+     "model behavior"
+    ]
+   },
+   {
+    "id": "quints",
+    "name": "Quints",
+    "tier": "superRare",
+    "aliases": [
+     "quints"
+    ]
+   },
+   {
+    "id": "phantom-of-the-megaplex",
+    "name": "Phantom of the Megaplex",
+    "tier": "superRare",
+    "aliases": [
+     "phantom of the megaplex"
+    ]
+   },
+   {
+    "id": "tru-confessions",
+    "name": "Tru Confessions",
+    "tier": "superRare",
+    "aliases": [
+     "tru confessions"
+    ]
+   },
+   {
+    "id": "you-wish",
+    "name": "You Wish!",
+    "tier": "superRare",
+    "aliases": [
+     "you wish"
+    ]
+   },
+   {
+    "id": "dadnapped",
+    "name": "Dadnapped",
+    "tier": "superRare",
+    "aliases": [
+     "dadnapped"
+    ]
+   },
+   {
+    "id": "avalon-high",
+    "name": "Avalon High",
+    "tier": "superRare",
+    "aliases": [
+     "avalon high"
+    ]
+   },
+   {
+    "id": "wendy-wu-homecoming-warrior",
+    "name": "Wendy Wu: Homecoming Warrior",
+    "tier": "superRare",
+    "aliases": [
+     "wendy wu homecoming warrior",
+     "wendy wu"
+    ]
+   },
+   {
+    "id": "the-even-stevens-movie",
+    "name": "The Even Stevens Movie",
+    "tier": "superRare",
+    "aliases": [
+     "the even stevens movie",
+     "even stevens movie"
+    ]
+   },
+   {
+    "id": "up-up-and-away",
+    "name": "Up, Up and Away",
+    "tier": "superRare",
+    "aliases": [
+     "up up and away"
+    ]
+   },
+   {
+    "id": "the-color-of-friendship",
+    "name": "The Color of Friendship",
+    "tier": "superRare",
+    "aliases": [
+     "the color of friendship",
+     "color of friendship"
+    ]
+   },
+   {
+    "id": "rip-girls",
+    "name": "Rip Girls",
+    "tier": "superRare",
+    "aliases": [
+     "rip girls"
+    ]
+   },
+   {
+    "id": "alley-cats-strike",
+    "name": "Alley Cats Strike",
+    "tier": "superRare",
+    "aliases": [
+     "alley cats strike"
+    ]
+   },
+   {
+    "id": "right-on-track",
+    "name": "Right on Track",
+    "tier": "superRare",
+    "aliases": [
+     "right on track"
+    ]
+   },
+   {
+    "id": "descendants-the-rise-of-red",
+    "name": "Descendants: The Rise of Red",
+    "tier": "rare",
+    "aliases": [
+     "descendants the rise of red",
+     "rise of red",
+     "the rise of red",
+     "descendants four",
+     "descendants 4"
+    ]
+   },
+   {
+    "id": "zenon-the-zequel",
+    "name": "Zenon: The Zequel",
+    "tier": "superRare",
+    "aliases": [
+     "zenon the zequel",
+     "zequel",
+     "the zequel",
+     "zenon two",
+     "zenon 2"
+    ]
+   },
+   {
+    "id": "zenon-z3",
+    "name": "Zenon: Z3",
+    "tier": "superRare",
+    "aliases": [
+     "zenon z3",
+     "z3",
+     "zenon 3",
+     "zenon three"
+    ]
+   },
+   {
+    "id": "wizards-return-alex-vs-alex",
+    "name": "Wizards Return: Alex vs. Alex",
+    "tier": "superRare",
+    "aliases": [
+     "wizards return alex vs alex",
+     "wizards return",
+     "alex vs alex"
+    ]
+   },
+   {
+    "id": "good-luck-charlie-its-christmas",
+    "name": "Good Luck Charlie, It's Christmas!",
+    "tier": "superRare",
+    "aliases": [
+     "good luck charlie its christmas",
+     "good luck charlie christmas"
+    ]
+   },
+   {
+    "id": "pants-on-fire",
+    "name": "Pants on Fire",
+    "tier": "superRare",
+    "aliases": [
+     "pants on fire"
+    ]
+   },
+   {
+    "id": "how-to-build-a-better-boy",
+    "name": "How to Build a Better Boy",
+    "tier": "superRare",
+    "aliases": [
+     "how to build a better boy"
+    ]
+   },
+   {
+    "id": "invisible-sister",
+    "name": "Invisible Sister",
+    "tier": "superRare",
+    "aliases": [
+     "invisible sister"
+    ]
+   },
+   {
+    "id": "bad-hair-day",
+    "name": "Bad Hair Day",
+    "tier": "superRare",
+    "aliases": [
+     "bad hair day"
+    ]
+   },
+   {
+    "id": "the-swap",
+    "name": "The Swap",
+    "tier": "superRare",
+    "aliases": [
+     "the swap",
+     "swap"
+    ]
+   },
+   {
+    "id": "zapped",
+    "name": "Zapped",
+    "tier": "superRare",
+    "aliases": [
+     "zapped"
+    ]
+   },
+   {
+    "id": "upside-down-magic",
+    "name": "Upside-Down Magic",
+    "tier": "superRare",
+    "aliases": [
+     "upside down magic"
+    ]
+   },
+   {
+    "id": "spin",
+    "name": "Spin",
+    "tier": "superRare",
+    "aliases": [
+     "spin"
+    ]
+   },
+   {
+    "id": "under-wraps-2",
+    "name": "Under Wraps 2",
+    "tier": "superRare",
+    "aliases": [
+     "under wraps 2",
+     "under wraps two"
+    ]
+   },
+   {
+    "id": "christmas-again",
+    "name": "Christmas... Again?!",
+    "tier": "superRare",
+    "aliases": [
+     "christmas again"
+    ]
+   },
+   {
+    "id": "the-slumber-party",
+    "name": "The Slumber Party",
+    "tier": "superRare",
+    "aliases": [
+     "the slumber party",
+     "slumber party"
+    ]
+   },
+   {
+    "id": "prom-pact",
+    "name": "Prom Pact",
+    "tier": "superRare",
+    "aliases": [
+     "prom pact"
+    ]
+   },
+   {
+    "id": "moms-got-a-date-with-a-vampire",
+    "name": "Mom's Got a Date with a Vampire",
+    "tier": "superRare",
+    "aliases": [
+     "moms got a date with a vampire"
+    ]
+   },
+   {
+    "id": "dont-look-under-the-bed",
+    "name": "Don't Look Under the Bed",
+    "tier": "superRare",
+    "aliases": [
+     "dont look under the bed"
+    ]
+   },
+   {
+    "id": "the-other-me",
+    "name": "The Other Me",
+    "tier": "superRare",
+    "aliases": [
+     "the other me",
+     "other me"
+    ]
+   },
+   {
+    "id": "miracle-in-lane-2",
+    "name": "Miracle in Lane 2",
+    "tier": "superRare",
+    "aliases": [
+     "miracle in lane 2",
+     "miracle in lane two"
+    ]
+   },
+   {
+    "id": "stepsister-from-planet-weird",
+    "name": "Stepsister from Planet Weird",
+    "tier": "superRare",
+    "aliases": [
+     "stepsister from planet weird"
+    ]
+   },
+   {
+    "id": "ready-to-run",
+    "name": "Ready to Run",
+    "tier": "superRare",
+    "aliases": [
+     "ready to run"
+    ]
+   },
+   {
+    "id": "genius",
+    "name": "Genius",
+    "tier": "superRare",
+    "aliases": [
+     "genius"
+    ]
+   },
+   {
+    "id": "horse-sense",
+    "name": "Horse Sense",
+    "tier": "superRare",
+    "aliases": [
+     "horse sense"
+    ]
+   },
+   {
+    "id": "can-of-worms",
+    "name": "Can of Worms",
+    "tier": "superRare",
+    "aliases": [
+     "can of worms"
+    ]
+   },
+   {
+    "id": "you-lucky-dog",
+    "name": "You Lucky Dog",
+    "tier": "superRare",
+    "aliases": [
+     "you lucky dog"
+    ]
+   },
+   {
+    "id": "tiger-town",
+    "name": "Tiger Town",
+    "tier": "superRare",
+    "aliases": [
+     "tiger town"
+    ]
+   },
+   {
+    "id": "hounded",
+    "name": "Hounded",
+    "tier": "superRare",
+    "aliases": [
+     "hounded"
+    ]
+   },
+   {
+    "id": "the-poof-point",
+    "name": "The Poof Point",
+    "tier": "superRare",
+    "aliases": [
+     "the poof point",
+     "poof point"
+    ]
+   },
+   {
+    "id": "jett-jackson-the-movie",
+    "name": "Jett Jackson: The Movie",
+    "tier": "superRare",
+    "aliases": [
+     "jett jackson the movie",
+     "jett jackson"
+    ]
+   },
+   {
+    "id": "the-ultimate-christmas-present",
+    "name": "The Ultimate Christmas Present",
+    "tier": "superRare",
+    "aliases": [
+     "the ultimate christmas present",
+     "ultimate christmas present"
+    ]
+   },
+   {
+    "id": "twas-the-night",
+    "name": "'Twas the Night",
+    "tier": "superRare",
+    "aliases": [
+     "twas the night"
+    ]
+   },
+   {
+    "id": "a-ring-of-endless-light",
+    "name": "A Ring of Endless Light",
+    "tier": "superRare",
+    "aliases": [
+     "a ring of endless light",
+     "ring of endless light"
+    ]
+   },
+   {
+    "id": "the-scream-team",
+    "name": "The Scream Team",
+    "tier": "superRare",
+    "aliases": [
+     "the scream team",
+     "scream team"
+    ]
+   },
+   {
+    "id": "eddies-million-dollar-cook-off",
+    "name": "Eddie's Million Dollar Cook-Off",
+    "tier": "superRare",
+    "aliases": [
+     "eddies million dollar cook off",
+     "eddies million dollar cookoff"
+    ]
+   },
+   {
+    "id": "full-court-miracle",
+    "name": "Full-Court Miracle",
+    "tier": "superRare",
+    "aliases": [
+     "full court miracle"
+    ]
+   },
+   {
+    "id": "tiger-cruise",
+    "name": "Tiger Cruise",
+    "tier": "superRare",
+    "aliases": [
+     "tiger cruise"
+    ]
+   },
+   {
+    "id": "now-you-see-it",
+    "name": "Now You See It...",
+    "tier": "superRare",
+    "aliases": [
+     "now you see it"
+    ]
+   },
+   {
+    "id": "buffalo-dreams",
+    "name": "Buffalo Dreams",
+    "tier": "superRare",
+    "aliases": [
+     "buffalo dreams"
+    ]
+   },
+   {
+    "id": "life-is-ruff",
+    "name": "Life Is Ruff",
+    "tier": "superRare",
+    "aliases": [
+     "life is ruff"
+    ]
+   },
+   {
+    "id": "johnny-kapahala-back-on-board",
+    "name": "Johnny Kapahala: Back on Board",
+    "tier": "superRare",
+    "aliases": [
+     "johnny kapahala back on board",
+     "johnny kapahala",
+     "back on board"
+    ]
+   },
+   {
+    "id": "who-framed-roger-rabbit",
+    "name": "Who Framed Roger Rabbit",
+    "tier": "rare",
+    "aliases": [
+     "who framed roger rabbit",
+     "roger rabbit"
+    ]
+   },
+   {
+    "id": "the-muppet-christmas-carol",
+    "name": "The Muppet Christmas Carol",
+    "tier": "rare",
+    "aliases": [
+     "the muppet christmas carol",
+     "muppet christmas carol",
+     "muppets christmas carol"
+    ]
+   },
+   {
+    "id": "muppet-treasure-island",
+    "name": "Muppet Treasure Island",
+    "tier": "superRare",
+    "aliases": [
+     "muppet treasure island"
+    ]
+   },
+   {
+    "id": "chip-n-dale-rescue-rangers-2022",
+    "name": "Chip 'n Dale: Rescue Rangers (2022)",
+    "tier": "superRare",
+    "aliases": [
+     "chip n dale rescue rangers 2022",
+     "chip n dale rescue rangers",
+     "chip and dale rescue rangers"
+    ]
+   },
+   {
+    "id": "safety",
+    "name": "Safety",
+    "tier": "superRare",
+    "aliases": [
+     "safety",
+     "safety 2020"
+    ]
+   },
+   {
+    "id": "clouds",
+    "name": "Clouds",
+    "tier": "superRare",
+    "aliases": [
+     "clouds",
+     "clouds 2020"
+    ]
+   },
+   {
+    "id": "godmothered",
+    "name": "Godmothered",
+    "tier": "superRare",
+    "aliases": [
+     "godmothered"
+    ]
+   },
+   {
+    "id": "flora-and-ulysses",
+    "name": "Flora & Ulysses",
+    "tier": "superRare",
+    "aliases": [
+     "flora and ulysses"
+    ]
+   },
+   {
+    "id": "crater",
+    "name": "Crater",
+    "tier": "superRare",
+    "aliases": [
+     "crater"
+    ]
+   },
+   {
+    "id": "the-sign-of-zorro",
+    "name": "The Sign of Zorro",
+    "tier": "superRare",
+    "aliases": [
+     "the sign of zorro",
+     "zorro"
+    ]
+   },
+   {
+    "id": "return-from-witch-mountain",
+    "name": "Return from Witch Mountain",
+    "tier": "superRare",
+    "aliases": [
+     "return from witch mountain"
+    ]
+   },
+   {
+    "id": "bon-voyage",
+    "name": "Bon Voyage!",
+    "tier": "superRare",
+    "aliases": [
+     "bon voyage"
+    ]
+   },
+   {
+    "id": "moon-pilot",
+    "name": "Moon Pilot",
+    "tier": "superRare",
+    "aliases": [
+     "moon pilot"
+    ]
+   },
+   {
+    "id": "the-strongest-man-in-the-world",
+    "name": "The Strongest Man in the World",
+    "tier": "superRare",
+    "aliases": [
+     "the strongest man in the world"
+    ]
+   },
+   {
+    "id": "now-you-see-him-now-you-dont",
+    "name": "Now You See Him, Now You Don't",
+    "tier": "superRare",
+    "aliases": [
+     "now you see him now you dont"
+    ]
+   },
+   {
+    "id": "the-million-dollar-duck",
+    "name": "The Million Dollar Duck",
+    "tier": "superRare",
+    "aliases": [
+     "the million dollar duck"
+    ]
+   },
+   {
+    "id": "the-monkeys-uncle",
+    "name": "The Monkey's Uncle",
+    "tier": "superRare",
+    "aliases": [
+     "the monkeys uncle"
+    ]
+   },
+   {
+    "id": "napoleon-and-samantha",
+    "name": "Napoleon and Samantha",
+    "tier": "superRare",
+    "aliases": [
+     "napoleon and samantha"
+    ]
+   },
+   {
+    "id": "charley-and-the-angel",
+    "name": "Charley and the Angel",
+    "tier": "superRare",
+    "aliases": [
+     "charley and the angel"
+    ]
+   },
+   {
+    "id": "treasure-of-matecumbe",
+    "name": "Treasure of Matecumbe",
+    "tier": "superRare",
+    "aliases": [
+     "treasure of matecumbe"
+    ]
+   },
+   {
+    "id": "unidentified-flying-oddball",
+    "name": "Unidentified Flying Oddball",
+    "tier": "superRare",
+    "aliases": [
+     "unidentified flying oddball"
+    ]
+   },
+   {
+    "id": "no-deposit-no-return",
+    "name": "No Deposit, No Return",
+    "tier": "superRare",
+    "aliases": [
+     "no deposit no return"
+    ]
+   },
+   {
+    "id": "mr-magoo",
+    "name": "Mr. Magoo",
+    "tier": "superRare",
+    "aliases": [
+     "mr magoo",
+     "mr magoo 1997"
+    ]
+   },
+   {
+    "id": "cheetah",
+    "name": "Cheetah",
+    "tier": "superRare",
+    "aliases": [
+     "cheetah",
+     "cheetah 1989"
+    ]
+   },
+   {
+    "id": "the-chronicles-of-narnia-the-voyage-of-the-dawn-treader",
+    "name": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+    "tier": "superRare",
+    "aliases": [
+     "the chronicles of narnia the voyage of the dawn treader",
+     "voyage of the dawn treader",
+     "dawn treader"
+    ]
+   },
+   {
+    "id": "the-one-and-only-ivan",
+    "name": "The One and Only Ivan",
+    "tier": "superRare",
+    "aliases": [
+     "the one and only ivan",
+     "one and only ivan"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "home alone",
+   "night at the museum",
+   "percy jackson",
+   "the sandlot",
+   "cheaper by the dozen",
+   "sister act"
+  ]
  },
  {
   "id": "dmovies-remakes",
@@ -2776,7 +4070,9 @@
     "tier": "common",
     "aliases": [
      "lion king",
-     "the lion king"
+     "the lion king",
+     "lion king 2019",
+     "live action lion king"
     ]
    },
    {
@@ -2801,7 +4097,9 @@
     "tier": "common",
     "aliases": [
      "little mermaid",
-     "the little mermaid"
+     "the little mermaid",
+     "live action little mermaid",
+     "little mermaid 2023"
     ]
    },
    {
@@ -2842,7 +4140,9 @@
     "name": "Lilo & Stitch (2025)",
     "tier": "okay",
     "aliases": [
-     "lilo and stitch"
+     "lilo and stitch",
+     "lilo and stitch live action",
+     "live action lilo and stitch"
     ]
    },
    {
@@ -2850,7 +4150,8 @@
     "name": "Snow White (2025)",
     "tier": "okay",
     "aliases": [
-     "snow white"
+     "snow white",
+     "live action snow white"
     ]
    },
    {
@@ -2933,7 +4234,7 @@
    {
     "id": "mufasa-the-lion-king",
     "name": "Mufasa: The Lion King",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mufasa the lion king",
      "mufasa"
@@ -2950,7 +4251,7 @@
    {
     "id": "christopher-robin",
     "name": "Christopher Robin",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "christopher robin"
     ]
@@ -3101,6 +4402,16 @@
      "kim possible 2019",
      "kim possible"
     ]
+   },
+   {
+    "id": "moana-2026",
+    "name": "Moana (2026)",
+    "tier": "okay",
+    "aliases": [
+     "moana 2026",
+     "moana live action",
+     "live action moana"
+    ]
    }
   ],
   "reject": []
@@ -3170,7 +4481,7 @@
    {
     "id": "twitches",
     "name": "Twitches",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "twitches"
     ]
@@ -3178,7 +4489,7 @@
    {
     "id": "the-cheetah-girls",
     "name": "The Cheetah Girls",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "cheetah girls",
      "the cheetah girls"
@@ -3250,7 +4561,7 @@
    {
     "id": "halloweentown-ii-kalabars-revenge",
     "name": "Halloweentown II: Kalabar's Revenge",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "halloweentown two kalabars revenge",
      "halloweentown ii kalabars revenge",
@@ -3271,7 +4582,7 @@
    {
     "id": "return-to-halloweentown",
     "name": "Return to Halloweentown",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "return to halloweentown",
      "halloweentown 4",
@@ -3313,7 +4624,7 @@
    {
     "id": "wizards-of-waverly-place-the-movie",
     "name": "Wizards of Waverly Place: The Movie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "wizards of waverly place the movie",
      "wizards of waverly place movie"
@@ -3363,7 +4674,7 @@
    {
     "id": "jump-in",
     "name": "Jump In!",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jump in"
     ]
@@ -3371,7 +4682,7 @@
    {
     "id": "zenon-girl-of-the-21st-century",
     "name": "Zenon: Girl of the 21st Century",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "zenon girl of the 21st century",
      "zenon"
@@ -3388,7 +4699,7 @@
    {
     "id": "johnny-tsunami",
     "name": "Johnny Tsunami",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "johnny tsunami"
     ]
@@ -3520,7 +4831,7 @@
    {
     "id": "zombies-4-dawn-of-the-vampires",
     "name": "Zombies 4: Dawn of the Vampires",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "zombies four dawn of the vampires",
      "zombies 4 dawn of the vampires",
@@ -3746,7 +5057,7 @@
    {
     "id": "descendants-the-rise-of-red",
     "name": "Descendants: The Rise of Red",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "descendants the rise of red",
      "rise of red",
@@ -4151,10 +5462,55 @@
      "johnny kapahala",
      "back on board"
     ]
+   },
+   {
+    "id": "going-to-the-mat",
+    "name": "Going to the Mat",
+    "tier": "superRare",
+    "aliases": [
+     "going to the mat"
+    ]
+   },
+   {
+    "id": "searching-for-davids-heart",
+    "name": "Searching for David's Heart",
+    "tier": "superRare",
+    "aliases": [
+     "searching for davids heart"
+    ]
+   },
+   {
+    "id": "miracle-at-midnight",
+    "name": "Miracle at Midnight",
+    "tier": "superRare",
+    "aliases": [
+     "miracle at midnight"
+    ]
+   },
+   {
+    "id": "northern-lights",
+    "name": "Northern Lights",
+    "tier": "superRare",
+    "aliases": [
+     "northern lights"
+    ]
+   },
+   {
+    "id": "toothless",
+    "name": "Toothless",
+    "tier": "superRare",
+    "aliases": [
+     "toothless"
+    ]
    }
   ],
   "reject": [
-   "high school musical 3"
+   "high school musical 3",
+   "hocus pocus",
+   "sky high",
+   "the princess diaries",
+   "freaky friday 2003",
+   "enchanted"
   ]
  },
  {
@@ -4217,7 +5573,8 @@
     "name": "Moana",
     "tier": "common",
     "aliases": [
-     "moana"
+     "moana",
+     "vaiana"
     ]
    },
    {
@@ -4261,7 +5618,7 @@
    {
     "id": "tiana",
     "name": "Tiana",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "tiana"
     ]
@@ -4277,7 +5634,7 @@
    {
     "id": "merida",
     "name": "Merida",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "merida"
     ]
@@ -4405,7 +5762,7 @@
    {
     "id": "tinker-bell",
     "name": "Tinker Bell",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "tinker bell",
      "tinkerbell",
@@ -4451,7 +5808,7 @@
    {
     "id": "elastigirl",
     "name": "Elastigirl",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "elastigirl",
      "helen parr",
@@ -4772,7 +6129,7 @@
    {
     "id": "kim-possible",
     "name": "Kim Possible",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kim possible",
      "kim"
@@ -4781,7 +6138,7 @@
    {
     "id": "hannah-montana",
     "name": "Hannah Montana",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hannah montana",
      "miley stewart"
@@ -4799,7 +6156,7 @@
    {
     "id": "mia-thermopolis",
     "name": "Mia Thermopolis",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mia thermopolis",
      "mia",
@@ -4819,7 +6176,7 @@
    {
     "id": "gabriella-montez",
     "name": "Gabriella Montez",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gabriella montez",
      "gabriella"
@@ -4936,7 +6293,7 @@
    {
     "id": "mal",
     "name": "Mal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mal",
      "mal bertha"
@@ -5017,6 +6374,120 @@
     "aliases": [
      "fawn"
     ]
+   },
+   {
+    "id": "lucy-pevensie",
+    "name": "Lucy Pevensie",
+    "tier": "rare",
+    "aliases": [
+     "lucy pevensie",
+     "lucy"
+    ]
+   },
+   {
+    "id": "susan-pevensie",
+    "name": "Susan Pevensie",
+    "tier": "superRare",
+    "aliases": [
+     "susan pevensie",
+     "susan"
+    ]
+   },
+   {
+    "id": "alex-russo",
+    "name": "Alex Russo",
+    "tier": "rare",
+    "aliases": [
+     "alex russo"
+    ]
+   },
+   {
+    "id": "marnie-piper",
+    "name": "Marnie Piper",
+    "tier": "rare",
+    "aliases": [
+     "marnie piper",
+     "marnie"
+    ]
+   },
+   {
+    "id": "red",
+    "name": "Red",
+    "tier": "superRare",
+    "aliases": [
+     "red",
+     "red descendants",
+     "princess red"
+    ]
+   },
+   {
+    "id": "addison",
+    "name": "Addison",
+    "tier": "superRare",
+    "aliases": [
+     "addison",
+     "addison zombies"
+    ]
+   },
+   {
+    "id": "billie",
+    "name": "Billie",
+    "tier": "superRare",
+    "aliases": [
+     "billie",
+     "billie doe"
+    ]
+   },
+   {
+    "id": "mabel-tanaka",
+    "name": "Mabel Tanaka",
+    "tier": "superRare",
+    "aliases": [
+     "mabel tanaka",
+     "mabel"
+    ]
+   },
+   {
+    "id": "jane-banks",
+    "name": "Jane Banks",
+    "tier": "superRare",
+    "aliases": [
+     "jane banks"
+    ]
+   },
+   {
+    "id": "ruby-bridges",
+    "name": "Ruby Bridges",
+    "tier": "superRare",
+    "aliases": [
+     "ruby bridges"
+    ]
+   },
+   {
+    "id": "phiona-mutesi",
+    "name": "Phiona Mutesi",
+    "tier": "superRare",
+    "aliases": [
+     "phiona mutesi"
+    ]
+   },
+   {
+    "id": "raven-baxter",
+    "name": "Raven Baxter",
+    "tier": "superRare",
+    "aliases": [
+     "raven baxter",
+     "raven"
+    ]
+   },
+   {
+    "id": "zenon-kar",
+    "name": "Zenon Kar",
+    "tier": "superRare",
+    "aliases": [
+     "zenon kar",
+     "zenon"
+    ]
    }
   ],
   "reject": [
@@ -5024,7 +6495,14 @@
    "fiona",
    "princess fiona",
    "rapunsel",
-   "anastasia"
+   "anastasia",
+   "wonder woman",
+   "dorothy",
+   "odette",
+   "rey",
+   "leia",
+   "princess leia",
+   "hermione"
   ]
  },
  {
@@ -5115,7 +6593,7 @@
    {
     "id": "lady-tremaine",
     "name": "Lady Tremaine",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "lady tremaine",
      "wicked stepmother",
@@ -5135,7 +6613,7 @@
    {
     "id": "mother-gothel",
     "name": "Mother Gothel",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mother gothel",
      "gothel"
@@ -5225,7 +6703,7 @@
    {
     "id": "lotso",
     "name": "Lotso",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "lotso",
      "lots o huggin bear",
@@ -5235,7 +6713,7 @@
    {
     "id": "kaa",
     "name": "Kaa",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kaa"
     ]
@@ -5261,7 +6739,7 @@
    {
     "id": "prince-john",
     "name": "Prince John",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "prince john"
     ]
@@ -5303,7 +6781,7 @@
    {
     "id": "madam-mim",
     "name": "Madam Mim",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "madam mim",
      "mad madam mim"
@@ -5358,7 +6836,8 @@
     "aliases": [
      "robert callaghan",
      "callaghan",
-     "yokai"
+     "yokai",
+     "professor callaghan"
     ]
    },
    {
@@ -5434,7 +6913,7 @@
    {
     "id": "stinky-pete",
     "name": "Stinky Pete",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "stinky pete",
      "the prospector",
@@ -5444,7 +6923,7 @@
    {
     "id": "emperor-zurg",
     "name": "Emperor Zurg",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "emperor zurg",
      "zurg"
@@ -5453,7 +6932,7 @@
    {
     "id": "sid-phillips",
     "name": "Sid Phillips",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sid phillips",
      "sid"
@@ -5479,7 +6958,7 @@
    {
     "id": "te-ka",
     "name": "Te Ka",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "te ka"
     ]
@@ -5487,7 +6966,7 @@
    {
     "id": "anastasia-tremaine",
     "name": "Anastasia Tremaine",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "anastasia tremaine",
      "anastasia"
@@ -5496,7 +6975,7 @@
    {
     "id": "drizella-tremaine",
     "name": "Drizella Tremaine",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "drizella tremaine",
      "drizella"
@@ -5620,7 +7099,7 @@
    {
     "id": "big-bad-wolf",
     "name": "Big Bad Wolf",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "big bad wolf"
     ]
@@ -5724,7 +7203,7 @@
    {
     "id": "davy-jones",
     "name": "Davy Jones",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "davy jones"
     ]
@@ -5732,7 +7211,7 @@
    {
     "id": "captain-barbossa",
     "name": "Captain Barbossa",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "captain barbossa",
      "barbossa",
@@ -5882,17 +7361,62 @@
    {
     "id": "white-witch",
     "name": "White Witch",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "white witch",
-     "jadis"
+     "jadis",
+     "the white witch"
+    ]
+   },
+   {
+    "id": "helga-sinclair",
+    "name": "Helga Sinclair",
+    "tier": "superRare",
+    "aliases": [
+     "helga sinclair",
+     "helga"
+    ]
+   },
+   {
+    "id": "king-miraz",
+    "name": "King Miraz",
+    "tier": "superRare",
+    "aliases": [
+     "king miraz",
+     "miraz"
+    ]
+   },
+   {
+    "id": "uma",
+    "name": "Uma",
+    "tier": "superRare",
+    "aliases": [
+     "uma",
+     "uma descendants"
+    ]
+   },
+   {
+    "id": "the-hyenas",
+    "name": "The Hyenas",
+    "tier": "superRare",
+    "aliases": [
+     "the hyenas",
+     "hyenas",
+     "shenzi",
+     "banzai",
+     "ed the hyena"
     ]
    }
   ],
   "reject": [
    "voldemort",
    "darth vader",
-   "lord farquaad"
+   "lord farquaad",
+   "the grinch",
+   "rasputin",
+   "thanos",
+   "sauron",
+   "joker"
   ]
  },
  {
@@ -5994,7 +7518,7 @@
    {
     "id": "hei-hei",
     "name": "Hei Hei",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "hei hei",
      "heihei"
@@ -6152,7 +7676,7 @@
    {
     "id": "pua",
     "name": "Pua",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "pua"
     ]
@@ -6160,7 +7684,7 @@
    {
     "id": "philoctetes",
     "name": "Philoctetes",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "philoctetes",
      "phil"
@@ -6169,7 +7693,7 @@
    {
     "id": "pegasus",
     "name": "Pegasus",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "pegasus"
     ]
@@ -6193,7 +7717,7 @@
    {
     "id": "flit",
     "name": "Flit",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "flit"
     ]
@@ -6210,7 +7734,7 @@
    {
     "id": "louis",
     "name": "Louis",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "louis",
      "louis the alligator"
@@ -6219,7 +7743,7 @@
    {
     "id": "ray",
     "name": "Ray",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ray",
      "ray the firefly"
@@ -6236,7 +7760,7 @@
    {
     "id": "gus",
     "name": "Gus",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "gus",
      "gus gus"
@@ -6245,7 +7769,7 @@
    {
     "id": "jaq",
     "name": "Jaq",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jaq"
     ]
@@ -6279,7 +7803,7 @@
    {
     "id": "russell",
     "name": "Russell",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "russell"
     ]
@@ -6335,7 +7859,7 @@
    {
     "id": "rajah",
     "name": "Rajah",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "rajah"
     ]
@@ -6343,7 +7867,7 @@
    {
     "id": "the-magic-carpet",
     "name": "The Magic Carpet",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "magic carpet",
      "the magic carpet",
@@ -6529,7 +8053,7 @@
    {
     "id": "kronk",
     "name": "Kronk",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "kronk"
     ]
@@ -6678,7 +8202,7 @@
    {
     "id": "dory",
     "name": "Dory",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "dory"
     ]
@@ -6821,7 +8345,7 @@
    {
     "id": "bruno",
     "name": "Bruno",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "bruno"
     ]
@@ -6938,7 +8462,7 @@
    {
     "id": "sisu",
     "name": "Sisu",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sisu"
     ]
@@ -7043,9 +8567,42 @@
      "grandmother fa",
      "grandma fa"
     ]
+   },
+   {
+    "id": "kristoff",
+    "name": "Kristoff",
+    "tier": "superRare",
+    "aliases": [
+     "kristoff"
+    ]
+   },
+   {
+    "id": "mr-tumnus",
+    "name": "Mr. Tumnus",
+    "tier": "superRare",
+    "aliases": [
+     "mr tumnus",
+     "tumnus"
+    ]
+   },
+   {
+    "id": "gibbs",
+    "name": "Gibbs",
+    "tier": "superRare",
+    "aliases": [
+     "gibbs",
+     "joshamee gibbs",
+     "mr gibbs"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "donkey",
+   "dobby",
+   "r2d2",
+   "c3po",
+   "chewbacca"
+  ]
  },
  {
   "id": "dmovies-song",
@@ -7139,7 +8696,7 @@
    {
     "id": "part-of-your-world",
     "name": "Part of Your World",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "part of your world"
     ]
@@ -7155,7 +8712,7 @@
    {
     "id": "can-you-feel-the-love-tonight",
     "name": "Can You Feel the Love Tonight",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "can you feel the love tonight"
     ]
@@ -7245,7 +8802,7 @@
    {
     "id": "youre-welcome",
     "name": "You're Welcome",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "youre welcome"
     ]
@@ -7366,7 +8923,7 @@
    {
     "id": "be-prepared",
     "name": "Be Prepared",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "be prepared"
     ]
@@ -7374,7 +8931,7 @@
    {
     "id": "prince-ali",
     "name": "Prince Ali",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "prince ali"
     ]
@@ -7406,7 +8963,7 @@
    {
     "id": "i-see-the-light",
     "name": "I See the Light",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "i see the light"
     ]
@@ -7668,7 +9225,7 @@
    {
     "id": "life-is-a-highway",
     "name": "Life Is a Highway",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "life is a highway"
     ]
@@ -7684,7 +9241,7 @@
    {
     "id": "try-everything",
     "name": "Try Everything",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "try everything"
     ]
@@ -8897,7 +10454,7 @@
    {
     "id": "breaking-free",
     "name": "Breaking Free",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "breaking free"
     ]
@@ -9293,12 +10850,341 @@
     "aliases": [
      "zoo"
     ]
+   },
+   {
+    "id": "listen-with-your-heart",
+    "name": "Listen with Your Heart",
+    "tier": "superRare",
+    "aliases": [
+     "listen with your heart"
+    ]
+   },
+   {
+    "id": "gonna-take-you-there",
+    "name": "Gonna Take You There",
+    "tier": "superRare",
+    "aliases": [
+     "gonna take you there"
+    ]
+   },
+   {
+    "id": "vuelie",
+    "name": "Vuelie",
+    "tier": "superRare",
+    "aliases": [
+     "vuelie"
+    ]
+   },
+   {
+    "id": "logo-te-pate",
+    "name": "Logo Te Pate",
+    "tier": "superRare",
+    "aliases": [
+     "logo te pate"
+    ]
+   },
+   {
+    "id": "tulou-tagaloa",
+    "name": "Tulou Tagaloa",
+    "tier": "superRare",
+    "aliases": [
+     "tulou tagaloa"
+    ]
+   },
+   {
+    "id": "this-is-the-thanks-i-get",
+    "name": "This Is the Thanks I Get?!",
+    "tier": "superRare",
+    "aliases": [
+     "this is the thanks i get"
+    ]
+   },
+   {
+    "id": "a-star-is-born",
+    "name": "A Star Is Born",
+    "tier": "superRare",
+    "aliases": [
+     "a star is born"
+    ]
+   },
+   {
+    "id": "transformation",
+    "name": "Transformation",
+    "tier": "superRare",
+    "aliases": [
+     "transformation"
+    ]
+   },
+   {
+    "id": "no-way-out",
+    "name": "No Way Out",
+    "tier": "superRare",
+    "aliases": [
+     "no way out"
+    ]
+   },
+   {
+    "id": "i-thought-i-lost-you",
+    "name": "I Thought I Lost You",
+    "tier": "superRare",
+    "aliases": [
+     "i thought i lost you"
+    ]
+   },
+   {
+    "id": "sugar-rush",
+    "name": "Sugar Rush",
+    "tier": "superRare",
+    "aliases": [
+     "sugar rush"
+    ]
+   },
+   {
+    "id": "woodys-roundup",
+    "name": "Woody's Roundup",
+    "tier": "superRare",
+    "aliases": [
+     "woodys roundup"
+    ]
+   },
+   {
+    "id": "everyone-knows-juanita",
+    "name": "Everyone Knows Juanita",
+    "tier": "superRare",
+    "aliases": [
+     "everyone knows juanita"
+    ]
+   },
+   {
+    "id": "define-dancing",
+    "name": "Define Dancing",
+    "tier": "superRare",
+    "aliases": [
+     "define dancing"
+    ]
+   },
+   {
+    "id": "married-life",
+    "name": "Married Life",
+    "tier": "superRare",
+    "aliases": [
+     "married life"
+    ]
+   },
+   {
+    "id": "the-time-of-your-life",
+    "name": "The Time of Your Life",
+    "tier": "superRare",
+    "aliases": [
+     "the time of your life"
+    ]
+   },
+   {
+    "id": "find-yourself",
+    "name": "Find Yourself",
+    "tier": "superRare",
+    "aliases": [
+     "find yourself"
+    ]
+   },
+   {
+    "id": "the-ballad-of-the-lonesome-cowboy",
+    "name": "The Ballad of the Lonesome Cowboy",
+    "tier": "superRare",
+    "aliases": [
+     "the ballad of the lonesome cowboy",
+     "ballad of the lonesome cowboy"
+    ]
+   },
+   {
+    "id": "one-song",
+    "name": "One Song",
+    "tier": "superRare",
+    "aliases": [
+     "one song"
+    ]
+   },
+   {
+    "id": "very-good-advice",
+    "name": "Very Good Advice",
+    "tier": "superRare",
+    "aliases": [
+     "very good advice"
+    ]
+   },
+   {
+    "id": "in-a-world-of-my-own",
+    "name": "In a World of My Own",
+    "tier": "superRare",
+    "aliases": [
+     "in a world of my own"
+    ]
+   },
+   {
+    "id": "mad-madam-mim",
+    "name": "Mad Madam Mim",
+    "tier": "superRare",
+    "aliases": [
+     "mad madam mim"
+    ]
+   },
+   {
+    "id": "up-down-and-touch-the-ground",
+    "name": "Up, Down and Touch the Ground",
+    "tier": "superRare",
+    "aliases": [
+     "up down and touch the ground"
+    ]
+   },
+   {
+    "id": "the-journey",
+    "name": "The Journey",
+    "tier": "superRare",
+    "aliases": [
+     "the journey"
+    ]
+   },
+   {
+    "id": "streets-of-gold",
+    "name": "Streets of Gold",
+    "tier": "superRare",
+    "aliases": [
+     "streets of gold"
+    ]
+   },
+   {
+    "id": "fathoms-below",
+    "name": "Fathoms Below",
+    "tier": "superRare",
+    "aliases": [
+     "fathoms below"
+    ]
+   },
+   {
+    "id": "human-again",
+    "name": "Human Again",
+    "tier": "superRare",
+    "aliases": [
+     "human again"
+    ]
+   },
+   {
+    "id": "fidelity-fiduciary-bank",
+    "name": "Fidelity Fiduciary Bank",
+    "tier": "superRare",
+    "aliases": [
+     "fidelity fiduciary bank"
+    ]
+   },
+   {
+    "id": "candle-on-the-water",
+    "name": "Candle on the Water",
+    "tier": "superRare",
+    "aliases": [
+     "candle on the water"
+    ]
+   },
+   {
+    "id": "carrying-the-banner",
+    "name": "Carrying the Banner",
+    "tier": "superRare",
+    "aliases": [
+     "carrying the banner"
+    ]
+   },
+   {
+    "id": "the-best-of-both-worlds",
+    "name": "The Best of Both Worlds",
+    "tier": "rare",
+    "aliases": [
+     "the best of both worlds",
+     "best of both worlds"
+    ]
+   },
+   {
+    "id": "surfs-up",
+    "name": "Surf's Up",
+    "tier": "superRare",
+    "aliases": [
+     "surfs up"
+    ]
+   },
+   {
+    "id": "cruisin-for-a-bruisin",
+    "name": "Cruisin' for a Bruisin'",
+    "tier": "superRare",
+    "aliases": [
+     "cruisin for a bruisin"
+    ]
+   },
+   {
+    "id": "breakthrough",
+    "name": "Breakthrough",
+    "tier": "superRare",
+    "aliases": [
+     "breakthrough"
+    ]
+   },
+   {
+    "id": "somebody",
+    "name": "Somebody",
+    "tier": "superRare",
+    "aliases": [
+     "somebody"
+    ]
+   },
+   {
+    "id": "strut",
+    "name": "Strut",
+    "tier": "superRare",
+    "aliases": [
+     "strut"
+    ]
+   },
+   {
+    "id": "rainbow-connection",
+    "name": "Rainbow Connection",
+    "tier": "rare",
+    "aliases": [
+     "rainbow connection"
+    ]
+   },
+   {
+    "id": "nowhere-to-go-but-up",
+    "name": "Nowhere to Go But Up",
+    "tier": "superRare",
+    "aliases": [
+     "nowhere to go but up"
+    ]
+   },
+   {
+    "id": "a-cover-is-not-the-book",
+    "name": "A Cover Is Not the Book",
+    "tier": "superRare",
+    "aliases": [
+     "a cover is not the book"
+    ]
+   },
+   {
+    "id": "never-too-late",
+    "name": "Never Too Late",
+    "tier": "superRare",
+    "aliases": [
+     "never too late"
+    ]
    }
   ],
   "reject": [
    "shallow",
    "my heart will go on",
-   "all star"
+   "all star",
+   "let it be",
+   "circle of love",
+   "under the c",
+   "city of stars",
+   "this is me greatest showman",
+   "a million dreams",
+   "the greatest show"
   ]
  },
  {
@@ -9347,7 +11233,8 @@
      "sulley",
      "james p sullivan",
      "sully",
-     "sullivan"
+     "sullivan",
+     "james sullivan"
     ]
    },
    {
@@ -9432,7 +11319,7 @@
    {
     "id": "edna-mode",
     "name": "Edna Mode",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "edna mode",
      "edna"
@@ -9458,7 +11345,7 @@
    {
     "id": "carl-fredricksen",
     "name": "Carl Fredricksen",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "carl fredricksen",
      "carl"
@@ -9491,7 +11378,7 @@
    {
     "id": "joy",
     "name": "Joy",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "joy"
     ]
@@ -9582,7 +11469,7 @@
    {
     "id": "bing-bong",
     "name": "Bing Bong",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bing bong"
     ]
@@ -9590,7 +11477,7 @@
    {
     "id": "hector",
     "name": "Hector",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hector",
      "hector rivera"
@@ -9599,7 +11486,7 @@
    {
     "id": "dante",
     "name": "Dante",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "dante"
     ]
@@ -9607,7 +11494,7 @@
    {
     "id": "ernesto-de-la-cruz",
     "name": "Ernesto de la Cruz",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ernesto de la cruz",
      "ernesto"
@@ -9625,7 +11512,7 @@
    {
     "id": "mama-coco",
     "name": "Mama Coco",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mama coco",
      "coco"
@@ -9679,7 +11566,7 @@
    {
     "id": "mei-lee",
     "name": "Mei Lee",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mei lee",
      "mei"
@@ -9724,7 +11611,7 @@
    {
     "id": "linguini",
     "name": "Linguini",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "linguini",
      "alfredo linguini"
@@ -9741,7 +11628,7 @@
    {
     "id": "anton-ego",
     "name": "Anton Ego",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "anton ego",
      "ego"
@@ -9759,7 +11646,7 @@
    {
     "id": "ellie-fredricksen",
     "name": "Ellie Fredricksen",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ellie fredricksen",
      "ellie"
@@ -9768,7 +11655,7 @@
    {
     "id": "bruce",
     "name": "Bruce",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bruce"
     ]
@@ -9776,7 +11663,7 @@
    {
     "id": "squirt",
     "name": "Squirt",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "squirt"
     ]
@@ -9800,7 +11687,7 @@
    {
     "id": "flik",
     "name": "Flik",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "flik"
     ]
@@ -9808,7 +11695,7 @@
    {
     "id": "hopper",
     "name": "Hopper",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hopper"
     ]
@@ -9832,7 +11719,7 @@
    {
     "id": "envy",
     "name": "Envy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "envy"
     ]
@@ -9840,7 +11727,7 @@
    {
     "id": "ennui",
     "name": "Ennui",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ennui"
     ]
@@ -9848,7 +11735,7 @@
    {
     "id": "embarrassment",
     "name": "Embarrassment",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "embarrassment"
     ]
@@ -9856,7 +11743,7 @@
    {
     "id": "roz",
     "name": "Roz",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "roz"
     ]
@@ -9864,7 +11751,7 @@
    {
     "id": "celia",
     "name": "Celia",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "celia",
      "celia mae"
@@ -9873,7 +11760,7 @@
    {
     "id": "waternoose",
     "name": "Waternoose",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "waternoose",
      "henry j waternoose"
@@ -9890,7 +11777,7 @@
    {
     "id": "dean-hardscrabble",
     "name": "Dean Hardscrabble",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "dean hardscrabble",
      "hardscrabble"
@@ -9899,7 +11786,7 @@
    {
     "id": "charles-muntz",
     "name": "Charles Muntz",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "charles muntz",
      "muntz"
@@ -9908,7 +11795,7 @@
    {
     "id": "mr-ray",
     "name": "Mr. Ray",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mr ray"
     ]
@@ -9932,7 +11819,7 @@
    {
     "id": "elio",
     "name": "Elio",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "elio",
      "elio solis"
@@ -9941,7 +11828,7 @@
    {
     "id": "atta",
     "name": "Atta",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "atta"
     ]
@@ -9949,7 +11836,7 @@
    {
     "id": "dot",
     "name": "Dot",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "dot"
     ]
@@ -9957,7 +11844,7 @@
    {
     "id": "heimlich",
     "name": "Heimlich",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "heimlich"
     ]
@@ -9965,7 +11852,7 @@
    {
     "id": "chef-skinner",
     "name": "Chef Skinner",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "chef skinner",
      "skinner"
@@ -9990,7 +11877,7 @@
    {
     "id": "m-o",
     "name": "M-O",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "m o",
      "mo"
@@ -10025,7 +11912,7 @@
    {
     "id": "king-fergus",
     "name": "King Fergus",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "king fergus",
      "fergus"
@@ -10034,7 +11921,7 @@
    {
     "id": "queen-elinor",
     "name": "Queen Elinor",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "queen elinor",
      "elinor"
@@ -10052,7 +11939,7 @@
    {
     "id": "abuelita",
     "name": "Abuelita",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "abuelita",
      "elena rivera"
@@ -10107,7 +11994,7 @@
    {
     "id": "mirage",
     "name": "Mirage",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mirage"
     ]
@@ -11187,9 +13074,113 @@
     "aliases": [
      "lou"
     ]
+   },
+   {
+    "id": "the-abominable-snowman",
+    "name": "The Abominable Snowman",
+    "tier": "rare",
+    "aliases": [
+     "the abominable snowman",
+     "yeti",
+     "abominable snowman",
+     "the yeti"
+    ]
+   },
+   {
+    "id": "gilbert-huph",
+    "name": "Gilbert Huph",
+    "tier": "superRare",
+    "aliases": [
+     "gilbert huph",
+     "huph",
+     "mr huph"
+    ]
+   },
+   {
+    "id": "moonwind",
+    "name": "Moonwind",
+    "tier": "superRare",
+    "aliases": [
+     "moonwind"
+    ]
+   },
+   {
+    "id": "curley",
+    "name": "Curley",
+    "tier": "superRare",
+    "aliases": [
+     "curley"
+    ]
+   },
+   {
+    "id": "questa",
+    "name": "Questa",
+    "tier": "superRare",
+    "aliases": [
+     "questa",
+     "ambassador questa"
+    ]
+   },
+   {
+    "id": "helix",
+    "name": "Helix",
+    "tier": "superRare",
+    "aliases": [
+     "helix",
+     "ambassador helix"
+    ]
+   },
+   {
+    "id": "mabel-tanaka",
+    "name": "Mabel Tanaka",
+    "tier": "rare",
+    "aliases": [
+     "mabel tanaka",
+     "mabel"
+    ]
+   },
+   {
+    "id": "king-george",
+    "name": "King George",
+    "tier": "superRare",
+    "aliases": [
+     "king george",
+     "king george beaver"
+    ]
+   },
+   {
+    "id": "the-seagulls",
+    "name": "The Seagulls",
+    "tier": "rare",
+    "aliases": [
+     "the seagulls",
+     "seagulls",
+     "mine",
+     "mine mine"
+    ]
+   },
+   {
+    "id": "cda",
+    "name": "CDA",
+    "tier": "superRare",
+    "aliases": [
+     "cda",
+     "child detection agency"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "shrek",
+   "donkey",
+   "po",
+   "gru",
+   "minion",
+   "minions",
+   "woody",
+   "buzz",
+   "lightning mcqueen",
+   "mater"
+  ]
  },
  {
   "id": "dmovies-toystory",
@@ -11279,7 +13270,7 @@
    {
     "id": "andy",
     "name": "Andy",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "andy",
      "andy davis"
@@ -11303,7 +13294,8 @@
      "aliens",
      "little green men",
      "alien",
-     "squeeze toy aliens"
+     "squeeze toy aliens",
+     "the claw"
     ]
    },
    {
@@ -11430,10 +13422,11 @@
    {
     "id": "al",
     "name": "Al",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "al",
-     "al mcwhiggin"
+     "al mcwhiggin",
+     "als toy barn guy"
     ]
    },
    {
@@ -11922,9 +13915,30 @@
     "aliases": [
      "snake"
     ]
+   },
+   {
+    "id": "lilypad",
+    "name": "Lilypad",
+    "tier": "superRare",
+    "aliases": [
+     "lilypad"
+    ]
+   },
+   {
+    "id": "dragon",
+    "name": "Dragon",
+    "tier": "superRare",
+    "aliases": [
+     "dragon",
+     "dragon the cat"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "chucky",
+   "annabelle",
+   "ted"
+  ]
  },
  {
   "id": "dmovies-cars",
@@ -11976,7 +13990,7 @@
    {
     "id": "luigi",
     "name": "Luigi",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "luigi"
     ]
@@ -12571,9 +14585,22 @@
      "al oft",
      "blimp"
     ]
+   },
+   {
+    "id": "bessie",
+    "name": "Bessie",
+    "tier": "superRare",
+    "aliases": [
+     "bessie"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "herbie",
+   "optimus prime",
+   "bumblebee",
+   "thomas the tank engine"
+  ]
  },
  {
   "id": "dmovies-dogs",
@@ -12729,7 +14756,7 @@
    {
     "id": "bruno",
     "name": "Bruno",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "bruno"
     ]
@@ -12761,7 +14788,7 @@
    {
     "id": "shadow",
     "name": "Shadow",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "shadow"
     ]
@@ -12769,7 +14796,7 @@
    {
     "id": "chance",
     "name": "Chance",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "chance"
     ]
@@ -12777,7 +14804,7 @@
    {
     "id": "buddy",
     "name": "Buddy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "buddy",
      "air bud"
@@ -13170,9 +15197,36 @@
     "aliases": [
      "zero"
     ]
+   },
+   {
+    "id": "white-fang",
+    "name": "White Fang",
+    "tier": "rare",
+    "aliases": [
+     "white fang"
+    ]
+   },
+   {
+    "id": "brutus",
+    "name": "Brutus",
+    "tier": "superRare",
+    "aliases": [
+     "brutus",
+     "brutus the great dane"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "scooby doo",
+   "clifford",
+   "snoopy",
+   "lassie",
+   "beethoven",
+   "odie",
+   "marley",
+   "hachi",
+   "toto"
+  ]
  },
  {
   "id": "dmovies-cats",
@@ -13223,7 +15277,7 @@
    {
     "id": "figaro",
     "name": "Figaro",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "figaro"
     ]
@@ -13331,7 +15385,7 @@
    {
     "id": "sarabi",
     "name": "Sarabi",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "sarabi"
     ]
@@ -13339,7 +15393,7 @@
    {
     "id": "kiara",
     "name": "Kiara",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "kiara"
     ]
@@ -13357,7 +15411,7 @@
    {
     "id": "mittens",
     "name": "Mittens",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mittens"
     ]
@@ -13389,7 +15443,7 @@
    {
     "id": "sassy",
     "name": "Sassy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sassy"
     ]
@@ -13397,7 +15451,7 @@
    {
     "id": "thackery-binx",
     "name": "Thackery Binx",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "thackery binx",
      "binx"
@@ -13602,9 +15656,52 @@
     "aliases": [
      "mr mittens"
     ]
+   },
+   {
+    "id": "prince-john",
+    "name": "Prince John",
+    "tier": "rare",
+    "aliases": [
+     "prince john"
+    ]
+   },
+   {
+    "id": "king-richard",
+    "name": "King Richard",
+    "tier": "superRare",
+    "aliases": [
+     "king richard"
+    ]
+   },
+   {
+    "id": "aslan",
+    "name": "Aslan",
+    "tier": "rare",
+    "aliases": [
+     "aslan"
+    ]
+   },
+   {
+    "id": "dragon",
+    "name": "Dragon",
+    "tier": "superRare",
+    "aliases": [
+     "dragon",
+     "dragon the cat"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "garfield",
+   "tom",
+   "sylvester",
+   "puss in boots",
+   "salem",
+   "grumpy cat",
+   "hello kitty",
+   "tony the tiger",
+   "hobbs"
+  ]
  },
  {
   "id": "dmovies-birds",
@@ -13656,7 +15753,7 @@
    {
     "id": "kevin",
     "name": "Kevin",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "kevin"
     ]
@@ -13664,7 +15761,7 @@
    {
     "id": "daisy-duck",
     "name": "Daisy Duck",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "daisy duck",
      "daisy"
@@ -13742,7 +15839,7 @@
    {
     "id": "jose-carioca",
     "name": "Jose Carioca",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jose carioca",
      "jose"
@@ -14120,9 +16217,35 @@
     "aliases": [
      "clara cluck"
     ]
+   },
+   {
+    "id": "sam-eagle",
+    "name": "Sam Eagle",
+    "tier": "superRare",
+    "aliases": [
+     "sam eagle",
+     "sam the eagle"
+    ]
+   },
+   {
+    "id": "camilla-the-chicken",
+    "name": "Camilla the Chicken",
+    "tier": "superRare",
+    "aliases": [
+     "camilla the chicken",
+     "camilla"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "tweety",
+   "daffy duck",
+   "woody woodpecker",
+   "big bird",
+   "road runner",
+   "foghorn leghorn",
+   "blu"
+  ]
  },
  {
   "id": "dmovies-sea",
@@ -14188,7 +16311,7 @@
    {
     "id": "ursula",
     "name": "Ursula",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ursula"
     ]
@@ -14293,7 +16416,7 @@
    {
     "id": "bloat",
     "name": "Bloat",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bloat"
     ]
@@ -14301,7 +16424,7 @@
    {
     "id": "peach",
     "name": "Peach",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "peach"
     ]
@@ -14309,7 +16432,7 @@
    {
     "id": "jacques",
     "name": "Jacques",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "jacques"
     ]
@@ -14449,7 +16572,7 @@
    {
     "id": "luca",
     "name": "Luca",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "luca",
      "luca paguro"
@@ -14645,9 +16768,24 @@
      "nessie",
      "ballad of nessie"
     ]
+   },
+   {
+    "id": "davy-jones",
+    "name": "Davy Jones",
+    "tier": "superRare",
+    "aliases": [
+     "davy jones"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "spongebob",
+   "patrick star",
+   "squidward",
+   "jaws",
+   "shamu",
+   "free willy"
+  ]
  },
  {
   "id": "dmovies-rodents",
@@ -14777,7 +16915,7 @@
    {
     "id": "rhino",
     "name": "Rhino",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "rhino"
     ]
@@ -14901,7 +17039,7 @@
    {
     "id": "gadget-hackwrench",
     "name": "Gadget Hackwrench",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "gadget hackwrench",
      "gadget"
@@ -14910,7 +17048,7 @@
    {
     "id": "monterey-jack",
     "name": "Monterey Jack",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "monterey jack"
     ]
@@ -15049,9 +17187,39 @@
      "beaver",
      "the beaver"
     ]
+   },
+   {
+    "id": "rizzo-the-rat",
+    "name": "Rizzo the Rat",
+    "tier": "superRare",
+    "aliases": [
+     "rizzo the rat",
+     "rizzo"
+    ]
+   },
+   {
+    "id": "king-george",
+    "name": "King George",
+    "tier": "superRare",
+    "aliases": [
+     "king george",
+     "king george beaver"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "jerry",
+   "fievel",
+   "stuart little",
+   "speedy gonzales",
+   "splinter",
+   "scrat",
+   "templeton",
+   "pikachu",
+   "alvin",
+   "simon",
+   "theodore"
+  ]
  },
  {
   "id": "dmovies-royalty",
@@ -15171,7 +17339,7 @@
    {
     "id": "queen-elsa",
     "name": "Queen Elsa",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "queen elsa",
      "elsa"
@@ -15489,7 +17657,7 @@
    {
     "id": "chief-tui",
     "name": "Chief Tui",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "chief tui",
      "tui"
@@ -15717,7 +17885,12 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "king henry",
+   "queen elizabeth",
+   "lord farquaad",
+   "prince harry"
+  ]
  },
  {
   "id": "dmovies-places",
@@ -16411,7 +18584,7 @@
    {
     "id": "halloween-town",
     "name": "Halloween Town",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "halloween town"
     ]
@@ -16427,7 +18600,7 @@
    {
     "id": "toontown",
     "name": "Toontown",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "toontown",
      "toon town"
@@ -16870,7 +19043,12 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "hogwarts",
+   "far far away",
+   "bikini bottom",
+   "middle earth"
+  ]
  },
  {
   "id": "dmovies-voice",
@@ -16972,7 +19150,7 @@
    {
     "id": "owen-wilson",
     "name": "Owen Wilson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "owen wilson",
      "wilson"
@@ -16981,7 +19159,7 @@
    {
     "id": "aulii-cravalho",
     "name": "Auli'i Cravalho",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "aulii cravalho",
      "cravalho"
@@ -16990,7 +19168,7 @@
    {
     "id": "albert-brooks",
     "name": "Albert Brooks",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "albert brooks",
      "brooks"
@@ -17078,7 +19256,7 @@
    {
     "id": "mandy-moore",
     "name": "Mandy Moore",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "mandy moore"
     ]
@@ -17254,7 +19432,7 @@
    {
     "id": "angela-lansbury",
     "name": "Angela Lansbury",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "angela lansbury",
      "lansbury"
@@ -17415,7 +19593,7 @@
    {
     "id": "mel-gibson",
     "name": "Mel Gibson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mel gibson",
      "gibson"
@@ -17504,7 +19682,7 @@
    {
     "id": "patrick-warburton",
     "name": "Patrick Warburton",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "patrick warburton",
      "warburton"
@@ -17717,7 +19895,7 @@
    {
     "id": "joan-cusack",
     "name": "Joan Cusack",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "joan cusack",
      "cusack"
@@ -17726,7 +19904,7 @@
    {
     "id": "don-rickles",
     "name": "Don Rickles",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "don rickles",
      "rickles"
@@ -17735,7 +19913,7 @@
    {
     "id": "wallace-shawn",
     "name": "Wallace Shawn",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "wallace shawn",
      "shawn"
@@ -17867,7 +20045,7 @@
    {
     "id": "ed-asner",
     "name": "Ed Asner",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "ed asner",
      "edward asner",
@@ -17894,7 +20072,7 @@
    {
     "id": "larry-the-cable-guy",
     "name": "Larry the Cable Guy",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "larry the cable guy"
     ]
@@ -18342,7 +20520,7 @@
    {
     "id": "jonathan-groff",
     "name": "Jonathan Groff",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jonathan groff",
      "groff"
@@ -18387,7 +20565,7 @@
    {
     "id": "beyonce",
     "name": "Beyoncé",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "beyonce"
     ]
@@ -18395,7 +20573,7 @@
    {
     "id": "donald-glover",
     "name": "Donald Glover",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "donald glover",
      "childish gambino",
@@ -18405,7 +20583,7 @@
    {
     "id": "seth-rogen",
     "name": "Seth Rogen",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "seth rogen",
      "rogen"
@@ -18515,7 +20693,7 @@
    {
     "id": "whoopi-goldberg",
     "name": "Whoopi Goldberg",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "whoopi goldberg",
      "whoopi",
@@ -20878,9 +23056,46 @@
      "lupita",
      "nyongo"
     ]
+   },
+   {
+    "id": "hailee-steinfeld",
+    "name": "Hailee Steinfeld",
+    "tier": "rare",
+    "aliases": [
+     "hailee steinfeld"
+    ]
+   },
+   {
+    "id": "rashida-jones",
+    "name": "Rashida Jones",
+    "tier": "superRare",
+    "aliases": [
+     "rashida jones"
+    ]
+   },
+   {
+    "id": "phil-collins",
+    "name": "Phil Collins",
+    "tier": "rare",
+    "aliases": [
+     "phil collins"
+    ]
+   },
+   {
+    "id": "elton-john",
+    "name": "Elton John",
+    "tier": "rare",
+    "aliases": [
+     "elton john"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "mike myers",
+   "cameron diaz",
+   "jack black",
+   "steve carell"
+  ]
  },
  {
   "id": "dmovies-sequels",
@@ -21418,7 +23633,7 @@
    {
     "id": "freakier-friday",
     "name": "Freakier Friday",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "freakier friday",
      "freaky friday 2",
@@ -21507,7 +23722,7 @@
    {
     "id": "tron-ares",
     "name": "Tron: Ares",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "tron ares"
     ]
@@ -22026,17 +24241,27 @@
      "tangled",
      "before ever after"
     ]
+   },
+   {
+    "id": "toy-story-5",
+    "name": "Toy Story 5",
+    "tier": "common",
+    "aliases": [
+     "toy story 5",
+     "toy story five"
+    ]
    }
   ],
   "reject": [
-   "toy story 5",
    "frozen 3",
    "shrek 2",
    "cars 4",
    "incredibles 3",
    "inside out 3",
    "moana 3",
-   "zootopia 3"
+   "zootopia 3",
+   "despicable me 2",
+   "kung fu panda 2"
   ]
  },
  {
@@ -22124,7 +24349,7 @@
    {
     "id": "merlin",
     "name": "Merlin",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "merlin"
     ]
@@ -22149,7 +24374,7 @@
    {
     "id": "mama-odie",
     "name": "Mama Odie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "mama odie"
     ]
@@ -22177,7 +24402,7 @@
    {
     "id": "mary-sanderson",
     "name": "Mary Sanderson",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "mary sanderson"
     ]
@@ -22185,7 +24410,7 @@
    {
     "id": "sarah-sanderson",
     "name": "Sarah Sanderson",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "sarah sanderson"
     ]
@@ -22235,7 +24460,7 @@
    {
     "id": "te-ka",
     "name": "Te Ka",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "te ka"
     ]
@@ -22251,7 +24476,7 @@
    {
     "id": "yen-sid",
     "name": "Yen Sid",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "yen sid",
      "sorcerer",
@@ -22261,7 +24486,7 @@
    {
     "id": "mushu",
     "name": "Mushu",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mushu"
     ]
@@ -22269,7 +24494,7 @@
    {
     "id": "grandmother-willow",
     "name": "Grandmother Willow",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "grandmother willow"
     ]
@@ -22358,7 +24583,7 @@
    {
     "id": "eglantine-price",
     "name": "Eglantine Price",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "eglantine price",
      "miss price"
@@ -22439,7 +24664,7 @@
    {
     "id": "glinda",
     "name": "Glinda",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "glinda"
     ]
@@ -22492,7 +24717,7 @@
    {
     "id": "magic-mirror",
     "name": "Magic Mirror",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "magic mirror",
      "slave in the magic mirror",
@@ -22580,7 +24805,7 @@
    {
     "id": "bruno-madrigal",
     "name": "Bruno Madrigal",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "bruno madrigal",
      "bruno"
@@ -22606,7 +24831,7 @@
    {
     "id": "jafar",
     "name": "Jafar",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "jafar"
     ]
@@ -22623,7 +24848,7 @@
    {
     "id": "mother-gothel",
     "name": "Mother Gothel",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "mother gothel",
      "gothel"
@@ -22661,7 +24886,7 @@
    {
     "id": "elsa",
     "name": "Elsa",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "elsa",
      "queen elsa",
@@ -22870,7 +25095,7 @@
    {
     "id": "mal",
     "name": "Mal",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mal"
     ]
@@ -22990,9 +25215,24 @@
      "mickey",
      "sorcerers apprentice"
     ]
+   },
+   {
+    "id": "billie",
+    "name": "Billie",
+    "tier": "superRare",
+    "aliases": [
+     "billie",
+     "billie doe"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "harry potter",
+   "gandalf",
+   "dumbledore",
+   "voldemort",
+   "hermione"
+  ]
  },
  {
   "id": "dmovies-abroad",
@@ -23027,7 +25267,7 @@
    {
     "id": "luca",
     "name": "Luca",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "luca"
     ]
@@ -23162,7 +25402,7 @@
    {
     "id": "the-lion-king",
     "name": "The Lion King",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "lion king",
      "the lion king",
@@ -23172,7 +25412,7 @@
    {
     "id": "up",
     "name": "Up",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "up"
     ]
@@ -23180,7 +25420,7 @@
    {
     "id": "cars-2",
     "name": "Cars 2",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "cars two",
      "cars 2"
@@ -23609,6 +25849,47 @@
     "aliases": [
      "muppets most wanted"
     ]
+   },
+   {
+    "id": "aladdin",
+    "name": "Aladdin",
+    "tier": "okay",
+    "aliases": [
+     "aladdin"
+    ]
+   },
+   {
+    "id": "lilo-and-stitch",
+    "name": "Lilo & Stitch",
+    "tier": "superRare",
+    "aliases": [
+     "lilo and stitch"
+    ]
+   },
+   {
+    "id": "pocahontas",
+    "name": "Pocahontas",
+    "tier": "superRare",
+    "aliases": [
+     "pocahontas"
+    ]
+   },
+   {
+    "id": "the-parent-trap-1998",
+    "name": "The Parent Trap (1998)",
+    "tier": "superRare",
+    "aliases": [
+     "the parent trap 1998",
+     "parent trap"
+    ]
+   },
+   {
+    "id": "101-dalmatians-1996",
+    "name": "101 Dalmatians (1996)",
+    "tier": "superRare",
+    "aliases": [
+     "101 dalmatians 1996"
+    ]
    }
   ],
   "reject": []
@@ -23752,7 +26033,7 @@
    {
     "id": "fa-zhou",
     "name": "Fa Zhou",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fa zhou"
     ]
@@ -24073,7 +26354,7 @@
    {
     "id": "mr-banks",
     "name": "Mr. Banks",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "mr banks",
      "george banks"
@@ -24572,7 +26853,10 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "marge simpson",
+   "homer simpson"
+  ]
  },
  {
   "id": "dmovies-objects",
@@ -24586,7 +26870,9 @@
     "aliases": [
      "glass slipper",
      "glass slippers",
-     "slipper"
+     "slipper",
+     "glass shoe",
+     "cinderellas slipper"
     ]
    },
    {
@@ -24597,7 +26883,9 @@
      "magic lamp",
      "lamp",
      "genies lamp",
-     "the lamp"
+     "the lamp",
+     "genie lamp",
+     "aladdins lamp"
     ]
    },
    {
@@ -24627,7 +26915,8 @@
     "aliases": [
      "poisoned apple",
      "poison apple",
-     "apple"
+     "apple",
+     "the apple"
     ]
    },
    {
@@ -24637,7 +26926,9 @@
     "aliases": [
      "enchanted rose",
      "rose",
-     "the rose"
+     "the rose",
+     "beasts rose",
+     "magic rose"
     ]
    },
    {
@@ -24657,7 +26948,9 @@
      "heart of te fiti",
      "heart",
      "te fitis heart",
-     "the heart"
+     "the heart",
+     "heart of tefiti",
+     "green stone"
     ]
    },
    {
@@ -24728,7 +27021,8 @@
     "aliases": [
      "rapunzels hair",
      "magic hair",
-     "hair"
+     "hair",
+     "golden hair"
     ]
    },
    {
@@ -24764,7 +27058,7 @@
    {
     "id": "mary-poppins-carpetbag",
     "name": "Mary Poppins' Carpetbag",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "mary poppins carpetbag",
      "carpetbag",
@@ -24783,7 +27077,7 @@
    {
     "id": "herbie",
     "name": "Herbie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "herbie",
      "love bug",
@@ -24793,7 +27087,7 @@
    {
     "id": "flubber",
     "name": "Flubber",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "flubber"
     ]
@@ -25276,9 +27570,23 @@
     "aliases": [
      "fountain of youth"
     ]
+   },
+   {
+    "id": "hades-potion",
+    "name": "Hades' Potion",
+    "tier": "superRare",
+    "aliases": [
+     "hades potion",
+     "hercules potion"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "one ring",
+   "elder wand",
+   "lightsaber",
+   "sorting hat"
+  ]
  },
  {
   "id": "dmovies-bugs",
@@ -25305,7 +27613,7 @@
    {
     "id": "heimlich",
     "name": "Heimlich",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "heimlich"
     ]
@@ -25313,7 +27621,7 @@
    {
     "id": "hopper",
     "name": "Hopper",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "hopper"
     ]
@@ -25339,7 +27647,7 @@
    {
     "id": "ray",
     "name": "Ray",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "ray",
      "ray the firefly"
@@ -25655,7 +27963,11 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "spider man",
+   "barry b benson",
+   "charlotte"
+  ]
  },
  {
   "id": "dmovies-heroes",
@@ -25709,7 +28021,7 @@
    {
     "id": "lightning-mcqueen",
     "name": "Lightning McQueen",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "lightning mcqueen",
      "mcqueen",
@@ -25730,7 +28042,7 @@
    {
     "id": "tarzan",
     "name": "Tarzan",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "tarzan"
     ]
@@ -25738,7 +28050,7 @@
    {
     "id": "peter-pan",
     "name": "Peter Pan",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "peter pan"
     ]
@@ -25770,7 +28082,7 @@
    {
     "id": "kristoff",
     "name": "Kristoff",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "kristoff"
     ]
@@ -25778,7 +28090,7 @@
    {
     "id": "maui",
     "name": "Maui",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "maui"
     ]
@@ -26149,7 +28461,7 @@
    {
     "id": "prince-charming",
     "name": "Prince Charming",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "prince charming",
      "charming"
@@ -26158,7 +28470,7 @@
    {
     "id": "prince-phillip",
     "name": "Prince Phillip",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "prince phillip",
      "phillip",
@@ -26632,12 +28944,65 @@
      "dale",
      "chip and dale"
     ]
+   },
+   {
+    "id": "edmund-pevensie",
+    "name": "Edmund Pevensie",
+    "tier": "superRare",
+    "aliases": [
+     "edmund pevensie",
+     "edmund"
+    ]
+   },
+   {
+    "id": "shane-gray",
+    "name": "Shane Gray",
+    "tier": "superRare",
+    "aliases": [
+     "shane gray",
+     "shane gray camp rock"
+    ]
+   },
+   {
+    "id": "zed",
+    "name": "Zed",
+    "tier": "superRare",
+    "aliases": [
+     "zed",
+     "zed zombies"
+    ]
+   },
+   {
+    "id": "ben-florian",
+    "name": "Ben Florian",
+    "tier": "superRare",
+    "aliases": [
+     "ben florian",
+     "ben descendants",
+     "prince ben"
+    ]
+   },
+   {
+    "id": "herman-boone",
+    "name": "Herman Boone",
+    "tier": "superRare",
+    "aliases": [
+     "herman boone",
+     "coach boone"
+    ]
    }
   ],
   "reject": [
    "hiccup",
    "shrek",
-   "po"
+   "po",
+   "harry potter",
+   "luke skywalker",
+   "superman",
+   "batman",
+   "spiderman",
+   "iron man",
+   "han solo"
   ]
  },
  {
@@ -26693,7 +29058,7 @@
    {
     "id": "emma-watson",
     "name": "Emma Watson",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "emma watson",
      "watson"
@@ -26720,7 +29085,7 @@
    {
     "id": "will-smith",
     "name": "Will Smith",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "will smith",
      "smith"
@@ -26800,7 +29165,7 @@
    {
     "id": "tim-allen",
     "name": "Tim Allen",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "tim allen",
      "allen"
@@ -26871,7 +29236,7 @@
    {
     "id": "zac-efron",
     "name": "Zac Efron",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "zac efron",
      "efron"
@@ -26898,7 +29263,7 @@
    {
     "id": "dwayne-johnson",
     "name": "Dwayne Johnson",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "dwayne johnson",
      "the rock",
@@ -26986,7 +29351,7 @@
    {
     "id": "fred-macmurray",
     "name": "Fred MacMurray",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fred macmurray",
      "macmurray"
@@ -28017,7 +30382,7 @@
    {
     "id": "hilary-duff",
     "name": "Hilary Duff",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hilary duff",
      "duff"
@@ -28026,7 +30391,7 @@
    {
     "id": "raven-symone",
     "name": "Raven-Symoné",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "raven symone",
      "raven",
@@ -30989,9 +33354,21 @@
      "jason dolley",
      "dolley"
     ]
+   },
+   {
+    "id": "dara-renee",
+    "name": "Dara Reneé",
+    "tier": "superRare",
+    "aliases": [
+     "dara renee"
+    ]
    }
   ],
-  "reject": []
+  "reject": [
+   "tom cruise",
+   "brad pitt",
+   "harrison ford"
+  ]
  },
  {
   "id": "dmovies-henchmen",
@@ -31025,7 +33402,7 @@
    {
     "id": "pain",
     "name": "Pain",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "pain"
     ]
@@ -31033,7 +33410,7 @@
    {
     "id": "panic",
     "name": "Panic",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "panic"
     ]
@@ -31151,7 +33528,7 @@
    {
     "id": "big-baby",
     "name": "Big Baby",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "big baby"
     ]
@@ -31159,7 +33536,7 @@
    {
     "id": "fungus",
     "name": "Fungus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fungus"
     ]
@@ -31167,7 +33544,7 @@
    {
     "id": "mirage",
     "name": "Mirage",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "mirage"
     ]
@@ -31175,7 +33552,7 @@
    {
     "id": "cerberus",
     "name": "Cerberus",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "cerberus"
     ]
@@ -31183,7 +33560,7 @@
    {
     "id": "percy",
     "name": "Percy",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "percy"
     ]
@@ -31191,7 +33568,7 @@
    {
     "id": "wiggins",
     "name": "Wiggins",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "wiggins"
     ]
@@ -31199,7 +33576,7 @@
    {
     "id": "stabbington-brothers",
     "name": "Stabbington Brothers",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "stabbington brothers",
      "stabbington twins",
@@ -31675,7 +34052,11 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "minions",
+   "igor",
+   "flying monkeys"
+  ]
  },
  {
   "id": "dmovies-reptiles",
@@ -31771,7 +34152,7 @@
    {
     "id": "squirt",
     "name": "Squirt",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "squirt"
     ]
@@ -32121,6 +34502,13 @@
     ]
    }
   ],
-  "reject": []
+  "reject": [
+   "godzilla",
+   "toothless",
+   "smaug",
+   "barney",
+   "yoshi",
+   "rango"
+  ]
  }
 ]

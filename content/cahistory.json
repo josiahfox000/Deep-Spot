@@ -323,15 +323,6 @@
     ]
    },
    {
-    "id": "vitus-bering",
-    "name": "Vitus Bering",
-    "tier": "rare",
-    "aliases": [
-     "vitus bering",
-     "bering"
-    ]
-   },
-   {
     "id": "giovanni-da-verrazzano",
     "name": "Giovanni da Verrazzano",
     "tier": "superRare",
@@ -509,6 +500,222 @@
      "henry larsen",
      "larsen"
     ]
+   },
+   {
+    "id": "juan-de-fuca",
+    "name": "Juan de Fuca",
+    "tier": "superRare",
+    "aliases": [
+     "juan de fuca",
+     "de fuca"
+    ]
+   },
+   {
+    "id": "john-meares",
+    "name": "John Meares",
+    "tier": "superRare",
+    "aliases": [
+     "john meares"
+    ]
+   },
+   {
+    "id": "pierre-dugua-de-mons",
+    "name": "Pierre Dugua de Mons",
+    "tier": "superRare",
+    "aliases": [
+     "pierre dugua de mons",
+     "de mons",
+     "sieur de mons"
+    ]
+   },
+   {
+    "id": "daniel-greysolon-duluth",
+    "name": "Daniel Greysolon Duluth",
+    "tier": "superRare",
+    "aliases": [
+     "daniel greysolon duluth",
+     "duluth"
+    ]
+   },
+   {
+    "id": "louis-hennepin",
+    "name": "Louis Hennepin",
+    "tier": "superRare",
+    "aliases": [
+     "louis hennepin",
+     "hennepin"
+    ]
+   },
+   {
+    "id": "robert-bylot",
+    "name": "Robert Bylot",
+    "tier": "superRare",
+    "aliases": [
+     "robert bylot",
+     "bylot"
+    ]
+   },
+   {
+    "id": "christopher-middleton",
+    "name": "Christopher Middleton",
+    "tier": "superRare",
+    "aliases": [
+     "christopher middleton"
+    ]
+   },
+   {
+    "id": "james-knight",
+    "name": "James Knight",
+    "tier": "superRare",
+    "aliases": [
+     "james knight"
+    ]
+   },
+   {
+    "id": "george-nares",
+    "name": "George Nares",
+    "tier": "superRare",
+    "aliases": [
+     "george nares"
+    ]
+   },
+   {
+    "id": "otto-sverdrup",
+    "name": "Otto Sverdrup",
+    "tier": "superRare",
+    "aliases": [
+     "otto sverdrup",
+     "sverdrup"
+    ]
+   },
+   {
+    "id": "knud-rasmussen",
+    "name": "Knud Rasmussen",
+    "tier": "superRare",
+    "aliases": [
+     "knud rasmussen",
+     "rasmussen"
+    ]
+   },
+   {
+    "id": "francis-mcclintock",
+    "name": "Francis McClintock",
+    "tier": "superRare",
+    "aliases": [
+     "francis mcclintock",
+     "mcclintock",
+     "leopold mcclintock"
+    ]
+   },
+   {
+    "id": "edward-belcher",
+    "name": "Edward Belcher",
+    "tier": "superRare",
+    "aliases": [
+     "edward belcher"
+    ]
+   },
+   {
+    "id": "peter-puget",
+    "name": "Peter Puget",
+    "tier": "superRare",
+    "aliases": [
+     "peter puget"
+    ]
+   },
+   {
+    "id": "dionisio-alcala-galiano",
+    "name": "Dionisio Alcalá Galiano",
+    "tier": "superRare",
+    "aliases": [
+     "dionisio alcala galiano",
+     "galiano"
+    ]
+   },
+   {
+    "id": "alessandro-malaspina",
+    "name": "Alessandro Malaspina",
+    "tier": "superRare",
+    "aliases": [
+     "alessandro malaspina",
+     "malaspina"
+    ]
+   },
+   {
+    "id": "esteban-jose-martinez",
+    "name": "Esteban José Martínez",
+    "tier": "superRare",
+    "aliases": [
+     "esteban jose martinez",
+     "martinez"
+    ]
+   },
+   {
+    "id": "alexander-henry",
+    "name": "Alexander Henry",
+    "tier": "superRare",
+    "aliases": [
+     "alexander henry"
+    ]
+   },
+   {
+    "id": "miguel-corte-real",
+    "name": "Miguel Corte-Real",
+    "tier": "superRare",
+    "aliases": [
+     "miguel corte real"
+    ]
+   },
+   {
+    "id": "joao-fernandes-lavrador",
+    "name": "João Fernandes Lavrador",
+    "tier": "superRare",
+    "aliases": [
+     "joao fernandes lavrador",
+     "lavrador"
+    ]
+   },
+   {
+    "id": "estevao-gomes",
+    "name": "Estêvão Gomes",
+    "tier": "superRare",
+    "aliases": [
+     "estevao gomes"
+    ]
+   },
+   {
+    "id": "humphrey-gilbert",
+    "name": "Humphrey Gilbert",
+    "tier": "superRare",
+    "aliases": [
+     "humphrey gilbert"
+    ]
+   },
+   {
+    "id": "john-guy",
+    "name": "John Guy",
+    "tier": "superRare",
+    "aliases": [
+     "john guy"
+    ]
+   },
+   {
+    "id": "francis-crozier",
+    "name": "Francis Crozier",
+    "tier": "superRare",
+    "aliases": [
+     "francis crozier",
+     "crozier"
+    ]
+   },
+   {
+    "id": "joseph-elzear-bernier",
+    "name": "Joseph-Elzéar Bernier",
+    "tier": "superRare",
+    "aliases": [
+     "joseph elzear bernier",
+     "bernier"
+    ]
    }
   ],
   "reject": [
@@ -519,7 +726,12 @@
    "magellan",
    "marco polo",
    "hernando de soto",
-   "ponce de leon"
+   "ponce de leon",
+   "vitus bering",
+   "bering",
+   "amerigo vespucci",
+   "robert peary",
+   "peary"
   ]
  },
  {
@@ -690,7 +902,7 @@
    {
     "id": "sacagawea",
     "name": "Sacagawea",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "sacagawea",
      "sacajawea",
@@ -917,6 +1129,202 @@
      "toussaint charbonneau",
      "charbonneau"
     ]
+   },
+   {
+    "id": "wilson-price-hunt",
+    "name": "Wilson Price Hunt",
+    "tier": "superRare",
+    "aliases": [
+     "wilson price hunt"
+    ]
+   },
+   {
+    "id": "robert-stuart",
+    "name": "Robert Stuart",
+    "tier": "superRare",
+    "aliases": [
+     "robert stuart"
+    ]
+   },
+   {
+    "id": "david-douglas",
+    "name": "David Douglas",
+    "tier": "superRare",
+    "aliases": [
+     "david douglas"
+    ]
+   },
+   {
+    "id": "jedediah-smith",
+    "name": "Jedediah Smith",
+    "tier": "superRare",
+    "aliases": [
+     "jedediah smith"
+    ]
+   },
+   {
+    "id": "john-c-fremont",
+    "name": "John C. Frémont",
+    "tier": "superRare",
+    "aliases": [
+     "john c fremont",
+     "fremont",
+     "john fremont"
+    ]
+   },
+   {
+    "id": "benjamin-bonneville",
+    "name": "Benjamin Bonneville",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin bonneville",
+     "bonneville"
+    ]
+   },
+   {
+    "id": "alexander-ross",
+    "name": "Alexander Ross",
+    "tier": "superRare",
+    "aliases": [
+     "alexander ross"
+    ]
+   },
+   {
+    "id": "gabriel-franchere",
+    "name": "Gabriel Franchère",
+    "tier": "superRare",
+    "aliases": [
+     "gabriel franchere",
+     "franchere"
+    ]
+   },
+   {
+    "id": "john-mcloughlin",
+    "name": "John McLoughlin",
+    "tier": "superRare",
+    "aliases": [
+     "john mcloughlin",
+     "mcloughlin"
+    ]
+   },
+   {
+    "id": "samuel-black",
+    "name": "Samuel Black",
+    "tier": "superRare",
+    "aliases": [
+     "samuel black"
+    ]
+   },
+   {
+    "id": "george-simpson",
+    "name": "George Simpson",
+    "tier": "superRare",
+    "aliases": [
+     "george simpson"
+    ]
+   },
+   {
+    "id": "gonzalo-lopez-de-haro",
+    "name": "Gonzalo López de Haro",
+    "tier": "superRare",
+    "aliases": [
+     "gonzalo lopez de haro",
+     "lopez de haro"
+    ]
+   },
+   {
+    "id": "jacinto-caamano",
+    "name": "Jacinto Caamaño",
+    "tier": "superRare",
+    "aliases": [
+     "jacinto caamano",
+     "caamano"
+    ]
+   },
+   {
+    "id": "aleksandr-baranov",
+    "name": "Aleksandr Baranov",
+    "tier": "superRare",
+    "aliases": [
+     "aleksandr baranov",
+     "baranov"
+    ]
+   },
+   {
+    "id": "grigory-shelikhov",
+    "name": "Grigory Shelikhov",
+    "tier": "superRare",
+    "aliases": [
+     "grigory shelikhov",
+     "shelikhov"
+    ]
+   },
+   {
+    "id": "georg-steller",
+    "name": "Georg Steller",
+    "tier": "superRare",
+    "aliases": [
+     "georg steller",
+     "steller"
+    ]
+   },
+   {
+    "id": "james-colnett",
+    "name": "James Colnett",
+    "tier": "superRare",
+    "aliases": [
+     "james colnett"
+    ]
+   },
+   {
+    "id": "john-ledyard",
+    "name": "John Ledyard",
+    "tier": "superRare",
+    "aliases": [
+     "john ledyard"
+    ]
+   },
+   {
+    "id": "william-bligh",
+    "name": "William Bligh",
+    "tier": "superRare",
+    "aliases": [
+     "william bligh",
+     "bligh",
+     "captain bligh"
+    ]
+   },
+   {
+    "id": "york",
+    "name": "York",
+    "tier": "superRare",
+    "aliases": [
+     "york"
+    ]
+   },
+   {
+    "id": "john-colter",
+    "name": "John Colter",
+    "tier": "superRare",
+    "aliases": [
+     "john colter"
+    ]
+   },
+   {
+    "id": "patrick-gass",
+    "name": "Patrick Gass",
+    "tier": "superRare",
+    "aliases": [
+     "patrick gass"
+    ]
+   },
+   {
+    "id": "george-drouillard",
+    "name": "George Drouillard",
+    "tier": "superRare",
+    "aliases": [
+     "george drouillard"
+    ]
    }
   ],
   "reject": [
@@ -924,7 +1332,11 @@
    "juan cabrillo",
    "christopher columbus",
    "columbus",
-   "magellan"
+   "magellan",
+   "thomas jefferson",
+   "daniel boone",
+   "davy crockett",
+   "francis drake"
   ]
  },
  {
@@ -964,7 +1376,7 @@
    {
     "id": "pierre-esprit-radisson",
     "name": "Pierre-Esprit Radisson",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "pierre esprit radisson",
      "radisson",
@@ -1061,7 +1473,7 @@
    {
     "id": "kit-carson",
     "name": "Kit Carson",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "kit carson",
      "carson"
@@ -1079,7 +1491,7 @@
    {
     "id": "hugh-glass",
     "name": "Hugh Glass",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "hugh glass",
      "glass"
@@ -1322,10 +1734,269 @@
     "aliases": [
      "puget sound agricultural company"
     ]
+   },
+   {
+    "id": "daniel-boone",
+    "name": "Daniel Boone",
+    "tier": "rare",
+    "aliases": [
+     "daniel boone",
+     "boone"
+    ]
+   },
+   {
+    "id": "antoine-robidoux",
+    "name": "Antoine Robidoux",
+    "tier": "superRare",
+    "aliases": [
+     "antoine robidoux"
+    ]
+   },
+   {
+    "id": "etienne-provost",
+    "name": "Étienne Provost",
+    "tier": "superRare",
+    "aliases": [
+     "etienne provost"
+    ]
+   },
+   {
+    "id": "joseph-walker",
+    "name": "Joseph Walker",
+    "tier": "superRare",
+    "aliases": [
+     "joseph walker"
+    ]
+   },
+   {
+    "id": "thomas-fitzpatrick",
+    "name": "Thomas Fitzpatrick",
+    "tier": "superRare",
+    "aliases": [
+     "thomas fitzpatrick"
+    ]
+   },
+   {
+    "id": "william-sublette",
+    "name": "William Sublette",
+    "tier": "superRare",
+    "aliases": [
+     "william sublette",
+     "sublette"
+    ]
+   },
+   {
+    "id": "jean-baptiste-charbonneau",
+    "name": "Jean Baptiste Charbonneau",
+    "tier": "superRare",
+    "aliases": [
+     "jean baptiste charbonneau"
+    ]
+   },
+   {
+    "id": "pierre-chouteau",
+    "name": "Pierre Chouteau",
+    "tier": "superRare",
+    "aliases": [
+     "pierre chouteau",
+     "chouteau"
+    ]
+   },
+   {
+    "id": "auguste-chouteau",
+    "name": "Auguste Chouteau",
+    "tier": "superRare",
+    "aliases": [
+     "auguste chouteau"
+    ]
+   },
+   {
+    "id": "pierre-laclede",
+    "name": "Pierre Laclède",
+    "tier": "superRare",
+    "aliases": [
+     "pierre laclede",
+     "laclede"
+    ]
+   },
+   {
+    "id": "ramsay-crooks",
+    "name": "Ramsay Crooks",
+    "tier": "superRare",
+    "aliases": [
+     "ramsay crooks"
+    ]
+   },
+   {
+    "id": "wilson-price-hunt",
+    "name": "Wilson Price Hunt",
+    "tier": "superRare",
+    "aliases": [
+     "wilson price hunt"
+    ]
+   },
+   {
+    "id": "alexander-ross",
+    "name": "Alexander Ross",
+    "tier": "superRare",
+    "aliases": [
+     "alexander ross"
+    ]
+   },
+   {
+    "id": "duncan-mcdougall",
+    "name": "Duncan McDougall",
+    "tier": "superRare",
+    "aliases": [
+     "duncan mcdougall"
+    ]
+   },
+   {
+    "id": "donald-mckenzie",
+    "name": "Donald McKenzie",
+    "tier": "superRare",
+    "aliases": [
+     "donald mckenzie"
+    ]
+   },
+   {
+    "id": "peter-fidler",
+    "name": "Peter Fidler",
+    "tier": "superRare",
+    "aliases": [
+     "peter fidler"
+    ]
+   },
+   {
+    "id": "philip-turnor",
+    "name": "Philip Turnor",
+    "tier": "superRare",
+    "aliases": [
+     "philip turnor"
+    ]
+   },
+   {
+    "id": "james-knight",
+    "name": "James Knight",
+    "tier": "superRare",
+    "aliases": [
+     "james knight"
+    ]
+   },
+   {
+    "id": "john-rae",
+    "name": "John Rae",
+    "tier": "superRare",
+    "aliases": [
+     "john rae"
+    ]
+   },
+   {
+    "id": "jean-baptiste-point-du-sable",
+    "name": "Jean Baptiste Point du Sable",
+    "tier": "superRare",
+    "aliases": [
+     "jean baptiste point du sable",
+     "du sable",
+     "point du sable"
+    ]
+   },
+   {
+    "id": "charles-de-langlade",
+    "name": "Charles de Langlade",
+    "tier": "superRare",
+    "aliases": [
+     "charles de langlade"
+    ]
+   },
+   {
+    "id": "george-drouillard",
+    "name": "George Drouillard",
+    "tier": "superRare",
+    "aliases": [
+     "george drouillard"
+    ]
+   },
+   {
+    "id": "andrew-henry",
+    "name": "Andrew Henry",
+    "tier": "superRare",
+    "aliases": [
+     "andrew henry"
+    ]
+   },
+   {
+    "id": "nathaniel-wyeth",
+    "name": "Nathaniel Wyeth",
+    "tier": "superRare",
+    "aliases": [
+     "nathaniel wyeth"
+    ]
+   },
+   {
+    "id": "benjamin-bonneville",
+    "name": "Benjamin Bonneville",
+    "tier": "superRare",
+    "aliases": [
+     "benjamin bonneville"
+    ]
+   },
+   {
+    "id": "old-bill-williams",
+    "name": "Old Bill Williams",
+    "tier": "superRare",
+    "aliases": [
+     "old bill williams",
+     "bill williams"
+    ]
+   },
+   {
+    "id": "john-johnston",
+    "name": "John Johnston",
+    "tier": "superRare",
+    "aliases": [
+     "john johnston"
+    ]
+   },
+   {
+    "id": "columbia-fur-company",
+    "name": "Columbia Fur Company",
+    "tier": "superRare",
+    "aliases": [
+     "columbia fur company"
+    ]
+   },
+   {
+    "id": "missouri-fur-company",
+    "name": "Missouri Fur Company",
+    "tier": "superRare",
+    "aliases": [
+     "missouri fur company"
+    ]
+   },
+   {
+    "id": "revillon-freres",
+    "name": "Revillon Frères",
+    "tier": "superRare",
+    "aliases": [
+     "revillon freres"
+    ]
+   },
+   {
+    "id": "liver-eating-johnson",
+    "name": "Liver-Eating Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "liver eating johnson",
+     "jeremiah johnson"
+    ]
    }
   ],
   "reject": [
-   "hudson river company"
+   "hudson river company",
+   "davy crockett",
+   "daniel day lewis",
+   "lewis and clark"
   ]
  },
  {
@@ -1363,7 +2034,7 @@
    {
     "id": "york-factory",
     "name": "York Factory",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "york factory"
     ]
@@ -1371,9 +2042,11 @@
    {
     "id": "fort-william",
     "name": "Fort William",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
-     "fort william"
+     "fort william",
+     "fort kaministiquia",
+     "kaministiquia"
     ]
    },
    {
@@ -1388,7 +2061,7 @@
    {
     "id": "fort-garry",
     "name": "Fort Garry",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fort garry",
      "upper fort garry"
@@ -1423,12 +2096,13 @@
    },
    {
     "id": "fort-george-prince-george",
-    "name": "Fort George (Prince George)",
+    "name": "Fort George",
     "tier": "superRare",
     "aliases": [
      "fort george prince george",
      "fort george",
-     "prince george"
+     "prince george",
+     "fort george astoria"
     ]
    },
    {
@@ -1777,6 +2451,261 @@
     "aliases": [
      "fort ross"
     ]
+   },
+   {
+    "id": "spokane-house",
+    "name": "Spokane House",
+    "tier": "superRare",
+    "aliases": [
+     "spokane house",
+     "fort spokane"
+    ]
+   },
+   {
+    "id": "fort-umpqua",
+    "name": "Fort Umpqua",
+    "tier": "superRare",
+    "aliases": [
+     "fort umpqua"
+    ]
+   },
+   {
+    "id": "kootenae-house",
+    "name": "Kootenae House",
+    "tier": "superRare",
+    "aliases": [
+     "kootenae house"
+    ]
+   },
+   {
+    "id": "fort-norman",
+    "name": "Fort Norman",
+    "tier": "superRare",
+    "aliases": [
+     "fort norman"
+    ]
+   },
+   {
+    "id": "fort-stikine",
+    "name": "Fort Stikine",
+    "tier": "superRare",
+    "aliases": [
+     "fort stikine"
+    ]
+   },
+   {
+    "id": "fort-nanaimo",
+    "name": "Fort Nanaimo",
+    "tier": "superRare",
+    "aliases": [
+     "fort nanaimo",
+     "nanaimo bastion"
+    ]
+   },
+   {
+    "id": "fort-reliance",
+    "name": "Fort Reliance",
+    "tier": "superRare",
+    "aliases": [
+     "fort reliance"
+    ]
+   },
+   {
+    "id": "fort-frances",
+    "name": "Fort Frances",
+    "tier": "superRare",
+    "aliases": [
+     "fort frances"
+    ]
+   },
+   {
+    "id": "fort-st-joseph",
+    "name": "Fort St. Joseph",
+    "tier": "superRare",
+    "aliases": [
+     "fort st joseph",
+     "fort saint joseph"
+    ]
+   },
+   {
+    "id": "fort-pontchartrain",
+    "name": "Fort Pontchartrain",
+    "tier": "superRare",
+    "aliases": [
+     "fort pontchartrain",
+     "fort detroit"
+    ]
+   },
+   {
+    "id": "fort-chimo",
+    "name": "Fort Chimo",
+    "tier": "superRare",
+    "aliases": [
+     "fort chimo"
+    ]
+   },
+   {
+    "id": "rupert-house",
+    "name": "Rupert House",
+    "tier": "superRare",
+    "aliases": [
+     "rupert house",
+     "fort charles"
+    ]
+   },
+   {
+    "id": "fort-bourbon",
+    "name": "Fort Bourbon",
+    "tier": "superRare",
+    "aliases": [
+     "fort bourbon"
+    ]
+   },
+   {
+    "id": "fort-la-reine",
+    "name": "Fort La Reine",
+    "tier": "superRare",
+    "aliases": [
+     "fort la reine"
+    ]
+   },
+   {
+    "id": "fort-rouge",
+    "name": "Fort Rouge",
+    "tier": "superRare",
+    "aliases": [
+     "fort rouge"
+    ]
+   },
+   {
+    "id": "fort-gibraltar",
+    "name": "Fort Gibraltar",
+    "tier": "superRare",
+    "aliases": [
+     "fort gibraltar"
+    ]
+   },
+   {
+    "id": "fort-douglas",
+    "name": "Fort Douglas",
+    "tier": "superRare",
+    "aliases": [
+     "fort douglas"
+    ]
+   },
+   {
+    "id": "fort-esperance",
+    "name": "Fort Espérance",
+    "tier": "superRare",
+    "aliases": [
+     "fort esperance"
+    ]
+   },
+   {
+    "id": "fort-ellice",
+    "name": "Fort Ellice",
+    "tier": "superRare",
+    "aliases": [
+     "fort ellice"
+    ]
+   },
+   {
+    "id": "fort-pelly",
+    "name": "Fort Pelly",
+    "tier": "superRare",
+    "aliases": [
+     "fort pelly"
+    ]
+   },
+   {
+    "id": "fort-a-la-corne",
+    "name": "Fort à la Corne",
+    "tier": "superRare",
+    "aliases": [
+     "fort a la corne"
+    ]
+   },
+   {
+    "id": "fort-augustus",
+    "name": "Fort Augustus",
+    "tier": "superRare",
+    "aliases": [
+     "fort augustus"
+    ]
+   },
+   {
+    "id": "fort-assiniboine",
+    "name": "Fort Assiniboine",
+    "tier": "superRare",
+    "aliases": [
+     "fort assiniboine"
+    ]
+   },
+   {
+    "id": "brandon-house",
+    "name": "Brandon House",
+    "tier": "superRare",
+    "aliases": [
+     "brandon house"
+    ]
+   },
+   {
+    "id": "fort-union",
+    "name": "Fort Union",
+    "tier": "superRare",
+    "aliases": [
+     "fort union"
+    ]
+   },
+   {
+    "id": "fort-benton",
+    "name": "Fort Benton",
+    "tier": "superRare",
+    "aliases": [
+     "fort benton"
+    ]
+   },
+   {
+    "id": "fort-laramie",
+    "name": "Fort Laramie",
+    "tier": "superRare",
+    "aliases": [
+     "fort laramie"
+    ]
+   },
+   {
+    "id": "fort-bridger",
+    "name": "Fort Bridger",
+    "tier": "superRare",
+    "aliases": [
+     "fort bridger"
+    ]
+   },
+   {
+    "id": "bent-s-fort",
+    "name": "Bent's Fort",
+    "tier": "superRare",
+    "aliases": [
+     "bent s fort",
+     "bents fort"
+    ]
+   },
+   {
+    "id": "fort-pierre",
+    "name": "Fort Pierre",
+    "tier": "superRare",
+    "aliases": [
+     "fort pierre"
+    ]
+   },
+   {
+    "id": "fort-whoop-up",
+    "name": "Fort Whoop-Up",
+    "tier": "superRare",
+    "aliases": [
+     "fort whoop up",
+     "whoop up"
+    ]
    }
   ],
   "reject": [
@@ -1784,7 +2713,14 @@
    "fort knox",
    "fort sumter",
    "fort mchenry",
-   "fort worth"
+   "fort worth",
+   "fort clatsop",
+   "fort bellingham",
+   "fort steele",
+   "fort calgary",
+   "fort walsh",
+   "fort lewis",
+   "fort ticonderoga"
   ]
  },
  {
@@ -1870,7 +2806,7 @@
    {
     "id": "louis-riel",
     "name": "Louis Riel",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "louis riel",
      "riel"
@@ -2180,6 +3116,32 @@
      "robert carrall",
      "carrall"
     ]
+   },
+   {
+    "id": "hewitt-bernard",
+    "name": "Hewitt Bernard",
+    "tier": "superRare",
+    "aliases": [
+     "hewitt bernard"
+    ]
+   },
+   {
+    "id": "frederick-haultain",
+    "name": "Frederick Haultain",
+    "tier": "superRare",
+    "aliases": [
+     "frederick haultain",
+     "haultain"
+    ]
+   },
+   {
+    "id": "john-amagoalik",
+    "name": "John Amagoalik",
+    "tier": "superRare",
+    "aliases": [
+     "john amagoalik",
+     "amagoalik"
+    ]
    }
   ],
   "reject": [
@@ -2187,7 +3149,11 @@
    "george washington",
    "thomas jefferson",
    "benjamin franklin",
-   "john adams"
+   "john adams",
+   "lord monck",
+   "alexander mackenzie",
+   "wilfrid laurier",
+   "queen victoria"
   ]
  },
  {
@@ -2198,7 +3164,7 @@
    {
     "id": "isaac-brock",
     "name": "Isaac Brock",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "isaac brock",
      "brock",
@@ -2209,7 +3175,7 @@
    {
     "id": "tecumseh",
     "name": "Tecumseh",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "tecumseh",
      "tecumtha",
@@ -2219,7 +3185,7 @@
    {
     "id": "laura-secord",
     "name": "Laura Secord",
-    "tier": "common",
+    "tier": "rare",
     "aliases": [
      "laura secord",
      "secord"
@@ -2255,13 +3221,14 @@
      "white house burned",
      "washington burned",
      "burning of the capitol",
-     "white house burning"
+     "white house burning",
+     "burning of the white house 1814"
     ]
    },
    {
     "id": "francis-scott-key",
     "name": "Francis Scott Key",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "francis scott key",
      "scott key"
@@ -2270,7 +3237,7 @@
    {
     "id": "the-star-spangled-banner",
     "name": "The Star-Spangled Banner",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "the star spangled banner",
      "star spangled banner",
@@ -2320,7 +3287,7 @@
    {
     "id": "battle-of-queenston-heights",
     "name": "Battle of Queenston Heights",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "battle of queenston heights",
      "queenston heights",
@@ -2746,6 +3713,289 @@
      "uncle sam",
      "samuel wilson"
     ]
+   },
+   {
+    "id": "battle-of-north-point",
+    "name": "Battle of North Point",
+    "tier": "superRare",
+    "aliases": [
+     "battle of north point"
+    ]
+   },
+   {
+    "id": "battle-of-fort-dearborn",
+    "name": "Battle of Fort Dearborn",
+    "tier": "superRare",
+    "aliases": [
+     "battle of fort dearborn",
+     "fort dearborn"
+    ]
+   },
+   {
+    "id": "capture-of-fort-niagara",
+    "name": "Capture of Fort Niagara",
+    "tier": "superRare",
+    "aliases": [
+     "capture of fort niagara",
+     "fort niagara"
+    ]
+   },
+   {
+    "id": "battle-of-lacolle-mills",
+    "name": "Battle of Lacolle Mills",
+    "tier": "superRare",
+    "aliases": [
+     "battle of lacolle mills"
+    ]
+   },
+   {
+    "id": "battle-of-ogdensburg",
+    "name": "Battle of Ogdensburg",
+    "tier": "superRare",
+    "aliases": [
+     "battle of ogdensburg"
+    ]
+   },
+   {
+    "id": "burning-of-newark",
+    "name": "Burning of Newark",
+    "tier": "superRare",
+    "aliases": [
+     "burning of newark"
+    ]
+   },
+   {
+    "id": "burning-of-buffalo",
+    "name": "Burning of Buffalo",
+    "tier": "superRare",
+    "aliases": [
+     "burning of buffalo"
+    ]
+   },
+   {
+    "id": "war-hawks",
+    "name": "War Hawks",
+    "tier": "superRare",
+    "aliases": [
+     "war hawks"
+    ]
+   },
+   {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "tier": "superRare",
+    "aliases": [
+     "henry clay"
+    ]
+   },
+   {
+    "id": "john-c-calhoun",
+    "name": "John C. Calhoun",
+    "tier": "superRare",
+    "aliases": [
+     "john c calhoun",
+     "calhoun"
+    ]
+   },
+   {
+    "id": "orders-in-council",
+    "name": "Orders in Council",
+    "tier": "superRare",
+    "aliases": [
+     "orders in council"
+    ]
+   },
+   {
+    "id": "embargo-act",
+    "name": "Embargo Act",
+    "tier": "superRare",
+    "aliases": [
+     "embargo act"
+    ]
+   },
+   {
+    "id": "chesapeake-leopard-affair",
+    "name": "Chesapeake–Leopard affair",
+    "tier": "superRare",
+    "aliases": [
+     "chesapeake leopard affair"
+    ]
+   },
+   {
+    "id": "stephen-decatur",
+    "name": "Stephen Decatur",
+    "tier": "superRare",
+    "aliases": [
+     "stephen decatur",
+     "decatur"
+    ]
+   },
+   {
+    "id": "uss-essex",
+    "name": "USS Essex",
+    "tier": "superRare",
+    "aliases": [
+     "uss essex"
+    ]
+   },
+   {
+    "id": "hms-guerriere",
+    "name": "HMS Guerriere",
+    "tier": "superRare",
+    "aliases": [
+     "hms guerriere",
+     "guerriere"
+    ]
+   },
+   {
+    "id": "isaac-chauncey",
+    "name": "Isaac Chauncey",
+    "tier": "superRare",
+    "aliases": [
+     "isaac chauncey"
+    ]
+   },
+   {
+    "id": "james-lucas-yeo",
+    "name": "James Lucas Yeo",
+    "tier": "superRare",
+    "aliases": [
+     "james lucas yeo",
+     "james yeo"
+    ]
+   },
+   {
+    "id": "robert-barclay",
+    "name": "Robert Barclay",
+    "tier": "superRare",
+    "aliases": [
+     "robert barclay"
+    ]
+   },
+   {
+    "id": "canadian-voltigeurs",
+    "name": "Canadian Voltigeurs",
+    "tier": "superRare",
+    "aliases": [
+     "canadian voltigeurs",
+     "voltigeurs"
+    ]
+   },
+   {
+    "id": "black-hawk",
+    "name": "Black Hawk",
+    "tier": "superRare",
+    "aliases": [
+     "black hawk"
+    ]
+   },
+   {
+    "id": "creek-war",
+    "name": "Creek War",
+    "tier": "superRare",
+    "aliases": [
+     "creek war",
+     "red stick war"
+    ]
+   },
+   {
+    "id": "fort-mims",
+    "name": "Fort Mims",
+    "tier": "superRare",
+    "aliases": [
+     "fort mims"
+    ]
+   },
+   {
+    "id": "davy-crockett",
+    "name": "Davy Crockett",
+    "tier": "superRare",
+    "aliases": [
+     "davy crockett",
+     "crockett"
+    ]
+   },
+   {
+    "id": "sam-houston",
+    "name": "Sam Houston",
+    "tier": "superRare",
+    "aliases": [
+     "sam houston"
+    ]
+   },
+   {
+    "id": "edward-pakenham",
+    "name": "Edward Pakenham",
+    "tier": "superRare",
+    "aliases": [
+     "edward pakenham",
+     "pakenham"
+    ]
+   },
+   {
+    "id": "richard-mentor-johnson",
+    "name": "Richard Mentor Johnson",
+    "tier": "superRare",
+    "aliases": [
+     "richard mentor johnson"
+    ]
+   },
+   {
+    "id": "coloured-corps",
+    "name": "Coloured Corps",
+    "tier": "superRare",
+    "aliases": [
+     "coloured corps"
+    ]
+   },
+   {
+    "id": "richard-pierpoint",
+    "name": "Richard Pierpoint",
+    "tier": "superRare",
+    "aliases": [
+     "richard pierpoint"
+    ]
+   },
+   {
+    "id": "fort-stephenson",
+    "name": "Fort Stephenson",
+    "tier": "superRare",
+    "aliases": [
+     "fort stephenson"
+    ]
+   },
+   {
+    "id": "fort-malden",
+    "name": "Fort Malden",
+    "tier": "superRare",
+    "aliases": [
+     "fort malden"
+    ]
+   },
+   {
+    "id": "fort-york",
+    "name": "Fort York",
+    "tier": "superRare",
+    "aliases": [
+     "fort york"
+    ]
+   },
+   {
+    "id": "fort-wellington",
+    "name": "Fort Wellington",
+    "tier": "superRare",
+    "aliases": [
+     "fort wellington"
+    ]
+   },
+   {
+    "id": "mr-madison-s-war",
+    "name": "Mr. Madison's War",
+    "tier": "superRare",
+    "aliases": [
+     "mr madison s war",
+     "mr madisons war"
+    ]
    }
   ],
   "reject": [
@@ -2755,7 +4005,10 @@
    "bunker hill",
    "yorktown",
    "george washington",
-   "lexington and concord"
+   "lexington and concord",
+   "alamo",
+   "abraham lincoln",
+   "valley forge"
   ]
  },
  {
@@ -2809,7 +4062,7 @@
    {
     "id": "chilkoot-pass",
     "name": "Chilkoot Pass",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "chilkoot pass",
      "chilkoot",
@@ -2967,7 +4220,7 @@
    {
     "id": "jack-london",
     "name": "Jack London",
-    "tier": "okay",
+    "tier": "common",
     "aliases": [
      "jack london",
      "london"
@@ -3214,7 +4467,7 @@
    {
     "id": "the-call-of-the-wild",
     "name": "The Call of the Wild",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "the call of the wild",
      "call of the wild"
@@ -3255,13 +4508,241 @@
      "palace grand theatre",
      "palace grand"
     ]
+   },
+   {
+    "id": "gold",
+    "name": "Gold",
+    "tier": "common",
+    "aliases": [
+     "gold",
+     "gold nugget",
+     "gold nuggets",
+     "gold dust"
+    ]
+   },
+   {
+    "id": "stampeders",
+    "name": "Stampeders",
+    "tier": "rare",
+    "aliases": [
+     "stampeders",
+     "stampeder",
+     "prospectors",
+     "prospector",
+     "miners",
+     "gold miners"
+    ]
+   },
+   {
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "tier": "superRare",
+    "aliases": [
+     "pickaxe",
+     "pick axe",
+     "pick"
+    ]
+   },
+   {
+    "id": "mining-claim",
+    "name": "Mining claim",
+    "tier": "superRare",
+    "aliases": [
+     "mining claim",
+     "claim",
+     "claims",
+     "staking a claim"
+    ]
+   },
+   {
+    "id": "saloons",
+    "name": "Saloons",
+    "tier": "superRare",
+    "aliases": [
+     "saloons",
+     "saloon"
+    ]
+   },
+   {
+    "id": "dance-hall-girls",
+    "name": "Dance hall girls",
+    "tier": "superRare",
+    "aliases": [
+     "dance hall girls",
+     "dance hall"
+    ]
+   },
+   {
+    "id": "sternwheelers",
+    "name": "Sternwheelers",
+    "tier": "superRare",
+    "aliases": [
+     "sternwheelers",
+     "sternwheeler",
+     "paddlewheeler",
+     "steamboat"
+    ]
+   },
+   {
+    "id": "charles-constantine",
+    "name": "Charles Constantine",
+    "tier": "superRare",
+    "aliases": [
+     "charles constantine"
+    ]
+   },
+   {
+    "id": "gold-rush-chaplin-film",
+    "name": "The Gold Rush (Chaplin film)",
+    "tier": "superRare",
+    "aliases": [
+     "gold rush chaplin film",
+     "gold rush",
+     "charlie chaplin"
+    ]
+   },
+   {
+    "id": "buck",
+    "name": "Buck",
+    "tier": "superRare",
+    "aliases": [
+     "buck"
+    ]
+   },
+   {
+    "id": "frank-reid",
+    "name": "Frank Reid",
+    "tier": "superRare",
+    "aliases": [
+     "frank reid"
+    ]
+   },
+   {
+    "id": "lake-lindeman",
+    "name": "Lake Lindeman",
+    "tier": "superRare",
+    "aliases": [
+     "lake lindeman"
+    ]
+   },
+   {
+    "id": "five-finger-rapids",
+    "name": "Five Finger Rapids",
+    "tier": "superRare",
+    "aliases": [
+     "five finger rapids"
+    ]
+   },
+   {
+    "id": "edmonton-trail",
+    "name": "Edmonton Trail",
+    "tier": "superRare",
+    "aliases": [
+     "edmonton trail"
+    ]
+   },
+   {
+    "id": "ashcroft-trail",
+    "name": "Ashcroft Trail",
+    "tier": "superRare",
+    "aliases": [
+     "ashcroft trail"
+    ]
+   },
+   {
+    "id": "stikine-trail",
+    "name": "Stikine Trail",
+    "tier": "superRare",
+    "aliases": [
+     "stikine trail"
+    ]
+   },
+   {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "tier": "superRare",
+    "aliases": [
+     "san francisco"
+    ]
+   },
+   {
+    "id": "klondike-mike-mahoney",
+    "name": "Klondike Mike Mahoney",
+    "tier": "superRare",
+    "aliases": [
+     "klondike mike mahoney",
+     "klondike mike"
+    ]
+   },
+   {
+    "id": "father-william-judge",
+    "name": "Father William Judge",
+    "tier": "superRare",
+    "aliases": [
+     "father william judge",
+     "william judge",
+     "saint of dawson"
+    ]
+   },
+   {
+    "id": "nellie-cashman",
+    "name": "Nellie Cashman",
+    "tier": "superRare",
+    "aliases": [
+     "nellie cashman"
+    ]
+   },
+   {
+    "id": "pierre-berton",
+    "name": "Pierre Berton",
+    "tier": "superRare",
+    "aliases": [
+     "pierre berton"
+    ]
+   },
+   {
+    "id": "wilson-mizner",
+    "name": "Wilson Mizner",
+    "tier": "superRare",
+    "aliases": [
+     "wilson mizner"
+    ]
+   },
+   {
+    "id": "tex-rickard",
+    "name": "Tex Rickard",
+    "tier": "superRare",
+    "aliases": [
+     "tex rickard"
+    ]
+   },
+   {
+    "id": "sid-grauman",
+    "name": "Sid Grauman",
+    "tier": "superRare",
+    "aliases": [
+     "sid grauman"
+    ]
+   },
+   {
+    "id": "alexander-pantages",
+    "name": "Alexander Pantages",
+    "tier": "superRare",
+    "aliases": [
+     "alexander pantages",
+     "pantages"
+    ]
    }
   ],
   "reject": [
    "klondike bar",
    "yukon cornelius",
    "nome",
-   "sutters mill"
+   "sutters mill",
+   "wyatt earp",
+   "juneau",
+   "california gold rush",
+   "forty niners"
   ]
  },
  {
@@ -3667,12 +5148,177 @@
     "aliases": [
      "exovedate"
     ]
+   },
+   {
+    "id": "rupert-s-land",
+    "name": "Rupert's Land",
+    "tier": "rare",
+    "aliases": [
+     "rupert s land",
+     "ruperts land"
+    ]
+   },
+   {
+    "id": "hudson-s-bay-company",
+    "name": "Hudson's Bay Company",
+    "tier": "rare",
+    "aliases": [
+     "hudson s bay company",
+     "hbc",
+     "hudsons bay company"
+    ]
+   },
+   {
+    "id": "canadian-party",
+    "name": "Canadian Party",
+    "tier": "superRare",
+    "aliases": [
+     "canadian party"
+    ]
+   },
+   {
+    "id": "john-christian-schultz",
+    "name": "John Christian Schultz",
+    "tier": "superRare",
+    "aliases": [
+     "john christian schultz",
+     "schultz"
+    ]
+   },
+   {
+    "id": "charles-mair",
+    "name": "Charles Mair",
+    "tier": "superRare",
+    "aliases": [
+     "charles mair"
+    ]
+   },
+   {
+    "id": "marguerite-riel",
+    "name": "Marguerite Riel",
+    "tier": "superRare",
+    "aliases": [
+     "marguerite riel"
+    ]
+   },
+   {
+    "id": "imasees",
+    "name": "Imasees",
+    "tier": "superRare",
+    "aliases": [
+     "imasees"
+    ]
+   },
+   {
+    "id": "fine-day",
+    "name": "Fine Day",
+    "tier": "superRare",
+    "aliases": [
+     "fine day"
+    ]
+   },
+   {
+    "id": "sam-steele",
+    "name": "Sam Steele",
+    "tier": "superRare",
+    "aliases": [
+     "sam steele",
+     "steele s scouts",
+     "steeles scouts"
+    ]
+   },
+   {
+    "id": "red-river-carts",
+    "name": "Red River carts",
+    "tier": "superRare",
+    "aliases": [
+     "red river carts",
+     "red river cart"
+    ]
+   },
+   {
+    "id": "buffalo-hunt",
+    "name": "Buffalo hunt",
+    "tier": "superRare",
+    "aliases": [
+     "buffalo hunt",
+     "bison hunt"
+    ]
+   },
+   {
+    "id": "metis-scrip",
+    "name": "Métis scrip",
+    "tier": "superRare",
+    "aliases": [
+     "metis scrip",
+     "scrip"
+    ]
+   },
+   {
+    "id": "treaty-6",
+    "name": "Treaty 6",
+    "tier": "superRare",
+    "aliases": [
+     "treaty 6"
+    ]
+   },
+   {
+    "id": "saint-boniface",
+    "name": "Saint-Boniface",
+    "tier": "superRare",
+    "aliases": [
+     "saint boniface",
+     "st boniface"
+    ]
+   },
+   {
+    "id": "montana",
+    "name": "Montana",
+    "tier": "superRare",
+    "aliases": [
+     "montana"
+    ]
+   },
+   {
+    "id": "elzear-goulet",
+    "name": "Elzéar Goulet",
+    "tier": "superRare",
+    "aliases": [
+     "elzear goulet"
+    ]
+   },
+   {
+    "id": "list-of-rights",
+    "name": "List of Rights",
+    "tier": "superRare",
+    "aliases": [
+     "list of rights",
+     "metis bill of rights"
+    ]
+   },
+   {
+    "id": "metis-flag",
+    "name": "Métis flag",
+    "tier": "superRare",
+    "aliases": [
+     "metis flag"
+    ]
+   },
+   {
+    "id": "prince-albert",
+    "name": "Prince Albert",
+    "tier": "superRare",
+    "aliases": [
+     "prince albert"
+    ]
    }
   ],
   "reject": [
    "sitting bull",
    "custer",
-   "little bighorn"
+   "little bighorn",
+   "almighty voice",
+   "wounded knee"
   ]
  },
  {
@@ -4065,13 +5711,185 @@
     "aliases": [
      "income tax"
     ]
+   },
+   {
+    "id": "wartime-elections-act",
+    "name": "Wartime Elections Act",
+    "tier": "superRare",
+    "aliases": [
+     "wartime elections act"
+    ]
+   },
+   {
+    "id": "internment-of-ukrainian-canadians",
+    "name": "Internment of Ukrainian Canadians",
+    "tier": "superRare",
+    "aliases": [
+     "internment of ukrainian canadians",
+     "ukrainian internment",
+     "enemy aliens"
+    ]
+   },
+   {
+    "id": "victory-bonds",
+    "name": "Victory Bonds",
+    "tier": "superRare",
+    "aliases": [
+     "victory bonds",
+     "victory loans"
+    ]
+   },
+   {
+    "id": "alan-mcleod",
+    "name": "Alan McLeod",
+    "tier": "superRare",
+    "aliases": [
+     "alan mcleod"
+    ]
+   },
+   {
+    "id": "wop-may",
+    "name": "Wop May",
+    "tier": "superRare",
+    "aliases": [
+     "wop may"
+    ]
+   },
+   {
+    "id": "talbot-papineau",
+    "name": "Talbot Papineau",
+    "tier": "superRare",
+    "aliases": [
+     "talbot papineau"
+    ]
+   },
+   {
+    "id": "nursing-sisters",
+    "name": "Nursing Sisters",
+    "tier": "superRare",
+    "aliases": [
+     "nursing sisters",
+     "bluebirds"
+    ]
+   },
+   {
+    "id": "tommy-ricketts",
+    "name": "Tommy Ricketts",
+    "tier": "superRare",
+    "aliases": [
+     "tommy ricketts"
+    ]
+   },
+   {
+    "id": "frederick-banting",
+    "name": "Frederick Banting",
+    "tier": "superRare",
+    "aliases": [
+     "frederick banting",
+     "banting"
+    ]
+   },
+   {
+    "id": "george-lawrence-price",
+    "name": "George Lawrence Price",
+    "tier": "superRare",
+    "aliases": [
+     "george lawrence price",
+     "george price"
+    ]
+   },
+   {
+    "id": "valcartier",
+    "name": "Valcartier",
+    "tier": "superRare",
+    "aliases": [
+     "valcartier"
+    ]
+   },
+   {
+    "id": "salisbury-plain",
+    "name": "Salisbury Plain",
+    "tier": "superRare",
+    "aliases": [
+     "salisbury plain"
+    ]
+   },
+   {
+    "id": "ross-rifle",
+    "name": "Ross rifle",
+    "tier": "superRare",
+    "aliases": [
+     "ross rifle"
+    ]
+   },
+   {
+    "id": "canadian-corps",
+    "name": "Canadian Corps",
+    "tier": "superRare",
+    "aliases": [
+     "canadian corps"
+    ]
+   },
+   {
+    "id": "regina-trench",
+    "name": "Regina Trench",
+    "tier": "superRare",
+    "aliases": [
+     "regina trench"
+    ]
+   },
+   {
+    "id": "sanctuary-wood",
+    "name": "Sanctuary Wood",
+    "tier": "superRare",
+    "aliases": [
+     "sanctuary wood"
+    ]
+   },
+   {
+    "id": "kitcheners-wood",
+    "name": "Kitcheners' Wood",
+    "tier": "superRare",
+    "aliases": [
+     "kitcheners wood"
+    ]
+   },
+   {
+    "id": "van-doos",
+    "name": "Van Doos",
+    "tier": "superRare",
+    "aliases": [
+     "van doos",
+     "22nd battalion",
+     "royal 22e regiment"
+    ]
+   },
+   {
+    "id": "vimy-memorial",
+    "name": "Vimy Memorial",
+    "tier": "superRare",
+    "aliases": [
+     "vimy memorial"
+    ]
+   },
+   {
+    "id": "trench-warfare",
+    "name": "Trench warfare",
+    "tier": "superRare",
+    "aliases": [
+     "trench warfare",
+     "trenches"
+    ]
    }
   ],
   "reject": [
    "pearl harbor",
    "d day",
    "juno beach",
-   "dieppe"
+   "dieppe",
+   "normandy",
+   "hitler",
+   "lusitania"
   ]
  },
  {
@@ -4281,7 +6099,7 @@
    {
     "id": "william-lyon-mackenzie-king",
     "name": "William Lyon Mackenzie King",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "william lyon mackenzie king",
      "mackenzie king",
@@ -4486,6 +6304,307 @@
      "operation totalize",
      "totalize"
     ]
+   },
+   {
+    "id": "battle-of-normandy",
+    "name": "Battle of Normandy",
+    "tier": "rare",
+    "aliases": [
+     "battle of normandy"
+    ]
+   },
+   {
+    "id": "kiska",
+    "name": "Kiska",
+    "tier": "superRare",
+    "aliases": [
+     "kiska",
+     "aleutians"
+    ]
+   },
+   {
+    "id": "william-stephenson",
+    "name": "William Stephenson",
+    "tier": "superRare",
+    "aliases": [
+     "william stephenson",
+     "intrepid",
+     "man called intrepid"
+    ]
+   },
+   {
+    "id": "igor-gouzenko",
+    "name": "Igor Gouzenko",
+    "tier": "superRare",
+    "aliases": [
+     "igor gouzenko",
+     "gouzenko"
+    ]
+   },
+   {
+    "id": "avro-lancaster",
+    "name": "Avro Lancaster",
+    "tier": "superRare",
+    "aliases": [
+     "avro lancaster",
+     "lancaster bomber",
+     "lancaster"
+    ]
+   },
+   {
+    "id": "convoys",
+    "name": "Convoys",
+    "tier": "superRare",
+    "aliases": [
+     "convoys",
+     "convoy",
+     "halifax convoys"
+    ]
+   },
+   {
+    "id": "u-boats",
+    "name": "U-boats",
+    "tier": "superRare",
+    "aliases": [
+     "u boats",
+     "u boat",
+     "submarines"
+    ]
+   },
+   {
+    "id": "merchant-navy",
+    "name": "Merchant Navy",
+    "tier": "superRare",
+    "aliases": [
+     "merchant navy"
+    ]
+   },
+   {
+    "id": "women-s-royal-canadian-naval-service",
+    "name": "Women's Royal Canadian Naval Service",
+    "tier": "superRare",
+    "aliases": [
+     "women s royal canadian naval service",
+     "wrens"
+    ]
+   },
+   {
+    "id": "canadian-women-s-army-corps",
+    "name": "Canadian Women's Army Corps",
+    "tier": "superRare",
+    "aliases": [
+     "canadian women s army corps",
+     "cwac"
+    ]
+   },
+   {
+    "id": "1942-conscription-plebiscite",
+    "name": "1942 conscription plebiscite",
+    "tier": "superRare",
+    "aliases": [
+     "1942 conscription plebiscite",
+     "plebiscite"
+    ]
+   },
+   {
+    "id": "ogdensburg-agreement",
+    "name": "Ogdensburg Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "ogdensburg agreement"
+    ]
+   },
+   {
+    "id": "alaska-highway",
+    "name": "Alaska Highway",
+    "tier": "superRare",
+    "aliases": [
+     "alaska highway",
+     "alcan highway"
+    ]
+   },
+   {
+    "id": "hmcs-athabaskan",
+    "name": "HMCS Athabaskan",
+    "tier": "superRare",
+    "aliases": [
+     "hmcs athabaskan"
+    ]
+   },
+   {
+    "id": "john-weir-foote",
+    "name": "John Weir Foote",
+    "tier": "superRare",
+    "aliases": [
+     "john weir foote"
+    ]
+   },
+   {
+    "id": "cec-merritt",
+    "name": "Cec Merritt",
+    "tier": "superRare",
+    "aliases": [
+     "cec merritt"
+    ]
+   },
+   {
+    "id": "ernest-smokey-smith",
+    "name": "Ernest Smokey Smith",
+    "tier": "superRare",
+    "aliases": [
+     "ernest smokey smith",
+     "smokey smith"
+    ]
+   },
+   {
+    "id": "david-currie",
+    "name": "David Currie",
+    "tier": "superRare",
+    "aliases": [
+     "david currie"
+    ]
+   },
+   {
+    "id": "paul-triquet",
+    "name": "Paul Triquet",
+    "tier": "superRare",
+    "aliases": [
+     "paul triquet"
+    ]
+   },
+   {
+    "id": "chris-vokes",
+    "name": "Chris Vokes",
+    "tier": "superRare",
+    "aliases": [
+     "chris vokes"
+    ]
+   },
+   {
+    "id": "c-d-howe",
+    "name": "C. D. Howe",
+    "tier": "superRare",
+    "aliases": [
+     "c d howe",
+     "cd howe"
+    ]
+   },
+   {
+    "id": "camillien-houde",
+    "name": "Camillien Houde",
+    "tier": "superRare",
+    "aliases": [
+     "camillien houde"
+    ]
+   },
+   {
+    "id": "operation-tractable",
+    "name": "Operation Tractable",
+    "tier": "superRare",
+    "aliases": [
+     "operation tractable"
+    ]
+   },
+   {
+    "id": "moro-river",
+    "name": "Moro River",
+    "tier": "superRare",
+    "aliases": [
+     "moro river"
+    ]
+   },
+   {
+    "id": "hitler-line",
+    "name": "Hitler Line",
+    "tier": "superRare",
+    "aliases": [
+     "hitler line",
+     "liri valley"
+    ]
+   },
+   {
+    "id": "gothic-line",
+    "name": "Gothic Line",
+    "tier": "superRare",
+    "aliases": [
+     "gothic line"
+    ]
+   },
+   {
+    "id": "winnipeg-grenadiers",
+    "name": "Winnipeg Grenadiers",
+    "tier": "superRare",
+    "aliases": [
+     "winnipeg grenadiers"
+    ]
+   },
+   {
+    "id": "royal-rifles-of-canada",
+    "name": "Royal Rifles of Canada",
+    "tier": "superRare",
+    "aliases": [
+     "royal rifles of canada"
+    ]
+   },
+   {
+    "id": "pow-camps-in-canada",
+    "name": "POW camps in Canada",
+    "tier": "superRare",
+    "aliases": [
+     "pow camps in canada",
+     "prisoner of war camps"
+    ]
+   },
+   {
+    "id": "vj-day",
+    "name": "VJ Day",
+    "tier": "superRare",
+    "aliases": [
+     "vj day",
+     "v j day"
+    ]
+   },
+   {
+    "id": "halifax-ve-day-riots",
+    "name": "Halifax VE Day riots",
+    "tier": "superRare",
+    "aliases": [
+     "halifax ve day riots"
+    ]
+   },
+   {
+    "id": "ms-st-louis",
+    "name": "MS St. Louis",
+    "tier": "superRare",
+    "aliases": [
+     "ms st louis",
+     "st louis",
+     "none is too many"
+    ]
+   },
+   {
+    "id": "princess-juliana",
+    "name": "Princess Juliana",
+    "tier": "superRare",
+    "aliases": [
+     "princess juliana"
+    ]
+   },
+   {
+    "id": "groningen",
+    "name": "Groningen",
+    "tier": "superRare",
+    "aliases": [
+     "groningen"
+    ]
+   },
+   {
+    "id": "walcheren",
+    "name": "Walcheren",
+    "tier": "superRare",
+    "aliases": [
+     "walcheren"
+    ]
    }
   ],
   "reject": [
@@ -4494,7 +6613,9 @@
    "vimy",
    "passchendaele",
    "midway",
-   "iwo jima"
+   "iwo jima",
+   "rosie the riveter",
+   "hiroshima"
   ]
  },
  {
@@ -4514,7 +6635,7 @@
    {
     "id": "craigellachie",
     "name": "Craigellachie",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "craigellachie",
      "craigelachie"
@@ -4628,7 +6749,7 @@
    {
     "id": "empress-hotel",
     "name": "Empress Hotel",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "empress hotel",
      "empress",
@@ -4638,7 +6759,7 @@
    {
     "id": "hotel-vancouver",
     "name": "Hotel Vancouver",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "hotel vancouver"
     ]
@@ -4867,6 +6988,273 @@
      "dynamite",
      "blasting"
     ]
+   },
+   {
+    "id": "royal-york-hotel",
+    "name": "Royal York Hotel",
+    "tier": "superRare",
+    "aliases": [
+     "royal york hotel",
+     "royal york",
+     "fairmont royal york"
+    ]
+   },
+   {
+    "id": "palliser-hotel",
+    "name": "Palliser Hotel",
+    "tier": "superRare",
+    "aliases": [
+     "palliser hotel",
+     "palliser"
+    ]
+   },
+   {
+    "id": "hotel-saskatchewan",
+    "name": "Hotel Saskatchewan",
+    "tier": "superRare",
+    "aliases": [
+     "hotel saskatchewan"
+    ]
+   },
+   {
+    "id": "royal-alexandra-hotel",
+    "name": "Royal Alexandra Hotel",
+    "tier": "superRare",
+    "aliases": [
+     "royal alexandra hotel"
+    ]
+   },
+   {
+    "id": "place-viger",
+    "name": "Place Viger",
+    "tier": "superRare",
+    "aliases": [
+     "place viger"
+    ]
+   },
+   {
+    "id": "algonquin",
+    "name": "The Algonquin",
+    "tier": "superRare",
+    "aliases": [
+     "algonquin",
+     "algonquin hotel"
+    ]
+   },
+   {
+    "id": "glacier-house",
+    "name": "Glacier House",
+    "tier": "superRare",
+    "aliases": [
+     "glacier house"
+    ]
+   },
+   {
+    "id": "mount-stephen-house",
+    "name": "Mount Stephen House",
+    "tier": "superRare",
+    "aliases": [
+     "mount stephen house"
+    ]
+   },
+   {
+    "id": "empress-of-asia",
+    "name": "Empress of Asia",
+    "tier": "superRare",
+    "aliases": [
+     "empress of asia"
+    ]
+   },
+   {
+    "id": "empress-of-japan",
+    "name": "Empress of Japan",
+    "tier": "superRare",
+    "aliases": [
+     "empress of japan"
+    ]
+   },
+   {
+    "id": "empress-of-india",
+    "name": "Empress of India",
+    "tier": "superRare",
+    "aliases": [
+     "empress of india"
+    ]
+   },
+   {
+    "id": "princess-sophia",
+    "name": "Princess Sophia",
+    "tier": "superRare",
+    "aliases": [
+     "princess sophia"
+    ]
+   },
+   {
+    "id": "princess-marguerite",
+    "name": "Princess Marguerite",
+    "tier": "superRare",
+    "aliases": [
+     "princess marguerite"
+    ]
+   },
+   {
+    "id": "countess-of-dufferin",
+    "name": "Countess of Dufferin",
+    "tier": "superRare",
+    "aliases": [
+     "countess of dufferin"
+    ]
+   },
+   {
+    "id": "royal-hudson",
+    "name": "Royal Hudson",
+    "tier": "superRare",
+    "aliases": [
+     "royal hudson"
+    ]
+   },
+   {
+    "id": "cp-holiday-train",
+    "name": "CP Holiday Train",
+    "tier": "rare",
+    "aliases": [
+     "cp holiday train",
+     "holiday train"
+    ]
+   },
+   {
+    "id": "dominion",
+    "name": "Dominion",
+    "tier": "superRare",
+    "aliases": [
+     "dominion"
+    ]
+   },
+   {
+    "id": "trans-canada-limited",
+    "name": "Trans-Canada Limited",
+    "tier": "superRare",
+    "aliases": [
+     "trans canada limited"
+    ]
+   },
+   {
+    "id": "mount-macdonald-tunnel",
+    "name": "Mount Macdonald Tunnel",
+    "tier": "superRare",
+    "aliases": [
+     "mount macdonald tunnel"
+    ]
+   },
+   {
+    "id": "field",
+    "name": "Field",
+    "tier": "superRare",
+    "aliases": [
+     "field"
+    ]
+   },
+   {
+    "id": "cave-and-basin",
+    "name": "Cave and Basin",
+    "tier": "superRare",
+    "aliases": [
+     "cave and basin"
+    ]
+   },
+   {
+    "id": "revelstoke",
+    "name": "Revelstoke",
+    "tier": "superRare",
+    "aliases": [
+     "revelstoke"
+    ]
+   },
+   {
+    "id": "golden",
+    "name": "Golden",
+    "tier": "superRare",
+    "aliases": [
+     "golden"
+    ]
+   },
+   {
+    "id": "sicamous",
+    "name": "Sicamous",
+    "tier": "superRare",
+    "aliases": [
+     "sicamous"
+    ]
+   },
+   {
+    "id": "r-b-angus",
+    "name": "R. B. Angus",
+    "tier": "superRare",
+    "aliases": [
+     "r b angus",
+     "angus"
+    ]
+   },
+   {
+    "id": "james-j-hill",
+    "name": "James J. Hill",
+    "tier": "superRare",
+    "aliases": [
+     "james j hill",
+     "jj hill"
+    ]
+   },
+   {
+    "id": "walter-moberly",
+    "name": "Walter Moberly",
+    "tier": "superRare",
+    "aliases": [
+     "walter moberly",
+     "moberly"
+    ]
+   },
+   {
+    "id": "navvies",
+    "name": "Navvies",
+    "tier": "superRare",
+    "aliases": [
+     "navvies",
+     "navvy"
+    ]
+   },
+   {
+    "id": "bc-joins-confederation",
+    "name": "BC joins Confederation",
+    "tier": "superRare",
+    "aliases": [
+     "bc joins confederation",
+     "british columbia joins confederation"
+    ]
+   },
+   {
+    "id": "cpkc",
+    "name": "CPKC",
+    "tier": "superRare",
+    "aliases": [
+     "cpkc",
+     "canadian pacific kansas city"
+    ]
+   },
+   {
+    "id": "waterfront-station",
+    "name": "Waterfront Station",
+    "tier": "superRare",
+    "aliases": [
+     "waterfront station"
+    ]
+   },
+   {
+    "id": "lake-superior-section",
+    "name": "Lake Superior section",
+    "tier": "superRare",
+    "aliases": [
+     "lake superior section"
+    ]
    }
   ],
   "reject": [
@@ -4876,7 +7264,13 @@
    "union pacific",
    "central pacific",
    "golden spike",
-   "promontory summit"
+   "promontory summit",
+   "chateau laurier",
+   "jasper park lodge",
+   "hotel macdonald",
+   "rocky mountaineer",
+   "grand trunk",
+   "amtrak"
   ]
  },
  {
@@ -4947,7 +7341,8 @@
     "name": "Port-Royal",
     "tier": "rare",
     "aliases": [
-     "port royal"
+     "port royal",
+     "annapolis royal"
     ]
    },
    {
@@ -5182,7 +7577,7 @@
    {
     "id": "antoine-de-la-mothe-cadillac",
     "name": "Antoine de la Mothe Cadillac",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "antoine de la mothe cadillac",
      "cadillac"
@@ -5191,7 +7586,7 @@
    {
     "id": "detroit",
     "name": "Detroit",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "detroit",
      "fort pontchartrain"
@@ -5209,7 +7604,7 @@
    {
     "id": "new-orleans",
     "name": "New Orleans",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "new orleans"
     ]
@@ -5364,12 +7759,506 @@
     "aliases": [
      "grand pre"
     ]
+   },
+   {
+    "id": "st-lawrence-river",
+    "name": "St. Lawrence River",
+    "tier": "okay",
+    "aliases": [
+     "st lawrence river",
+     "st lawrence",
+     "saint lawrence river"
+    ]
+   },
+   {
+    "id": "mississippi-river",
+    "name": "Mississippi River",
+    "tier": "rare",
+    "aliases": [
+     "mississippi river",
+     "mississippi"
+    ]
+   },
+   {
+    "id": "lake-champlain",
+    "name": "Lake Champlain",
+    "tier": "rare",
+    "aliases": [
+     "lake champlain"
+    ]
+   },
+   {
+    "id": "mobile",
+    "name": "Mobile",
+    "tier": "superRare",
+    "aliases": [
+     "mobile"
+    ]
+   },
+   {
+    "id": "biloxi",
+    "name": "Biloxi",
+    "tier": "superRare",
+    "aliases": [
+     "biloxi"
+    ]
+   },
+   {
+    "id": "vincennes",
+    "name": "Vincennes",
+    "tier": "superRare",
+    "aliases": [
+     "vincennes"
+    ]
+   },
+   {
+    "id": "kaskaskia",
+    "name": "Kaskaskia",
+    "tier": "superRare",
+    "aliases": [
+     "kaskaskia"
+    ]
+   },
+   {
+    "id": "sault-ste-marie",
+    "name": "Sault Ste. Marie",
+    "tier": "superRare",
+    "aliases": [
+     "sault ste marie",
+     "sault sainte marie"
+    ]
+   },
+   {
+    "id": "michilimackinac",
+    "name": "Michilimackinac",
+    "tier": "superRare",
+    "aliases": [
+     "michilimackinac",
+     "mackinac"
+    ]
+   },
+   {
+    "id": "green-bay",
+    "name": "Green Bay",
+    "tier": "superRare",
+    "aliases": [
+     "green bay",
+     "la baye"
+    ]
+   },
+   {
+    "id": "fort-rouille",
+    "name": "Fort Rouillé",
+    "tier": "superRare",
+    "aliases": [
+     "fort rouille",
+     "fort toronto"
+    ]
+   },
+   {
+    "id": "fort-niagara",
+    "name": "Fort Niagara",
+    "tier": "superRare",
+    "aliases": [
+     "fort niagara"
+    ]
+   },
+   {
+    "id": "fort-carillon",
+    "name": "Fort Carillon",
+    "tier": "superRare",
+    "aliases": [
+     "fort carillon",
+     "ticonderoga"
+    ]
+   },
+   {
+    "id": "fort-saint-frederic",
+    "name": "Fort Saint-Frédéric",
+    "tier": "superRare",
+    "aliases": [
+     "fort saint frederic"
+    ]
+   },
+   {
+    "id": "ile-royale",
+    "name": "Île Royale",
+    "tier": "superRare",
+    "aliases": [
+     "ile royale"
+    ]
+   },
+   {
+    "id": "ile-saint-jean",
+    "name": "Île Saint-Jean",
+    "tier": "superRare",
+    "aliases": [
+     "ile saint jean"
+    ]
+   },
+   {
+    "id": "plaisance",
+    "name": "Plaisance",
+    "tier": "superRare",
+    "aliases": [
+     "plaisance",
+     "placentia"
+    ]
+   },
+   {
+    "id": "chateau-saint-louis",
+    "name": "Château Saint-Louis",
+    "tier": "superRare",
+    "aliases": [
+     "chateau saint louis"
+    ]
+   },
+   {
+    "id": "place-royale",
+    "name": "Place Royale",
+    "tier": "superRare",
+    "aliases": [
+     "place royale"
+    ]
+   },
+   {
+    "id": "ursulines",
+    "name": "Ursulines",
+    "tier": "superRare",
+    "aliases": [
+     "ursulines"
+    ]
+   },
+   {
+    "id": "sulpicians",
+    "name": "Sulpicians",
+    "tier": "superRare",
+    "aliases": [
+     "sulpicians"
+    ]
+   },
+   {
+    "id": "jesuits",
+    "name": "Jesuits",
+    "tier": "rare",
+    "aliases": [
+     "jesuits",
+     "jesuit"
+    ]
+   },
+   {
+    "id": "jesuit-relations",
+    "name": "Jesuit Relations",
+    "tier": "superRare",
+    "aliases": [
+     "jesuit relations"
+    ]
+   },
+   {
+    "id": "recollets",
+    "name": "Récollets",
+    "tier": "superRare",
+    "aliases": [
+     "recollets"
+    ]
+   },
+   {
+    "id": "huronia",
+    "name": "Huronia",
+    "tier": "superRare",
+    "aliases": [
+     "huronia",
+     "wendake"
+    ]
+   },
+   {
+    "id": "kondiaronk",
+    "name": "Kondiaronk",
+    "tier": "superRare",
+    "aliases": [
+     "kondiaronk"
+    ]
+   },
+   {
+    "id": "great-peace-of-montreal",
+    "name": "Great Peace of Montreal",
+    "tier": "superRare",
+    "aliases": [
+     "great peace of montreal"
+    ]
+   },
+   {
+    "id": "seigneurial-system",
+    "name": "Seigneurial system",
+    "tier": "superRare",
+    "aliases": [
+     "seigneurial system",
+     "seigneurs",
+     "seigneury",
+     "seigneuries"
+    ]
+   },
+   {
+    "id": "habitants",
+    "name": "Habitants",
+    "tier": "superRare",
+    "aliases": [
+     "habitants",
+     "habitant"
+    ]
+   },
+   {
+    "id": "louis-xv",
+    "name": "Louis XV",
+    "tier": "superRare",
+    "aliases": [
+     "louis xv"
+    ]
+   },
+   {
+    "id": "jean-baptiste-colbert",
+    "name": "Jean-Baptiste Colbert",
+    "tier": "superRare",
+    "aliases": [
+     "jean baptiste colbert",
+     "colbert"
+    ]
+   },
+   {
+    "id": "company-of-one-hundred-associates",
+    "name": "Company of One Hundred Associates",
+    "tier": "superRare",
+    "aliases": [
+     "company of one hundred associates",
+     "hundred associates"
+    ]
+   },
+   {
+    "id": "pierre-boucher",
+    "name": "Pierre Boucher",
+    "tier": "superRare",
+    "aliases": [
+     "pierre boucher"
+    ]
+   },
+   {
+    "id": "charles-le-moyne",
+    "name": "Charles Le Moyne",
+    "tier": "superRare",
+    "aliases": [
+     "charles le moyne"
+    ]
+   },
+   {
+    "id": "pierre-dugua-de-mons",
+    "name": "Pierre Dugua de Mons",
+    "tier": "superRare",
+    "aliases": [
+     "pierre dugua de mons",
+     "de mons"
+    ]
+   },
+   {
+    "id": "marc-lescarbot",
+    "name": "Marc Lescarbot",
+    "tier": "superRare",
+    "aliases": [
+     "marc lescarbot"
+    ]
+   },
+   {
+    "id": "order-of-good-cheer",
+    "name": "Order of Good Cheer",
+    "tier": "superRare",
+    "aliases": [
+     "order of good cheer"
+    ]
+   },
+   {
+    "id": "helene-boulle",
+    "name": "Hélène Boullé",
+    "tier": "superRare",
+    "aliases": [
+     "helene boulle"
+    ]
+   },
+   {
+    "id": "louis-hebert",
+    "name": "Louis Hébert",
+    "tier": "superRare",
+    "aliases": [
+     "louis hebert"
+    ]
+   },
+   {
+    "id": "marie-rollet",
+    "name": "Marie Rollet",
+    "tier": "superRare",
+    "aliases": [
+     "marie rollet"
+    ]
+   },
+   {
+    "id": "charles-de-montmagny",
+    "name": "Charles de Montmagny",
+    "tier": "superRare",
+    "aliases": [
+     "charles de montmagny",
+     "montmagny"
+    ]
+   },
+   {
+    "id": "marquis-de-denonville",
+    "name": "Marquis de Denonville",
+    "tier": "superRare",
+    "aliases": [
+     "marquis de denonville",
+     "denonville"
+    ]
+   },
+   {
+    "id": "marquis-de-tracy",
+    "name": "Marquis de Tracy",
+    "tier": "superRare",
+    "aliases": [
+     "marquis de tracy"
+    ]
+   },
+   {
+    "id": "carignan-salieres-regiment",
+    "name": "Carignan-Salières Regiment",
+    "tier": "superRare",
+    "aliases": [
+     "carignan salieres regiment",
+     "carignan salieres"
+    ]
+   },
+   {
+    "id": "francois-bigot",
+    "name": "François Bigot",
+    "tier": "superRare",
+    "aliases": [
+     "francois bigot",
+     "bigot"
+    ]
+   },
+   {
+    "id": "louis-antoine-de-bougainville",
+    "name": "Louis Antoine de Bougainville",
+    "tier": "superRare",
+    "aliases": [
+     "louis antoine de bougainville",
+     "bougainville"
+    ]
+   },
+   {
+    "id": "marquis-duquesne",
+    "name": "Marquis Duquesne",
+    "tier": "superRare",
+    "aliases": [
+     "marquis duquesne"
+    ]
+   },
+   {
+    "id": "marguerite-d-youville",
+    "name": "Marguerite d'Youville",
+    "tier": "superRare",
+    "aliases": [
+     "marguerite d youville",
+     "d youville"
+    ]
+   },
+   {
+    "id": "marie-joseph-angelique",
+    "name": "Marie-Joseph Angélique",
+    "tier": "superRare",
+    "aliases": [
+     "marie joseph angelique"
+    ]
+   },
+   {
+    "id": "jean-francois-roberval",
+    "name": "Jean-François Roberval",
+    "tier": "superRare",
+    "aliases": [
+     "jean francois roberval",
+     "roberval"
+    ]
+   },
+   {
+    "id": "charlesbourg-royal",
+    "name": "Charlesbourg-Royal",
+    "tier": "superRare",
+    "aliases": [
+     "charlesbourg royal"
+    ]
+   },
+   {
+    "id": "saint-croix-island",
+    "name": "Saint Croix Island",
+    "tier": "superRare",
+    "aliases": [
+     "saint croix island",
+     "sainte croix island",
+     "ile sainte croix"
+    ]
+   },
+   {
+    "id": "gaspe",
+    "name": "Gaspé",
+    "tier": "superRare",
+    "aliases": [
+     "gaspe"
+    ]
+   },
+   {
+    "id": "beaubassin",
+    "name": "Beaubassin",
+    "tier": "superRare",
+    "aliases": [
+     "beaubassin"
+    ]
+   },
+   {
+    "id": "fort-beausejour",
+    "name": "Fort Beauséjour",
+    "tier": "superRare",
+    "aliases": [
+     "fort beausejour"
+    ]
+   },
+   {
+    "id": "illinois-country",
+    "name": "Illinois Country",
+    "tier": "superRare",
+    "aliases": [
+     "illinois country"
+    ]
+   },
+   {
+    "id": "pays-d-en-haut",
+    "name": "Pays d'en Haut",
+    "tier": "superRare",
+    "aliases": [
+     "pays d en haut"
+    ]
+   },
+   {
+    "id": "ohio-country",
+    "name": "Ohio Country",
+    "tier": "superRare",
+    "aliases": [
+     "ohio country"
+    ]
    }
   ],
   "reject": [
    "new amsterdam",
    "plymouth",
-   "jamestown"
+   "jamestown",
+   "st augustine",
+   "santa fe",
+   "boston"
   ]
  },
  {
@@ -5399,7 +8288,7 @@
    {
     "id": "james-douglas",
     "name": "James Douglas",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "james douglas",
      "douglas",
@@ -5656,7 +8545,7 @@
    {
     "id": "hudson-s-bay-company",
     "name": "Hudson's Bay Company",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "hudson s bay company",
      "hbc",
@@ -5864,12 +8753,464 @@
      "haida gwaii",
      "queen charlotte islands"
     ]
+   },
+   {
+    "id": "fort-san-miguel",
+    "name": "Fort San Miguel",
+    "tier": "superRare",
+    "aliases": [
+     "fort san miguel"
+    ]
+   },
+   {
+    "id": "fort-rupert",
+    "name": "Fort Rupert",
+    "tier": "superRare",
+    "aliases": [
+     "fort rupert"
+    ]
+   },
+   {
+    "id": "fort-st-james",
+    "name": "Fort St. James",
+    "tier": "superRare",
+    "aliases": [
+     "fort st james",
+     "fort saint james"
+    ]
+   },
+   {
+    "id": "alexandra-bridge",
+    "name": "Alexandra Bridge",
+    "tier": "superRare",
+    "aliases": [
+     "alexandra bridge"
+    ]
+   },
+   {
+    "id": "yale",
+    "name": "Yale",
+    "tier": "superRare",
+    "aliases": [
+     "yale"
+    ]
+   },
+   {
+    "id": "john-cameron-cariboo-cameron",
+    "name": "John Cameron (Cariboo Cameron)",
+    "tier": "superRare",
+    "aliases": [
+     "john cameron cariboo cameron",
+     "cariboo cameron"
+    ]
+   },
+   {
+    "id": "esquimalt-naval-base",
+    "name": "Esquimalt naval base",
+    "tier": "superRare",
+    "aliases": [
+     "esquimalt naval base",
+     "cfb esquimalt",
+     "esquimalt"
+    ]
+   },
+   {
+    "id": "james-dunsmuir",
+    "name": "James Dunsmuir",
+    "tier": "superRare",
+    "aliases": [
+     "james dunsmuir"
+    ]
+   },
+   {
+    "id": "hatley-castle",
+    "name": "Hatley Castle",
+    "tier": "superRare",
+    "aliases": [
+     "hatley castle"
+    ]
+   },
+   {
+    "id": "nanaimo-coal-mines",
+    "name": "Nanaimo coal mines",
+    "tier": "superRare",
+    "aliases": [
+     "nanaimo coal mines",
+     "coal mining"
+    ]
+   },
+   {
+    "id": "anti-asian-riot-of-1907",
+    "name": "Anti-Asian riot of 1907",
+    "tier": "superRare",
+    "aliases": [
+     "anti asian riot of 1907",
+     "1907 riot",
+     "vancouver riot 1907"
+    ]
+   },
+   {
+    "id": "tashme",
+    "name": "Tashme",
+    "tier": "superRare",
+    "aliases": [
+     "tashme"
+    ]
+   },
+   {
+    "id": "ginger-goodwin",
+    "name": "Ginger Goodwin",
+    "tier": "superRare",
+    "aliases": [
+     "ginger goodwin"
+    ]
+   },
+   {
+    "id": "vancouver-general-strike",
+    "name": "Vancouver General Strike",
+    "tier": "superRare",
+    "aliases": [
+     "vancouver general strike",
+     "1918 general strike"
+    ]
+   },
+   {
+    "id": "on-to-ottawa-trek",
+    "name": "On-to-Ottawa Trek",
+    "tier": "superRare",
+    "aliases": [
+     "on to ottawa trek"
+    ]
+   },
+   {
+    "id": "bloody-sunday-1938",
+    "name": "Bloody Sunday 1938",
+    "tier": "superRare",
+    "aliases": [
+     "bloody sunday 1938"
+    ]
+   },
+   {
+    "id": "sinking-of-the-princess-sophia",
+    "name": "Sinking of the Princess Sophia",
+    "tier": "superRare",
+    "aliases": [
+     "sinking of the princess sophia",
+     "princess sophia"
+    ]
+   },
+   {
+    "id": "ss-beaver",
+    "name": "SS Beaver",
+    "tier": "superRare",
+    "aliases": [
+     "ss beaver"
+    ]
+   },
+   {
+    "id": "pacific-great-eastern-railway",
+    "name": "Pacific Great Eastern Railway",
+    "tier": "superRare",
+    "aliases": [
+     "pacific great eastern railway",
+     "pge",
+     "bc rail"
+    ]
+   },
+   {
+    "id": "bill-bennett",
+    "name": "Bill Bennett",
+    "tier": "superRare",
+    "aliases": [
+     "bill bennett"
+    ]
+   },
+   {
+    "id": "social-credit",
+    "name": "Social Credit",
+    "tier": "superRare",
+    "aliases": [
+     "social credit",
+     "socred"
+    ]
+   },
+   {
+    "id": "bc-ferries-founded",
+    "name": "BC Ferries founded",
+    "tier": "superRare",
+    "aliases": [
+     "bc ferries founded",
+     "bc ferries"
+    ]
+   },
+   {
+    "id": "lord-stanley",
+    "name": "Lord Stanley",
+    "tier": "superRare",
+    "aliases": [
+     "lord stanley"
+    ]
+   },
+   {
+    "id": "totem-poles",
+    "name": "Totem poles",
+    "tier": "superRare",
+    "aliases": [
+     "totem poles",
+     "totem pole"
+    ]
+   },
+   {
+    "id": "potlatch-ban",
+    "name": "Potlatch ban",
+    "tier": "superRare",
+    "aliases": [
+     "potlatch ban",
+     "potlatch"
+    ]
+   },
+   {
+    "id": "kamloops-indian-residential-school",
+    "name": "Kamloops Indian Residential School",
+    "tier": "superRare",
+    "aliases": [
+     "kamloops indian residential school",
+     "residential schools"
+    ]
+   },
+   {
+    "id": "chief-dan-george",
+    "name": "Chief Dan George",
+    "tier": "superRare",
+    "aliases": [
+     "chief dan george"
+    ]
+   },
+   {
+    "id": "hogan-s-alley",
+    "name": "Hogan's Alley",
+    "tier": "superRare",
+    "aliases": [
+     "hogan s alley"
+    ]
+   },
+   {
+    "id": "nat-bailey",
+    "name": "Nat Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "nat bailey"
+    ]
+   },
+   {
+    "id": "woodward-s",
+    "name": "Woodward's",
+    "tier": "superRare",
+    "aliases": [
+     "woodward s",
+     "woodwards"
+    ]
+   },
+   {
+    "id": "miracle-mile",
+    "name": "Miracle Mile",
+    "tier": "superRare",
+    "aliases": [
+     "miracle mile",
+     "1954 british empire games",
+     "british empire games"
+    ]
+   },
+   {
+    "id": "empire-stadium",
+    "name": "Empire Stadium",
+    "tier": "superRare",
+    "aliases": [
+     "empire stadium"
+    ]
+   },
+   {
+    "id": "greenpeace-founded",
+    "name": "Greenpeace founded",
+    "tier": "superRare",
+    "aliases": [
+     "greenpeace founded",
+     "greenpeace"
+    ]
+   },
+   {
+    "id": "gastown-riot",
+    "name": "Gastown Riot",
+    "tier": "superRare",
+    "aliases": [
+     "gastown riot"
+    ]
+   },
+   {
+    "id": "doukhobors",
+    "name": "Doukhobors",
+    "tier": "superRare",
+    "aliases": [
+     "doukhobors"
+    ]
+   },
+   {
+    "id": "kitimat",
+    "name": "Kitimat",
+    "tier": "superRare",
+    "aliases": [
+     "kitimat"
+    ]
+   },
+   {
+    "id": "w-a-c-bennett-dam",
+    "name": "W. A. C. Bennett Dam",
+    "tier": "superRare",
+    "aliases": [
+     "w a c bennett dam",
+     "bennett dam"
+    ]
+   },
+   {
+    "id": "columbia-river-treaty",
+    "name": "Columbia River Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "columbia river treaty"
+    ]
+   },
+   {
+    "id": "san-juan-islands",
+    "name": "San Juan Islands",
+    "tier": "superRare",
+    "aliases": [
+     "san juan islands",
+     "san juan island"
+    ]
+   },
+   {
+    "id": "oregon-treaty",
+    "name": "Oregon Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "oregon treaty",
+     "49th parallel"
+    ]
+   },
+   {
+    "id": "alaska-boundary-dispute",
+    "name": "Alaska Boundary Dispute",
+    "tier": "superRare",
+    "aliases": [
+     "alaska boundary dispute"
+    ]
+   },
+   {
+    "id": "dr-john-sebastian-helmcken",
+    "name": "Dr. John Sebastian Helmcken",
+    "tier": "superRare",
+    "aliases": [
+     "dr john sebastian helmcken",
+     "helmcken"
+    ]
+   },
+   {
+    "id": "overlanders-of-1862",
+    "name": "Overlanders of 1862",
+    "tier": "superRare",
+    "aliases": [
+     "overlanders of 1862",
+     "overlanders"
+    ]
+   },
+   {
+    "id": "camels-on-the-cariboo-road",
+    "name": "Camels on the Cariboo Road",
+    "tier": "superRare",
+    "aliases": [
+     "camels on the cariboo road",
+     "camels"
+    ]
+   },
+   {
+    "id": "mackenzie-rock",
+    "name": "Mackenzie Rock",
+    "tier": "superRare",
+    "aliases": [
+     "mackenzie rock"
+    ]
+   },
+   {
+    "id": "douglas-treaties",
+    "name": "Douglas Treaties",
+    "tier": "superRare",
+    "aliases": [
+     "douglas treaties"
+    ]
+   },
+   {
+    "id": "vancouver-incorporated",
+    "name": "Vancouver incorporated",
+    "tier": "superRare",
+    "aliases": [
+     "vancouver incorporated",
+     "founding of vancouver"
+    ]
+   },
+   {
+    "id": "gulf-of-georgia-cannery",
+    "name": "Gulf of Georgia Cannery",
+    "tier": "superRare",
+    "aliases": [
+     "gulf of georgia cannery",
+     "steveston cannery",
+     "canneries"
+    ]
+   },
+   {
+    "id": "1948-fraser-river-flood",
+    "name": "1948 Fraser River flood",
+    "tier": "superRare",
+    "aliases": [
+     "1948 fraser river flood",
+     "fraser flood"
+    ]
+   },
+   {
+    "id": "vancouver-canucks-founded",
+    "name": "Vancouver Canucks founded",
+    "tier": "superRare",
+    "aliases": [
+     "vancouver canucks founded",
+     "canucks"
+    ]
+   },
+   {
+    "id": "bc-lions-founded",
+    "name": "BC Lions founded",
+    "tier": "superRare",
+    "aliases": [
+     "bc lions founded",
+     "bc lions"
+    ]
+   },
+   {
+    "id": "engine-374",
+    "name": "Engine 374",
+    "tier": "superRare",
+    "aliases": [
+     "engine 374"
+    ]
    }
   ],
   "reject": [
    "lewis and clark",
    "mount st helens",
-   "oregon trail"
+   "oregon trail",
+   "seattle world s fair",
+   "space needle",
+   "vancouver olympics",
+   "2010 olympics"
   ]
  },
  {
@@ -5989,7 +9330,7 @@
    {
     "id": "chief-dan-george",
     "name": "Chief Dan George",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "chief dan george",
      "dan george"
@@ -6239,6 +9580,230 @@
     "aliases": [
      "james gladstone"
     ]
+   },
+   {
+    "id": "shingwauk",
+    "name": "Shingwauk",
+    "tier": "superRare",
+    "aliases": [
+     "shingwauk"
+    ]
+   },
+   {
+    "id": "mikak",
+    "name": "Mikak",
+    "tier": "superRare",
+    "aliases": [
+     "mikak"
+    ]
+   },
+   {
+    "id": "akaitcho",
+    "name": "Akaitcho",
+    "tier": "superRare",
+    "aliases": [
+     "akaitcho"
+    ]
+   },
+   {
+    "id": "garakontie",
+    "name": "Garakontié",
+    "tier": "superRare",
+    "aliases": [
+     "garakontie"
+    ]
+   },
+   {
+    "id": "deganawida",
+    "name": "Deganawida",
+    "tier": "superRare",
+    "aliases": [
+     "deganawida",
+     "peacemaker",
+     "dekanawida"
+    ]
+   },
+   {
+    "id": "little-pine",
+    "name": "Little Pine",
+    "tier": "superRare",
+    "aliases": [
+     "little pine"
+    ]
+   },
+   {
+    "id": "mistawasis",
+    "name": "Mistawasis",
+    "tier": "superRare",
+    "aliases": [
+     "mistawasis"
+    ]
+   },
+   {
+    "id": "ahtahkakoop",
+    "name": "Ahtahkakoop",
+    "tier": "superRare",
+    "aliases": [
+     "ahtahkakoop"
+    ]
+   },
+   {
+    "id": "one-arrow",
+    "name": "One Arrow",
+    "tier": "superRare",
+    "aliases": [
+     "one arrow"
+    ]
+   },
+   {
+    "id": "chief-khahtsahlano",
+    "name": "Chief Khahtsahlano",
+    "tier": "superRare",
+    "aliases": [
+     "chief khahtsahlano",
+     "khatsahlano",
+     "august jack"
+    ]
+   },
+   {
+    "id": "frank-calder",
+    "name": "Frank Calder",
+    "tier": "superRare",
+    "aliases": [
+     "frank calder",
+     "calder"
+    ]
+   },
+   {
+    "id": "ovide-mercredi",
+    "name": "Ovide Mercredi",
+    "tier": "superRare",
+    "aliases": [
+     "ovide mercredi",
+     "mercredi"
+    ]
+   },
+   {
+    "id": "phil-fontaine",
+    "name": "Phil Fontaine",
+    "tier": "superRare",
+    "aliases": [
+     "phil fontaine",
+     "fontaine"
+    ]
+   },
+   {
+    "id": "matthew-coon-come",
+    "name": "Matthew Coon Come",
+    "tier": "superRare",
+    "aliases": [
+     "matthew coon come"
+    ]
+   },
+   {
+    "id": "george-erasmus",
+    "name": "George Erasmus",
+    "tier": "superRare",
+    "aliases": [
+     "george erasmus"
+    ]
+   },
+   {
+    "id": "billy-diamond",
+    "name": "Billy Diamond",
+    "tier": "superRare",
+    "aliases": [
+     "billy diamond"
+    ]
+   },
+   {
+    "id": "jeannette-corbiere-lavell",
+    "name": "Jeannette Corbiere Lavell",
+    "tier": "superRare",
+    "aliases": [
+     "jeannette corbiere lavell"
+    ]
+   },
+   {
+    "id": "nellie-cournoyea",
+    "name": "Nellie Cournoyea",
+    "tier": "superRare",
+    "aliases": [
+     "nellie cournoyea"
+    ]
+   },
+   {
+    "id": "john-amagoalik",
+    "name": "John Amagoalik",
+    "tier": "superRare",
+    "aliases": [
+     "john amagoalik"
+    ]
+   },
+   {
+    "id": "tagak-curley",
+    "name": "Tagak Curley",
+    "tier": "superRare",
+    "aliases": [
+     "tagak curley"
+    ]
+   },
+   {
+    "id": "mary-simon",
+    "name": "Mary Simon",
+    "tier": "superRare",
+    "aliases": [
+     "mary simon"
+    ]
+   },
+   {
+    "id": "sheila-watt-cloutier",
+    "name": "Sheila Watt-Cloutier",
+    "tier": "superRare",
+    "aliases": [
+     "sheila watt cloutier"
+    ]
+   },
+   {
+    "id": "ellen-gabriel",
+    "name": "Ellen Gabriel",
+    "tier": "superRare",
+    "aliases": [
+     "ellen gabriel"
+    ]
+   },
+   {
+    "id": "wilton-littlechild",
+    "name": "Wilton Littlechild",
+    "tier": "superRare",
+    "aliases": [
+     "wilton littlechild"
+    ]
+   },
+   {
+    "id": "joseph-gosnell",
+    "name": "Joseph Gosnell",
+    "tier": "superRare",
+    "aliases": [
+     "joseph gosnell"
+    ]
+   },
+   {
+    "id": "james-sewid",
+    "name": "James Sewid",
+    "tier": "superRare",
+    "aliases": [
+     "james sewid",
+     "jimmy sewid"
+    ]
+   },
+   {
+    "id": "klatsassin",
+    "name": "Klatsassin",
+    "tier": "superRare",
+    "aliases": [
+     "klatsassin"
+    ]
    }
   ],
   "reject": [
@@ -6247,7 +9812,11 @@
    "crazy horse",
    "pocahontas",
    "chief joseph",
-   "squanto"
+   "squanto",
+   "grey owl",
+   "red cloud",
+   "cochise",
+   "hiawatha"
   ]
  },
  {
@@ -6423,7 +9992,7 @@
    {
     "id": "harriet-tubman",
     "name": "Harriet Tubman",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "harriet tubman",
      "tubman"
@@ -6629,6 +10198,304 @@
     "aliases": [
      "nancy greene"
     ]
+   },
+   {
+    "id": "margaret-trudeau",
+    "name": "Margaret Trudeau",
+    "tier": "superRare",
+    "aliases": [
+     "margaret trudeau"
+    ]
+   },
+   {
+    "id": "marguerite-d-youville",
+    "name": "Marguerite d'Youville",
+    "tier": "superRare",
+    "aliases": [
+     "marguerite d youville",
+     "d youville"
+    ]
+   },
+   {
+    "id": "fay-wray",
+    "name": "Fay Wray",
+    "tier": "superRare",
+    "aliases": [
+     "fay wray"
+    ]
+   },
+   {
+    "id": "marie-dressler",
+    "name": "Marie Dressler",
+    "tier": "superRare",
+    "aliases": [
+     "marie dressler"
+    ]
+   },
+   {
+    "id": "norma-shearer",
+    "name": "Norma Shearer",
+    "tier": "superRare",
+    "aliases": [
+     "norma shearer"
+    ]
+   },
+   {
+    "id": "beatrice-lillie",
+    "name": "Beatrice Lillie",
+    "tier": "superRare",
+    "aliases": [
+     "beatrice lillie"
+    ]
+   },
+   {
+    "id": "ruby-keeler",
+    "name": "Ruby Keeler",
+    "tier": "superRare",
+    "aliases": [
+     "ruby keeler"
+    ]
+   },
+   {
+    "id": "yvonne-de-carlo",
+    "name": "Yvonne De Carlo",
+    "tier": "superRare",
+    "aliases": [
+     "yvonne de carlo"
+    ]
+   },
+   {
+    "id": "lois-maxwell",
+    "name": "Lois Maxwell",
+    "tier": "superRare",
+    "aliases": [
+     "lois maxwell"
+    ]
+   },
+   {
+    "id": "margaret-laurence",
+    "name": "Margaret Laurence",
+    "tier": "superRare",
+    "aliases": [
+     "margaret laurence"
+    ]
+   },
+   {
+    "id": "gabrielle-roy",
+    "name": "Gabrielle Roy",
+    "tier": "superRare",
+    "aliases": [
+     "gabrielle roy"
+    ]
+   },
+   {
+    "id": "mavis-gallant",
+    "name": "Mavis Gallant",
+    "tier": "superRare",
+    "aliases": [
+     "mavis gallant"
+    ]
+   },
+   {
+    "id": "carol-shields",
+    "name": "Carol Shields",
+    "tier": "superRare",
+    "aliases": [
+     "carol shields"
+    ]
+   },
+   {
+    "id": "mazo-de-la-roche",
+    "name": "Mazo de la Roche",
+    "tier": "superRare",
+    "aliases": [
+     "mazo de la roche"
+    ]
+   },
+   {
+    "id": "pauline-vanier",
+    "name": "Pauline Vanier",
+    "tier": "superRare",
+    "aliases": [
+     "pauline vanier"
+    ]
+   },
+   {
+    "id": "elizabeth-simcoe",
+    "name": "Elizabeth Simcoe",
+    "tier": "superRare",
+    "aliases": [
+     "elizabeth simcoe"
+    ]
+   },
+   {
+    "id": "catharine-parr-traill",
+    "name": "Catharine Parr Traill",
+    "tier": "superRare",
+    "aliases": [
+     "catharine parr traill"
+    ]
+   },
+   {
+    "id": "susanna-moodie",
+    "name": "Susanna Moodie",
+    "tier": "superRare",
+    "aliases": [
+     "susanna moodie"
+    ]
+   },
+   {
+    "id": "lady-aberdeen",
+    "name": "Lady Aberdeen",
+    "tier": "superRare",
+    "aliases": [
+     "lady aberdeen"
+    ]
+   },
+   {
+    "id": "clara-brett-martin",
+    "name": "Clara Brett Martin",
+    "tier": "superRare",
+    "aliases": [
+     "clara brett martin"
+    ]
+   },
+   {
+    "id": "cairine-wilson",
+    "name": "Cairine Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "cairine wilson"
+    ]
+   },
+   {
+    "id": "ellen-fairclough",
+    "name": "Ellen Fairclough",
+    "tier": "superRare",
+    "aliases": [
+     "ellen fairclough"
+    ]
+   },
+   {
+    "id": "flora-macdonald",
+    "name": "Flora MacDonald",
+    "tier": "superRare",
+    "aliases": [
+     "flora macdonald"
+    ]
+   },
+   {
+    "id": "rosemary-brown",
+    "name": "Rosemary Brown",
+    "tier": "superRare",
+    "aliases": [
+     "rosemary brown"
+    ]
+   },
+   {
+    "id": "judy-lamarsh",
+    "name": "Judy LaMarsh",
+    "tier": "superRare",
+    "aliases": [
+     "judy lamarsh"
+    ]
+   },
+   {
+    "id": "bobbie-rosenfeld",
+    "name": "Bobbie Rosenfeld",
+    "tier": "superRare",
+    "aliases": [
+     "bobbie rosenfeld"
+    ]
+   },
+   {
+    "id": "ethel-catherwood",
+    "name": "Ethel Catherwood",
+    "tier": "superRare",
+    "aliases": [
+     "ethel catherwood"
+    ]
+   },
+   {
+    "id": "maude-abbott",
+    "name": "Maude Abbott",
+    "tier": "superRare",
+    "aliases": [
+     "maude abbott"
+    ]
+   },
+   {
+    "id": "jennie-trout",
+    "name": "Jennie Trout",
+    "tier": "superRare",
+    "aliases": [
+     "jennie trout"
+    ]
+   },
+   {
+    "id": "frances-oldham-kelsey",
+    "name": "Frances Oldham Kelsey",
+    "tier": "superRare",
+    "aliases": [
+     "frances oldham kelsey",
+     "frances kelsey"
+    ]
+   },
+   {
+    "id": "alice-wilson",
+    "name": "Alice Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "alice wilson"
+    ]
+   },
+   {
+    "id": "harriet-brooks",
+    "name": "Harriet Brooks",
+    "tier": "superRare",
+    "aliases": [
+     "harriet brooks"
+    ]
+   },
+   {
+    "id": "daphne-odjig",
+    "name": "Daphne Odjig",
+    "tier": "superRare",
+    "aliases": [
+     "daphne odjig"
+    ]
+   },
+   {
+    "id": "kenojuak-ashevak",
+    "name": "Kenojuak Ashevak",
+    "tier": "superRare",
+    "aliases": [
+     "kenojuak ashevak"
+    ]
+   },
+   {
+    "id": "portia-white",
+    "name": "Portia White",
+    "tier": "superRare",
+    "aliases": [
+     "portia white"
+    ]
+   },
+   {
+    "id": "carrie-best",
+    "name": "Carrie Best",
+    "tier": "superRare",
+    "aliases": [
+     "carrie best"
+    ]
+   },
+   {
+    "id": "jean-augustine",
+    "name": "Jean Augustine",
+    "tier": "superRare",
+    "aliases": [
+     "jean augustine"
+    ]
    }
   ],
   "reject": [
@@ -6636,7 +10503,13 @@
    "susan b anthony",
    "betsy ross",
    "amelia earhart",
-   "rosa parks"
+   "rosa parks",
+   "celine dion",
+   "shania twain",
+   "mother teresa",
+   "anne of green gables",
+   "michaelle jean",
+   "julie payette"
   ]
  },
  {
@@ -7051,6 +10924,1163 @@
     "aliases": [
      "douglas channel"
     ]
+   },
+   {
+    "id": "gastown",
+    "name": "Gastown",
+    "tier": "rare",
+    "aliases": [
+     "gastown"
+    ]
+   },
+   {
+    "id": "stanley-park",
+    "name": "Stanley Park",
+    "tier": "rare",
+    "aliases": [
+     "stanley park"
+    ]
+   },
+   {
+    "id": "strait-of-juan-de-fuca",
+    "name": "Strait of Juan de Fuca",
+    "tier": "rare",
+    "aliases": [
+     "strait of juan de fuca",
+     "juan de fuca strait"
+    ]
+   },
+   {
+    "id": "rogers-pass",
+    "name": "Rogers Pass",
+    "tier": "rare",
+    "aliases": [
+     "rogers pass"
+    ]
+   },
+   {
+    "id": "james-bay",
+    "name": "James Bay",
+    "tier": "rare",
+    "aliases": [
+     "james bay"
+    ]
+   },
+   {
+    "id": "moncton",
+    "name": "Moncton",
+    "tier": "rare",
+    "aliases": [
+     "moncton"
+    ]
+   },
+   {
+    "id": "burrard-inlet",
+    "name": "Burrard Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "burrard inlet"
+    ]
+   },
+   {
+    "id": "howe-sound",
+    "name": "Howe Sound",
+    "tier": "superRare",
+    "aliases": [
+     "howe sound"
+    ]
+   },
+   {
+    "id": "point-grey",
+    "name": "Point Grey",
+    "tier": "superRare",
+    "aliases": [
+     "point grey"
+    ]
+   },
+   {
+    "id": "kitsilano",
+    "name": "Kitsilano",
+    "tier": "superRare",
+    "aliases": [
+     "kitsilano"
+    ]
+   },
+   {
+    "id": "capilano",
+    "name": "Capilano",
+    "tier": "superRare",
+    "aliases": [
+     "capilano",
+     "capilano river",
+     "capilano suspension bridge"
+    ]
+   },
+   {
+    "id": "granville-island",
+    "name": "Granville Island",
+    "tier": "superRare",
+    "aliases": [
+     "granville island"
+    ]
+   },
+   {
+    "id": "robson-street",
+    "name": "Robson Street",
+    "tier": "superRare",
+    "aliases": [
+     "robson street"
+    ]
+   },
+   {
+    "id": "davie-street",
+    "name": "Davie Street",
+    "tier": "superRare",
+    "aliases": [
+     "davie street"
+    ]
+   },
+   {
+    "id": "denman-street",
+    "name": "Denman Street",
+    "tier": "superRare",
+    "aliases": [
+     "denman street"
+    ]
+   },
+   {
+    "id": "cambie-street",
+    "name": "Cambie Street",
+    "tier": "superRare",
+    "aliases": [
+     "cambie street"
+    ]
+   },
+   {
+    "id": "hastings-street",
+    "name": "Hastings Street",
+    "tier": "superRare",
+    "aliases": [
+     "hastings street"
+    ]
+   },
+   {
+    "id": "langley",
+    "name": "Langley",
+    "tier": "superRare",
+    "aliases": [
+     "langley"
+    ]
+   },
+   {
+    "id": "ladner",
+    "name": "Ladner",
+    "tier": "superRare",
+    "aliases": [
+     "ladner"
+    ]
+   },
+   {
+    "id": "steveston",
+    "name": "Steveston",
+    "tier": "superRare",
+    "aliases": [
+     "steveston"
+    ]
+   },
+   {
+    "id": "pemberton",
+    "name": "Pemberton",
+    "tier": "superRare",
+    "aliases": [
+     "pemberton"
+    ]
+   },
+   {
+    "id": "vernon",
+    "name": "Vernon",
+    "tier": "superRare",
+    "aliases": [
+     "vernon"
+    ]
+   },
+   {
+    "id": "merritt",
+    "name": "Merritt",
+    "tier": "superRare",
+    "aliases": [
+     "merritt"
+    ]
+   },
+   {
+    "id": "yale",
+    "name": "Yale",
+    "tier": "superRare",
+    "aliases": [
+     "yale"
+    ]
+   },
+   {
+    "id": "courtenay",
+    "name": "Courtenay",
+    "tier": "superRare",
+    "aliases": [
+     "courtenay"
+    ]
+   },
+   {
+    "id": "campbell-river",
+    "name": "Campbell River",
+    "tier": "superRare",
+    "aliases": [
+     "campbell river"
+    ]
+   },
+   {
+    "id": "port-alberni",
+    "name": "Port Alberni",
+    "tier": "superRare",
+    "aliases": [
+     "port alberni"
+    ]
+   },
+   {
+    "id": "tofino",
+    "name": "Tofino",
+    "tier": "superRare",
+    "aliases": [
+     "tofino"
+    ]
+   },
+   {
+    "id": "sidney",
+    "name": "Sidney",
+    "tier": "superRare",
+    "aliases": [
+     "sidney"
+    ]
+   },
+   {
+    "id": "texada-island",
+    "name": "Texada Island",
+    "tier": "superRare",
+    "aliases": [
+     "texada island"
+    ]
+   },
+   {
+    "id": "lasqueti-island",
+    "name": "Lasqueti Island",
+    "tier": "superRare",
+    "aliases": [
+     "lasqueti island"
+    ]
+   },
+   {
+    "id": "hornby-island",
+    "name": "Hornby Island",
+    "tier": "superRare",
+    "aliases": [
+     "hornby island"
+    ]
+   },
+   {
+    "id": "denman-island",
+    "name": "Denman Island",
+    "tier": "superRare",
+    "aliases": [
+     "denman island"
+    ]
+   },
+   {
+    "id": "cortes-island",
+    "name": "Cortes Island",
+    "tier": "superRare",
+    "aliases": [
+     "cortes island"
+    ]
+   },
+   {
+    "id": "malaspina-strait",
+    "name": "Malaspina Strait",
+    "tier": "superRare",
+    "aliases": [
+     "malaspina strait"
+    ]
+   },
+   {
+    "id": "johnstone-strait",
+    "name": "Johnstone Strait",
+    "tier": "superRare",
+    "aliases": [
+     "johnstone strait"
+    ]
+   },
+   {
+    "id": "strait-of-georgia",
+    "name": "Strait of Georgia",
+    "tier": "superRare",
+    "aliases": [
+     "strait of georgia",
+     "georgia strait"
+    ]
+   },
+   {
+    "id": "haro-strait",
+    "name": "Haro Strait",
+    "tier": "superRare",
+    "aliases": [
+     "haro strait"
+    ]
+   },
+   {
+    "id": "lloydminster",
+    "name": "Lloydminster",
+    "tier": "superRare",
+    "aliases": [
+     "lloydminster"
+    ]
+   },
+   {
+    "id": "thompson",
+    "name": "Thompson",
+    "tier": "superRare",
+    "aliases": [
+     "thompson"
+    ]
+   },
+   {
+    "id": "churchill",
+    "name": "Churchill",
+    "tier": "superRare",
+    "aliases": [
+     "churchill"
+    ]
+   },
+   {
+    "id": "estevan",
+    "name": "Estevan",
+    "tier": "superRare",
+    "aliases": [
+     "estevan"
+    ]
+   },
+   {
+    "id": "melville",
+    "name": "Melville",
+    "tier": "superRare",
+    "aliases": [
+     "melville"
+    ]
+   },
+   {
+    "id": "humboldt",
+    "name": "Humboldt",
+    "tier": "superRare",
+    "aliases": [
+     "humboldt"
+    ]
+   },
+   {
+    "id": "fort-mcmurray",
+    "name": "Fort McMurray",
+    "tier": "superRare",
+    "aliases": [
+     "fort mcmurray"
+    ]
+   },
+   {
+    "id": "canmore",
+    "name": "Canmore",
+    "tier": "superRare",
+    "aliases": [
+     "canmore"
+    ]
+   },
+   {
+    "id": "waterton",
+    "name": "Waterton",
+    "tier": "superRare",
+    "aliases": [
+     "waterton"
+    ]
+   },
+   {
+    "id": "belleville",
+    "name": "Belleville",
+    "tier": "superRare",
+    "aliases": [
+     "belleville"
+    ]
+   },
+   {
+    "id": "peterborough",
+    "name": "Peterborough",
+    "tier": "superRare",
+    "aliases": [
+     "peterborough"
+    ]
+   },
+   {
+    "id": "timmins",
+    "name": "Timmins",
+    "tier": "superRare",
+    "aliases": [
+     "timmins"
+    ]
+   },
+   {
+    "id": "port-arthur",
+    "name": "Port Arthur",
+    "tier": "superRare",
+    "aliases": [
+     "port arthur"
+    ]
+   },
+   {
+    "id": "fort-william",
+    "name": "Fort William",
+    "tier": "superRare",
+    "aliases": [
+     "fort william"
+    ]
+   },
+   {
+    "id": "lake-st-clair",
+    "name": "Lake St. Clair",
+    "tier": "superRare",
+    "aliases": [
+     "lake st clair",
+     "lake saint clair"
+    ]
+   },
+   {
+    "id": "st-lawrence-river",
+    "name": "St. Lawrence River",
+    "tier": "superRare",
+    "aliases": [
+     "st lawrence river",
+     "saint lawrence river"
+    ]
+   },
+   {
+    "id": "saint-john",
+    "name": "Saint John",
+    "tier": "superRare",
+    "aliases": [
+     "saint john"
+    ]
+   },
+   {
+    "id": "dryden",
+    "name": "Dryden",
+    "tier": "superRare",
+    "aliases": [
+     "dryden"
+    ]
+   },
+   {
+    "id": "hearst",
+    "name": "Hearst",
+    "tier": "superRare",
+    "aliases": [
+     "hearst"
+    ]
+   },
+   {
+    "id": "cochrane",
+    "name": "Cochrane",
+    "tier": "superRare",
+    "aliases": [
+     "cochrane"
+    ]
+   },
+   {
+    "id": "kirkland-lake",
+    "name": "Kirkland Lake",
+    "tier": "superRare",
+    "aliases": [
+     "kirkland lake"
+    ]
+   },
+   {
+    "id": "markham",
+    "name": "Markham",
+    "tier": "superRare",
+    "aliases": [
+     "markham"
+    ]
+   },
+   {
+    "id": "vaughan",
+    "name": "Vaughan",
+    "tier": "superRare",
+    "aliases": [
+     "vaughan"
+    ]
+   },
+   {
+    "id": "orangeville",
+    "name": "Orangeville",
+    "tier": "superRare",
+    "aliases": [
+     "orangeville"
+    ]
+   },
+   {
+    "id": "collingwood",
+    "name": "Collingwood",
+    "tier": "superRare",
+    "aliases": [
+     "collingwood"
+    ]
+   },
+   {
+    "id": "owen-sound",
+    "name": "Owen Sound",
+    "tier": "superRare",
+    "aliases": [
+     "owen sound"
+    ]
+   },
+   {
+    "id": "goderich",
+    "name": "Goderich",
+    "tier": "superRare",
+    "aliases": [
+     "goderich"
+    ]
+   },
+   {
+    "id": "tillsonburg",
+    "name": "Tillsonburg",
+    "tier": "superRare",
+    "aliases": [
+     "tillsonburg"
+    ]
+   },
+   {
+    "id": "amherstburg",
+    "name": "Amherstburg",
+    "tier": "superRare",
+    "aliases": [
+     "amherstburg"
+    ]
+   },
+   {
+    "id": "amherst",
+    "name": "Amherst",
+    "tier": "superRare",
+    "aliases": [
+     "amherst"
+    ]
+   },
+   {
+    "id": "laval",
+    "name": "Laval",
+    "tier": "superRare",
+    "aliases": [
+     "laval"
+    ]
+   },
+   {
+    "id": "levis",
+    "name": "Lévis",
+    "tier": "superRare",
+    "aliases": [
+     "levis"
+    ]
+   },
+   {
+    "id": "drummondville",
+    "name": "Drummondville",
+    "tier": "superRare",
+    "aliases": [
+     "drummondville"
+    ]
+   },
+   {
+    "id": "montmagny",
+    "name": "Montmagny",
+    "tier": "superRare",
+    "aliases": [
+     "montmagny"
+    ]
+   },
+   {
+    "id": "gatineau",
+    "name": "Gatineau",
+    "tier": "superRare",
+    "aliases": [
+     "gatineau"
+    ]
+   },
+   {
+    "id": "joliette",
+    "name": "Joliette",
+    "tier": "superRare",
+    "aliases": [
+     "joliette"
+    ]
+   },
+   {
+    "id": "salaberry-de-valleyfield",
+    "name": "Salaberry-de-Valleyfield",
+    "tier": "superRare",
+    "aliases": [
+     "salaberry de valleyfield",
+     "valleyfield"
+    ]
+   },
+   {
+    "id": "repentigny",
+    "name": "Repentigny",
+    "tier": "superRare",
+    "aliases": [
+     "repentigny"
+    ]
+   },
+   {
+    "id": "boucherville",
+    "name": "Boucherville",
+    "tier": "superRare",
+    "aliases": [
+     "boucherville"
+    ]
+   },
+   {
+    "id": "granby",
+    "name": "Granby",
+    "tier": "superRare",
+    "aliases": [
+     "granby"
+    ]
+   },
+   {
+    "id": "victoriaville",
+    "name": "Victoriaville",
+    "tier": "superRare",
+    "aliases": [
+     "victoriaville"
+    ]
+   },
+   {
+    "id": "rouyn-noranda",
+    "name": "Rouyn-Noranda",
+    "tier": "superRare",
+    "aliases": [
+     "rouyn noranda"
+    ]
+   },
+   {
+    "id": "dartmouth",
+    "name": "Dartmouth",
+    "tier": "superRare",
+    "aliases": [
+     "dartmouth"
+    ]
+   },
+   {
+    "id": "digby",
+    "name": "Digby",
+    "tier": "superRare",
+    "aliases": [
+     "digby"
+    ]
+   },
+   {
+    "id": "wolfville",
+    "name": "Wolfville",
+    "tier": "superRare",
+    "aliases": [
+     "wolfville"
+    ]
+   },
+   {
+    "id": "sydney",
+    "name": "Sydney",
+    "tier": "superRare",
+    "aliases": [
+     "sydney"
+    ]
+   },
+   {
+    "id": "bathurst",
+    "name": "Bathurst",
+    "tier": "superRare",
+    "aliases": [
+     "bathurst"
+    ]
+   },
+   {
+    "id": "campbellton",
+    "name": "Campbellton",
+    "tier": "superRare",
+    "aliases": [
+     "campbellton"
+    ]
+   },
+   {
+    "id": "edmundston",
+    "name": "Edmundston",
+    "tier": "superRare",
+    "aliases": [
+     "edmundston"
+    ]
+   },
+   {
+    "id": "labrador",
+    "name": "Labrador",
+    "tier": "superRare",
+    "aliases": [
+     "labrador"
+    ]
+   },
+   {
+    "id": "churchill-falls",
+    "name": "Churchill Falls",
+    "tier": "superRare",
+    "aliases": [
+     "churchill falls"
+    ]
+   },
+   {
+    "id": "smallwood-reservoir",
+    "name": "Smallwood Reservoir",
+    "tier": "superRare",
+    "aliases": [
+     "smallwood reservoir"
+    ]
+   },
+   {
+    "id": "victoria-island",
+    "name": "Victoria Island",
+    "tier": "superRare",
+    "aliases": [
+     "victoria island"
+    ]
+   },
+   {
+    "id": "banks-island",
+    "name": "Banks Island",
+    "tier": "superRare",
+    "aliases": [
+     "banks island"
+    ]
+   },
+   {
+    "id": "melville-island",
+    "name": "Melville Island",
+    "tier": "superRare",
+    "aliases": [
+     "melville island"
+    ]
+   },
+   {
+    "id": "axel-heiberg-island",
+    "name": "Axel Heiberg Island",
+    "tier": "superRare",
+    "aliases": [
+     "axel heiberg island"
+    ]
+   },
+   {
+    "id": "southampton-island",
+    "name": "Southampton Island",
+    "tier": "superRare",
+    "aliases": [
+     "southampton island"
+    ]
+   },
+   {
+    "id": "king-william-island",
+    "name": "King William Island",
+    "tier": "superRare",
+    "aliases": [
+     "king william island"
+    ]
+   },
+   {
+    "id": "prince-of-wales-island",
+    "name": "Prince of Wales Island",
+    "tier": "superRare",
+    "aliases": [
+     "prince of wales island"
+    ]
+   },
+   {
+    "id": "prince-patrick-island",
+    "name": "Prince Patrick Island",
+    "tier": "superRare",
+    "aliases": [
+     "prince patrick island"
+    ]
+   },
+   {
+    "id": "cornwallis-island",
+    "name": "Cornwallis Island",
+    "tier": "superRare",
+    "aliases": [
+     "cornwallis island"
+    ]
+   },
+   {
+    "id": "bylot-island",
+    "name": "Bylot Island",
+    "tier": "superRare",
+    "aliases": [
+     "bylot island"
+    ]
+   },
+   {
+    "id": "lancaster-sound",
+    "name": "Lancaster Sound",
+    "tier": "superRare",
+    "aliases": [
+     "lancaster sound"
+    ]
+   },
+   {
+    "id": "foxe-basin",
+    "name": "Foxe Basin",
+    "tier": "superRare",
+    "aliases": [
+     "foxe basin"
+    ]
+   },
+   {
+    "id": "rankin-inlet",
+    "name": "Rankin Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "rankin inlet"
+    ]
+   },
+   {
+    "id": "chesterfield-inlet",
+    "name": "Chesterfield Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "chesterfield inlet"
+    ]
+   },
+   {
+    "id": "cambridge-bay",
+    "name": "Cambridge Bay",
+    "tier": "superRare",
+    "aliases": [
+     "cambridge bay"
+    ]
+   },
+   {
+    "id": "fort-smith",
+    "name": "Fort Smith",
+    "tier": "superRare",
+    "aliases": [
+     "fort smith"
+    ]
+   },
+   {
+    "id": "fort-nelson",
+    "name": "Fort Nelson",
+    "tier": "superRare",
+    "aliases": [
+     "fort nelson"
+    ]
+   },
+   {
+    "id": "fort-mcpherson",
+    "name": "Fort McPherson",
+    "tier": "superRare",
+    "aliases": [
+     "fort mcpherson"
+    ]
+   },
+   {
+    "id": "dawson-creek",
+    "name": "Dawson Creek",
+    "tier": "superRare",
+    "aliases": [
+     "dawson creek"
+    ]
+   },
+   {
+    "id": "mount-garibaldi",
+    "name": "Mount Garibaldi",
+    "tier": "superRare",
+    "aliases": [
+     "mount garibaldi",
+     "garibaldi"
+    ]
+   },
+   {
+    "id": "harrison-lake",
+    "name": "Harrison Lake",
+    "tier": "superRare",
+    "aliases": [
+     "harrison lake",
+     "harrison hot springs"
+    ]
+   },
+   {
+    "id": "pitt-lake",
+    "name": "Pitt Lake",
+    "tier": "superRare",
+    "aliases": [
+     "pitt lake",
+     "pitt river",
+     "pitt meadows"
+    ]
+   },
+   {
+    "id": "yellowhead-pass",
+    "name": "Yellowhead Pass",
+    "tier": "superRare",
+    "aliases": [
+     "yellowhead pass",
+     "yellowhead highway"
+    ]
+   },
+   {
+    "id": "dease-lake",
+    "name": "Dease Lake",
+    "tier": "superRare",
+    "aliases": [
+     "dease lake"
+    ]
+   },
+   {
+    "id": "bute-inlet",
+    "name": "Bute Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "bute inlet"
+    ]
+   },
+   {
+    "id": "jervis-inlet",
+    "name": "Jervis Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "jervis inlet"
+    ]
+   },
+   {
+    "id": "powell-river",
+    "name": "Powell River",
+    "tier": "superRare",
+    "aliases": [
+     "powell river"
+    ]
+   },
+   {
+    "id": "gibsons",
+    "name": "Gibsons",
+    "tier": "superRare",
+    "aliases": [
+     "gibsons"
+    ]
+   },
+   {
+    "id": "bowen-island",
+    "name": "Bowen Island",
+    "tier": "superRare",
+    "aliases": [
+     "bowen island"
+    ]
+   },
+   {
+    "id": "gambier-island",
+    "name": "Gambier Island",
+    "tier": "superRare",
+    "aliases": [
+     "gambier island"
+    ]
+   },
+   {
+    "id": "lynn-valley",
+    "name": "Lynn Valley",
+    "tier": "superRare",
+    "aliases": [
+     "lynn valley",
+     "lynn canyon"
+    ]
+   },
+   {
+    "id": "rossland",
+    "name": "Rossland",
+    "tier": "superRare",
+    "aliases": [
+     "rossland"
+    ]
+   },
+   {
+    "id": "oliver",
+    "name": "Oliver",
+    "tier": "superRare",
+    "aliases": [
+     "oliver"
+    ]
+   },
+   {
+    "id": "williams-lake",
+    "name": "Williams Lake",
+    "tier": "superRare",
+    "aliases": [
+     "williams lake"
+    ]
+   },
+   {
+    "id": "quesnel",
+    "name": "Quesnel",
+    "tier": "superRare",
+    "aliases": [
+     "quesnel"
+    ]
+   },
+   {
+    "id": "smithers",
+    "name": "Smithers",
+    "tier": "superRare",
+    "aliases": [
+     "smithers"
+    ]
+   },
+   {
+    "id": "vanderhoof",
+    "name": "Vanderhoof",
+    "tier": "superRare",
+    "aliases": [
+     "vanderhoof"
+    ]
+   },
+   {
+    "id": "chetwynd",
+    "name": "Chetwynd",
+    "tier": "superRare",
+    "aliases": [
+     "chetwynd"
+    ]
+   },
+   {
+    "id": "stewart",
+    "name": "Stewart",
+    "tier": "superRare",
+    "aliases": [
+     "stewart"
+    ]
+   },
+   {
+    "id": "port-hardy",
+    "name": "Port Hardy",
+    "tier": "superRare",
+    "aliases": [
+     "port hardy"
+    ]
+   },
+   {
+    "id": "port-mcneill",
+    "name": "Port McNeill",
+    "tier": "superRare",
+    "aliases": [
+     "port mcneill"
+    ]
+   },
+   {
+    "id": "duncan",
+    "name": "Duncan",
+    "tier": "superRare",
+    "aliases": [
+     "duncan"
+    ]
+   },
+   {
+    "id": "parksville",
+    "name": "Parksville",
+    "tier": "superRare",
+    "aliases": [
+     "parksville"
+    ]
+   },
+   {
+    "id": "langford",
+    "name": "Langford",
+    "tier": "superRare",
+    "aliases": [
+     "langford"
+    ]
+   },
+   {
+    "id": "fernie",
+    "name": "Fernie",
+    "tier": "superRare",
+    "aliases": [
+     "fernie"
+    ]
+   },
+   {
+    "id": "mount-edith-cavell",
+    "name": "Mount Edith Cavell",
+    "tier": "superRare",
+    "aliases": [
+     "mount edith cavell"
+    ]
+   },
+   {
+    "id": "mount-temple",
+    "name": "Mount Temple",
+    "tier": "superRare",
+    "aliases": [
+     "mount temple"
+    ]
+   },
+   {
+    "id": "mount-rundle",
+    "name": "Mount Rundle",
+    "tier": "superRare",
+    "aliases": [
+     "mount rundle"
+    ]
+   },
+   {
+    "id": "mount-waddington",
+    "name": "Mount Waddington",
+    "tier": "superRare",
+    "aliases": [
+     "mount waddington"
+    ]
+   },
+   {
+    "id": "mount-sir-donald",
+    "name": "Mount Sir Donald",
+    "tier": "superRare",
+    "aliases": [
+     "mount sir donald"
+    ]
+   },
+   {
+    "id": "mount-stephen",
+    "name": "Mount Stephen",
+    "tier": "superRare",
+    "aliases": [
+     "mount stephen"
+    ]
+   },
+   {
+    "id": "mount-macdonald",
+    "name": "Mount Macdonald",
+    "tier": "superRare",
+    "aliases": [
+     "mount macdonald"
+    ]
+   },
+   {
+    "id": "mount-seymour",
+    "name": "Mount Seymour",
+    "tier": "superRare",
+    "aliases": [
+     "mount seymour"
+    ]
    }
   ],
   "reject": [
@@ -7059,7 +12089,15 @@
    "ottawa",
    "calgary",
    "winnipeg",
-   "saskatoon"
+   "saskatoon",
+   "edmonton",
+   "mount baker",
+   "puget sound",
+   "whidbey island",
+   "point roberts",
+   "mount rainier",
+   "kelowna",
+   "whistler"
   ]
  },
  {
@@ -7107,7 +12145,7 @@
    {
     "id": "ss-imo",
     "name": "SS Imo",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "ss imo",
      "imo"
@@ -7389,12 +12427,254 @@
    {
     "id": "edmund-fitzgerald",
     "name": "Edmund Fitzgerald",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "edmund fitzgerald",
      "fitzgerald",
      "the edmund fitzgerald",
      "ss edmund fitzgerald"
+    ]
+   },
+   {
+    "id": "mary-celeste",
+    "name": "Mary Celeste",
+    "tier": "rare",
+    "aliases": [
+     "mary celeste",
+     "amazon"
+    ]
+   },
+   {
+    "id": "breadalbane",
+    "name": "Breadalbane",
+    "tier": "superRare",
+    "aliases": [
+     "breadalbane"
+    ]
+   },
+   {
+    "id": "fox",
+    "name": "Fox",
+    "tier": "superRare",
+    "aliases": [
+     "fox"
+    ]
+   },
+   {
+    "id": "ss-valencia",
+    "name": "SS Valencia",
+    "tier": "superRare",
+    "aliases": [
+     "ss valencia",
+     "valencia"
+    ]
+   },
+   {
+    "id": "empress-of-asia",
+    "name": "Empress of Asia",
+    "tier": "superRare",
+    "aliases": [
+     "empress of asia"
+    ]
+   },
+   {
+    "id": "empress-of-japan",
+    "name": "Empress of Japan",
+    "tier": "superRare",
+    "aliases": [
+     "empress of japan"
+    ]
+   },
+   {
+    "id": "empress-of-britain",
+    "name": "Empress of Britain",
+    "tier": "superRare",
+    "aliases": [
+     "empress of britain"
+    ]
+   },
+   {
+    "id": "ss-athenia",
+    "name": "SS Athenia",
+    "tier": "superRare",
+    "aliases": [
+     "ss athenia",
+     "athenia"
+    ]
+   },
+   {
+    "id": "hmcs-athabaskan",
+    "name": "HMCS Athabaskan",
+    "tier": "superRare",
+    "aliases": [
+     "hmcs athabaskan"
+    ]
+   },
+   {
+    "id": "hmcs-magnificent",
+    "name": "HMCS Magnificent",
+    "tier": "superRare",
+    "aliases": [
+     "hmcs magnificent"
+    ]
+   },
+   {
+    "id": "hmcs-labrador",
+    "name": "HMCS Labrador",
+    "tier": "superRare",
+    "aliases": [
+     "hmcs labrador"
+    ]
+   },
+   {
+    "id": "ss-manhattan",
+    "name": "SS Manhattan",
+    "tier": "superRare",
+    "aliases": [
+     "ss manhattan"
+    ]
+   },
+   {
+    "id": "le-griffon",
+    "name": "Le Griffon",
+    "tier": "superRare",
+    "aliases": [
+     "le griffon",
+     "griffon"
+    ]
+   },
+   {
+    "id": "hms-speedy",
+    "name": "HMS Speedy",
+    "tier": "superRare",
+    "aliases": [
+     "hms speedy"
+    ]
+   },
+   {
+    "id": "hamilton-and-scourge",
+    "name": "Hamilton and Scourge",
+    "tier": "superRare",
+    "aliases": [
+     "hamilton and scourge",
+     "hamilton",
+     "scourge"
+    ]
+   },
+   {
+    "id": "hms-nancy",
+    "name": "HMS Nancy",
+    "tier": "superRare",
+    "aliases": [
+     "hms nancy",
+     "nancy"
+    ]
+   },
+   {
+    "id": "accommodation",
+    "name": "Accommodation",
+    "tier": "superRare",
+    "aliases": [
+     "accommodation"
+    ]
+   },
+   {
+    "id": "ss-noronic",
+    "name": "SS Noronic",
+    "tier": "superRare",
+    "aliases": [
+     "ss noronic",
+     "noronic"
+    ]
+   },
+   {
+    "id": "queen-of-the-north",
+    "name": "Queen of the North",
+    "tier": "superRare",
+    "aliases": [
+     "queen of the north"
+    ]
+   },
+   {
+    "id": "princess-marguerite",
+    "name": "Princess Marguerite",
+    "tier": "superRare",
+    "aliases": [
+     "princess marguerite"
+    ]
+   },
+   {
+    "id": "ss-keno",
+    "name": "SS Keno",
+    "tier": "superRare",
+    "aliases": [
+     "ss keno"
+    ]
+   },
+   {
+    "id": "rms-nascopie",
+    "name": "RMS Nascopie",
+    "tier": "superRare",
+    "aliases": [
+     "rms nascopie",
+     "nascopie"
+    ]
+   },
+   {
+    "id": "cgs-arctic",
+    "name": "CGS Arctic",
+    "tier": "superRare",
+    "aliases": [
+     "cgs arctic"
+    ]
+   },
+   {
+    "id": "ccgs-amundsen",
+    "name": "CCGS Amundsen",
+    "tier": "superRare",
+    "aliases": [
+     "ccgs amundsen"
+    ]
+   },
+   {
+    "id": "ccgs-louis-s-st-laurent",
+    "name": "CCGS Louis S. St-Laurent",
+    "tier": "superRare",
+    "aliases": [
+     "ccgs louis s st laurent"
+    ]
+   },
+   {
+    "id": "ccgs-terry-fox",
+    "name": "CCGS Terry Fox",
+    "tier": "superRare",
+    "aliases": [
+     "ccgs terry fox"
+    ]
+   },
+   {
+    "id": "hms-fury",
+    "name": "HMS Fury",
+    "tier": "superRare",
+    "aliases": [
+     "hms fury"
+    ]
+   },
+   {
+    "id": "hms-hecla",
+    "name": "HMS Hecla",
+    "tier": "superRare",
+    "aliases": [
+     "hms hecla"
+    ]
+   },
+   {
+    "id": "hms-resolute",
+    "name": "HMS Resolute",
+    "tier": "superRare",
+    "aliases": [
+     "hms resolute",
+     "resolute"
     ]
    }
   ],
@@ -7404,7 +12684,10 @@
    "nina",
    "pinta",
    "lusitania",
-   "queen mary"
+   "queen mary",
+   "uss constitution",
+   "bismarck",
+   "uss arizona"
   ]
  },
  {
@@ -7474,7 +12757,7 @@
    {
     "id": "rideau-canal",
     "name": "Rideau Canal",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "rideau canal"
     ]
@@ -7482,7 +12765,7 @@
    {
     "id": "fort-henry",
     "name": "Fort Henry",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "fort henry"
     ]
@@ -7522,7 +12805,7 @@
    {
     "id": "casa-loma",
     "name": "Casa Loma",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "casa loma"
     ]
@@ -7801,13 +13084,412 @@
      "notre dame basilica",
      "notre dame"
     ]
+   },
+   {
+    "id": "butchart-gardens",
+    "name": "Butchart Gardens",
+    "tier": "rare",
+    "aliases": [
+     "butchart gardens",
+     "butchart"
+    ]
+   },
+   {
+    "id": "stanley-park",
+    "name": "Stanley Park",
+    "tier": "rare",
+    "aliases": [
+     "stanley park"
+    ]
+   },
+   {
+    "id": "vancouver-chinatown",
+    "name": "Vancouver Chinatown",
+    "tier": "superRare",
+    "aliases": [
+     "vancouver chinatown",
+     "chinatown"
+    ]
+   },
+   {
+    "id": "banff-park-museum",
+    "name": "Banff Park Museum",
+    "tier": "superRare",
+    "aliases": [
+     "banff park museum"
+    ]
+   },
+   {
+    "id": "cave-and-basin",
+    "name": "Cave and Basin",
+    "tier": "superRare",
+    "aliases": [
+     "cave and basin"
+    ]
+   },
+   {
+    "id": "banff-springs-hotel",
+    "name": "Banff Springs Hotel",
+    "tier": "superRare",
+    "aliases": [
+     "banff springs hotel"
+    ]
+   },
+   {
+    "id": "chateau-frontenac",
+    "name": "Château Frontenac",
+    "tier": "superRare",
+    "aliases": [
+     "chateau frontenac"
+    ]
+   },
+   {
+    "id": "kicking-horse-pass",
+    "name": "Kicking Horse Pass",
+    "tier": "superRare",
+    "aliases": [
+     "kicking horse pass"
+    ]
+   },
+   {
+    "id": "rogers-pass",
+    "name": "Rogers Pass",
+    "tier": "superRare",
+    "aliases": [
+     "rogers pass"
+    ]
+   },
+   {
+    "id": "fort-st-james",
+    "name": "Fort St. James",
+    "tier": "superRare",
+    "aliases": [
+     "fort st james",
+     "fort saint james"
+    ]
+   },
+   {
+    "id": "fort-steele",
+    "name": "Fort Steele",
+    "tier": "superRare",
+    "aliases": [
+     "fort steele"
+    ]
+   },
+   {
+    "id": "point-ellice-house",
+    "name": "Point Ellice House",
+    "tier": "superRare",
+    "aliases": [
+     "point ellice house"
+    ]
+   },
+   {
+    "id": "helmcken-house",
+    "name": "Helmcken House",
+    "tier": "superRare",
+    "aliases": [
+     "helmcken house"
+    ]
+   },
+   {
+    "id": "emily-carr-house",
+    "name": "Emily Carr House",
+    "tier": "superRare",
+    "aliases": [
+     "emily carr house"
+    ]
+   },
+   {
+    "id": "britannia-mine-museum",
+    "name": "Britannia Mine Museum",
+    "tier": "superRare",
+    "aliases": [
+     "britannia mine museum",
+     "britannia mine"
+    ]
+   },
+   {
+    "id": "burnaby-village-museum",
+    "name": "Burnaby Village Museum",
+    "tier": "superRare",
+    "aliases": [
+     "burnaby village museum"
+    ]
+   },
+   {
+    "id": "canadian-national-vimy-memorial",
+    "name": "Canadian National Vimy Memorial",
+    "tier": "superRare",
+    "aliases": [
+     "canadian national vimy memorial",
+     "vimy memorial",
+     "vimy"
+    ]
+   },
+   {
+    "id": "beaumont-hamel-newfoundland-memorial",
+    "name": "Beaumont-Hamel Newfoundland Memorial",
+    "tier": "superRare",
+    "aliases": [
+     "beaumont hamel newfoundland memorial",
+     "beaumont hamel"
+    ]
+   },
+   {
+    "id": "cape-spear-lighthouse",
+    "name": "Cape Spear Lighthouse",
+    "tier": "superRare",
+    "aliases": [
+     "cape spear lighthouse",
+     "cape spear"
+    ]
+   },
+   {
+    "id": "red-bay",
+    "name": "Red Bay",
+    "tier": "superRare",
+    "aliases": [
+     "red bay"
+    ]
+   },
+   {
+    "id": "port-au-choix",
+    "name": "Port au Choix",
+    "tier": "superRare",
+    "aliases": [
+     "port au choix"
+    ]
+   },
+   {
+    "id": "fort-anne",
+    "name": "Fort Anne",
+    "tier": "superRare",
+    "aliases": [
+     "fort anne"
+    ]
+   },
+   {
+    "id": "kings-landing",
+    "name": "Kings Landing",
+    "tier": "superRare",
+    "aliases": [
+     "kings landing"
+    ]
+   },
+   {
+    "id": "village-historique-acadien",
+    "name": "Village Historique Acadien",
+    "tier": "superRare",
+    "aliases": [
+     "village historique acadien"
+    ]
+   },
+   {
+    "id": "fort-beausejour",
+    "name": "Fort Beauséjour",
+    "tier": "superRare",
+    "aliases": [
+     "fort beausejour"
+    ]
+   },
+   {
+    "id": "citadelle-of-quebec",
+    "name": "Citadelle of Quebec",
+    "tier": "superRare",
+    "aliases": [
+     "citadelle of quebec",
+     "la citadelle"
+    ]
+   },
+   {
+    "id": "place-royale",
+    "name": "Place Royale",
+    "tier": "superRare",
+    "aliases": [
+     "place royale"
+    ]
+   },
+   {
+    "id": "old-montreal",
+    "name": "Old Montreal",
+    "tier": "rare",
+    "aliases": [
+     "old montreal",
+     "vieux montreal"
+    ]
+   },
+   {
+    "id": "chateau-ramezay",
+    "name": "Château Ramezay",
+    "tier": "superRare",
+    "aliases": [
+     "chateau ramezay"
+    ]
+   },
+   {
+    "id": "lachine-canal",
+    "name": "Lachine Canal",
+    "tier": "superRare",
+    "aliases": [
+     "lachine canal"
+    ]
+   },
+   {
+    "id": "fort-chambly",
+    "name": "Fort Chambly",
+    "tier": "superRare",
+    "aliases": [
+     "fort chambly"
+    ]
+   },
+   {
+    "id": "fort-lennox",
+    "name": "Fort Lennox",
+    "tier": "superRare",
+    "aliases": [
+     "fort lennox"
+    ]
+   },
+   {
+    "id": "grosse-ile",
+    "name": "Grosse Île",
+    "tier": "superRare",
+    "aliases": [
+     "grosse ile"
+    ]
+   },
+   {
+    "id": "kingston-penitentiary",
+    "name": "Kingston Penitentiary",
+    "tier": "superRare",
+    "aliases": [
+     "kingston penitentiary"
+    ]
+   },
+   {
+    "id": "distillery-district",
+    "name": "Distillery District",
+    "tier": "superRare",
+    "aliases": [
+     "distillery district"
+    ]
+   },
+   {
+    "id": "laura-secord-homestead",
+    "name": "Laura Secord Homestead",
+    "tier": "superRare",
+    "aliases": [
+     "laura secord homestead"
+    ]
+   },
+   {
+    "id": "old-fort-erie",
+    "name": "Old Fort Erie",
+    "tier": "superRare",
+    "aliases": [
+     "old fort erie",
+     "fort erie"
+    ]
+   },
+   {
+    "id": "woodside",
+    "name": "Woodside",
+    "tier": "superRare",
+    "aliases": [
+     "woodside"
+    ]
+   },
+   {
+    "id": "fort-william-historical-park",
+    "name": "Fort William Historical Park",
+    "tier": "superRare",
+    "aliases": [
+     "fort william historical park"
+    ]
+   },
+   {
+    "id": "sault-ste-marie-canal",
+    "name": "Sault Ste. Marie Canal",
+    "tier": "superRare",
+    "aliases": [
+     "sault ste marie canal"
+    ]
+   },
+   {
+    "id": "uncle-tom-s-cabin-historic-site",
+    "name": "Uncle Tom's Cabin Historic Site",
+    "tier": "superRare",
+    "aliases": [
+     "uncle tom s cabin historic site"
+    ]
+   },
+   {
+    "id": "riel-house",
+    "name": "Riel House",
+    "tier": "superRare",
+    "aliases": [
+     "riel house"
+    ]
+   },
+   {
+    "id": "fort-battleford",
+    "name": "Fort Battleford",
+    "tier": "superRare",
+    "aliases": [
+     "fort battleford"
+    ]
+   },
+   {
+    "id": "heritage-park",
+    "name": "Heritage Park",
+    "tier": "superRare",
+    "aliases": [
+     "heritage park"
+    ]
+   },
+   {
+    "id": "ukrainian-cultural-heritage-village",
+    "name": "Ukrainian Cultural Heritage Village",
+    "tier": "superRare",
+    "aliases": [
+     "ukrainian cultural heritage village"
+    ]
+   },
+   {
+    "id": "bar-u-ranch",
+    "name": "Bar U Ranch",
+    "tier": "superRare",
+    "aliases": [
+     "bar u ranch"
+    ]
+   },
+   {
+    "id": "writing-on-stone",
+    "name": "Writing-on-Stone",
+    "tier": "superRare",
+    "aliases": [
+     "writing on stone"
+    ]
+   },
+   {
+    "id": "dawson-historical-complex",
+    "name": "Dawson Historical Complex",
+    "tier": "superRare",
+    "aliases": [
+     "dawson historical complex"
+    ]
    }
   ],
   "reject": [
    "alamo",
    "mount rushmore",
    "fort sumter",
-   "statue of liberty"
+   "statue of liberty",
+   "independence hall",
+   "space needle",
+   "liberty bell",
+   "gettysburg"
   ]
  },
  {
@@ -7837,7 +13519,8 @@
      "hat",
      "campaign hat",
      "mountie hat",
-     "stetson hat"
+     "stetson hat",
+     "flat brimmed hat"
     ]
    },
    {
@@ -7851,7 +13534,7 @@
    {
     "id": "horses",
     "name": "Horses",
-    "tier": "rare",
+    "tier": "common",
     "aliases": [
      "horses",
      "horse",
@@ -7871,7 +13554,7 @@
    {
     "id": "due-south",
     "name": "Due South",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "due south",
      "benton fraser"
@@ -8159,12 +13842,143 @@
     "aliases": [
      "fort battleford"
     ]
+   },
+   {
+    "id": "diefenbaker-the-wolf",
+    "name": "Diefenbaker (the wolf)",
+    "tier": "superRare",
+    "aliases": [
+     "diefenbaker the wolf",
+     "diefenbaker"
+    ]
+   },
+   {
+    "id": "inspector-fenwick",
+    "name": "Inspector Fenwick",
+    "tier": "superRare",
+    "aliases": [
+     "inspector fenwick"
+    ]
+   },
+   {
+    "id": "paul-gross",
+    "name": "Paul Gross",
+    "tier": "superRare",
+    "aliases": [
+     "paul gross"
+    ]
+   },
+   {
+    "id": "north-west-mounted-police",
+    "name": "North-West Mounted Police",
+    "tier": "rare",
+    "aliases": [
+     "north west mounted police",
+     "nwmp",
+     "royal northwest mounted police",
+     "rnwmp"
+    ]
+   },
+   {
+    "id": "royal-canadian-mounted-police",
+    "name": "Royal Canadian Mounted Police",
+    "tier": "okay",
+    "aliases": [
+     "royal canadian mounted police",
+     "rcmp"
+    ]
+   },
+   {
+    "id": "bison-head-badge",
+    "name": "Bison head badge",
+    "tier": "superRare",
+    "aliases": [
+     "bison head badge",
+     "buffalo head badge"
+    ]
+   },
+   {
+    "id": "lance",
+    "name": "Lance",
+    "tier": "superRare",
+    "aliases": [
+     "lance",
+     "lances"
+    ]
+   },
+   {
+    "id": "arctic-patrols",
+    "name": "Arctic patrols",
+    "tier": "superRare",
+    "aliases": [
+     "arctic patrols"
+    ]
+   },
+   {
+    "id": "dempster-highway",
+    "name": "Dempster Highway",
+    "tier": "superRare",
+    "aliases": [
+     "dempster highway"
+    ]
+   },
+   {
+    "id": "francis-fitzgerald",
+    "name": "Francis Fitzgerald",
+    "tier": "superRare",
+    "aliases": [
+     "francis fitzgerald"
+    ]
+   },
+   {
+    "id": "charles-constantine",
+    "name": "Charles Constantine",
+    "tier": "superRare",
+    "aliases": [
+     "charles constantine"
+    ]
+   },
+   {
+    "id": "fort-saskatchewan",
+    "name": "Fort Saskatchewan",
+    "tier": "superRare",
+    "aliases": [
+     "fort saskatchewan"
+    ]
+   },
+   {
+    "id": "lawrence-herchmer",
+    "name": "Lawrence Herchmer",
+    "tier": "superRare",
+    "aliases": [
+     "lawrence herchmer"
+    ]
+   },
+   {
+    "id": "first-female-mounties",
+    "name": "First female Mounties",
+    "tier": "superRare",
+    "aliases": [
+     "first female mounties",
+     "women in the rcmp"
+    ]
+   },
+   {
+    "id": "baltej-dhillon",
+    "name": "Baltej Dhillon",
+    "tier": "superRare",
+    "aliases": [
+     "baltej dhillon"
+    ]
    }
   ],
   "reject": [
    "texas rangers",
    "lone ranger",
-   "sheriff"
+   "sheriff",
+   "wyatt earp",
+   "smokey the bear",
+   "fbi"
   ]
  },
  {
@@ -8244,7 +14058,8 @@
     "aliases": [
      "pierre trudeau",
      "trudeau",
-     "pierre elliott trudeau"
+     "pierre elliott trudeau",
+     "just watch me"
     ]
    },
    {
@@ -8525,10 +14340,270 @@
     "aliases": [
      "sovereignty association"
     ]
+   },
+   {
+    "id": "fleurdelise",
+    "name": "Fleurdelisé",
+    "tier": "superRare",
+    "aliases": [
+     "fleurdelise",
+     "quebec flag"
+    ]
+   },
+   {
+    "id": "bill-22",
+    "name": "Bill 22",
+    "tier": "superRare",
+    "aliases": [
+     "bill 22"
+    ]
+   },
+   {
+    "id": "bill-96",
+    "name": "Bill 96",
+    "tier": "superRare",
+    "aliases": [
+     "bill 96"
+    ]
+   },
+   {
+    "id": "bill-21",
+    "name": "Bill 21",
+    "tier": "superRare",
+    "aliases": [
+     "bill 21"
+    ]
+   },
+   {
+    "id": "office-quebecois-de-la-langue-francaise",
+    "name": "Office québécois de la langue française",
+    "tier": "superRare",
+    "aliases": [
+     "office quebecois de la langue francaise",
+     "language police",
+     "oqlf"
+    ]
+   },
+   {
+    "id": "quebec-solidaire",
+    "name": "Québec solidaire",
+    "tier": "superRare",
+    "aliases": [
+     "quebec solidaire"
+    ]
+   },
+   {
+    "id": "coalition-avenir-quebec",
+    "name": "Coalition Avenir Québec",
+    "tier": "superRare",
+    "aliases": [
+     "coalition avenir quebec",
+     "caq"
+    ]
+   },
+   {
+    "id": "quebec-liberal-party",
+    "name": "Quebec Liberal Party",
+    "tier": "superRare",
+    "aliases": [
+     "quebec liberal party",
+     "liberal party of quebec"
+    ]
+   },
+   {
+    "id": "union-nationale",
+    "name": "Union Nationale",
+    "tier": "superRare",
+    "aliases": [
+     "union nationale"
+    ]
+   },
+   {
+    "id": "rassemblement-pour-l-independance-nationale",
+    "name": "Rassemblement pour l'indépendance nationale",
+    "tier": "superRare",
+    "aliases": [
+     "rassemblement pour l independance nationale",
+     "rin"
+    ]
+   },
+   {
+    "id": "pierre-bourgault",
+    "name": "Pierre Bourgault",
+    "tier": "superRare",
+    "aliases": [
+     "pierre bourgault"
+    ]
+   },
+   {
+    "id": "jacques-rose",
+    "name": "Jacques Rose",
+    "tier": "superRare",
+    "aliases": [
+     "jacques rose"
+    ]
+   },
+   {
+    "id": "grande-noirceur",
+    "name": "Grande Noirceur",
+    "tier": "superRare",
+    "aliases": [
+     "grande noirceur",
+     "great darkness"
+    ]
+   },
+   {
+    "id": "james-bay-project",
+    "name": "James Bay Project",
+    "tier": "superRare",
+    "aliases": [
+     "james bay project",
+     "james bay hydro project"
+    ]
+   },
+   {
+    "id": "patriation-of-the-constitution",
+    "name": "Patriation of the Constitution",
+    "tier": "superRare",
+    "aliases": [
+     "patriation of the constitution",
+     "patriation"
+    ]
+   },
+   {
+    "id": "philippe-couillard",
+    "name": "Philippe Couillard",
+    "tier": "superRare",
+    "aliases": [
+     "philippe couillard",
+     "couillard"
+    ]
+   },
+   {
+    "id": "bernard-landry",
+    "name": "Bernard Landry",
+    "tier": "superRare",
+    "aliases": [
+     "bernard landry"
+    ]
+   },
+   {
+    "id": "distinct-society",
+    "name": "Distinct society",
+    "tier": "superRare",
+    "aliases": [
+     "distinct society"
+    ]
+   },
+   {
+    "id": "1995-montreal-unity-rally",
+    "name": "1995 Montreal unity rally",
+    "tier": "superRare",
+    "aliases": [
+     "1995 montreal unity rally",
+     "unity rally",
+     "love in"
+    ]
+   },
+   {
+    "id": "sponsorship-scandal",
+    "name": "Sponsorship scandal",
+    "tier": "superRare",
+    "aliases": [
+     "sponsorship scandal",
+     "gomery commission"
+    ]
+   },
+   {
+    "id": "mario-dumont",
+    "name": "Mario Dumont",
+    "tier": "superRare",
+    "aliases": [
+     "mario dumont"
+    ]
+   },
+   {
+    "id": "action-democratique-du-quebec",
+    "name": "Action démocratique du Québec",
+    "tier": "superRare",
+    "aliases": [
+     "action democratique du quebec",
+     "adq"
+    ]
+   },
+   {
+    "id": "paul-st-pierre-plamondon",
+    "name": "Paul St-Pierre Plamondon",
+    "tier": "superRare",
+    "aliases": [
+     "paul st pierre plamondon",
+     "st pierre plamondon"
+    ]
+   },
+   {
+    "id": "gabriel-nadeau-dubois",
+    "name": "Gabriel Nadeau-Dubois",
+    "tier": "superRare",
+    "aliases": [
+     "gabriel nadeau dubois"
+    ]
+   },
+   {
+    "id": "saint-jean-baptiste-day-riot",
+    "name": "Saint-Jean-Baptiste Day riot",
+    "tier": "superRare",
+    "aliases": [
+     "saint jean baptiste day riot",
+     "1968 riot"
+    ]
+   },
+   {
+    "id": "gens-du-pays",
+    "name": "Gens du pays",
+    "tier": "superRare",
+    "aliases": [
+     "gens du pays"
+    ]
+   },
+   {
+    "id": "cegeps",
+    "name": "CEGEPs",
+    "tier": "superRare",
+    "aliases": [
+     "cegeps",
+     "cegep"
+    ]
+   },
+   {
+    "id": "parent-commission",
+    "name": "Parent Commission",
+    "tier": "superRare",
+    "aliases": [
+     "parent commission"
+    ]
+   },
+   {
+    "id": "caisse-de-depot",
+    "name": "Caisse de dépôt",
+    "tier": "superRare",
+    "aliases": [
+     "caisse de depot"
+    ]
+   },
+   {
+    "id": "michel-chartrand",
+    "name": "Michel Chartrand",
+    "tier": "superRare",
+    "aliases": [
+     "michel chartrand"
+    ]
    }
   ],
   "reject": [
-   "justin trudeau"
+   "justin trudeau",
+   "celine dion",
+   "louis riel",
+   "montcalm"
   ]
  },
  {
@@ -8584,7 +14659,7 @@
    {
     "id": "summit-series",
     "name": "Summit Series",
-    "tier": "okay",
+    "tier": "rare",
     "aliases": [
      "summit series",
      "1972 summit series",
@@ -8689,12 +14764,15 @@
    {
     "id": "medicare",
     "name": "Medicare",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "medicare",
      "universal health care",
      "public health care",
-     "tommy douglas"
+     "tommy douglas",
+     "canadian healthcare",
+     "health care",
+     "free health care"
     ]
    },
    {
@@ -8855,7 +14933,7 @@
    {
     "id": "operation-yellow-ribbon",
     "name": "Operation Yellow Ribbon",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "operation yellow ribbon",
      "gander",
@@ -8959,7 +15037,7 @@
    {
     "id": "golden-goal",
     "name": "Golden goal",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "golden goal",
      "sidney crosby golden goal",
@@ -8990,7 +15068,7 @@
    {
     "id": "freedom-convoy",
     "name": "Freedom Convoy",
-    "tier": "superRare",
+    "tier": "rare",
     "aliases": [
      "freedom convoy",
      "trucker convoy",
@@ -9026,6 +15104,303 @@
      "o canada",
      "national anthem"
     ]
+   },
+   {
+    "id": "cannabis-legalized",
+    "name": "Cannabis legalized",
+    "tier": "rare",
+    "aliases": [
+     "cannabis legalized",
+     "marijuana legalized",
+     "legal weed",
+     "legalization of marijuana",
+     "cannabis legalization"
+    ]
+   },
+   {
+    "id": "kamloops-unmarked-graves",
+    "name": "Kamloops unmarked graves",
+    "tier": "superRare",
+    "aliases": [
+     "kamloops unmarked graves",
+     "unmarked graves",
+     "residential school graves"
+    ]
+   },
+   {
+    "id": "trudeaumania",
+    "name": "Trudeaumania",
+    "tier": "superRare",
+    "aliases": [
+     "trudeaumania"
+    ]
+   },
+   {
+    "id": "official-languages-act",
+    "name": "Official Languages Act",
+    "tier": "superRare",
+    "aliases": [
+     "official languages act",
+     "bilingualism"
+    ]
+   },
+   {
+    "id": "multiculturalism-policy",
+    "name": "Multiculturalism policy",
+    "tier": "superRare",
+    "aliases": [
+     "multiculturalism policy",
+     "multiculturalism"
+    ]
+   },
+   {
+    "id": "metric-system-adopted",
+    "name": "Metric system adopted",
+    "tier": "rare",
+    "aliases": [
+     "metric system adopted",
+     "metrication",
+     "metric system"
+    ]
+   },
+   {
+    "id": "death-penalty-abolished",
+    "name": "Death penalty abolished",
+    "tier": "superRare",
+    "aliases": [
+     "death penalty abolished",
+     "capital punishment abolished"
+    ]
+   },
+   {
+    "id": "charlottetown-accord",
+    "name": "Charlottetown Accord",
+    "tier": "superRare",
+    "aliases": [
+     "charlottetown accord"
+    ]
+   },
+   {
+    "id": "air-india-flight-182",
+    "name": "Air India Flight 182",
+    "tier": "superRare",
+    "aliases": [
+     "air india flight 182",
+     "air india bombing"
+    ]
+   },
+   {
+    "id": "swissair-flight-111",
+    "name": "Swissair Flight 111",
+    "tier": "superRare",
+    "aliases": [
+     "swissair flight 111"
+    ]
+   },
+   {
+    "id": "westray-mine-disaster",
+    "name": "Westray Mine disaster",
+    "tier": "superRare",
+    "aliases": [
+     "westray mine disaster"
+    ]
+   },
+   {
+    "id": "montreal-massacre",
+    "name": "Montreal Massacre",
+    "tier": "superRare",
+    "aliases": [
+     "montreal massacre",
+     "ecole polytechnique massacre"
+    ]
+   },
+   {
+    "id": "war-in-afghanistan",
+    "name": "War in Afghanistan",
+    "tier": "rare",
+    "aliases": [
+     "war in afghanistan",
+     "afghanistan"
+    ]
+   },
+   {
+    "id": "vietnam-draft-dodgers",
+    "name": "Vietnam draft dodgers",
+    "tier": "superRare",
+    "aliases": [
+     "vietnam draft dodgers",
+     "draft dodgers"
+    ]
+   },
+   {
+    "id": "chris-hadfield-commands-the-iss",
+    "name": "Chris Hadfield commands the ISS",
+    "tier": "superRare",
+    "aliases": [
+     "chris hadfield commands the iss",
+     "chris hadfield",
+     "space oddity"
+    ]
+   },
+   {
+    "id": "roberta-bondar-in-space",
+    "name": "Roberta Bondar in space",
+    "tier": "superRare",
+    "aliases": [
+     "roberta bondar in space",
+     "roberta bondar"
+    ]
+   },
+   {
+    "id": "raptors-win-the-nba-championship",
+    "name": "Raptors win the NBA championship",
+    "tier": "rare",
+    "aliases": [
+     "raptors win the nba championship",
+     "raptors win",
+     "raptors championship"
+    ]
+   },
+   {
+    "id": "oilers-dynasty",
+    "name": "Oilers dynasty",
+    "tier": "superRare",
+    "aliases": [
+     "oilers dynasty"
+    ]
+   },
+   {
+    "id": "stanley-cup-riot",
+    "name": "Stanley Cup riot",
+    "tier": "rare",
+    "aliases": [
+     "stanley cup riot",
+     "vancouver riot",
+     "2011 riot",
+     "canucks riot",
+     "vancouver stanley cup riot"
+    ]
+   },
+   {
+    "id": "trade-war-with-the-us",
+    "name": "Trade war with the US",
+    "tier": "superRare",
+    "aliases": [
+     "trade war with the us",
+     "tariffs",
+     "elbows up",
+     "51st state"
+    ]
+   },
+   {
+    "id": "mark-carney-becomes-prime-minister",
+    "name": "Mark Carney becomes prime minister",
+    "tier": "superRare",
+    "aliases": [
+     "mark carney becomes prime minister",
+     "mark carney"
+    ]
+   },
+   {
+    "id": "justin-trudeau-resigns",
+    "name": "Justin Trudeau resigns",
+    "tier": "superRare",
+    "aliases": [
+     "justin trudeau resigns"
+    ]
+   },
+   {
+    "id": "kim-campbell-becomes-first-female-pm",
+    "name": "Kim Campbell becomes first female PM",
+    "tier": "superRare",
+    "aliases": [
+     "kim campbell becomes first female pm",
+     "kim campbell"
+    ]
+   },
+   {
+    "id": "canada-150",
+    "name": "Canada 150",
+    "tier": "superRare",
+    "aliases": [
+     "canada 150",
+     "canada 150th",
+     "150th birthday"
+    ]
+   },
+   {
+    "id": "canadian-bill-of-rights",
+    "name": "Canadian Bill of Rights",
+    "tier": "superRare",
+    "aliases": [
+     "canadian bill of rights"
+    ]
+   },
+   {
+    "id": "first-nations-right-to-vote",
+    "name": "First Nations right to vote",
+    "tier": "superRare",
+    "aliases": [
+     "first nations right to vote"
+    ]
+   },
+   {
+    "id": "idle-no-more",
+    "name": "Idle No More",
+    "tier": "superRare",
+    "aliases": [
+     "idle no more"
+    ]
+   },
+   {
+    "id": "sars",
+    "name": "SARS",
+    "tier": "superRare",
+    "aliases": [
+     "sars"
+    ]
+   },
+   {
+    "id": "bre-x-scandal",
+    "name": "Bre-X scandal",
+    "tier": "superRare",
+    "aliases": [
+     "bre x scandal",
+     "bre x"
+    ]
+   },
+   {
+    "id": "hurricane-juan",
+    "name": "Hurricane Juan",
+    "tier": "superRare",
+    "aliases": [
+     "hurricane juan"
+    ]
+   },
+   {
+    "id": "lac-megantic-rail-disaster",
+    "name": "Lac-Mégantic rail disaster",
+    "tier": "superRare",
+    "aliases": [
+     "lac megantic rail disaster",
+     "lac megantic"
+    ]
+   },
+   {
+    "id": "lytton-wildfire",
+    "name": "Lytton wildfire",
+    "tier": "superRare",
+    "aliases": [
+     "lytton wildfire"
+    ]
+   },
+   {
+    "id": "red-river-flood-of-1997",
+    "name": "Red River Flood of 1997",
+    "tier": "superRare",
+    "aliases": [
+     "red river flood of 1997"
+    ]
    }
   ],
   "reject": [
@@ -9033,7 +15408,9 @@
    "9 11",
    "berlin wall",
    "jfk assassination",
-   "watergate"
+   "watergate",
+   "miracle on ice",
+   "pearl harbor"
   ]
  },
  {
@@ -9500,6 +15877,292 @@
      "grosse isle",
      "coffin ships"
     ]
+   },
+   {
+    "id": "founding-of-halifax",
+    "name": "Founding of Halifax",
+    "tier": "superRare",
+    "aliases": [
+     "founding of halifax"
+    ]
+   },
+   {
+    "id": "founding-of-vancouver",
+    "name": "Founding of Vancouver",
+    "tier": "superRare",
+    "aliases": [
+     "founding of vancouver"
+    ]
+   },
+   {
+    "id": "founding-of-toronto",
+    "name": "Founding of Toronto",
+    "tier": "superRare",
+    "aliases": [
+     "founding of toronto",
+     "founding of york"
+    ]
+   },
+   {
+    "id": "ottawa-chosen-as-capital",
+    "name": "Ottawa chosen as capital",
+    "tier": "superRare",
+    "aliases": [
+     "ottawa chosen as capital"
+    ]
+   },
+   {
+    "id": "rideau-canal-built",
+    "name": "Rideau Canal built",
+    "tier": "superRare",
+    "aliases": [
+     "rideau canal built",
+     "rideau canal"
+    ]
+   },
+   {
+    "id": "welland-canal",
+    "name": "Welland Canal",
+    "tier": "superRare",
+    "aliases": [
+     "welland canal"
+    ]
+   },
+   {
+    "id": "rupert-s-land-purchase",
+    "name": "Rupert's Land purchase",
+    "tier": "superRare",
+    "aliases": [
+     "rupert s land purchase",
+     "ruperts land"
+    ]
+   },
+   {
+    "id": "charlottetown-conference",
+    "name": "Charlottetown Conference",
+    "tier": "superRare",
+    "aliases": [
+     "charlottetown conference"
+    ]
+   },
+   {
+    "id": "quebec-conference",
+    "name": "Quebec Conference",
+    "tier": "superRare",
+    "aliases": [
+     "quebec conference"
+    ]
+   },
+   {
+    "id": "london-conference",
+    "name": "London Conference",
+    "tier": "superRare",
+    "aliases": [
+     "london conference"
+    ]
+   },
+   {
+    "id": "american-invasion-of-quebec",
+    "name": "American invasion of Quebec",
+    "tier": "superRare",
+    "aliases": [
+     "american invasion of quebec",
+     "battle of quebec 1775",
+     "invasion of canada 1775"
+    ]
+   },
+   {
+    "id": "siege-of-louisbourg",
+    "name": "Siege of Louisbourg",
+    "tier": "superRare",
+    "aliases": [
+     "siege of louisbourg",
+     "louisbourg"
+    ]
+   },
+   {
+    "id": "treaty-of-utrecht",
+    "name": "Treaty of Utrecht",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of utrecht"
+    ]
+   },
+   {
+    "id": "founding-of-port-royal",
+    "name": "Founding of Port-Royal",
+    "tier": "superRare",
+    "aliases": [
+     "founding of port royal",
+     "port royal"
+    ]
+   },
+   {
+    "id": "frobisher-s-voyages",
+    "name": "Frobisher's voyages",
+    "tier": "superRare",
+    "aliases": [
+     "frobisher s voyages",
+     "martin frobisher"
+    ]
+   },
+   {
+    "id": "henry-hudson-s-voyage",
+    "name": "Henry Hudson's voyage",
+    "tier": "superRare",
+    "aliases": [
+     "henry hudson s voyage",
+     "henry hudson"
+    ]
+   },
+   {
+    "id": "great-peace-of-montreal",
+    "name": "Great Peace of Montreal",
+    "tier": "superRare",
+    "aliases": [
+     "great peace of montreal"
+    ]
+   },
+   {
+    "id": "destruction-of-huronia",
+    "name": "Destruction of Huronia",
+    "tier": "superRare",
+    "aliases": [
+     "destruction of huronia",
+     "jesuit martyrs"
+    ]
+   },
+   {
+    "id": "filles-du-roi",
+    "name": "Filles du roi",
+    "tier": "superRare",
+    "aliases": [
+     "filles du roi",
+     "kings daughters"
+    ]
+   },
+   {
+    "id": "reciprocity-treaty",
+    "name": "Reciprocity Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "reciprocity treaty"
+    ]
+   },
+   {
+    "id": "great-fire-of-montreal",
+    "name": "Great Fire of Montreal",
+    "tier": "superRare",
+    "aliases": [
+     "great fire of montreal"
+    ]
+   },
+   {
+    "id": "cholera-epidemic",
+    "name": "Cholera epidemic",
+    "tier": "superRare",
+    "aliases": [
+     "cholera epidemic",
+     "cholera"
+    ]
+   },
+   {
+    "id": "yukon-territory-created",
+    "name": "Yukon Territory created",
+    "tier": "superRare",
+    "aliases": [
+     "yukon territory created"
+    ]
+   },
+   {
+    "id": "battle-of-sainte-foy",
+    "name": "Battle of Sainte-Foy",
+    "tier": "superRare",
+    "aliases": [
+     "battle of sainte foy"
+    ]
+   },
+   {
+    "id": "battle-of-queenston-heights",
+    "name": "Battle of Queenston Heights",
+    "tier": "superRare",
+    "aliases": [
+     "battle of queenston heights",
+     "queenston heights"
+    ]
+   },
+   {
+    "id": "laura-secord-s-walk",
+    "name": "Laura Secord's walk",
+    "tier": "superRare",
+    "aliases": [
+     "laura secord s walk",
+     "laura secord"
+    ]
+   },
+   {
+    "id": "residential-schools-begin",
+    "name": "Residential schools begin",
+    "tier": "superRare",
+    "aliases": [
+     "residential schools begin",
+     "residential schools"
+    ]
+   },
+   {
+    "id": "north-west-mounted-police-created",
+    "name": "North-West Mounted Police created",
+    "tier": "superRare",
+    "aliases": [
+     "north west mounted police created",
+     "nwmp created",
+     "mounties formed"
+    ]
+   },
+   {
+    "id": "first-indoor-hockey-game",
+    "name": "First indoor hockey game",
+    "tier": "superRare",
+    "aliases": [
+     "first indoor hockey game",
+     "hockey"
+    ]
+   },
+   {
+    "id": "telephone-invented",
+    "name": "Telephone invented",
+    "tier": "superRare",
+    "aliases": [
+     "telephone invented",
+     "telephone"
+    ]
+   },
+   {
+    "id": "first-stanley-cup",
+    "name": "First Stanley Cup",
+    "tier": "superRare",
+    "aliases": [
+     "first stanley cup",
+     "stanley cup"
+    ]
+   },
+   {
+    "id": "macdonald-becomes-first-pm",
+    "name": "Macdonald becomes first PM",
+    "tier": "superRare",
+    "aliases": [
+     "macdonald becomes first pm",
+     "john a macdonald"
+    ]
+   },
+   {
+    "id": "laurier-elected",
+    "name": "Laurier elected",
+    "tier": "superRare",
+    "aliases": [
+     "laurier elected",
+     "wilfrid laurier"
+    ]
    }
   ],
   "reject": [
@@ -9507,7 +16170,9 @@
    "declaration of independence",
    "civil war",
    "louisiana purchase",
-   "alamo"
+   "alamo",
+   "gettysburg",
+   "california gold rush"
   ]
  },
  {
@@ -9931,14 +16596,313 @@
     "aliases": [
      "peace and friendship treaties"
     ]
+   },
+   {
+    "id": "treaty-of-versailles",
+    "name": "Treaty of Versailles",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of versailles",
+     "versailles"
+    ]
+   },
+   {
+    "id": "canadian-bill-of-rights",
+    "name": "Canadian Bill of Rights",
+    "tier": "superRare",
+    "aliases": [
+     "canadian bill of rights",
+     "bill of rights"
+    ]
+   },
+   {
+    "id": "balfour-declaration",
+    "name": "Balfour Declaration",
+    "tier": "superRare",
+    "aliases": [
+     "balfour declaration"
+    ]
+   },
+   {
+    "id": "treaty-of-aix-la-chapelle",
+    "name": "Treaty of Aix-la-Chapelle",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of aix la chapelle"
+    ]
+   },
+   {
+    "id": "treaty-of-saint-germain-en-laye",
+    "name": "Treaty of Saint-Germain-en-Laye",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of saint germain en laye"
+    ]
+   },
+   {
+    "id": "hay-herbert-treaty",
+    "name": "Hay–Herbert Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "hay herbert treaty",
+     "alaska boundary treaty"
+    ]
+   },
+   {
+    "id": "halibut-treaty",
+    "name": "Halibut Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "halibut treaty"
+    ]
+   },
+   {
+    "id": "robinson-treaties",
+    "name": "Robinson Treaties",
+    "tier": "superRare",
+    "aliases": [
+     "robinson treaties"
+    ]
+   },
+   {
+    "id": "selkirk-treaty",
+    "name": "Selkirk Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "selkirk treaty"
+    ]
+   },
+   {
+    "id": "haldimand-proclamation",
+    "name": "Haldimand Proclamation",
+    "tier": "superRare",
+    "aliases": [
+     "haldimand proclamation"
+    ]
+   },
+   {
+    "id": "james-bay-and-northern-quebec-agreement",
+    "name": "James Bay and Northern Quebec Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "james bay and northern quebec agreement"
+    ]
+   },
+   {
+    "id": "tsawwassen-first-nation-final-agreement",
+    "name": "Tsawwassen First Nation Final Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "tsawwassen first nation final agreement",
+     "tsawwassen treaty"
+    ]
+   },
+   {
+    "id": "kelowna-accord",
+    "name": "Kelowna Accord",
+    "tier": "superRare",
+    "aliases": [
+     "kelowna accord"
+    ]
+   },
+   {
+    "id": "paris-agreement",
+    "name": "Paris Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "paris agreement",
+     "paris climate agreement"
+    ]
+   },
+   {
+    "id": "montreal-protocol",
+    "name": "Montreal Protocol",
+    "tier": "superRare",
+    "aliases": [
+     "montreal protocol"
+    ]
+   },
+   {
+    "id": "ogdensburg-agreement",
+    "name": "Ogdensburg Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "ogdensburg agreement"
+    ]
+   },
+   {
+    "id": "ceta",
+    "name": "CETA",
+    "tier": "superRare",
+    "aliases": [
+     "ceta"
+    ]
+   },
+   {
+    "id": "cptpp",
+    "name": "CPTPP",
+    "tier": "superRare",
+    "aliases": [
+     "cptpp",
+     "tpp",
+     "trans pacific partnership"
+    ]
+   },
+   {
+    "id": "great-lakes-water-quality-agreement",
+    "name": "Great Lakes Water Quality Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "great lakes water quality agreement"
+    ]
+   },
+   {
+    "id": "migratory-birds-convention",
+    "name": "Migratory Birds Convention",
+    "tier": "superRare",
+    "aliases": [
+     "migratory birds convention"
+    ]
+   },
+   {
+    "id": "acid-rain-treaty",
+    "name": "Acid Rain Treaty",
+    "tier": "superRare",
+    "aliases": [
+     "acid rain treaty"
+    ]
+   },
+   {
+    "id": "safe-third-country-agreement",
+    "name": "Safe Third Country Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "safe third country agreement"
+    ]
+   },
+   {
+    "id": "alberta-act",
+    "name": "Alberta Act",
+    "tier": "superRare",
+    "aliases": [
+     "alberta act"
+    ]
+   },
+   {
+    "id": "saskatchewan-act",
+    "name": "Saskatchewan Act",
+    "tier": "superRare",
+    "aliases": [
+     "saskatchewan act"
+    ]
+   },
+   {
+    "id": "newfoundland-act",
+    "name": "Newfoundland Act",
+    "tier": "superRare",
+    "aliases": [
+     "newfoundland act",
+     "terms of union with newfoundland"
+    ]
+   },
+   {
+    "id": "british-columbia-terms-of-union",
+    "name": "British Columbia Terms of Union",
+    "tier": "superRare",
+    "aliases": [
+     "british columbia terms of union"
+    ]
+   },
+   {
+    "id": "multiculturalism-act",
+    "name": "Multiculturalism Act",
+    "tier": "superRare",
+    "aliases": [
+     "multiculturalism act"
+    ]
+   },
+   {
+    "id": "citizenship-act",
+    "name": "Citizenship Act",
+    "tier": "superRare",
+    "aliases": [
+     "citizenship act"
+    ]
+   },
+   {
+    "id": "bill-c-31",
+    "name": "Bill C-31",
+    "tier": "superRare",
+    "aliases": [
+     "bill c 31"
+    ]
+   },
+   {
+    "id": "continuous-journey-regulation",
+    "name": "Continuous Journey Regulation",
+    "tier": "superRare",
+    "aliases": [
+     "continuous journey regulation"
+    ]
+   },
+   {
+    "id": "wartime-elections-act",
+    "name": "Wartime Elections Act",
+    "tier": "superRare",
+    "aliases": [
+     "wartime elections act"
+    ]
+   },
+   {
+    "id": "victoria-charter",
+    "name": "Victoria Charter",
+    "tier": "superRare",
+    "aliases": [
+     "victoria charter"
+    ]
+   },
+   {
+    "id": "two-row-wampum",
+    "name": "Two Row Wampum",
+    "tier": "superRare",
+    "aliases": [
+     "two row wampum",
+     "gus wen tah"
+    ]
+   },
+   {
+    "id": "treaty-of-niagara",
+    "name": "Treaty of Niagara",
+    "tier": "superRare",
+    "aliases": [
+     "treaty of niagara"
+    ]
+   },
+   {
+    "id": "indian-residential-schools-settlement-agreement",
+    "name": "Indian Residential Schools Settlement Agreement",
+    "tier": "superRare",
+    "aliases": [
+     "indian residential schools settlement agreement"
+    ]
+   },
+   {
+    "id": "canada-act-1982",
+    "name": "Canada Act 1982",
+    "tier": "superRare",
+    "aliases": [
+     "canada act 1982"
+    ]
    }
   ],
   "reject": [
    "declaration of independence",
    "magna carta",
-   "bill of rights",
    "emancipation proclamation",
-   "treaty of versailles"
+   "louisiana purchase",
+   "gettysburg address",
+   "us constitution",
+   "articles of confederation"
   ]
  },
  {
@@ -9949,7 +16913,7 @@
    {
     "id": "lord-stanley",
     "name": "Lord Stanley",
-    "tier": "common",
+    "tier": "okay",
     "aliases": [
      "lord stanley",
      "stanley",
@@ -10303,6 +17267,174 @@
      "samuel de champlain",
      "champlain"
     ]
+   },
+   {
+    "id": "lord-sydenham",
+    "name": "Lord Sydenham",
+    "tier": "superRare",
+    "aliases": [
+     "lord sydenham",
+     "sydenham",
+     "charles poulett thomson"
+    ]
+   },
+   {
+    "id": "charles-bagot",
+    "name": "Charles Bagot",
+    "tier": "superRare",
+    "aliases": [
+     "charles bagot",
+     "bagot"
+    ]
+   },
+   {
+    "id": "charles-metcalfe",
+    "name": "Charles Metcalfe",
+    "tier": "superRare",
+    "aliases": [
+     "charles metcalfe",
+     "metcalfe"
+    ]
+   },
+   {
+    "id": "edmund-walker-head",
+    "name": "Edmund Walker Head",
+    "tier": "superRare",
+    "aliases": [
+     "edmund walker head"
+    ]
+   },
+   {
+    "id": "lord-dalhousie",
+    "name": "Lord Dalhousie",
+    "tier": "superRare",
+    "aliases": [
+     "lord dalhousie",
+     "dalhousie"
+    ]
+   },
+   {
+    "id": "james-craig",
+    "name": "James Craig",
+    "tier": "superRare",
+    "aliases": [
+     "james craig"
+    ]
+   },
+   {
+    "id": "lord-aylmer",
+    "name": "Lord Aylmer",
+    "tier": "superRare",
+    "aliases": [
+     "lord aylmer",
+     "aylmer"
+    ]
+   },
+   {
+    "id": "lord-gosford",
+    "name": "Lord Gosford",
+    "tier": "superRare",
+    "aliases": [
+     "lord gosford",
+     "gosford"
+    ]
+   },
+   {
+    "id": "john-colborne",
+    "name": "John Colborne",
+    "tier": "superRare",
+    "aliases": [
+     "john colborne",
+     "colborne"
+    ]
+   },
+   {
+    "id": "charles-de-montmagny",
+    "name": "Charles de Montmagny",
+    "tier": "superRare",
+    "aliases": [
+     "charles de montmagny",
+     "montmagny"
+    ]
+   },
+   {
+    "id": "jean-de-lauson",
+    "name": "Jean de Lauson",
+    "tier": "superRare",
+    "aliases": [
+     "jean de lauson"
+    ]
+   },
+   {
+    "id": "marquis-duquesne",
+    "name": "Marquis Duquesne",
+    "tier": "superRare",
+    "aliases": [
+     "marquis duquesne",
+     "duquesne"
+    ]
+   },
+   {
+    "id": "marquis-de-la-galissoniere",
+    "name": "Marquis de la Galissonière",
+    "tier": "superRare",
+    "aliases": [
+     "marquis de la galissoniere",
+     "galissoniere"
+    ]
+   },
+   {
+    "id": "marquis-de-beauharnois",
+    "name": "Marquis de Beauharnois",
+    "tier": "superRare",
+    "aliases": [
+     "marquis de beauharnois",
+     "beauharnois"
+    ]
+   },
+   {
+    "id": "louis-hector-de-calliere",
+    "name": "Louis-Hector de Callière",
+    "tier": "superRare",
+    "aliases": [
+     "louis hector de calliere",
+     "calliere"
+    ]
+   },
+   {
+    "id": "marquis-de-denonville",
+    "name": "Marquis de Denonville",
+    "tier": "superRare",
+    "aliases": [
+     "marquis de denonville",
+     "denonville"
+    ]
+   },
+   {
+    "id": "james-douglas",
+    "name": "James Douglas",
+    "tier": "rare",
+    "aliases": [
+     "james douglas",
+     "sir james douglas"
+    ]
+   },
+   {
+    "id": "john-graves-simcoe",
+    "name": "John Graves Simcoe",
+    "tier": "superRare",
+    "aliases": [
+     "john graves simcoe",
+     "simcoe"
+    ]
+   },
+   {
+    "id": "frederick-seymour",
+    "name": "Frederick Seymour",
+    "tier": "superRare",
+    "aliases": [
+     "frederick seymour"
+    ]
    }
   ],
   "reject": [
@@ -10310,7 +17442,9 @@
    "queen elizabeth",
    "justin trudeau",
    "mark carney",
-   "john a macdonald"
+   "john a macdonald",
+   "prime minister",
+   "queen victoria"
   ]
  },
  {
@@ -10469,7 +17603,7 @@
    {
     "id": "2021-heat-dome",
     "name": "2021 heat dome",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "2021 heat dome",
      "heat dome",
@@ -10657,7 +17791,7 @@
    {
     "id": "bc-floods-of-2021",
     "name": "BC floods of 2021",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "bc floods of 2021",
      "bc floods",
@@ -10719,11 +17853,142 @@
    {
     "id": "edmund-fitzgerald",
     "name": "Edmund Fitzgerald",
-    "tier": "rare",
+    "tier": "superRare",
     "aliases": [
      "edmund fitzgerald",
      "fitzgerald",
      "sinking of the edmund fitzgerald"
+    ]
+   },
+   {
+    "id": "2023-wildfire-season",
+    "name": "2023 wildfire season",
+    "tier": "rare",
+    "aliases": [
+     "2023 wildfire season",
+     "2023 wildfires",
+     "wildfire smoke",
+     "canadian wildfires"
+    ]
+   },
+   {
+    "id": "jasper-wildfire",
+    "name": "Jasper wildfire",
+    "tier": "rare",
+    "aliases": [
+     "jasper wildfire",
+     "jasper fire"
+    ]
+   },
+   {
+    "id": "west-kelowna-wildfire",
+    "name": "West Kelowna wildfire",
+    "tier": "superRare",
+    "aliases": [
+     "west kelowna wildfire",
+     "mckinley creek fire",
+     "2023 kelowna fire"
+    ]
+   },
+   {
+    "id": "hurricane-juan",
+    "name": "Hurricane Juan",
+    "tier": "superRare",
+    "aliases": [
+     "hurricane juan"
+    ]
+   },
+   {
+    "id": "hurricane-fiona",
+    "name": "Hurricane Fiona",
+    "tier": "superRare",
+    "aliases": [
+     "hurricane fiona"
+    ]
+   },
+   {
+    "id": "slave-lake-wildfire",
+    "name": "Slave Lake wildfire",
+    "tier": "superRare",
+    "aliases": [
+     "slave lake wildfire",
+     "slave lake fire"
+    ]
+   },
+   {
+    "id": "great-fire-of-1922",
+    "name": "Great Fire of 1922",
+    "tier": "superRare",
+    "aliases": [
+     "great fire of 1922",
+     "haileybury fire"
+    ]
+   },
+   {
+    "id": "dryden-air-crash",
+    "name": "Dryden air crash",
+    "tier": "superRare",
+    "aliases": [
+     "dryden air crash",
+     "air ontario flight 1363"
+    ]
+   },
+   {
+    "id": "air-canada-flight-621",
+    "name": "Air Canada Flight 621",
+    "tier": "superRare",
+    "aliases": [
+     "air canada flight 621"
+    ]
+   },
+   {
+    "id": "ss-noronic-fire",
+    "name": "SS Noronic fire",
+    "tier": "superRare",
+    "aliases": [
+     "ss noronic fire",
+     "noronic"
+    ]
+   },
+   {
+    "id": "laurier-palace-theatre-fire",
+    "name": "Laurier Palace Theatre fire",
+    "tier": "superRare",
+    "aliases": [
+     "laurier palace theatre fire"
+    ]
+   },
+   {
+    "id": "haida-gwaii-earthquake",
+    "name": "Haida Gwaii earthquake",
+    "tier": "superRare",
+    "aliases": [
+     "haida gwaii earthquake"
+    ]
+   },
+   {
+    "id": "great-fire-of-montreal",
+    "name": "Great Fire of Montreal",
+    "tier": "superRare",
+    "aliases": [
+     "great fire of montreal"
+    ]
+   },
+   {
+    "id": "great-fire-of-st-john-s",
+    "name": "Great Fire of St. John's",
+    "tier": "superRare",
+    "aliases": [
+     "great fire of st john s"
+    ]
+   },
+   {
+    "id": "ss-valencia",
+    "name": "SS Valencia",
+    "tier": "superRare",
+    "aliases": [
+     "ss valencia",
+     "valencia"
     ]
    }
   ],
@@ -10732,7 +17997,9 @@
    "hurricane katrina",
    "chernobyl",
    "great chicago fire",
-   "san francisco earthquake"
+   "san francisco earthquake",
+   "hindenburg",
+   "9 11"
   ]
  },
  {
@@ -11072,13 +18339,264 @@
     "aliases": [
      "fort rouge"
     ]
+   },
+   {
+    "id": "dominion-of-canada",
+    "name": "Dominion of Canada",
+    "tier": "superRare",
+    "aliases": [
+     "dominion of canada",
+     "dominion"
+    ]
+   },
+   {
+    "id": "queensborough",
+    "name": "Queensborough",
+    "tier": "superRare",
+    "aliases": [
+     "queensborough"
+    ]
+   },
+   {
+    "id": "hull",
+    "name": "Hull",
+    "tier": "superRare",
+    "aliases": [
+     "hull"
+    ]
+   },
+   {
+    "id": "chicoutimi",
+    "name": "Chicoutimi",
+    "tier": "superRare",
+    "aliases": [
+     "chicoutimi"
+    ]
+   },
+   {
+    "id": "jonquiere",
+    "name": "Jonquière",
+    "tier": "superRare",
+    "aliases": [
+     "jonquiere"
+    ]
+   },
+   {
+    "id": "cataraqui",
+    "name": "Cataraqui",
+    "tier": "superRare",
+    "aliases": [
+     "cataraqui",
+     "fort frontenac"
+    ]
+   },
+   {
+    "id": "fort-rouille",
+    "name": "Fort Rouillé",
+    "tier": "superRare",
+    "aliases": [
+     "fort rouille",
+     "fort toronto"
+    ]
+   },
+   {
+    "id": "ebytown",
+    "name": "Ebytown",
+    "tier": "superRare",
+    "aliases": [
+     "ebytown"
+    ]
+   },
+   {
+    "id": "galt",
+    "name": "Galt",
+    "tier": "superRare",
+    "aliases": [
+     "galt"
+    ]
+   },
+   {
+    "id": "port-harrison",
+    "name": "Port Harrison",
+    "tier": "superRare",
+    "aliases": [
+     "port harrison"
+    ]
+   },
+   {
+    "id": "fort-chimo",
+    "name": "Fort Chimo",
+    "tier": "superRare",
+    "aliases": [
+     "fort chimo"
+    ]
+   },
+   {
+    "id": "eskimo-point",
+    "name": "Eskimo Point",
+    "tier": "superRare",
+    "aliases": [
+     "eskimo point"
+    ]
+   },
+   {
+    "id": "broughton-island",
+    "name": "Broughton Island",
+    "tier": "superRare",
+    "aliases": [
+     "broughton island"
+    ]
+   },
+   {
+    "id": "coppermine",
+    "name": "Coppermine",
+    "tier": "superRare",
+    "aliases": [
+     "coppermine"
+    ]
+   },
+   {
+    "id": "port-brabant",
+    "name": "Port Brabant",
+    "tier": "superRare",
+    "aliases": [
+     "port brabant"
+    ]
+   },
+   {
+    "id": "fort-franklin",
+    "name": "Fort Franklin",
+    "tier": "superRare",
+    "aliases": [
+     "fort franklin"
+    ]
+   },
+   {
+    "id": "rae-edzo",
+    "name": "Rae-Edzo",
+    "tier": "superRare",
+    "aliases": [
+     "rae edzo"
+    ]
+   },
+   {
+    "id": "colvile-town",
+    "name": "Colvile Town",
+    "tier": "superRare",
+    "aliases": [
+     "colvile town"
+    ]
+   },
+   {
+    "id": "fort-george",
+    "name": "Fort George",
+    "tier": "superRare",
+    "aliases": [
+     "fort george"
+    ]
+   },
+   {
+    "id": "fort-kamloops",
+    "name": "Fort Kamloops",
+    "tier": "superRare",
+    "aliases": [
+     "fort kamloops",
+     "fort thompson"
+    ]
+   },
+   {
+    "id": "newport",
+    "name": "Newport",
+    "tier": "superRare",
+    "aliases": [
+     "newport"
+    ]
+   },
+   {
+    "id": "moodyville",
+    "name": "Moodyville",
+    "tier": "superRare",
+    "aliases": [
+     "moodyville"
+    ]
+   },
+   {
+    "id": "parrtown",
+    "name": "Parrtown",
+    "tier": "superRare",
+    "aliases": [
+     "parrtown"
+    ]
+   },
+   {
+    "id": "ste-anne-s-point",
+    "name": "Ste. Anne's Point",
+    "tier": "superRare",
+    "aliases": [
+     "ste anne s point",
+     "sainte annes point"
+    ]
+   },
+   {
+    "id": "port-la-joye",
+    "name": "Port-la-Joye",
+    "tier": "superRare",
+    "aliases": [
+     "port la joye"
+    ]
+   },
+   {
+    "id": "columbia-district",
+    "name": "Columbia District",
+    "tier": "superRare",
+    "aliases": [
+     "columbia district",
+     "oregon country"
+    ]
+   },
+   {
+    "id": "assiniboia",
+    "name": "Assiniboia",
+    "tier": "superRare",
+    "aliases": [
+     "assiniboia",
+     "district of assiniboia"
+    ]
+   },
+   {
+    "id": "red-river-colony",
+    "name": "Red River Colony",
+    "tier": "superRare",
+    "aliases": [
+     "red river colony",
+     "selkirk settlement"
+    ]
+   },
+   {
+    "id": "district-of-keewatin",
+    "name": "District of Keewatin",
+    "tier": "superRare",
+    "aliases": [
+     "district of keewatin",
+     "keewatin"
+    ]
+   },
+   {
+    "id": "ungava",
+    "name": "Ungava",
+    "tier": "superRare",
+    "aliases": [
+     "ungava"
+    ]
    }
   ],
   "reject": [
    "new amsterdam",
    "pigs eye",
    "new york",
-   "louisiana"
+   "louisiana",
+   "new england",
+   "oregon territory"
   ]
  },
  {
@@ -11431,6 +18949,347 @@
      "hans selye",
      "selye"
     ]
+   },
+   {
+    "id": "bertram-brockhouse",
+    "name": "Bertram Brockhouse",
+    "tier": "superRare",
+    "aliases": [
+     "bertram brockhouse"
+    ]
+   },
+   {
+    "id": "richard-taylor",
+    "name": "Richard Taylor",
+    "tier": "superRare",
+    "aliases": [
+     "richard taylor"
+    ]
+   },
+   {
+    "id": "rudolph-marcus",
+    "name": "Rudolph Marcus",
+    "tier": "superRare",
+    "aliases": [
+     "rudolph marcus"
+    ]
+   },
+   {
+    "id": "sidney-altman",
+    "name": "Sidney Altman",
+    "tier": "superRare",
+    "aliases": [
+     "sidney altman"
+    ]
+   },
+   {
+    "id": "michael-smith",
+    "name": "Michael Smith",
+    "tier": "superRare",
+    "aliases": [
+     "michael smith"
+    ]
+   },
+   {
+    "id": "john-polanyi",
+    "name": "John Polanyi",
+    "tier": "superRare",
+    "aliases": [
+     "john polanyi",
+     "polanyi"
+    ]
+   },
+   {
+    "id": "henry-taube",
+    "name": "Henry Taube",
+    "tier": "superRare",
+    "aliases": [
+     "henry taube"
+    ]
+   },
+   {
+    "id": "david-hubel",
+    "name": "David Hubel",
+    "tier": "superRare",
+    "aliases": [
+     "david hubel"
+    ]
+   },
+   {
+    "id": "ralph-steinman",
+    "name": "Ralph Steinman",
+    "tier": "superRare",
+    "aliases": [
+     "ralph steinman"
+    ]
+   },
+   {
+    "id": "james-peebles",
+    "name": "James Peebles",
+    "tier": "superRare",
+    "aliases": [
+     "james peebles",
+     "jim peebles"
+    ]
+   },
+   {
+    "id": "geoffrey-hinton",
+    "name": "Geoffrey Hinton",
+    "tier": "rare",
+    "aliases": [
+     "geoffrey hinton",
+     "hinton"
+    ]
+   },
+   {
+    "id": "yoshua-bengio",
+    "name": "Yoshua Bengio",
+    "tier": "superRare",
+    "aliases": [
+     "yoshua bengio",
+     "bengio"
+    ]
+   },
+   {
+    "id": "norman-breakey",
+    "name": "Norman Breakey",
+    "tier": "superRare",
+    "aliases": [
+     "norman breakey"
+    ]
+   },
+   {
+    "id": "harry-wasylyk",
+    "name": "Harry Wasylyk",
+    "tier": "superRare",
+    "aliases": [
+     "harry wasylyk"
+    ]
+   },
+   {
+    "id": "lewis-urry",
+    "name": "Lewis Urry",
+    "tier": "superRare",
+    "aliases": [
+     "lewis urry"
+    ]
+   },
+   {
+    "id": "donald-hings",
+    "name": "Donald Hings",
+    "tier": "superRare",
+    "aliases": [
+     "donald hings"
+    ]
+   },
+   {
+    "id": "al-gross",
+    "name": "Al Gross",
+    "tier": "superRare",
+    "aliases": [
+     "al gross",
+     "alfred gross"
+    ]
+   },
+   {
+    "id": "george-klein",
+    "name": "George Klein",
+    "tier": "superRare",
+    "aliases": [
+     "george klein"
+    ]
+   },
+   {
+    "id": "wilbur-franks",
+    "name": "Wilbur Franks",
+    "tier": "superRare",
+    "aliases": [
+     "wilbur franks"
+    ]
+   },
+   {
+    "id": "joseph-coyle",
+    "name": "Joseph Coyle",
+    "tier": "superRare",
+    "aliases": [
+     "joseph coyle"
+    ]
+   },
+   {
+    "id": "john-patch",
+    "name": "John Patch",
+    "tier": "superRare",
+    "aliases": [
+     "john patch"
+    ]
+   },
+   {
+    "id": "robert-foulis",
+    "name": "Robert Foulis",
+    "tier": "superRare",
+    "aliases": [
+     "robert foulis"
+    ]
+   },
+   {
+    "id": "j-a-d-mccurdy",
+    "name": "J. A. D. McCurdy",
+    "tier": "superRare",
+    "aliases": [
+     "j a d mccurdy",
+     "mccurdy",
+     "john mccurdy"
+    ]
+   },
+   {
+    "id": "casey-baldwin",
+    "name": "Casey Baldwin",
+    "tier": "superRare",
+    "aliases": [
+     "casey baldwin"
+    ]
+   },
+   {
+    "id": "edward-s-rogers-sr",
+    "name": "Edward S. Rogers Sr.",
+    "tier": "superRare",
+    "aliases": [
+     "edward s rogers sr",
+     "ted rogers sr",
+     "edward rogers"
+    ]
+   },
+   {
+    "id": "maud-menten",
+    "name": "Maud Menten",
+    "tier": "superRare",
+    "aliases": [
+     "maud menten",
+     "menten"
+    ]
+   },
+   {
+    "id": "frances-oldham-kelsey",
+    "name": "Frances Oldham Kelsey",
+    "tier": "superRare",
+    "aliases": [
+     "frances oldham kelsey",
+     "frances kelsey"
+    ]
+   },
+   {
+    "id": "wilbert-keon",
+    "name": "Wilbert Keon",
+    "tier": "superRare",
+    "aliases": [
+     "wilbert keon"
+    ]
+   },
+   {
+    "id": "raymond-lemieux",
+    "name": "Raymond Lemieux",
+    "tier": "superRare",
+    "aliases": [
+     "raymond lemieux"
+    ]
+   },
+   {
+    "id": "tak-wah-mak",
+    "name": "Tak Wah Mak",
+    "tier": "superRare",
+    "aliases": [
+     "tak wah mak"
+    ]
+   },
+   {
+    "id": "james-till",
+    "name": "James Till",
+    "tier": "superRare",
+    "aliases": [
+     "james till"
+    ]
+   },
+   {
+    "id": "ernest-mcculloch",
+    "name": "Ernest McCulloch",
+    "tier": "superRare",
+    "aliases": [
+     "ernest mcculloch"
+    ]
+   },
+   {
+    "id": "john-charles-fields",
+    "name": "John Charles Fields",
+    "tier": "superRare",
+    "aliases": [
+     "john charles fields",
+     "fields medal"
+    ]
+   },
+   {
+    "id": "ursula-franklin",
+    "name": "Ursula Franklin",
+    "tier": "superRare",
+    "aliases": [
+     "ursula franklin"
+    ]
+   },
+   {
+    "id": "alice-wilson",
+    "name": "Alice Wilson",
+    "tier": "superRare",
+    "aliases": [
+     "alice wilson"
+    ]
+   },
+   {
+    "id": "william-logan",
+    "name": "William Logan",
+    "tier": "superRare",
+    "aliases": [
+     "william logan"
+    ]
+   },
+   {
+    "id": "john-william-dawson",
+    "name": "John William Dawson",
+    "tier": "superRare",
+    "aliases": [
+     "john william dawson"
+    ]
+   },
+   {
+    "id": "joseph-burr-tyrrell",
+    "name": "Joseph Burr Tyrrell",
+    "tier": "superRare",
+    "aliases": [
+     "joseph burr tyrrell",
+     "tyrrell"
+    ]
+   },
+   {
+    "id": "frederic-gisborne",
+    "name": "Frederic Gisborne",
+    "tier": "superRare",
+    "aliases": [
+     "frederic gisborne"
+    ]
+   },
+   {
+    "id": "harriet-brooks",
+    "name": "Harriet Brooks",
+    "tier": "superRare",
+    "aliases": [
+     "harriet brooks"
+    ]
+   },
+   {
+    "id": "olivia-poole",
+    "name": "Olivia Poole",
+    "tier": "superRare",
+    "aliases": [
+     "olivia poole"
+    ]
    }
   ],
   "reject": [
@@ -11438,7 +19297,10 @@
    "edison",
    "nikola tesla",
    "benjamin franklin",
-   "henry ford"
+   "henry ford",
+   "albert einstein",
+   "wright brothers",
+   "isaac newton"
   ]
  },
  {
@@ -11454,7 +19316,9 @@
      "john franklin",
      "franklin",
      "sir john franklin",
-     "franklin expedition"
+     "franklin expedition",
+     "franklins lost expedition",
+     "lost franklin expedition"
     ]
    },
    {
@@ -11805,6 +19669,353 @@
      "arctic ocean",
      "arctic"
     ]
+   },
+   {
+    "id": "gjoa-haven",
+    "name": "Gjoa Haven",
+    "tier": "superRare",
+    "aliases": [
+     "gjoa haven"
+    ]
+   },
+   {
+    "id": "cambridge-bay",
+    "name": "Cambridge Bay",
+    "tier": "superRare",
+    "aliases": [
+     "cambridge bay"
+    ]
+   },
+   {
+    "id": "resolute",
+    "name": "Resolute",
+    "tier": "superRare",
+    "aliases": [
+     "resolute",
+     "resolute bay"
+    ]
+   },
+   {
+    "id": "pond-inlet",
+    "name": "Pond Inlet",
+    "tier": "superRare",
+    "aliases": [
+     "pond inlet"
+    ]
+   },
+   {
+    "id": "devon-island",
+    "name": "Devon Island",
+    "tier": "superRare",
+    "aliases": [
+     "devon island"
+    ]
+   },
+   {
+    "id": "cornwallis-island",
+    "name": "Cornwallis Island",
+    "tier": "superRare",
+    "aliases": [
+     "cornwallis island"
+    ]
+   },
+   {
+    "id": "prince-of-wales-strait",
+    "name": "Prince of Wales Strait",
+    "tier": "superRare",
+    "aliases": [
+     "prince of wales strait"
+    ]
+   },
+   {
+    "id": "mcclure-strait",
+    "name": "McClure Strait",
+    "tier": "superRare",
+    "aliases": [
+     "mcclure strait"
+    ]
+   },
+   {
+    "id": "barrow-strait",
+    "name": "Barrow Strait",
+    "tier": "superRare",
+    "aliases": [
+     "barrow strait"
+    ]
+   },
+   {
+    "id": "peel-sound",
+    "name": "Peel Sound",
+    "tier": "superRare",
+    "aliases": [
+     "peel sound"
+    ]
+   },
+   {
+    "id": "bellot-strait",
+    "name": "Bellot Strait",
+    "tier": "superRare",
+    "aliases": [
+     "bellot strait"
+    ]
+   },
+   {
+    "id": "simpson-strait",
+    "name": "Simpson Strait",
+    "tier": "superRare",
+    "aliases": [
+     "simpson strait"
+    ]
+   },
+   {
+    "id": "rae-strait",
+    "name": "Rae Strait",
+    "tier": "superRare",
+    "aliases": [
+     "rae strait"
+    ]
+   },
+   {
+    "id": "parry-channel",
+    "name": "Parry Channel",
+    "tier": "superRare",
+    "aliases": [
+     "parry channel"
+    ]
+   },
+   {
+    "id": "davis-strait",
+    "name": "Davis Strait",
+    "tier": "superRare",
+    "aliases": [
+     "davis strait"
+    ]
+   },
+   {
+    "id": "baffin-bay",
+    "name": "Baffin Bay",
+    "tier": "superRare",
+    "aliases": [
+     "baffin bay"
+    ]
+   },
+   {
+    "id": "beaufort-sea",
+    "name": "Beaufort Sea",
+    "tier": "superRare",
+    "aliases": [
+     "beaufort sea"
+    ]
+   },
+   {
+    "id": "bering-strait",
+    "name": "Bering Strait",
+    "tier": "superRare",
+    "aliases": [
+     "bering strait"
+    ]
+   },
+   {
+    "id": "hudson-strait",
+    "name": "Hudson Strait",
+    "tier": "superRare",
+    "aliases": [
+     "hudson strait"
+    ]
+   },
+   {
+    "id": "frobisher-bay",
+    "name": "Frobisher Bay",
+    "tier": "superRare",
+    "aliases": [
+     "frobisher bay"
+    ]
+   },
+   {
+    "id": "starvation-cove",
+    "name": "Starvation Cove",
+    "tier": "superRare",
+    "aliases": [
+     "starvation cove"
+    ]
+   },
+   {
+    "id": "victory-point",
+    "name": "Victory Point",
+    "tier": "superRare",
+    "aliases": [
+     "victory point"
+    ]
+   },
+   {
+    "id": "boothia-peninsula",
+    "name": "Boothia Peninsula",
+    "tier": "superRare",
+    "aliases": [
+     "boothia peninsula"
+    ]
+   },
+   {
+    "id": "john-torrington",
+    "name": "John Torrington",
+    "tier": "superRare",
+    "aliases": [
+     "john torrington",
+     "franklin mummies"
+    ]
+   },
+   {
+    "id": "owen-beattie",
+    "name": "Owen Beattie",
+    "tier": "superRare",
+    "aliases": [
+     "owen beattie"
+    ]
+   },
+   {
+    "id": "john-barrow",
+    "name": "John Barrow",
+    "tier": "superRare",
+    "aliases": [
+     "john barrow"
+    ]
+   },
+   {
+    "id": "robert-bylot",
+    "name": "Robert Bylot",
+    "tier": "superRare",
+    "aliases": [
+     "robert bylot"
+    ]
+   },
+   {
+    "id": "edward-belcher",
+    "name": "Edward Belcher",
+    "tier": "superRare",
+    "aliases": [
+     "edward belcher"
+    ]
+   },
+   {
+    "id": "elisha-kent-kane",
+    "name": "Elisha Kent Kane",
+    "tier": "superRare",
+    "aliases": [
+     "elisha kent kane"
+    ]
+   },
+   {
+    "id": "charles-francis-hall",
+    "name": "Charles Francis Hall",
+    "tier": "superRare",
+    "aliases": [
+     "charles francis hall"
+    ]
+   },
+   {
+    "id": "frederick-schwatka",
+    "name": "Frederick Schwatka",
+    "tier": "superRare",
+    "aliases": [
+     "frederick schwatka"
+    ]
+   },
+   {
+    "id": "discovery",
+    "name": "Discovery",
+    "tier": "superRare",
+    "aliases": [
+     "discovery"
+    ]
+   },
+   {
+    "id": "hms-fury",
+    "name": "HMS Fury",
+    "tier": "superRare",
+    "aliases": [
+     "hms fury"
+    ]
+   },
+   {
+    "id": "hms-hecla",
+    "name": "HMS Hecla",
+    "tier": "superRare",
+    "aliases": [
+     "hms hecla"
+    ]
+   },
+   {
+    "id": "hms-resolute",
+    "name": "HMS Resolute",
+    "tier": "rare",
+    "aliases": [
+     "hms resolute",
+     "resolute desk"
+    ]
+   },
+   {
+    "id": "hmcs-labrador",
+    "name": "HMCS Labrador",
+    "tier": "superRare",
+    "aliases": [
+     "hmcs labrador"
+    ]
+   },
+   {
+    "id": "crystal-serenity",
+    "name": "Crystal Serenity",
+    "tier": "superRare",
+    "aliases": [
+     "crystal serenity"
+    ]
+   },
+   {
+    "id": "polar-sea",
+    "name": "Polar Sea",
+    "tier": "superRare",
+    "aliases": [
+     "polar sea"
+    ]
+   },
+   {
+    "id": "knud-rasmussen",
+    "name": "Knud Rasmussen",
+    "tier": "superRare",
+    "aliases": [
+     "knud rasmussen"
+    ]
+   },
+   {
+    "id": "john-cabot",
+    "name": "John Cabot",
+    "tier": "superRare",
+    "aliases": [
+     "john cabot"
+    ]
+   },
+   {
+    "id": "jacques-cartier",
+    "name": "Jacques Cartier",
+    "tier": "superRare",
+    "aliases": [
+     "jacques cartier"
+    ]
+   },
+   {
+    "id": "juan-de-fuca",
+    "name": "Juan de Fuca",
+    "tier": "superRare",
+    "aliases": [
+     "juan de fuca"
+    ]
+   },
+   {
+    "id": "strait-of-anian",
+    "name": "Strait of Anian",
+    "tier": "superRare",
+    "aliases": [
+     "strait of anian"
+    ]
    }
   ],
   "reject": [
@@ -11812,7 +20023,9 @@
    "magellan",
    "christopher columbus",
    "columbus",
-   "panama canal"
+   "panama canal",
+   "suez canal",
+   "northeast passage"
   ]
  },
  {
@@ -12169,6 +20382,273 @@
     "aliases": [
      "michaelle jean"
     ]
+   },
+   {
+    "id": "nora-hendrix",
+    "name": "Nora Hendrix",
+    "tier": "superRare",
+    "aliases": [
+     "nora hendrix"
+    ]
+   },
+   {
+    "id": "henry-bibb",
+    "name": "Henry Bibb",
+    "tier": "superRare",
+    "aliases": [
+     "henry bibb"
+    ]
+   },
+   {
+    "id": "mary-bibb",
+    "name": "Mary Bibb",
+    "tier": "superRare",
+    "aliases": [
+     "mary bibb"
+    ]
+   },
+   {
+    "id": "voice-of-the-fugitive",
+    "name": "Voice of the Fugitive",
+    "tier": "superRare",
+    "aliases": [
+     "voice of the fugitive"
+    ]
+   },
+   {
+    "id": "provincial-freeman",
+    "name": "Provincial Freeman",
+    "tier": "superRare",
+    "aliases": [
+     "provincial freeman"
+    ]
+   },
+   {
+    "id": "thornton-and-lucie-blackburn",
+    "name": "Thornton and Lucie Blackburn",
+    "tier": "superRare",
+    "aliases": [
+     "thornton and lucie blackburn",
+     "thornton blackburn"
+    ]
+   },
+   {
+    "id": "rose-fortune",
+    "name": "Rose Fortune",
+    "tier": "superRare",
+    "aliases": [
+     "rose fortune"
+    ]
+   },
+   {
+    "id": "thomas-peters",
+    "name": "Thomas Peters",
+    "tier": "superRare",
+    "aliases": [
+     "thomas peters"
+    ]
+   },
+   {
+    "id": "sierra-leone-exodus",
+    "name": "Sierra Leone exodus",
+    "tier": "superRare",
+    "aliases": [
+     "sierra leone exodus",
+     "sierra leone"
+    ]
+   },
+   {
+    "id": "coloured-corps",
+    "name": "Coloured Corps",
+    "tier": "superRare",
+    "aliases": [
+     "coloured corps"
+    ]
+   },
+   {
+    "id": "sam-langford",
+    "name": "Sam Langford",
+    "tier": "superRare",
+    "aliases": [
+     "sam langford"
+    ]
+   },
+   {
+    "id": "george-dixon",
+    "name": "George Dixon",
+    "tier": "superRare",
+    "aliases": [
+     "george dixon"
+    ]
+   },
+   {
+    "id": "herb-carnegie",
+    "name": "Herb Carnegie",
+    "tier": "superRare",
+    "aliases": [
+     "herb carnegie"
+    ]
+   },
+   {
+    "id": "jarome-iginla",
+    "name": "Jarome Iginla",
+    "tier": "superRare",
+    "aliases": [
+     "jarome iginla"
+    ]
+   },
+   {
+    "id": "donovan-bailey",
+    "name": "Donovan Bailey",
+    "tier": "superRare",
+    "aliases": [
+     "donovan bailey"
+    ]
+   },
+   {
+    "id": "lennox-lewis",
+    "name": "Lennox Lewis",
+    "tier": "superRare",
+    "aliases": [
+     "lennox lewis"
+    ]
+   },
+   {
+    "id": "lawrence-hill",
+    "name": "Lawrence Hill",
+    "tier": "rare",
+    "aliases": [
+     "lawrence hill"
+    ]
+   },
+   {
+    "id": "book-of-negroes",
+    "name": "The Book of Negroes",
+    "tier": "rare",
+    "aliases": [
+     "book of negroes"
+    ]
+   },
+   {
+    "id": "austin-clarke",
+    "name": "Austin Clarke",
+    "tier": "superRare",
+    "aliases": [
+     "austin clarke"
+    ]
+   },
+   {
+    "id": "dionne-brand",
+    "name": "Dionne Brand",
+    "tier": "superRare",
+    "aliases": [
+     "dionne brand"
+    ]
+   },
+   {
+    "id": "anne-cools",
+    "name": "Anne Cools",
+    "tier": "superRare",
+    "aliases": [
+     "anne cools"
+    ]
+   },
+   {
+    "id": "zanana-akande",
+    "name": "Zanana Akande",
+    "tier": "superRare",
+    "aliases": [
+     "zanana akande"
+    ]
+   },
+   {
+    "id": "shelburne-riots",
+    "name": "Shelburne riots",
+    "tier": "superRare",
+    "aliases": [
+     "shelburne riots"
+    ]
+   },
+   {
+    "id": "emancipation-day",
+    "name": "Emancipation Day",
+    "tier": "superRare",
+    "aliases": [
+     "emancipation day"
+    ]
+   },
+   {
+    "id": "slavery-abolition-act",
+    "name": "Slavery Abolition Act",
+    "tier": "superRare",
+    "aliases": [
+     "slavery abolition act"
+    ]
+   },
+   {
+    "id": "act-against-slavery",
+    "name": "Act Against Slavery",
+    "tier": "superRare",
+    "aliases": [
+     "act against slavery"
+    ]
+   },
+   {
+    "id": "john-graves-simcoe",
+    "name": "John Graves Simcoe",
+    "tier": "superRare",
+    "aliases": [
+     "john graves simcoe"
+    ]
+   },
+   {
+    "id": "chatham",
+    "name": "Chatham",
+    "tier": "superRare",
+    "aliases": [
+     "chatham",
+     "chatham kent"
+    ]
+   },
+   {
+    "id": "john-brown-s-convention",
+    "name": "John Brown's convention",
+    "tier": "superRare",
+    "aliases": [
+     "john brown s convention"
+    ]
+   },
+   {
+    "id": "wilberforce-colony",
+    "name": "Wilberforce Colony",
+    "tier": "superRare",
+    "aliases": [
+     "wilberforce colony"
+    ]
+   },
+   {
+    "id": "oro-settlement",
+    "name": "Oro settlement",
+    "tier": "superRare",
+    "aliases": [
+     "oro settlement"
+    ]
+   },
+   {
+    "id": "delos-davis",
+    "name": "Delos Davis",
+    "tier": "superRare",
+    "aliases": [
+     "delos davis"
+    ]
+   },
+   {
+    "id": "west-indian-domestic-scheme",
+    "name": "West Indian Domestic Scheme",
+    "tier": "superRare",
+    "aliases": [
+     "west indian domestic scheme"
+    ]
    }
   ],
   "reject": [
@@ -12176,7 +20656,9 @@
    "rosa parks",
    "frederick douglass",
    "sojourner truth",
-   "malcolm x"
+   "malcolm x",
+   "booker t washington",
+   "george washington carver"
   ]
  },
  {
@@ -12256,7 +20738,7 @@
    {
     "id": "fort-william-henry",
     "name": "Fort William Henry",
-    "tier": "rare",
+    "tier": "okay",
     "aliases": [
      "fort william henry",
      "siege of fort william henry"
@@ -12271,7 +20753,8 @@
      "ticonderoga",
      "fort carillon",
      "carillon",
-     "battle of carillon"
+     "battle of carillon",
+     "battle of ticonderoga"
     ]
    },
    {
@@ -12549,6 +21032,272 @@
     "aliases": [
      "pittsburgh"
     ]
+   },
+   {
+    "id": "daniel-morgan",
+    "name": "Daniel Morgan",
+    "tier": "superRare",
+    "aliases": [
+     "daniel morgan"
+    ]
+   },
+   {
+    "id": "horatio-gates",
+    "name": "Horatio Gates",
+    "tier": "superRare",
+    "aliases": [
+     "horatio gates"
+    ]
+   },
+   {
+    "id": "israel-putnam",
+    "name": "Israel Putnam",
+    "tier": "superRare",
+    "aliases": [
+     "israel putnam"
+    ]
+   },
+   {
+    "id": "iroquois-confederacy",
+    "name": "Iroquois Confederacy",
+    "tier": "superRare",
+    "aliases": [
+     "iroquois confederacy",
+     "iroquois",
+     "haudenosaunee"
+    ]
+   },
+   {
+    "id": "tanaghrisson",
+    "name": "Tanaghrisson",
+    "tier": "superRare",
+    "aliases": [
+     "tanaghrisson",
+     "half king"
+    ]
+   },
+   {
+    "id": "louis-coulon-de-villiers",
+    "name": "Louis Coulon de Villiers",
+    "tier": "superRare",
+    "aliases": [
+     "louis coulon de villiers"
+    ]
+   },
+   {
+    "id": "siege-of-fort-niagara",
+    "name": "Siege of Fort Niagara",
+    "tier": "superRare",
+    "aliases": [
+     "siege of fort niagara"
+    ]
+   },
+   {
+    "id": "battle-of-restigouche",
+    "name": "Battle of Restigouche",
+    "tier": "superRare",
+    "aliases": [
+     "battle of restigouche"
+    ]
+   },
+   {
+    "id": "battle-of-the-thousand-islands",
+    "name": "Battle of the Thousand Islands",
+    "tier": "superRare",
+    "aliases": [
+     "battle of the thousand islands"
+    ]
+   },
+   {
+    "id": "royal-proclamation-of-1763",
+    "name": "Royal Proclamation of 1763",
+    "tier": "superRare",
+    "aliases": [
+     "royal proclamation of 1763"
+    ]
+   },
+   {
+    "id": "fort-cumberland",
+    "name": "Fort Cumberland",
+    "tier": "superRare",
+    "aliases": [
+     "fort cumberland"
+    ]
+   },
+   {
+    "id": "fort-le-boeuf",
+    "name": "Fort Le Boeuf",
+    "tier": "superRare",
+    "aliases": [
+     "fort le boeuf"
+    ]
+   },
+   {
+    "id": "fort-presque-isle",
+    "name": "Fort Presque Isle",
+    "tier": "superRare",
+    "aliases": [
+     "fort presque isle"
+    ]
+   },
+   {
+    "id": "fort-saint-frederic",
+    "name": "Fort Saint-Frédéric",
+    "tier": "superRare",
+    "aliases": [
+     "fort saint frederic"
+    ]
+   },
+   {
+    "id": "lake-champlain",
+    "name": "Lake Champlain",
+    "tier": "superRare",
+    "aliases": [
+     "lake champlain"
+    ]
+   },
+   {
+    "id": "isle-aux-noix",
+    "name": "Isle aux Noix",
+    "tier": "superRare",
+    "aliases": [
+     "isle aux noix"
+    ]
+   },
+   {
+    "id": "baron-dieskau",
+    "name": "Baron Dieskau",
+    "tier": "superRare",
+    "aliases": [
+     "baron dieskau",
+     "dieskau"
+    ]
+   },
+   {
+    "id": "john-forbes",
+    "name": "John Forbes",
+    "tier": "superRare",
+    "aliases": [
+     "john forbes"
+    ]
+   },
+   {
+    "id": "james-abercrombie",
+    "name": "James Abercrombie",
+    "tier": "superRare",
+    "aliases": [
+     "james abercrombie",
+     "abercromby"
+    ]
+   },
+   {
+    "id": "lord-loudoun",
+    "name": "Lord Loudoun",
+    "tier": "superRare",
+    "aliases": [
+     "lord loudoun"
+    ]
+   },
+   {
+    "id": "george-howe",
+    "name": "George Howe",
+    "tier": "superRare",
+    "aliases": [
+     "george howe",
+     "lord howe"
+    ]
+   },
+   {
+    "id": "william-shirley",
+    "name": "William Shirley",
+    "tier": "superRare",
+    "aliases": [
+     "william shirley"
+    ]
+   },
+   {
+    "id": "edward-boscawen",
+    "name": "Edward Boscawen",
+    "tier": "superRare",
+    "aliases": [
+     "edward boscawen"
+    ]
+   },
+   {
+    "id": "charles-saunders",
+    "name": "Charles Saunders",
+    "tier": "superRare",
+    "aliases": [
+     "charles saunders"
+    ]
+   },
+   {
+    "id": "james-murray",
+    "name": "James Murray",
+    "tier": "superRare",
+    "aliases": [
+     "james murray"
+    ]
+   },
+   {
+    "id": "robert-monckton",
+    "name": "Robert Monckton",
+    "tier": "superRare",
+    "aliases": [
+     "robert monckton"
+    ]
+   },
+   {
+    "id": "guyasuta",
+    "name": "Guyasuta",
+    "tier": "superRare",
+    "aliases": [
+     "guyasuta"
+    ]
+   },
+   {
+    "id": "ohio-country",
+    "name": "Ohio Country",
+    "tier": "superRare",
+    "aliases": [
+     "ohio country"
+    ]
+   },
+   {
+    "id": "saint-francis-raid",
+    "name": "Saint-Francis raid",
+    "tier": "superRare",
+    "aliases": [
+     "saint francis raid"
+    ]
+   },
+   {
+    "id": "death-of-general-wolfe",
+    "name": "The Death of General Wolfe",
+    "tier": "superRare",
+    "aliases": [
+     "death of general wolfe",
+     "benjamin west"
+    ]
+   },
+   {
+    "id": "anse-au-foulon",
+    "name": "Anse-au-Foulon",
+    "tier": "superRare",
+    "aliases": [
+     "anse au foulon",
+     "wolfe s cove",
+     "wolfes cove"
+    ]
+   },
+   {
+    "id": "battle-of-beauport",
+    "name": "Battle of Beauport",
+    "tier": "superRare",
+    "aliases": [
+     "battle of beauport",
+     "montmorency falls"
+    ]
    }
   ],
   "reject": [
@@ -12557,7 +21306,9 @@
    "bunker hill",
    "benedict arnold",
    "lexington and concord",
-   "valley forge"
+   "valley forge",
+   "boston tea party",
+   "alamo"
   ]
  }
 ]
