@@ -204,3 +204,17 @@ test('pickPrompts: no repeats until exhausted, then reshuffles', () => {
   assert.equal(prompts.length, 7);
   assert.equal(repeats, true);
 });
+
+test('pickPrompts: never-played first, then the ones played longest ago', () => {
+  const history = {};
+  // nights 1-4 play 28 of the 30 prompts
+  for (let g = 0; g < 4; g++) pickPrompts(pool, new Set(), 7, new Set(), history, 1000 + g);
+  const unplayed = pool.filter((p) => !(p.id in history)).map((p) => p.id);
+  assert.equal(unplayed.length, 2);
+  // a new night (fresh room) gets the 2 unplayed ones plus 5 from night 1
+  const { prompts } = pickPrompts(pool, new Set(), 7, new Set(), history, 2000);
+  const ids = prompts.map((p) => p.id);
+  for (const id of unplayed) assert.ok(ids.includes(id));
+  // the other 5 were last played on night 1 (t=1000) before being re-picked
+  assert.equal(Object.values(history).filter((t) => t === 1000).length, 2);
+});

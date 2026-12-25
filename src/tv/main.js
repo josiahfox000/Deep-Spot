@@ -16,6 +16,7 @@ const CATEGORIES = [
   ['ragnarok', 'THOR: RAGNAROK'], ['fifties', 'THE 50s'],
 ];
 const SAVE_KEY = 'deepspot-host';
+const HISTORY_KEY = 'deepspot-history';
 const params = new URLSearchParams(location.search);
 
 let net; let state; let categories = {};
@@ -62,6 +63,8 @@ async function boot(resume) {
   }
   if (!net) { $('hatch-msg').textContent = "Couldn't open a room. Refresh and try again."; return; }
   state = saved ? deserialize(saved.state, categories) : createGame({ code, categories });
+  // Long-term memory of which prompts were played when, so new nights get fresh ones.
+  try { state.history = { ...JSON.parse(localStorage.getItem(HISTORY_KEY) || '{}'), ...(state.history || {}) }; } catch { state.history ||= {}; }
   if (saved) for (const p of Object.values(state.players)) p.online = false;
   net.onIntent((pid, intent) => {
     if (!intent || !['join', 'answer', 'appeal'].includes(intent.type)) return;
@@ -94,6 +97,7 @@ function dispatch(action, quiet = false) {
     lastPublicJson = json;
     net.publish(view);
     localStorage.setItem(SAVE_KEY, JSON.stringify({ code: state.code, state: serialize(state), savedAt: Date.now() }));
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(state.history || {}));
   }
   const pids = new Set([...Object.keys(state.players), ...Object.keys(state.rejected)]);
   for (const pid of pids) {

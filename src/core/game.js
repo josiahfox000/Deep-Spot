@@ -22,7 +22,8 @@ function matcherFor(prompt) {
 export function createGame({ code, categories }) {
   return {
     code, categories, phase: 'lobby', category: null,
-    used: {}, // category -> [prompt ids]
+    used: {}, // category -> [prompt ids] played in this room
+    history: {}, // prompt id -> last played time, kept on the laptop across nights
     prompts: [], round: 0, repeats: false,
     players: {}, order: [], rejected: {},
     startsAt: 0, endsAt: 0, paused: false, remaining: 0,
@@ -48,7 +49,8 @@ function startGame(s, category, now) {
   if (!pool || !pool.length || !active(s).length) return;
   s.category = category;
   const used = new Set(s.used[category] || []);
-  const { prompts, repeats } = pickPrompts(pool, used, ROUNDS);
+  s.history ||= {};
+  const { prompts, repeats } = pickPrompts(pool, used, ROUNDS, new Set(), s.history, now);
   s.used[category] = [...used];
   s.prompts = prompts;
   s.repeats = repeats;
@@ -215,7 +217,8 @@ export function apply(s, a, now) {
       const pool = s.categories[s.category];
       const used = new Set(s.used[s.category] || []);
       const exclude = new Set(s.prompts.map((p) => p.id));
-      const { prompts } = pickPrompts(pool, used, 1, exclude);
+      s.history ||= {};
+      const { prompts } = pickPrompts(pool, used, 1, exclude, s.history, now);
       s.used[s.category] = [...used];
       if (prompts[0]) s.prompts[s.round] = prompts[0];
       startPrompt(s, now);
