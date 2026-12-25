@@ -213,6 +213,22 @@ function setTop(round, prompt, note, pop = false) {
   if (pop) { $('prompt').classList.remove('pop'); void $('prompt').offsetWidth; $('prompt').classList.add('pop'); }
 }
 
+// Shrink long answers on the board until they fit on one line (ellipsis only as a last resort).
+function fitAnswer(ans) {
+  ans.style.fontSize = '';
+  let size = 1;
+  while (ans.scrollWidth > ans.clientWidth + 1 && size > 0.5) { size -= 0.05; ans.style.fontSize = size.toFixed(2) + 'em'; }
+}
+new MutationObserver((muts) => {
+  const seen = new Set();
+  for (const m of muts) {
+    const node = m.target.nodeType === 3 ? m.target.parentElement : m.target;
+    const ans = node?.closest?.('.ans');
+    if (ans && !seen.has(ans)) { seen.add(ans); fitAnswer(ans); }
+  }
+}).observe($('board'), { subtree: true, childList: true, characterData: true });
+addEventListener('resize', () => document.querySelectorAll('#board .ans').forEach(fitAnswer));
+
 // Shrink long prompts (and their notes) until everything fits in the top bar.
 function fitPrompt() {
   const area = $('prompt-area'); const pr = $('prompt'); const nt = $('note');
@@ -276,7 +292,7 @@ function buildBoard(mode) {
     if (!el) {
       el = document.createElement('div');
       el.className = 'row';
-      el.innerHTML = '<img alt=""><span class="nm"></span><span class="ans"></span><span class="pts"></span><span class="tot"></span>';
+      el.innerHTML = '<img alt=""><div class="who"><span class="nm"></span><span class="ans"></span></div><span class="pts"></span><span class="tot"></span>';
       board.appendChild(el);
       rowEls.set(p.pid, el);
     }

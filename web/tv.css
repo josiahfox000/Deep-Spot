@@ -37,8 +37,10 @@ html, body { overflow: hidden; background: #020308; }
 /* board */
 .row { position: absolute; left: 0; right: 0; height: var(--rh); display: flex; align-items: center; gap: .6vw; padding: 0 1vw; border-bottom: 2px solid #0e2742; transition: top .6s cubic-bezier(.5,1.6,.5,1); font-size: var(--fs); }
 .row img { height: calc(var(--rh) * .8); image-rendering: pixelated; }
-.row .nm { width: 6.5em; white-space: nowrap; overflow: hidden; }
-.row .ans { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #cfe8ff; }
+.row .who { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; line-height: 1.25; }
+.row .nm { font-size: .7em; white-space: nowrap; }
+
+.row .ans { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #cfe8ff; }
 .row .ans.slam { animation: slam .25s steps(4); }
 @keyframes slam { 0% { transform: translateX(60%); opacity: 0; } }
 .row .ans.wait { color: #567; }
