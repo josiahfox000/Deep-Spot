@@ -241,7 +241,7 @@ function renderResult() {
   $('res-watch').classList.toggle('hidden', ready);
   $('res-body').classList.toggle('hidden', !ready);
   hud();
-  if (!ready) { $('appeal-box').classList.add('hidden'); $('appeal-status').textContent = ''; return; }
+  if (!ready) { $('appeal-box').classList.add('hidden'); $('appeal-status').textContent = ''; $('vote-box').innerHTML = ''; $('vote-box').dataset.html = ''; return; }
   const r = priv.result || { total: 0 };
   $('res-points').textContent = r.total > 0 ? `+${r.total}` : (r.base > 0 ? '+0' : '0');
   const tier = r.tier === 'appeal' ? 'APPEAL WON' : (r.tier ? TIER_LABEL[r.tier] : 'NO ANSWER');
@@ -252,9 +252,33 @@ function renderResult() {
   $('appeal-box').classList.toggle('hidden', !priv.canAppeal);
   $('appeal-text').textContent = `"${priv.rejectedGuess}"`;
   const ap = priv.appeal;
-  $('appeal-status').textContent = !ap ? '' : ap.status === 'pending' ? 'Appeal sent! The host will rule on the TV...'
-    : ap.status === 'yes' ? `APPEAL APPROVED! +${ap.points}` : 'Appeal denied. Better luck next dive!';
+  const tally = ap?.tally ? ` (${ap.tally.yes} yes, ${ap.tally.no} no)` : '';
+  $('appeal-status').textContent = !ap ? '' : ap.status === 'pending' ? 'Appeal sent! Everyone else is voting...'
+    : ap.status === 'yes' ? `APPEAL APPROVED! +${ap.points}${tally}` : `Appeal denied${tally}. Better luck next dive!`;
+  renderVotes();
 }
+
+// Vote on other players' appeals: NO, or YES for 10 / 30 / 60 / 100.
+function renderVotes() {
+  const box = $('vote-box');
+  const list = priv?.votes || [];
+  const html = list.map((v) => {
+    const head = `<div class="vq"><b>${escapeHtml(v.name)}</b> says <b>"${escapeHtml(v.text)}"</b> should count.</div>`;
+    if (v.status !== 'pending') {
+      return `<div class="vote">${head}<div class="vdone">${v.status === 'yes' ? `VOTE PASSED: +${v.points}` : 'VOTE FAILED'}</div></div>`;
+    }
+    const btn = (pts, label, cls = '') => `<button data-t="${escapeHtml(v.target)}" data-p="${pts}" class="${cls}${v.mine === pts ? ' sel' : v.mine !== null ? ' dim' : ''}">${label}</button>`;
+    return `<div class="vote">${head}<div class="vq">Yes, it's worth:</div><div class="vbtns">${btn(10, '+10')}${btn(30, '+30')}${btn(60, '+60')}${btn(100, '+100')}${btn(0, 'NO', 'no')}</div>`
+      + `<div class="vq" style="margin:8px 0 0">${v.mine === null ? 'Tap how much it\'s worth, or NO.' : 'Vote in! You can change it until time runs out.'}</div></div>`;
+  }).join('');
+  if (box.dataset.html !== html) { box.innerHTML = html; box.dataset.html = html; }
+}
+$('vote-box').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-t]');
+  if (!b) return;
+  net.send({ type: 'vote', target: b.dataset.t, points: Number(b.dataset.p) });
+  if (navigator.vibrate) navigator.vibrate(20);
+});
 
 function renderFinal() {
   show('s-final');

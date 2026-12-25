@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createGame, apply, publicView, privateView, ROUNDS, PROMPT_MS, GET_READY_MS } from '../../src/core/game.js';
+import { createGame, apply, publicView, privateView, tallyVotes, ROUNDS, PROMPT_MS, GET_READY_MS, VOTE_MS } from '../../src/core/game.js';
 import { scoreRound } from '../../src/core/scoring.js';
 import { pickPrompts } from '../../src/core/prompts.js';
 import { COLORS } from '../../src/core/colors.js';
@@ -127,15 +127,52 @@ test('appeals: only zero-scorers with a rejected guess; host picks points; dup a
   s = act(s, { type: 'appeal', pid: 'p1' });
   s = act(s, { type: 'appeal', pid: 'p2' });
   assert.equal(publicView(s, T).appeals.length, 2);
-  s = act(s, { type: 'verdict', pid: 'p0', yes: true, points: 7 });
-  assert.equal(s.appeals.p0.status, 'pending', 'points must be a tier value');
-  s = act(s, { type: 'verdict', pid: 'p0', yes: true, points: 30 });
+  // p0's appeal: voters are p1 and p2. Bad points and self-votes are ignored.
+  s = act(s, { type: 'vote', pid: 'p1', target: 'p0', points: 7 });
+  s = act(s, { type: 'vote', pid: 'p0', target: 'p0', points: 100 });
+  assert.equal(Object.keys(s.appeals.p0.votes).length, 0);
+  assert.equal(privateView(s, 'p1').votes.length, 1, 'p1 can vote on p0 (not on own appeal)');
+  s = act(s, { type: 'vote', pid: 'p1', target: 'p0', points: 30 });
+  assert.equal(s.appeals.p0.status, 'pending');
+  s = act(s, { type: 'vote', pid: 'p2', target: 'p0', points: 30 });
+  assert.equal(s.appeals.p0.status, 'yes', 'closes once everyone has voted');
   assert.equal(publicView(s, T).results.p0.total, 30);
   assert.equal(privateView(s, 'p0').appeal.points, 30);
-  s = act(s, { type: 'verdict', pid: 'p1', yes: true, points: 100 });
-  const r = publicView(s, T).results;
-  assert.equal(r.p0.total, 20); assert.equal(r.p1.total, 90);
-  assert.equal(publicView(s, T).players.find((p) => p.pid === 'p0').depth, 20);
+  // p1's appeal: 1 yes (100) vs 1 no -> tie -> denied
+  s = act(s, { type: 'vote', pid: 'p0', target: 'p1', points: 100 });
+  s = act(s, { type: 'vote', pid: 'p2', target: 'p1', points: 0 });
+  assert.equal(s.appeals.p1.status, 'no');
+  assert.deepEqual(s.appeals.p1.tally, { yes: 1, no: 1 });
+  assert.equal(publicView(s, T).results.p1.total, 0);
+});
+
+test('tallyVotes: majority decides, most-picked points win, ties go lower', () => {
+  assert.deepEqual(tallyVotes({}), { yes: 0, no: 0, passed: false, points: 0 });
+  assert.equal(tallyVotes({ a: 30, b: 0 }).passed, false);
+  assert.deepEqual(tallyVotes({ a: 30, b: 30, c: 100, d: 0 }), { yes: 3, no: 1, passed: true, points: 30 });
+  assert.equal(tallyVotes({ a: 100, b: 10 }).points, 10);
+  assert.equal(tallyVotes({ a: 100, b: 100, c: 10 }).points, 100);
+});
+
+test('appeal votes close at the deadline with whatever was cast; host skip closes early', () => {
+  let s = setup(4);
+  s = act(s, { type: 'answer', pid: 'p0', text: 'nope' });
+  s = act(s, { type: 'tick' }, PROMPT_MS + 1500);
+  s = act(s, { type: 'endReveal' });
+  s = act(s, { type: 'appeal', pid: 'p0' });
+  s = act(s, { type: 'vote', pid: 'p1', target: 'p0', points: 60 });
+  s = act(s, { type: 'tick' }, 1000);
+  assert.equal(s.appeals.p0.status, 'pending');
+  s = act(s, { type: 'tick' }, VOTE_MS);
+  assert.equal(s.appeals.p0.status, 'yes', '1 yes, 0 no at the deadline');
+  assert.equal(s.results.p0.total, 60);
+  let s2 = setup(4);
+  s2 = act(s2, { type: 'answer', pid: 'p0', text: 'nope' });
+  s2 = act(s2, { type: 'tick' }, PROMPT_MS + 1500);
+  s2 = act(s2, { type: 'endReveal' });
+  s2 = act(s2, { type: 'appeal', pid: 'p0' });
+  s2 = act(s2, { type: 'next' });
+  assert.equal(s2.appeals.p0.status, 'no', 'no votes -> denied');
 });
 
 test('appeals phase advances after window when nothing pending', () => {

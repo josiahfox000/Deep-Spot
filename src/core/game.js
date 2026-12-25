@@ -10,6 +10,7 @@ export const PROMPT_MS = 30_000;
 export const GET_READY_MS = 4_000;
 export const GRACE_MS = 1_000;
 export const APPEAL_MS = 15_000;
+export const VOTE_MS = 20_000; // how long the other players get to vote on each appeal
 export const MAX_PLAYERS = 20;
 export const MAX_NAME = 10;
 
@@ -101,6 +102,46 @@ function eligibleToAppeal(s, pid) {
   const r = s.results?.[pid];
   const e = s.entries[pid];
   return !!(r && r.total === 0 && !e?.locked && e?.lastRejected && !s.appeals[pid]);
+}
+
+// Players who may vote on `target`'s appeal: everyone else still in the game and connected.
+function voters(s, target) {
+  return active(s).filter((p) => p.pid !== target && p.online).map((p) => p.pid);
+}
+
+// Majority decides. More YES than NO votes wins; a tie or no votes at all denies it.
+// The points are whichever amount the YES voters picked most (a tie goes to the lower amount).
+export function tallyVotes(votes) {
+  const vals = Object.values(votes || {});
+  const yes = vals.filter((v) => v > 0);
+  const no = vals.length - yes.length;
+  if (yes.length <= no) return { yes: yes.length, no, passed: false, points: 0 };
+  const counts = {};
+  for (const v of yes) counts[v] = (counts[v] || 0) + 1;
+  const points = APPEAL_CHOICES.filter((c) => counts[c])
+    .sort((a, b) => counts[b] - counts[a] || a - b)[0];
+  return { yes: yes.length, no, passed: true, points };
+}
+
+function closeVote(s, pid, now) {
+  const ap = s.appeals[pid];
+  if (!ap || ap.status !== 'pending') return;
+  const t = tallyVotes(ap.votes);
+  ap.status = t.passed ? 'yes' : 'no';
+  ap.points = t.points;
+  ap.tally = { yes: t.yes, no: t.no };
+  s.appealsEndsAt = Math.max(s.appealsEndsAt, now + 4000); // let everyone see the result
+  recomputeAppeals(s);
+}
+
+// Close any vote whose time is up, or that everyone allowed to vote has voted on.
+function settleVotes(s, now, force = false) {
+  for (const [pid, ap] of Object.entries(s.appeals)) {
+    if (ap.status !== 'pending') continue;
+    const eligible = voters(s, pid);
+    const allIn = eligible.length > 0 && eligible.every((v) => v in ap.votes);
+    if (force || allIn || now >= ap.voteEndsAt) closeVote(s, pid, now);
+  }
 }
 
 function recomputeAppeals(s) {
@@ -196,8 +237,10 @@ export function apply(s, a, now) {
     }
     case 'tick':
       if (s.phase === 'prompt') maybeReveal(s, now);
-      else if (s.phase === 'appeals' && now >= s.appealsEndsAt
-        && !Object.values(s.appeals).some((x) => x.status === 'pending')) advance(s, now);
+      else if (s.phase === 'appeals') {
+        settleVotes(s, now);
+        if (now >= s.appealsEndsAt && !Object.values(s.appeals).some((x) => x.status === 'pending')) advance(s, now);
+      }
       break;
     case 'pause':
       if (s.phase === 'prompt' && !s.paused) {
@@ -240,28 +283,25 @@ export function apply(s, a, now) {
       break;
     case 'appeal':
       if (canAppeal(s, a.pid)) {
-        s.appeals[a.pid] = { text: s.entries[a.pid].lastRejected, status: 'pending', at: now };
+        s.appeals[a.pid] = { text: s.entries[a.pid].lastRejected, status: 'pending', at: now, voteEndsAt: now + VOTE_MS, votes: {} };
         s.appealsEndsAt = Math.max(s.appealsEndsAt, now + 3000);
       }
       break;
-    case 'verdict': {
-      const ap = s.appeals[a.pid];
-      if (s.phase !== 'appeals' || !ap) break;
-      if (a.yes && !APPEAL_CHOICES.includes(a.points)) break;
-      ap.status = a.yes ? 'yes' : 'no';
-      ap.points = a.yes ? a.points : 0;
-      recomputeAppeals(s);
-      break;
-    }
-    case 'undoVerdict': {
-      const ap = s.appeals[a.pid];
-      if (s.phase !== 'appeals' || !ap) break;
-      ap.status = 'pending';
-      recomputeAppeals(s);
+    case 'vote': {
+      // a.pid = the voter, a.target = whose appeal, a.points = 0 for NO or 10/30/60/100 for YES
+      const ap = s.appeals[a.target];
+      if (s.phase !== 'appeals' || !ap || ap.status !== 'pending') break;
+      if (!voters(s, a.target).includes(a.pid)) break;
+      if (a.points !== 0 && !APPEAL_CHOICES.includes(a.points)) break;
+      ap.votes[a.pid] = a.points;
+      settleVotes(s, now);
       break;
     }
     case 'next':
-      if (s.phase === 'appeals' && !Object.values(s.appeals).some((x) => x.status === 'pending')) advance(s, now);
+      // Host's skip: first closes any open votes with what's been cast, then moves on.
+      if (s.phase !== 'appeals') break;
+      if (Object.values(s.appeals).some((x) => x.status === 'pending')) settleVotes(s, now, true);
+      else advance(s, now);
       break;
     case 'newGame':
       s.phase = 'lobby';
@@ -288,7 +328,11 @@ export function publicView(s, now) {
     })),
     takenColors: Object.values(s.players).map((p) => p.color),
     results: s.results,
-    appeals: Object.entries(s.appeals).map(([pid, x]) => ({ pid, text: x.text, status: x.status, points: x.points || 0, at: x.at })),
+    appeals: Object.entries(s.appeals).map(([pid, x]) => ({
+      pid, text: x.text, status: x.status, points: x.points || 0, at: x.at, voteEndsAt: x.voteEndsAt,
+      voted: Object.keys(x.votes || {}).length, eligible: x.status === 'pending' ? voters(s, pid).length : 0,
+      tally: x.tally || null,
+    })),
   };
 }
 
@@ -308,7 +352,14 @@ export function privateView(s, pid) {
     },
     result: s.results?.[pid] || null,
     canAppeal: canAppeal(s, pid),
-    appeal: s.appeals[pid] ? { text: s.appeals[pid].text, status: s.appeals[pid].status, points: s.appeals[pid].points || 0 } : null,
+    appeal: s.appeals[pid] ? { text: s.appeals[pid].text, status: s.appeals[pid].status, points: s.appeals[pid].points || 0, tally: s.appeals[pid].tally || null } : null,
+    // other players' appeals this player can vote on, with their current vote (null = not yet)
+    votes: s.phase === 'appeals' ? Object.entries(s.appeals)
+      .filter(([target, x]) => target !== pid && (x.status !== 'pending' || voters(s, target).includes(pid)))
+      .map(([target, x]) => ({
+        target, name: s.players[target]?.name || '', text: x.text, status: x.status, points: x.points || 0,
+        voteEndsAt: x.voteEndsAt, mine: x.votes && pid in x.votes ? x.votes[pid] : null,
+      })) : [],
     rejectedGuess: e?.lastRejected || '',
   };
 }

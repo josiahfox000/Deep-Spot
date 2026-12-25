@@ -56,5 +56,15 @@ input:focus { border-color: #ffd23f; }
 #final-rank { font-size: 26px; color: #ffd23f; }
 #appeal-box { background: #3a1d5e; border: 4px solid #fff; padding: 14px; font-size: 11px; line-height: 1.8; }
 #appeal-status { font-size: 12px; line-height: 1.8; color: #ffd23f; }
+#vote-box { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.vote { background: #123a5e; border: 4px solid #fff; padding: 12px; font-size: 11px; line-height: 1.7; }
+.vote b { color: #fff79a; }
+.vote .vq { margin-bottom: 8px; }
+.vote .vbtns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.vote button { font-family: inherit; font-size: 12px; padding: 12px 0; border: 3px solid #000; background: #46d369; color: #000; }
+.vote button.no { grid-column: 1 / -1; background: #ff4d4d; color: #fff; }
+.vote button.sel { outline: 4px solid #ffd23f; outline-offset: -1px; filter: brightness(1.15); }
+.vote button:not(.sel).dim { opacity: .45; }
+.vote .vdone { color: #ffd23f; }
 #s-msg { margin-top: 80px; }
 #s-msg p { font-size: 12px; line-height: 1.8; }

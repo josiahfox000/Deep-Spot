@@ -1,7 +1,7 @@
 import QRCode from 'qrcode';
 import { openHost } from '../net/index.js';
 import { createGame, apply, publicView, privateView, serialize, deserialize } from '../core/game.js';
-import { TIER_LABEL, APPEAL_CHOICES } from '../core/scoring.js';
+import { TIER_LABEL } from '../core/scoring.js';
 import { colorById } from '../core/colors.js';
 import { diverIcon } from '../shared/sprites.js';
 import { Ocean } from './ocean.js';
@@ -67,7 +67,7 @@ async function boot(resume) {
   try { state.history = { ...JSON.parse(localStorage.getItem(HISTORY_KEY) || '{}'), ...(state.history || {}) }; } catch { state.history ||= {}; }
   if (saved) for (const p of Object.values(state.players)) p.online = false;
   net.onIntent((pid, intent) => {
-    if (!intent || !['join', 'answer', 'appeal'].includes(intent.type)) return;
+    if (!intent || !['join', 'answer', 'appeal', 'vote'].includes(intent.type)) return;
     dispatch({ ...intent, pid });
   });
   net.onPresence((pid, online) => dispatch({ type: 'connected', pid, online }));
@@ -475,16 +475,19 @@ function showBanner(html) {
 }
 
 // ---------------- appeals ----------------
-let undo = null; let autoNext = null; let autoNextKey = '';
+// Players vote on each other's appeals from their phones; the TV just shows the count and the result.
+let autoNext = null; let autoNextKey = '';
 const handled = new Set();
+const closedShown = new Set();
 function renderAppeals() {
   const box = $('appeals');
   const list = pub.appeals;
   box.classList.toggle('hidden', false);
-  const left = Math.max(0, Math.ceil((pub.appealsEndsAt - net.now()) / 1000));
+  const now = net.now();
+  const left = Math.max(0, Math.ceil((pub.appealsEndsAt - now) / 1000));
   $('ap-timer').textContent = list.some((a) => a.status === 'pending') ? '' : `· closing in ${left}s`;
   if (!list.length) {
-    $('ap-list').innerHTML = '<div class="ap-item"><div class="who">Got a red X? Tap APPEAL on your phone!</div></div>';
+    $('ap-list').innerHTML = '<div class="ap-item"><div class="who">Got a red X? Tap APPEAL on your phone and everyone votes!</div></div>';
   } else {
     $('ap-list').innerHTML = '';
     for (const a of list) {
@@ -492,71 +495,54 @@ function renderAppeals() {
       const row = document.createElement('div');
       row.className = 'ap-item' + (a.status !== 'pending' ? ' done' : '');
       row.innerHTML = `<img src="${diverIcon(p.color, p.helmet, 2)}" alt=""><div class="who">${esc(p.name)} says <b>"${esc(a.text)}"</b> should count</div>`;
+      const st = document.createElement('div'); st.className = 'ap-state';
       if (a.status === 'pending') {
-        const btns = document.createElement('div'); btns.className = 'ap-btns';
-        for (const [i, pts] of APPEAL_CHOICES.entries()) {
-          const y = document.createElement('button'); y.className = 'ap-yes'; y.textContent = '+' + pts;
-          y.title = `Approve for ${pts} (key ${i + 1})`;
-          y.onclick = () => verdict(a.pid, pts);
-          btns.append(y);
-        }
-        const n = document.createElement('button'); n.className = 'ap-no'; n.textContent = 'NO';
-        n.title = 'Deny (key N)';
-        n.onclick = () => verdict(a.pid, 0);
-        btns.append(n);
-        row.append(btns);
+        const secs = Math.max(0, Math.ceil((a.voteEndsAt - now) / 1000));
+        st.textContent = `VOTING ${a.voted}/${a.eligible} · ${secs}s`;
+        st.style.color = '#ffd23f';
       } else {
-        const s = document.createElement('div');
-        s.textContent = a.status === 'yes' ? `APPROVED +${a.points}` : 'DENIED';
-        s.style.color = a.status === 'yes' ? '#46d369' : '#ff6b6b';
-        row.append(s);
+        const t = a.tally ? ` (${a.tally.yes}-${a.tally.no})` : '';
+        st.textContent = (a.status === 'yes' ? `PASSED +${a.points}` : 'DENIED') + t;
+        st.style.color = a.status === 'yes' ? '#46d369' : '#ff6b6b';
       }
+      row.append(st);
       $('ap-list').appendChild(row);
+      if (a.status !== 'pending' && !closedShown.has(pub.seq + a.pid)) { closedShown.add(pub.seq + a.pid); onAppealClosed(a); }
     }
   }
   for (const a of list) if (!handled.has(pub.seq + a.pid) && a.status === 'pending') { handled.add(pub.seq + a.pid); sfx.appeal(); }
-  // auto-advance shortly after every filed appeal is ruled on
+  // move on a few seconds after every filed appeal is settled
   const allRuled = list.length && list.every((a) => a.status !== 'pending');
   const key = allRuled ? pub.seq + ':' + list.map((a) => a.pid + a.status).join(',') : '';
   if (key !== autoNextKey) {
     clearTimeout(autoNext);
     autoNextKey = key;
-    if (allRuled) autoNext = setTimeout(() => dispatch({ type: 'next' }), 3500);
+    if (allRuled) autoNext = setTimeout(() => dispatch({ type: 'next' }), 4500);
   }
 }
 setInterval(() => { if (pub?.phase === 'appeals') renderAppeals(); }, 500);
 
-function verdict(pid, points) {
-  const yes = points > 0;
+function onAppealClosed(a) {
+  const pid = a.pid;
   const p = pub.players.find((x) => x.pid === pid);
-  dispatch({ type: 'verdict', pid, yes, points });
-  if (yes) {
+  if (a.status === 'yes') {
     sfx.approve();
     const r = pub.results?.[pid];
-    ocean.pop(pid, `+${r?.total ?? points} APPEAL`, '#46d369');
-    ocean.plunge(pid, pub.players.find((x) => x.pid === pid)?.depth ?? 0, 1.4);
+    ocean.pop(pid, `+${r?.total ?? a.points} APPEAL`, '#46d369');
+    ocean.plunge(pid, p?.depth ?? 0, 1.4);
     const el = rowEls.get(pid);
     if (el) { el.querySelector('.ans').textContent = r?.text || ''; el.querySelector('.ans').style.color = ''; el.querySelector('.pts').innerHTML = pointsHtml(r); }
   } else sfx.deny();
-  // keep board totals and dupe stamps in sync (an approval can create an appeal dupe)
+  // keep board totals and dupe stamps in sync (a passed appeal can create an appeal dupe)
   for (const q of pub.players) {
     shownTotals[q.pid] = q.depth;
     const el = rowEls.get(q.pid);
     if (el) { el.querySelector('.tot').textContent = q.depth + 'm'; if (pub.results?.[q.pid]?.tier === 'appeal') el.querySelector('.pts').innerHTML = pointsHtml(pub.results[q.pid]); }
     if (q.pid !== pid) ocean.plunge(q.pid, q.depth, 0.8);
   }
-  clearTimeout(undo?.timer);
-  undo = { pid, timer: setTimeout(() => { undo = null; $('toast').classList.add('hidden'); }, 3000) };
-  toast(`${yes ? 'Approved +' + points : 'Denied'} ${p?.name || ''} · press U to undo`, 3000);
+  toast(`${p?.name || ''}'s appeal ${a.status === 'yes' ? 'PASSED +' + a.points : 'was voted down'}`, 2500);
 }
 
-function undoVerdict() {
-  if (!undo) return;
-  dispatch({ type: 'undoVerdict', pid: undo.pid });
-  for (const q of pub.players) { shownTotals[q.pid] = q.depth; ocean.plunge(q.pid, q.depth, 0.8); const el = rowEls.get(q.pid); if (el) { el.querySelector('.tot').textContent = q.depth + 'm'; el.querySelector('.pts').innerHTML = pointsHtml(pub.results?.[q.pid]); } }
-  clearTimeout(undo.timer); undo = null;
-  toast('Undone', 1200);
-}
 
 let toastTimer;
 function toast(msg, ms = 4000) {
@@ -621,8 +607,7 @@ function togglePause() { if (pub?.phase === 'prompt') dispatch({ type: pub.pause
 function next() {
   if (pub?.phase === 'reveal') skipReveal();
   else if (pub?.phase === 'appeals') {
-    if (pub.appeals.some((a) => a.status === 'pending')) toast('Rule on the appeals first (Y / N)');
-    else dispatch({ type: 'next' });
+    dispatch({ type: 'next' }); // closes open votes first, then moves on
   }
 }
 
@@ -668,11 +653,7 @@ addEventListener('keydown', (e) => {
   else if (k === ' ') { e.preventDefault(); next(); }
   else if (k === 'm') $('h-music').click();
   else if (k === 'k') openKick();
-  else if (k === 'u') undoVerdict();
-  else if (('1234'.includes(k) || k === 'n') && k && pub.phase === 'appeals') {
-    const a = pub.appeals.find((x) => x.status === 'pending');
-    if (a) verdict(a.pid, k === 'n' ? 0 : APPEAL_CHOICES['1234'.indexOf(k)]);
-  } else if (k === 'y' && pub.phase === 'appeals') toast('Press 1-4 to approve for 10 / 30 / 60 / 100, or N to deny'); else if (k === 's') toast('Hold the SKIP PROMPT button for 1 second to skip');
+  else if (k === 's') toast('Hold the SKIP PROMPT button for 1 second to skip');
 });
 
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }

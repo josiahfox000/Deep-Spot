@@ -106,12 +106,22 @@ test(`full game: TV + ${N} phones`, { timeout: 300_000 }, async () => {
       const ph = phones[N - 1];
       await ph.waitForSelector('#appeal-go:visible');
       await ph.click('#appeal-go');
-      await tv.waitForSelector('.ap-yes');
-      await tv.screenshot({ path: 'tests/e2e/shots/appeal.png' });
-      await tv.keyboard.press('2');
-      const res = await tv.evaluate((pid) => window.__deepspot.state.results[pid], await ph.evaluate(() => sessionStorage.getItem('deepspot-local-pid')));
-      assert.equal(res.total, 30, 'approved appeal scores what the host picked');
+      await tv.waitForSelector('.ap-state');
+      // the other 5 phones vote: three say +30, one says +100, one says NO -> passes for 30
+      const picks = [30, 30, 100, 0, 30];
+      for (let i = 0; i < N - 1; i++) {
+        await phones[i].waitForSelector('#vote-box button[data-p]');
+        await phones[i].click(`#vote-box button[data-p="${picks[i]}"]`);
+        if (i === 1) {
+          await phones[i].waitForSelector('#vote-box button.sel');
+          await phones[i].screenshot({ path: 'tests/e2e/shots/phone-vote.png' });
+          await tv.screenshot({ path: 'tests/e2e/shots/appeal.png' });
+        }
+      }
       await ph.waitForFunction(() => document.getElementById('appeal-status').textContent.includes('APPROVED! +30'));
+      const res = await tv.evaluate((pid) => window.__deepspot.state.results[pid], await ph.evaluate(() => sessionStorage.getItem('deepspot-local-pid')));
+      assert.equal(res.total, 30, 'majority vote: passes for the most-picked amount');
+      await tv.screenshot({ path: 'tests/e2e/shots/appeal-result.png' });
       await tv.waitForFunction(() => window.__deepspot.state.phase !== 'appeals', null, { timeout: 10_000 });
       continue;
     }
